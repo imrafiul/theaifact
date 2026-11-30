@@ -1,0 +1,25 @@
+{
+  "categories": [
+    "Automation & Agents",
+    "Chat & Writing",
+    "Developer APIs",
+    "Developer Tools",
+    "Image & Design",
+    "Marketing & SEO",
+    "Meetings & Transcription",
+    "Presentations",
+    "Productivity",
+    "Research",
+    "Translation",
+    "Video & Audio"
+  ],
+  "stats": {
+    "commercialBlocked": 33,
+    "lastChecked": "2026-11-29",
+    "noFreeAtAll": 62,
+    "total": 250,
+    "withFree": 188
+  },
+  "newsletterSubscribers": 0,
+  "updates": []
+}
