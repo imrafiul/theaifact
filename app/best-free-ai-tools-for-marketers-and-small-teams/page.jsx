@@ -1,0 +1,15 @@
+import { AUDIENCES } from "../../lib/derived";
+import { BestForGuide } from "../../components/BestForGuide";
+
+export function generateMetadata() {
+  const aud = AUDIENCES.find((a) => a.slug === "marketers-and-small-teams");
+  if (!aud) return { title: "Guide not found" };
+  return {
+    title: `${aud.title} (Verified Free Plans)`,
+    description: `${aud.count} verified free AI tools for ${aud.label.toLowerCase()}, ranked from checked facts: free limits, first paid prices, and commercial use on free.`,
+  };
+}
+
+export default function Page() {
+  return <BestForGuide audienceSlug="marketers-and-small-teams" />;
+}
