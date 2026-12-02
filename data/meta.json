@@ -1,0 +1,74 @@
+{
+  "categories": [
+    "Automation & Agents",
+    "Chat & Writing",
+    "Developer APIs",
+    "Developer Tools",
+    "Image & Design",
+    "Marketing & SEO",
+    "Meetings & Transcription",
+    "Presentations",
+    "Productivity",
+    "Research",
+    "Translation",
+    "Video & Audio"
+  ],
+  "stats": {
+    "commercialBlocked": 41,
+    "lastChecked": "2026-12-02",
+    "noFreeAtAll": 140,
+    "total": 494,
+    "withFree": 354
+  },
+  "newsletterSubscribers": 0,
+  "updates": [
+    {
+      "date": "2026-12-01",
+      "change": "Elicit: catchText changed from \"The $11 Plus tier is Academic-only and sits behind a pricing-page toggle, a commercial (Industry) user jumps from free straight to Pro at $49/user/mo. No plan publishes exact Research Agent/Report usage numbers.\" to \"Plus is $11/user/mo billed annually. Pro is $39/user/mo billed annually, or $49/user/mo billed monthly, so a commercial user does not jump straight to $49 on annual billing. No plan publishes exact Research Agent or Report usage numbers.\". Corrects the Pro annual price from $49 to $39 and removes the Academic-only Plus label, which the official page no longer shows."
+    },
+    {
+      "date": "2026-12-01",
+      "change": "Elicit: paidLabel changed from \"Plus $11/user/mo billed annually (Academic) · Pro $49/user/mo (Industry)\" to \"Plus $11/user/mo billed annually · Pro $39/user/mo billed annually ($49/mo monthly)\". Official page shows Pro at $39/user/mo billed annually ($468/yr), and $49/user/mo on monthly billing. Plus remains $11/user/mo billed annually."
+    },
+    {
+      "date": "2026-12-01",
+      "change": "Deepgram: catchText changed from \"The $200 is one time, not a standing free plan, and once it is gone there is no free tier for ongoing low volume use. Rates are per minute, for example Nova-3 at $0.0043 per minute pre recorded. The figures are secondary-confirmed, so verify at checkout.\" to \"The $200 is one time, not a standing free plan, and once it is gone there is no free tier for ongoing low volume use. Rates are per minute, for example Nova-3 at $0.0048 per minute on pay as you go. The figures are from the official pricing page, so verify at checkout.\". Official page now lists Nova-3 at $0.0048 per minute, not $0.0043."
+    },
+    {
+      "date": "2026-12-01",
+      "change": "Continue: catchText changed from \"Free refers to Continue itself: your model provider still bills you, and setup needs your own API key. The final 2.0 release has shipped and the repository is now read-only, so expect maintenance, not new features.\" to \"Continue has been acquired by Cursor, and the pricing page now shows only an acquisition notice with no pricing. Free refers to Continue itself: your model provider still bills you, and setup needs your own API key. Expect maintenance, not new features.\". Official page now states Continue was acquired by Cursor, a material change from the previous catch."
+    },
+    {
+      "date": "2026-12-01",
+      "change": "Colossyan: catchText changed from \"The free plan's better NEO2 model is only 0.5 minutes a month, free videos carry a watermark, and SCORM export for learning platforms is paid-only. The jump to Professional is steep at $89/mo ($59/mo billed yearly).\" to \"The free plan gives 20 min/mo with NEO and 0.5 min/mo with NEO2, free videos carry a watermark, and SCORM export is paid-only. Professional is now $59/mo on an annual plan, not $89/mo, with 30 min/mo NEO and 10 min/mo NEO2.\". Updates the Professional price and the NEO and NEO2 minute allowances from the official page."
+    },
+    {
+      "date": "2026-12-01",
+      "change": "Colossyan: paidNum changed from \"89\" to \"59\". Professional annual price is $59/mo on the official page, not $89/mo."
+    },
+    {
+      "date": "2026-12-01",
+      "change": "Colossyan: paidLabel changed from \"Professional $89/mo\" to \"Professional $59/mo billed annually\". Official page now shows Professional at $59/mo and states $59/month on an annual plan, with no $89 price shown."
+    },
+    {
+      "date": "2026-12-01",
+      "change": "Cline: catchText changed from \"The software is free but inference is not, so real use means paying a model provider per token or buying ClinePass, and the official pricing page lists no ClinePass price, so the $9.99 figure is secondary.\" to \"ClinePass is no longer listed on the official pricing page, which now shows only Free for individual developers and Enterprise custom. The software is free but inference is not, so real use means paying a model provider per token or bringing your own key.\". Removes the secondary $9.99 ClinePass figure, which the official page no longer shows."
+    },
+    {
+      "date": "2026-12-01",
+      "change": "Cline: paidNum changed from \"9.99\" to \"0\". No published paid price remains on the official pricing page, so the first paid price is custom only."
+    },
+    {
+      "date": "2026-12-01",
+      "change": "Cline: paidLabel changed from \"ClinePass $9.99/mo (secondary-confirmed) · Enterprise custom\" to \"Enterprise, custom pricing (no published price)\". Official page now lists only Free and Enterprise custom, with no ClinePass plan or price."
+    },
+    {
+      "date": "2026-12-01",
+      "change": "Jamie: catchText changed from \"The Plus price is SECONDARY. The official page fetched on 30 Nov showed Free $0, Pro $46 per month billed annually and Team $37 per seat per month billed annually, but the Plus card did not render clearly in the fetch. Multiple secondary checks in Nov 2026 agree Plus is $24 per month billed annually, with 20 notes a month and a 2 hour limit. Verify at checkout.\" to \"Official pricing page confirms Pro at $46 per month billed annually, with 20 AI notes a month and a 2 hour meeting limit, and Team at $37 per seat per month billed annually. The $24 Plus price from secondary sources does not appear on the official page, so verify at checkout.\". Replaces the stale secondary $24 Plus claim with the price now confirmed on the official page."
+    },
+    {
+      "date": "2026-12-01",
+      "change": "Jamie: paidNum changed from \"24\" to \"46\". Official page shows the first paid tier at $46/mo billed annually, and no $24 Plus plan is listed."
+    }
+  ]
+}
