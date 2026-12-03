@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "@vercel/analytics": "^2.0.1",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "description": "AI Tools Facts Directory for theaifact.com. Verified free limits, pricing and commercial-use facts for AI tools.",
+  "engines": {
+    "node": ">=18.18"
+  },
+  "name": "theaifact-site",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start",
+    "prebuild": "node scripts/sync-from-supabase.mjs --mode=validated",
+    "sync:dry-run": "node scripts/sync-from-supabase.mjs --mode=dry-run",
+    "sync:offline": "node scripts/sync-from-supabase.mjs --mode=offline",
+    "build:offline": "node scripts/sync-from-supabase.mjs --mode=offline && next build",
+    "test:sync": "node --test scripts/sync.test.mjs"
+  },
+  "version": "1.0.0"
+}
