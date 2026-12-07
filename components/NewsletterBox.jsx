@@ -1,26 +1,67 @@
 "use client";
 
-import { useState } from "react";
-import { saveSignup, validEmail } from "../lib/newsletter";
+import { useRef, useState } from "react";
+import { saveSignup } from "../lib/newsletter";
+import {
+  MAX_EMAIL_LENGTH,
+  NEWSLETTER_SUCCESS_MESSAGE,
+  isHoneypotFilled,
+  isThrottled,
+  isTooFastSubmit,
+  validateNewsletterEmail,
+} from "../lib/public-forms";
 
 export default function NewsletterBox({ source }) {
   const [email, setEmail] = useState("");
   const [msg, setMsg] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+  const [honeypot, setHoneypot] = useState("");
+  const renderedAtRef = useRef(0);
+  const lastCompletedRef = useRef(0);
+  if (renderedAtRef.current === 0) renderedAtRef.current = Date.now();
 
   async function submit(e) {
     e.preventDefault();
-    if (!validEmail(email.trim().toLowerCase())) {
-      setMsg("Please enter a valid email address.");
+    if (submitting) return;
+    const now = Date.now();
+    // Bot checks fail silently as a generic success, so a bot gets no
+    // signal. The server enforces the same checks in the Edge
+    // Function; these client checks are the first line of defence.
+    if (
+      isHoneypotFilled(honeypot) ||
+      isTooFastSubmit(renderedAtRef.current, now) ||
+      isThrottled(lastCompletedRef.current, now)
+    ) {
+      setMsg(NEWSLETTER_SUCCESS_MESSAGE);
+      setEmail("");
       return;
     }
-    const res = await saveSignup(email, source);
-    if (res.reason === "duplicate") {
-      setMsg("You are already on the list.");
-    } else if (res.ok) {
-      setMsg("You are on the list. Thanks for signing up.");
-      setEmail("");
-    } else {
-      setMsg("Something went wrong. Please try again.");
+    const checked = validateNewsletterEmail(email);
+    if (!checked.ok) {
+      setMsg(checked.error);
+      return;
+    }
+    setSubmitting(true);
+    try {
+      // The only submission path is the newsletter-signup Edge
+      // Function (see lib/newsletter.js). There is no direct database
+      // insert and no localStorage fallback. On failure the typed
+      // address is kept so the user can correct it and retry.
+      const res = await saveSignup(checked.email, source, {
+        honeypot,
+        renderedAt: new Date(renderedAtRef.current).toISOString(),
+      });
+      if (res.ok) {
+        // The same message for a new signup and for a repeat signup,
+        // so a caller cannot enumerate subscribers.
+        setMsg(NEWSLETTER_SUCCESS_MESSAGE);
+        setEmail("");
+        lastCompletedRef.current = Date.now();
+      } else {
+        setMsg(res.error || "Something went wrong. Please try again.");
+      }
+    } finally {
+      setSubmitting(false);
     }
   }
 
@@ -39,9 +80,23 @@ export default function NewsletterBox({ source }) {
           onChange={(e) => setEmail(e.target.value)}
           placeholder="you@example.com"
           aria-label="Email address"
+          maxLength={MAX_EMAIL_LENGTH}
           required
         />
-        <button className="btn" type="submit">
+        {/* Honeypot: hidden from real users; bots that fill it are
+            rejected silently as a generic success. */}
+        <div aria-hidden="true" style={{ position: "absolute", left: "-9999px" }}>
+          <label htmlFor="newsletter-website">Website</label>
+          <input
+            id="newsletter-website"
+            type="text"
+            value={honeypot}
+            onChange={(e) => setHoneypot(e.target.value)}
+            tabIndex={-1}
+            autoComplete="off"
+          />
+        </div>
+        <button className="btn" type="submit" disabled={submitting}>
           Sign up
         </button>
       </form>
