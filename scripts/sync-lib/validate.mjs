@@ -186,13 +186,168 @@ function updateKey(entry) {
   return `${entry.date}::${entry.change}`;
 }
 
+// How one value is written inside history text. Mirrors formatValue in
+// lib/admin-utils.js and the price-history trigger: null, undefined, and
+// the empty string are all shown as "(empty)", anything else as its
+// string form. Both producers JSON-quote that string, so a history entry
+// always reads: <Label> changed from "<old>" to "<new>".
+export function formatHistoryValue(v) {
+  if (v === null || v === undefined || v === "") return "(empty)";
+  return String(v);
+}
+
+// Label phrases a new updates entry must contain to document a change to
+// a verified-fact field (Task 05B, point 6a; exact-value parsing added in
+// the Task 05B corrections, point 4). The phrases are exactly the labels
+// buildHistoryText in lib/admin-utils.js can emit (FACT_FIELDS in
+// components/AdminDashboard.jsx) plus the trigger's "First paid price"
+// variant. Fields not listed here have no label phrase: a new updates
+// entry never authorizes a change to them, only an explicit exact-match
+// approval in data/sync-approvals.json does.
+export const FIELD_LABEL_PHRASES = {
+  freeDetail: ["Free detail"],
+  freeShort: ["Free (short)"],
+  paidLabel: ["First paid plan"],
+  paidNum: ["First paid price", "First paid price (number)"],
+  commStatus: ["Commercial use on free"],
+  commLabel: ["Commercial label"],
+  catchText: ["Catch"],
+  bestFor: ["Best for"],
+  website: ["Website"],
+  logoUrl: ["Logo URL"],
+};
+
+// Match one JSON string token at position i of text (sticky). Returns
+// { value, end } or null when no valid JSON string starts there.
+function scanJsonString(text, i) {
+  const re = /"(?:\\.|[^"\\])*"/y;
+  re.lastIndex = i;
+  const m = re.exec(text);
+  if (!m) return null;
+  try {
+    return { value: JSON.parse(m[0]), end: i + m[0].length };
+  } catch {
+    return null;
+  }
+}
+
+// Parse one "<Label> changed from "<old>" to "<new>"" clause out of a
+// history entry text, for one label phrase. Returns
+// { label, previous, proposed } with the parsed (unquoted) values, or
+// null when the text carries no such clause. The "(source: ...)" suffix
+// and any other clauses in the entry are ignored. A label-only match
+// returns the parsed values so the caller can compare them exactly; it
+// never authorizes on the label alone.
+export function parseHistoryChange(changeText, phrase) {
+  const text = changeText || "";
+  const lower = text.toLowerCase();
+  const needle = `${phrase.toLowerCase()} changed from `;
+  let at = lower.indexOf(needle);
+  while (at !== -1) {
+    let pos = at + needle.length;
+    while (text[pos] === " ") pos += 1;
+    const oldTok = scanJsonString(text, pos);
+    if (oldTok) {
+      let rest = text.slice(oldTok.end);
+      const toMatch = rest.match(/^\s+to\s+/);
+      if (toMatch) {
+        let pos2 = oldTok.end + toMatch[0].length;
+        while (text[pos2] === " ") pos2 += 1;
+        const newTok = scanJsonString(text, pos2);
+        if (newTok) {
+          return { label: phrase, previous: oldTok.value, proposed: newTok.value };
+        }
+      }
+    }
+    at = lower.indexOf(needle, at + 1);
+  }
+  return null;
+}
+
+// True only when a new updates entry documents this exact field change:
+// it names the field's label phrase AND the previous and proposed values
+// in the entry text are exactly the local and fetched values. Returns
+// the match detail for reporting, or null.
+function entryDocumentsFieldChange(changeText, field, localValue, fetchedValue) {
+  const phrases = FIELD_LABEL_PHRASES[field];
+  if (!phrases) return null;
+  const expectedPrevious = formatHistoryValue(localValue);
+  const expectedProposed = formatHistoryValue(fetchedValue);
+  for (const phrase of phrases) {
+    const parsed = parseHistoryChange(changeText, phrase);
+    if (!parsed) continue;
+    if (parsed.previous === expectedPrevious && parsed.proposed === expectedProposed) {
+      return {
+        label: phrase,
+        previous: parsed.previous,
+        proposed: parsed.proposed,
+      };
+    }
+  }
+  return null;
+}
+
+// How one changed field is accepted: an explicit exact-match approval
+// (slug, field, previous, and proposed all matching the actual change)
+// wins, otherwise a new updates entry whose change text documents that
+// exact field change with the exact previous and proposed values.
+// Returns { via, detail } or null (not accepted).
+function acceptanceForField(slug, field, localValue, fetchedValue, newEntryTexts, factApprovals) {
+  const approval = factApprovals.find(
+    (a) =>
+      a.slug === slug &&
+      a.field === field &&
+      deepEqual(a.previous, localValue) &&
+      deepEqual(a.proposed, fetchedValue)
+  );
+  if (approval) {
+    return {
+      via: "approval",
+      detail:
+        `approval: exact match (previous ${JSON.stringify(approval.previous)}, ` +
+        `proposed ${JSON.stringify(approval.proposed)})`,
+    };
+  }
+  for (const text of newEntryTexts) {
+    const documented = entryDocumentsFieldChange(text, field, localValue, fetchedValue);
+    if (documented) {
+      return {
+        via: "updates-entry",
+        detail:
+          `updates-entry: history documents "${documented.label}" changed from ` +
+          `${JSON.stringify(documented.previous)} to ${JSON.stringify(documented.proposed)}`,
+      };
+    }
+  }
+  return null;
+}
+
+// Exact-match approvals (Task 05B corrections, point 4). An entry must
+// carry all four of slug, field, previous value, and proposed value, and
+// a change is accepted only when all four match the actual change. The
+// old "slug:field" and "slug:*" string forms are REMOVED: string entries
+// are dropped here and authorize nothing. previous and proposed are
+// catalog values (string, number, boolean, null, array, or object); a
+// missing key counts as null, matching the deepEqual used in mapping.
 export function normalizeApprovals(raw) {
   const approvals = { allowNewSlugs: [], allowDeleteSlugs: [], allowUnexplainedFactChanges: [] };
   if (!isPlainObject(raw)) return approvals;
-  for (const key of Object.keys(approvals)) {
+  for (const key of ["allowNewSlugs", "allowDeleteSlugs"]) {
     if (Array.isArray(raw[key])) {
       approvals[key] = raw[key].filter((v) => typeof v === "string");
     }
+  }
+  if (Array.isArray(raw.allowUnexplainedFactChanges)) {
+    approvals.allowUnexplainedFactChanges = raw.allowUnexplainedFactChanges.filter(
+      (v) =>
+        isPlainObject(v) &&
+        typeof v.slug === "string" &&
+        v.slug !== "" &&
+        typeof v.field === "string" &&
+        v.field !== "" &&
+        "previous" in v &&
+        "proposed" in v
+    );
   }
   return approvals;
 }
@@ -206,7 +361,7 @@ export function validateAgainstLocal(fetched, local, approvalsRaw) {
   const approvals = normalizeApprovals(approvalsRaw);
   const allowNew = new Set(approvals.allowNewSlugs);
   const allowDelete = new Set(approvals.allowDeleteSlugs);
-  const allowFact = new Set(approvals.allowUnexplainedFactChanges);
+  const factApprovals = approvals.allowUnexplainedFactChanges;
 
   const localBySlug = new Map(local.map((t) => [t.slug, t]));
   const fetchedBySlug = new Map(fetched.map((t) => [t.slug, t]));
@@ -272,46 +427,100 @@ export function validateAgainstLocal(fetched, local, approvalsRaw) {
     if (changedFields.length === 0) continue;
 
     const localKeys = new Set((localRow.updates || []).map(updateKey));
-    const fetchedKeys = new Set((fetchedRow.updates || []).map(updateKey));
-    const newEntries = [...fetchedKeys].filter((k) => !localKeys.has(k));
+    const fetchedEntries = fetchedRow.updates || [];
+    const fetchedKeys = new Set(fetchedEntries.map(updateKey));
+    const newEntries = fetchedEntries.filter((e) => !localKeys.has(updateKey(e)));
+    const newEntryTexts = newEntries.map((e) =>
+      typeof e.change === "string" ? e.change : ""
+    );
     const removedEntries = [...localKeys].filter((k) => !fetchedKeys.has(k));
 
-    if (removedEntries.length > 0) {
-      // Removing update history is never auto-accepted by a new entry.
-      if (allowFact.has(`${slug}:updates`) || allowFact.has(`${slug}:*`)) {
-        summary.changedRows.push({ slug, fields: changedFields, acceptedVia: "approval" });
-      } else {
-        errors.push(
-          `${slug}: update history entries were removed (${removedEntries.length}); history must be preserved unless approved as ${slug}:updates.`
-        );
-        const rest = changedFields.filter((f) => f !== "updates");
-        for (const field of rest) {
-          if (!allowFact.has(`${slug}:${field}`) && !allowFact.has(`${slug}:*`)) {
-            errors.push(`${slug}: unexplained change to verified fact ${field}.`);
-          }
+    // Field-level approval (Task 05B, point 6a, exact-match in the Task
+    // 05B corrections, point 4): a changed verified-fact field is
+    // accepted only if it has an explicit exact-match approval entry
+    // (slug, field, previous, and proposed all matching the actual
+    // change) or a NEW updates entry whose change text documents that
+    // exact field change with the exact previous and proposed values.
+    // A label-only match or a generic updates entry authorizes nothing,
+    // and the updates field itself is self-documenting: a new entry IS
+    // the change to updates, but it authorizes no other field. Removing
+    // update history is never auto-accepted by a new entry; it needs an
+    // exact-match approval for the updates field.
+    const fieldAcceptance = {};
+    const fieldAcceptanceDetail = {};
+    const failedFields = [];
+    for (const field of changedFields) {
+      let accepted = null;
+      if (field === "updates") {
+        if (removedEntries.length > 0) {
+          accepted = acceptanceForField(
+            slug,
+            field,
+            localRow[field],
+            fetchedRow[field],
+            [],
+            factApprovals
+          );
+        } else if (newEntries.length > 0) {
+          accepted = { via: "updates-entry", detail: "updates-entry: new history entry" };
+        } else {
+          accepted = acceptanceForField(
+            slug,
+            field,
+            localRow[field],
+            fetchedRow[field],
+            [],
+            factApprovals
+          );
         }
+      } else {
+        accepted = acceptanceForField(
+          slug,
+          field,
+          localRow[field],
+          fetchedRow[field],
+          newEntryTexts,
+          factApprovals
+        );
       }
-      continue;
+      if (accepted) {
+        fieldAcceptance[field] = accepted.via;
+        fieldAcceptanceDetail[field] = accepted.detail;
+      } else {
+        fieldAcceptance[field] = "failed";
+        fieldAcceptanceDetail[field] = "failed: no exact-match approval and no updates entry documenting the exact previous and proposed values";
+        failedFields.push(field);
+      }
     }
-    if (newEntries.length > 0) {
-      // A new updates entry documents the change, so the row's changes are
-      // accepted. The entry itself is what the next sync will compare against.
-      summary.changedRows.push({ slug, fields: changedFields, acceptedVia: "updates-entry" });
-      warnings.push(
-        `${slug}: ${changedFields.length} fact field(s) changed with a new updates entry (${changedFields.join(", ")}).`
-      );
-      continue;
-    }
-    const unapproved = changedFields.filter(
-      (f) => !allowFact.has(`${slug}:${f}`) && !allowFact.has(`${slug}:*`)
-    );
-    if (unapproved.length > 0) {
+    if (removedEntries.length > 0 && fieldAcceptance.updates === "failed") {
       errors.push(
-        `${slug}: unexplained change(s) to verified fact(s): ${unapproved.join(", ")}. ` +
-          `Add a new updates entry for the row or list the change in data/sync-approvals.json.`
+        `${slug}: update history entries were removed (${removedEntries.length}); history must be preserved unless approved with an exact-match entry for ${slug} field updates (previous and proposed updates arrays).`
       );
-    } else {
-      summary.changedRows.push({ slug, fields: changedFields, acceptedVia: "approval" });
+    }
+    const unexplained = failedFields.filter(
+      (f) => !(f === "updates" && removedEntries.length > 0)
+    );
+    if (unexplained.length > 0) {
+      errors.push(
+        `${slug}: unexplained change(s) to verified fact(s): ${unexplained.join(", ")}. ` +
+          `Add a new updates entry documenting the exact previous and proposed values, or list an exact-match approval (slug, field, previous, proposed) in data/sync-approvals.json.`
+      );
+    }
+    const acceptedVia =
+      failedFields.length > 0
+        ? "failed"
+        : (() => {
+            const vias = new Set(Object.values(fieldAcceptance));
+            return vias.size === 1 ? [...vias][0] : "mixed";
+          })();
+    summary.changedRows.push({ slug, fields: changedFields, acceptedVia, fieldAcceptance, fieldAcceptanceDetail });
+    if (failedFields.length === 0) {
+      const viaEntry = changedFields.filter((f) => fieldAcceptance[f] === "updates-entry");
+      if (viaEntry.length > 0) {
+        warnings.push(
+          `${slug}: ${viaEntry.length} fact field(s) changed with a new updates entry (${viaEntry.join(", ")}).`
+        );
+      }
     }
   }
 
