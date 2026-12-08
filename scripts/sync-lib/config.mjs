@@ -10,7 +10,9 @@ export const USAGE = [
   "Usage: node scripts/sync-from-supabase.mjs --mode=<dry-run|validated|offline>",
   "",
   "Modes:",
-  "  dry-run    Fetch, validate and compare. Never writes any file.",
+  "  dry-run    Fetch, validate and compare. Never writes any file: it takes",
+  "             no lock and runs no journal recovery, so a live lock or an",
+  "             incomplete journal entry is left untouched.",
   "  validated  Fetch, validate fully, then write only if every check passes.",
   "             Any failure exits non-zero and leaves the original files untouched.",
   "  offline    Fetch nothing. Validate the local catalog files only.",
@@ -29,6 +31,10 @@ export const USAGE = [
 // Tiny .env parser. No dependency. Only sets variables that are not already
 // present in process.env, so real environment values always win.
 export function loadEnvFiles(root) {
+  // Test-only opt-out (Task 06C, point 6): the sync test that asserts
+  // missing env vars must be able to run with no .env.local loaded, even
+  // when the repo has one. Production never sets this variable.
+  if (process.env.SKIP_ENV_FILES) return;
   for (const name of [".env.local", ".env"]) {
     const file = path.join(root, name);
     let text;
@@ -146,6 +152,8 @@ export function getConfig({ argv, env, root }) {
     testMode: env.SYNC_TEST_MODE === "1",
     testFailAfterBackup: env.SYNC_TEST_FAIL_AFTER_BACKUP === "1",
     testFailBetweenRenames: env.SYNC_TEST_FAIL_BETWEEN_RENAMES === "1",
+    testCrashAfterToolsRename: env.SYNC_TEST_CRASH_AFTER_TOOLS_RENAME === "1",
+    testCrashAfterJournal: env.SYNC_TEST_CRASH_AFTER_JOURNAL === "1",
   };
 
   if (config.mode !== "offline") {

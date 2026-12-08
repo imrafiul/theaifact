@@ -1,26 +1,44 @@
 {
-  "dependencies": {
-    "@supabase/supabase-js": "^2.120.0",
-    "@vercel/analytics": "^2.0.1",
-    "next": "^15.3.0",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0"
-  },
-  "description": "AI Tools Facts Directory for theaifact.com. Verified free limits, pricing and commercial-use facts for AI tools.",
-  "engines": {
-    "node": ">=18.18"
-  },
-  "name": "theaifact-site",
-  "private": true,
-  "scripts": {
-    "build": "next build",
-    "dev": "next dev",
-    "start": "next start",
-    "prebuild": "node scripts/sync-from-supabase.mjs --mode=validated",
-    "sync:dry-run": "node scripts/sync-from-supabase.mjs --mode=dry-run",
-    "sync:offline": "node scripts/sync-from-supabase.mjs --mode=offline",
-    "build:offline": "node scripts/sync-from-supabase.mjs --mode=offline && next build",
-    "test:sync": "node --test scripts/sync.test.mjs"
-  },
-  "version": "1.0.0"
+ "dependencies": {
+  "@supabase/supabase-js": "^2.120.0",
+  "@vercel/analytics": "^2.0.1",
+  "next": "^15.3.0",
+  "react": "^19.1.0",
+  "react-dom": "^19.1.0"
+ },
+ "description": "AI Tools Facts Directory for theaifact.com. Verified free limits, pricing and commercial-use facts for AI tools.",
+ "engines": {
+  "node": ">=18.18"
+ },
+ "name": "theaifact-site",
+ "private": true,
+ "scripts": {
+  "build": "next build",
+  "dev": "next dev",
+  "start": "next start",
+  "prebuild": "node scripts/sync-from-supabase.mjs --mode=validated",
+  "sync:dry-run": "node scripts/sync-from-supabase.mjs --mode=dry-run",
+  "sync:offline": "node scripts/sync-from-supabase.mjs --mode=offline",
+  "build:offline": "node scripts/sync-from-supabase.mjs --mode=offline && next build",
+  "test:sync": "node --test scripts/sync.test.mjs",
+  "backup:create": "node scripts/backup.mjs create",
+  "backup:verify": "node scripts/backup.mjs verify",
+  "backup:list": "node scripts/backup.mjs list",
+  "backup:prune": "node scripts/backup.mjs prune",
+  "backup:restore-test": "node scripts/backup.mjs restore-test",
+  "backup:check": "node scripts/backup-check.mjs",
+  "test:backup": "node --test scripts/backup.test.mjs",
+  "test:backup-06b": "node --test scripts/backup-06b.test.mjs",
+  "test:backup-pgdump": "node --test scripts/backup-pgdump.test.mjs",
+  "test:backup-preflight": "node --test scripts/backup-preflight.test.mjs",
+  "backup:restore-sql": "node scripts/backup-restore-sql.mjs",
+  "test:backup-06c": "node --test scripts/backup-06c.test.mjs",
+  "backup:archive": "node scripts/backup.mjs archive",
+  "backup:verify-archive": "node scripts/backup.mjs verify-archive",
+  "backup:mark-drive-verified": "node scripts/backup.mjs mark-drive-verified"
+ },
+ "version": "1.0.0",
+ "devDependencies": {
+  "playwright": "^1.65.2"
+ }
 }

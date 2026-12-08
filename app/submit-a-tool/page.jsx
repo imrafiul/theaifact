@@ -1,9 +1,20 @@
 "use client";
 
-import { useState } from "react";
-import { supabase } from "../../lib/supabase";
+import { useRef, useState } from "react";
+import {
+  GENERIC_FORM_ERROR_MESSAGE,
+  MAX_NAME_LENGTH,
+  MAX_NOTES_LENGTH,
+  MAX_URL_LENGTH,
+  isHoneypotFilled,
+  isThrottled,
+  isTooFastSubmit,
+  submitToolViaEdgeFunction,
+  validateSubmission,
+} from "../../lib/public-forms";
 
-const KEY = "theaifact-tool-submissions";
+const SUBMIT_SUCCESS_MESSAGE =
+  "Thanks. Your suggestion is stored as pending. It will be fact-checked against the official pricing page before it can go live, so it does not appear in the directory yet.";
 
 export default function SubmitTool() {
   const [name, setName] = useState("");
@@ -11,46 +22,68 @@ export default function SubmitTool() {
   const [category, setCategory] = useState("");
   const [notes, setNotes] = useState("");
   const [msg, setMsg] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+  const [honeypot, setHoneypot] = useState("");
+  const renderedAtRef = useRef(0);
+  const lastCompletedRef = useRef(0);
+  if (renderedAtRef.current === 0) renderedAtRef.current = Date.now();
 
-  async function submit(e) {
-    e.preventDefault();
-    if (!name.trim() || !url.trim()) {
-      setMsg("Please add the tool name and its official website.");
-      return;
-    }
-    const entry = {
-      name: name.trim(),
-      url: url.trim(),
-      category: category || null,
-      notes: notes.trim() || null,
-      status: "pending",
-    };
-    // Save to Supabase so the admin dashboard can review it. If Supabase
-    // is unreachable, fall back to this browser only (localStorage).
-    let saved = false;
-    try {
-      const { error } = await supabase.from("submissions").insert(entry);
-      saved = !error;
-    } catch {
-      saved = false;
-    }
-    if (!saved) {
-      try {
-        const list = JSON.parse(localStorage.getItem(KEY) || "[]");
-        list.push({ ...entry, at: new Date().toISOString() });
-        localStorage.setItem(KEY, JSON.stringify(list));
-      } catch {
-        setMsg("Could not save in this browser. Please try again.");
-        return;
-      }
-    }
-    setMsg(
-      "Thanks. Your suggestion is stored as pending. It will be fact-checked against the official pricing page before it can go live, so it does not appear in the directory yet."
-    );
+  function clearForm() {
     setName("");
     setUrl("");
     setCategory("");
     setNotes("");
+  }
+
+  async function submit(e) {
+    e.preventDefault();
+    if (submitting) return;
+    const now = Date.now();
+    // Bot checks fail silently as a generic success, so a bot gets no
+    // signal. The server enforces the same checks in the Edge
+    // Function; these client checks are the first line of defence.
+    if (
+      isHoneypotFilled(honeypot) ||
+      isTooFastSubmit(renderedAtRef.current, now) ||
+      isThrottled(lastCompletedRef.current, now)
+    ) {
+      setMsg(SUBMIT_SUCCESS_MESSAGE);
+      clearForm();
+      return;
+    }
+    const checked = validateSubmission({ name, url, category, notes });
+    if (!checked.ok) {
+      // Show the first clear error and keep every form value so the
+      // user can fix it.
+      setMsg(Object.values(checked.errors)[0]);
+      return;
+    }
+    // The payload sent to the Edge Function carries only name, url,
+    // category, notes. It never sends created_at, status, or reason:
+    // the database defaults status to 'pending' and created_at to
+    // now(), and the Edge Function strips privileged keys too.
+    // (submitToolViaEdgeFunction builds that payload from the
+    // validated values.)
+    setSubmitting(true);
+    try {
+      // The only submission path is the submit-tool Edge Function.
+      // There is no direct database insert and no localStorage
+      // fallback. On any failure the form keeps every value so the
+      // user can correct it and retry without retyping.
+      const res = await submitToolViaEdgeFunction(checked.values, {
+        honeypot,
+        renderedAt: new Date(renderedAtRef.current).toISOString(),
+      });
+      if (!res.ok) {
+        setMsg(res.error || GENERIC_FORM_ERROR_MESSAGE);
+        return;
+      }
+      setMsg(SUBMIT_SUCCESS_MESSAGE);
+      lastCompletedRef.current = Date.now();
+      clearForm();
+    } finally {
+      setSubmitting(false);
+    }
   }
 
   return (
@@ -69,6 +102,7 @@ export default function SubmitTool() {
             id="tool-name"
             value={name}
             onChange={(e) => setName(e.target.value)}
+            maxLength={MAX_NAME_LENGTH}
             required
           />
         </div>
@@ -80,6 +114,7 @@ export default function SubmitTool() {
             value={url}
             onChange={(e) => setUrl(e.target.value)}
             placeholder="https://example.com/pricing"
+            maxLength={MAX_URL_LENGTH}
             required
           />
         </div>
@@ -112,16 +147,29 @@ export default function SubmitTool() {
             value={notes}
             onChange={(e) => setNotes(e.target.value)}
             rows={4}
+            maxLength={MAX_NOTES_LENGTH}
           />
         </div>
-        <button className="btn" type="submit">
+        {/* Honeypot: hidden from real users; bots that fill it are
+            rejected silently as a generic success. */}
+        <div aria-hidden="true" style={{ position: "absolute", left: "-9999px" }}>
+          <label htmlFor="tool-website">Website</label>
+          <input
+            id="tool-website"
+            type="text"
+            value={honeypot}
+            onChange={(e) => setHoneypot(e.target.value)}
+            tabIndex={-1}
+            autoComplete="off"
+          />
+        </div>
+        <button className="btn" type="submit" disabled={submitting}>
           Submit for verification
         </button>
       </form>
       {msg && <p role="status">{msg}</p>}
       <p className="note">
-        Suggestions are stored centrally for review. If the save cannot reach
-        the server, it is kept in this browser only for now.
+        Suggestions are stored centrally for review.
       </p>
     </>
   );

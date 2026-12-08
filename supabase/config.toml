@@ -1,0 +1,14 @@
+[project]
+id = "grtryeptmwyxidomvzzi"
+
+# Public form endpoints. They must accept calls from visitors who are
+# not signed in, so JWT verification is off for both. This is safe
+# because each function only inserts one row of its own kind, after
+# server-side validation, honeypot and time-to-submit checks, and
+# per-IP / per-email rate limits. No read, update, or delete path
+# exists in either function.
+[functions.newsletter-signup]
+verify_jwt = false
+
+[functions.submit-tool]
+verify_jwt = false

@@ -15,8 +15,17 @@
 // - New slugs and deletions need approval in data/sync-approvals.json.
 //   Nothing is ever silently removed because it is missing from a response.
 // - Writes are staged (temp files, fsync, atomic rename) from one snapshot,
-//   with a recoverable backup taken first and a restore on any failure.
-// - An exclusive lock file prevents overlapping sync processes.
+//   with a recoverable backup taken first, a recovery journal entry written
+//   before either file is replaced, and a restore on any failure. An
+//   interrupted sync is recovered on the next run from the journal.
+// - An exclusive lock file prevents overlapping sync processes. The lock is
+//   acquired BEFORE the recovery journal is inspected, so a second process
+//   sees the live lock and refuses instead of recovering files while the
+//   first process is still active. A lock is replaced only when its
+//   recorded pid is dead, never because of its age.
+// - Dry-run never writes anything: it takes no lock and runs no journal
+//   check, so it cannot create a lock file or recover a journal entry. It
+//   only reads the local catalog, fetches, validates, and reports.
 //
 // Exit codes: 0 success, 1 validation/fetch/write failure, 2 usage error.
 
@@ -42,6 +51,10 @@ import {
   loadLocal,
   loadApprovals,
   md5,
+  checkJournal,
+  writeJournalEntry,
+  markJournalComplete,
+  markJournalRecovered,
 } from "./sync-lib/files.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -79,16 +92,50 @@ async function main() {
   }
 
   const { dataDir, mode } = config;
+
+  // Dry-run never writes anything, so it takes no lock and runs no journal
+  // check: acquiring a lock would create a lock file, and recovering a
+  // journal would rewrite the catalog. Both are writes, so dry-run skips
+  // them entirely and only reads, fetches, validates, and reports. A live
+  // lock held by another process does not block a dry-run, and an
+  // incomplete journal entry is left untouched for the next real run.
+  const dryRun = mode === "dry-run";
+
   let lockFile = null;
-  try {
-    lockFile = acquireLock(dataDir, mode);
-  } catch (err) {
-    fail(err.message);
-    process.exitCode = 1;
-    return;
+  if (!dryRun) {
+    try {
+      lockFile = acquireLock(dataDir, mode);
+    } catch (err) {
+      fail(err.message);
+      process.exitCode = 1;
+      return;
+    }
   }
 
   try {
+    // Recovery journal check, AFTER acquiring the lock: an interrupted
+    // earlier sync may have left tools.json and meta.json inconsistent.
+    // Recovery restores both from the pre-sync backup recorded in the
+    // journal. A missing or corrupt backup fails here with a clear error
+    // and writes nothing. The lock is held for this whole block and is
+    // released by the finally below, including on this failure path, so
+    // a second process can never recover files while this run is active.
+    if (!dryRun) {
+      try {
+        const recovered = checkJournal(dataDir);
+        for (const entry of recovered) {
+          console.log(
+            `[sync] Recovered from interrupted sync (snapshot ${entry.snapshotId}): ` +
+              `tools.json and meta.json restored from ${entry.backupDir}.`
+          );
+        }
+      } catch (err) {
+        fail(err.message);
+        process.exitCode = 1;
+        return;
+      }
+    }
+
     let local;
     try {
       local = loadLocal(dataDir);
@@ -167,9 +214,10 @@ async function main() {
         console.log(`[sync] Slugs that would be removed: ${summary.deletedSlugs.join(", ")}`);
       }
       for (const row of summary.changedRows) {
-        console.log(
-          `[sync] ${row.slug}: fact changes accepted via ${row.acceptedVia} (${row.fields.join(", ")}).`
-        );
+        const detail = row.fields
+          .map((f) => `${f} via ${row.fieldAcceptanceDetail?.[f] ?? row.fieldAcceptance?.[f] ?? row.acceptedVia}`)
+          .join(", ");
+        console.log(`[sync] ${row.slug}: fact changes accepted (${detail}).`);
       }
       console.log("[sync] Dry run complete. No files were modified.");
       return;
@@ -183,16 +231,39 @@ async function main() {
 
     const backupDir = backupCurrent(dataDir);
     console.log(`[sync] Backup written to ${backupDir}.`);
+    let journalFile = null;
     try {
+      journalFile = writeJournalEntry(dataDir, {
+        operation: "validated-sync",
+        snapshotId: path.basename(backupDir),
+        backupDir,
+        stagedChecksums: { tools: md5(toolsText), meta: md5(metaText) },
+      });
+      if (config.testMode && config.testCrashAfterJournal) {
+        // TEST HOOK: simulate a real crash (no cleanup, no restore, lock
+        // and journal left behind) after the journal write but before any
+        // rename. The next run must recover via the journal.
+        process.kill(process.pid, "SIGKILL");
+      }
       writeStaged(dataDir, tools, newMeta, config);
+      markJournalComplete(journalFile);
+      journalFile = null;
     } catch (err) {
       try {
         restoreFromBackup(dataDir, backupDir);
         console.error(`[sync] Write failed (${err.message}); originals restored from ${backupDir}.`);
+        if (journalFile) {
+          try {
+            markJournalRecovered(journalFile);
+          } catch {
+            // Journal entry stays in place; the next run recovers from it.
+          }
+          journalFile = null;
+        }
       } catch (restoreErr) {
         console.error(
           `[sync] Write failed (${err.message}) AND restore failed (${restoreErr.message}). ` +
-            `Originals are in ${backupDir}; restore them manually.`
+            `Originals are in ${backupDir}; the journal entry is left in place for recovery on the next run. Restore them manually.`
         );
       }
       fail("Validated sync failed. Original files were restored.");

@@ -2,16 +2,39 @@
 
 import { useEffect, useState } from "react";
 import { supabase } from "../lib/supabase";
+import {
+  COMM_STATUSES,
+  TOOL_CATEGORIES,
+  addTool,
+  approveSubmission,
+  canSaveSettings,
+  checkAdminAccess,
+  checkSubmission,
+  commStatusLabel,
+  csvEscape,
+  deleteTool,
+  filterSubscribers,
+  filterTools,
+  loadDashboardStats,
+  loadLatestChanges,
+  loadNewestTools,
+  loadSettings,
+  markSubmissionPublished,
+  rejectSubmission,
+  saveToolFacts,
+} from "../lib/admin-utils";
 
 const FACT_FIELDS = [
   { key: "free_detail", label: "Free detail", type: "textarea" },
   { key: "free_short", label: "Free (short)", type: "text" },
   { key: "paid_label", label: "First paid plan", type: "text" },
   { key: "paid_num", label: "First paid price (number)", type: "number" },
-  { key: "comm_status", label: "Commercial use on free (yes/no/na)", type: "text" },
+  { key: "comm_status", label: "Commercial use on free", type: "select" },
   { key: "comm_label", label: "Commercial label", type: "text" },
   { key: "catch_text", label: "Catch", type: "textarea" },
   { key: "best_for", label: "Best for", type: "text" },
+  { key: "website", label: "Website", type: "url" },
+  { key: "logo_url", label: "Logo URL", type: "url" },
 ];
 
 const SECTIONS = [
@@ -28,19 +51,25 @@ function today() {
   return new Date().toISOString().slice(0, 10);
 }
 
-function firstOfMonth() {
-  const d = new Date();
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-01`;
-}
-
-function csvEscape(v) {
-  const s = String(v ?? "");
-  return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
-}
+// csvEscape lives in lib/admin-utils.js: it quotes cells that need it
+// and prefixes formula-like values (=, +, -, @, tab, carriage return)
+// with a single quote so a spreadsheet does not execute them.
 
 export default function AdminDashboard() {
   const [user, setUser] = useState(null);
   const [checking, setChecking] = useState(true);
+  const [sessionErr, setSessionErr] = useState("");
+  const [sessionNonce, setSessionNonce] = useState(0);
+  // admin: "unknown" (not checked yet) | "yes" | "no".
+  // The check calls the is_admin database function via RPC (see
+  // checkAdminAccess): only an exact true result means admin. RLS
+  // stays the real boundary; this frontend check only decides what
+  // the browser shows, it grants nothing. Never trust editable user
+  // metadata. Deny access by default.
+  const [admin, setAdmin] = useState("unknown");
+  const [deniedMsg, setDeniedMsg] = useState("");
+  const [authzErr, setAuthzErr] = useState("");
+  const [probeNonce, setProbeNonce] = useState(0);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [loginMsg, setLoginMsg] = useState("");
@@ -49,32 +78,104 @@ export default function AdminDashboard() {
   const [msg, setMsg] = useState("");
 
   useEffect(() => {
-    supabase.auth.getSession().then(({ data }) => {
-      setUser(data.session?.user ?? null);
-      setChecking(false);
+    let cancelled = false;
+    setChecking(true);
+    setSessionErr("");
+    supabase.auth
+      .getSession()
+      .then(({ data }) => {
+        if (cancelled) return;
+        setUser(data.session?.user ?? null);
+        setChecking(false);
+      })
+      .catch((err) => {
+        if (cancelled) return;
+        setSessionErr(
+          "Could not check the session: " +
+            ((err && err.message) || "network error") +
+            ". Check your connection and try again."
+        );
+        setChecking(false);
+      });
+    const { data: sub } = supabase.auth.onAuthStateChange(
+      (_event, session) => {
+        if (cancelled) return;
+        setUser(session?.user ?? null);
+        if (!session) {
+          setAdmin("unknown");
+          setDeniedMsg("");
+          setAuthzErr("");
+        }
+      }
+    );
+    return () => {
+      cancelled = true;
+      sub.subscription.unsubscribe();
+    };
+  }, [sessionNonce]);
+
+  useEffect(() => {
+    if (!user || admin !== "unknown") return;
+    let cancelled = false;
+    checkAdminAccess(supabase).then((res) => {
+      if (cancelled) return;
+      if (res.status === "admin") setAdmin("yes");
+      else if (res.status === "denied") {
+        setDeniedMsg(res.message || "");
+        setAdmin("no");
+      } else setAuthzErr(res.message);
     });
-    const { data: sub } = supabase.auth.onAuthStateChange((_e, session) => {
-      setUser(session?.user ?? null);
-    });
-    return () => sub.subscription.unsubscribe();
-  }, []);
+    return () => {
+      cancelled = true;
+    };
+  }, [user, admin, probeNonce]);
 
   async function login(e) {
     e.preventDefault();
     setLoginMsg("");
-    const { error } = await supabase.auth.signInWithPassword({
-      email: email.trim(),
-      password,
-    });
-    if (error) setLoginMsg("Sign in failed: " + error.message);
+    try {
+      const { error } = await supabase.auth.signInWithPassword({
+        email: email.trim(),
+        password,
+      });
+      if (error) setLoginMsg("Sign in failed: " + error.message);
+    } catch (err) {
+      setLoginMsg(
+        "Sign in failed: network error. Check your connection and try again."
+      );
+    }
   }
 
   async function logout() {
-    await supabase.auth.signOut();
+    try {
+      await supabase.auth.signOut();
+    } catch {
+      // The session listener clears state anyway.
+    }
+    setUser(null);
+    setAdmin("unknown");
+    setDeniedMsg("");
+    setAuthzErr("");
     setSection("Dashboard");
   }
 
-  if (checking) return <p>Loading admin...</p>;
+  if (checking) return <p>Checking session...</p>;
+
+  if (sessionErr) {
+    return (
+      <div className="admin-login">
+        <h1>Admin login</h1>
+        <p role="status">{sessionErr}</p>
+        <button
+          className="btn"
+          type="button"
+          onClick={() => setSessionNonce((n) => n + 1)}
+        >
+          Try again
+        </button>
+      </div>
+    );
+  }
 
   if (!user) {
     return (
@@ -115,6 +216,58 @@ export default function AdminDashboard() {
     );
   }
 
+  if (admin === "unknown" && !authzErr) {
+    return <p>Verifying admin access...</p>;
+  }
+
+  if (authzErr) {
+    return (
+      <div className="admin-login">
+        <h1>Admin login</h1>
+        <p role="status">
+          Could not verify admin access: {authzErr} The admin check did
+          not complete, so no dashboard data was loaded.
+        </p>
+        <p>
+          <button
+            className="btn"
+            type="button"
+            onClick={() => {
+              setAuthzErr("");
+              setProbeNonce((n) => n + 1);
+            }}
+          >
+            Try again
+          </button>{" "}
+          <button className="btn secondary" type="button" onClick={logout}>
+            Log out
+          </button>
+        </p>
+      </div>
+    );
+  }
+
+  if (admin === "no") {
+    return (
+      <div className="admin-login">
+        <h1>Access denied</h1>
+        {deniedMsg && <p role="status">{deniedMsg}</p>}
+        <p>
+          Your account ({user.email}) is signed in, but it is not an admin
+          account for this directory. Only the admin account can use this
+          dashboard. No dashboard data was loaded.
+        </p>
+        <p className="muted">
+          If you are the site owner, sign in with the admin account created
+          in the Supabase dashboard.
+        </p>
+        <button className="btn secondary" type="button" onClick={logout}>
+          Log out
+        </button>
+      </div>
+    );
+  }
+
   return (
     <div className="admin-shell">
       <aside className="admin-sidebar">
@@ -146,6 +299,13 @@ export default function AdminDashboard() {
         </p>
       </aside>
       <div className="admin-main">
+        <div className="admin-banner" role="note">
+          <strong>Publishing:</strong> saving here stores the change in
+          the database only. It is pending publication until the next site
+          build and deploy. This dashboard cannot confirm a published
+          status, so treat every saved change as pending until you check
+          the live site.
+        </div>
         <h1>{section}</h1>
         {msg && <p role="status">{msg}</p>}
         {section === "Dashboard" && <DashboardSection />}
@@ -181,45 +341,25 @@ function DashboardSection() {
   const [newest, setNewest] = useState([]);
   const [latest, setLatest] = useState([]);
   const [err, setErr] = useState("");
+  const [listErr, setListErr] = useState("");
 
   useEffect(() => {
     (async () => {
-      const [t, f, nf, b, s, p, pc] = await Promise.all([
-        supabase.from("tools").select("slug", { count: "exact", head: true }),
-        supabase.from("tools").select("slug", { count: "exact", head: true }).eq("has_free", true),
-        supabase.from("tools").select("slug", { count: "exact", head: true }).eq("has_free", false),
-        supabase.from("tools").select("slug", { count: "exact", head: true }).eq("comm_status", "no"),
-        supabase.from("newsletter_subscribers").select("id", { count: "exact", head: true }),
-        supabase.from("submissions").select("id", { count: "exact", head: true }).eq("status", "pending"),
-        supabase.from("price_changes").select("id", { count: "exact", head: true }).gte("change_date", firstOfMonth()),
-      ]);
-      const bad = [t, f, nf, b, s, p, pc].find((r) => r.error);
-      if (bad) {
-        setErr("Could not load stats: " + bad.error.message);
+      const { stats: s, error } = await loadDashboardStats(supabase);
+      if (error) {
+        setErr(error);
         return;
       }
-      setStats({
-        total: t.count ?? 0,
-        free: f.count ?? 0,
-        noFree: nf.count ?? 0,
-        blocked: b.count ?? 0,
-        subscribers: s.count ?? 0,
-        pending: p.count ?? 0,
-        changesMonth: pc.count ?? 0,
-      });
-      const { data: n } = await supabase
-        .from("tools")
-        .select("slug, name, category, added_at")
-        .order("added_at", { ascending: false })
-        .order("name")
-        .limit(5);
-      setNewest(n || []);
-      const { data: l } = await supabase
-        .from("price_changes")
-        .select("id, tool_slug, change_text, change_date")
-        .order("change_date", { ascending: false })
-        .limit(5);
-      setLatest(l || []);
+      setStats(s);
+      const n = await loadNewestTools(supabase);
+      if (n.error) setListErr(n.error);
+      else setNewest(n.items);
+      const l = await loadLatestChanges(supabase);
+      if (l.error) {
+        setListErr((prev) => (prev ? prev + " " + l.error : l.error));
+      } else {
+        setLatest(l.items);
+      }
     })();
   }, []);
 
@@ -231,6 +371,10 @@ function DashboardSection() {
     ["With a free plan", stats.free],
     ["No free plan", stats.noFree],
     ["Free bans commercial use", stats.blocked],
+    ["Commercial allowed on free", stats.allowed],
+    ["Commercial allowed with conditions", stats.condAllowed],
+    ["Commercial use not confirmed", stats.notConfirmed],
+    ["Paid plans only", stats.paidOnly],
     ["Newsletter subscribers", stats.subscribers],
     ["Pending submissions", stats.pending],
     ["Price changes this month", stats.changesMonth],
@@ -246,26 +390,31 @@ function DashboardSection() {
         ))}
       </div>
       <h2>Newest tools</h2>
-      <ul>
-        {newest.map((t) => (
-          <li key={t.slug}>
-            {t.name} ({t.category}) &middot; added {t.added_at || "unknown"}
-          </li>
-        ))}
-      </ul>
+      {newest.length === 0 ? (
+        <p className="muted">No tools yet.</p>
+      ) : (
+        <ul>
+          {newest.map((t) => (
+            <li key={t.slug}>
+              {t.name} ({t.category}) &middot; added {t.added_at || "unknown"}
+            </li>
+          ))}
+        </ul>
+      )}
       <h2>Latest price changes</h2>
-      <ul>
-        {latest.map((c) => (
-          <li key={c.id}>
-            {c.change_date ? `${c.change_date}: ` : ""}
-            {c.change_text}
-          </li>
-        ))}
-      </ul>
-      <p className="muted">
-        Edits made here are stored in the database. They reach the live site
-        on the next site build and deploy.
-      </p>
+      {latest.length === 0 ? (
+        <p className="muted">No price changes logged yet.</p>
+      ) : (
+        <ul>
+          {latest.map((c) => (
+            <li key={c.id}>
+              {c.change_date ? `${c.change_date}: ` : ""}
+              {c.change_text}
+            </li>
+          ))}
+        </ul>
+      )}
+      {listErr && <p role="status">{listErr}</p>}
     </>
   );
 }
@@ -274,6 +423,8 @@ function ToolsSection({ setMsg }) {
   const [tools, setTools] = useState(null);
   const [q, setQ] = useState("");
   const [cat, setCat] = useState("");
+  const [freeFilter, setFreeFilter] = useState("");
+  const [commFilter, setCommFilter] = useState("");
   const [selected, setSelected] = useState(null);
   const [err, setErr] = useState("");
 
@@ -302,11 +453,7 @@ function ToolsSection({ setMsg }) {
   }
 
   const categories = [...new Set(tools.map((t) => t.category))].sort();
-  const filtered = tools.filter(
-    (t) =>
-      (!cat || t.category === cat) &&
-      (!q || (t.name + " " + t.slug).toLowerCase().includes(q.toLowerCase()))
-  );
+  const filtered = filterTools(tools, { q, cat, freeFilter, commFilter });
 
   return (
     <>
@@ -330,6 +477,27 @@ function ToolsSection({ setMsg }) {
             </option>
           ))}
         </select>
+        <select
+          value={freeFilter}
+          onChange={(e) => setFreeFilter(e.target.value)}
+          aria-label="Filter by free plan"
+        >
+          <option value="">Free plan: all</option>
+          <option value="yes">Has a free plan</option>
+          <option value="no">No free plan</option>
+        </select>
+        <select
+          value={commFilter}
+          onChange={(e) => setCommFilter(e.target.value)}
+          aria-label="Filter by commercial use"
+        >
+          <option value="">Commercial use: all</option>
+          {COMM_STATUSES.map((s) => (
+            <option key={s.value} value={s.value}>
+              {s.label}
+            </option>
+          ))}
+        </select>
       </div>
       <p className="muted">
         Showing {filtered.length} of {tools.length} tools.
@@ -341,7 +509,7 @@ function ToolsSection({ setMsg }) {
               <th>Tool</th>
               <th>Category</th>
               <th>Free</th>
-              <th>Commercial ban</th>
+              <th>Commercial</th>
               <th>First paid</th>
               <th>Checked</th>
             </tr>
@@ -360,7 +528,7 @@ function ToolsSection({ setMsg }) {
                 </td>
                 <td>{t.category}</td>
                 <td>{t.has_free ? "Yes" : "No"}</td>
-                <td>{t.comm_status === "no" ? "Yes" : "No"}</td>
+                <td>{commStatusLabel(t.comm_status)}</td>
                 <td>{t.paid_label || "-"}</td>
                 <td>{t.last_checked || "-"}</td>
               </tr>
@@ -376,8 +544,10 @@ function ToolDetail({ slug, onBack, setMsg }) {
   const [tool, setTool] = useState(null);
   const [form, setForm] = useState(null);
   const [source, setSource] = useState("");
+  const [reverify, setReverify] = useState(false);
   const [history, setHistory] = useState([]);
   const [saving, setSaving] = useState(false);
+  const [loadErr, setLoadErr] = useState("");
   const [err, setErr] = useState("");
 
   useEffect(() => {
@@ -388,7 +558,7 @@ function ToolDetail({ slug, onBack, setMsg }) {
         .eq("slug", slug)
         .single();
       if (error) {
-        setErr("Could not load tool: " + error.message);
+        setLoadErr("Could not load tool: " + error.message);
         return;
       }
       setTool(data);
@@ -410,29 +580,34 @@ function ToolDetail({ slug, onBack, setMsg }) {
     e.preventDefault();
     setSaving(true);
     setErr("");
-    const patch = { ...form };
-    if (patch.paid_num === "" || patch.paid_num === null) patch.paid_num = null;
-    else patch.paid_num = Number(patch.paid_num);
-    patch.last_checked = today();
-    const { error } = await supabase
-      .from("tools")
-      .update(patch)
-      .eq("slug", slug);
-    if (error) {
-      setErr("Save failed: " + error.message);
+    const result = await saveToolFacts(supabase, {
+      slug,
+      tool,
+      form,
+      factFields: FACT_FIELDS,
+      reverify,
+      source,
+    });
+    if (!result.saved) {
+      if (result.reason === "no-changes") {
+        setErr(
+          "No changes to save. Edit a fact, or tick 'Mark re-verified today' and supply the source URL if you checked the facts against the official page."
+        );
+      } else {
+        setErr(result.error);
+      }
       setSaving(false);
       return;
     }
-    const changed = FACT_FIELDS.filter(
-      (fld) => String(form[fld.key] ?? "") !== String(tool[fld.key] ?? "")
-    ).map((fld) => fld.label);
-    if (changed.length) {
-      const note = `${tool.name}: ${changed.join(", ")} updated${source ? " (source: " + source + ")" : ""}.`;
-      await supabase.from("price_changes").insert({
-        tool_slug: slug,
-        change_text: note,
-        change_date: today(),
-      });
+    setTool({ ...tool, ...result.patch });
+    setReverify(false);
+    setSource("");
+    // History is written by the database trigger in the same
+    // transaction as the save, so reload the history list after any
+    // save that changed facts, to show the trigger-written row. A
+    // failed save returns saved: false and never claims history was
+    // written: the trigger failure aborts the tool update too.
+    if (result.changes.length > 0) {
       const { data: h } = await supabase
         .from("price_changes")
         .select("id, change_text, change_date, created_at")
@@ -440,12 +615,31 @@ function ToolDetail({ slug, onBack, setMsg }) {
         .order("change_date", { ascending: false });
       setHistory(h || []);
     }
-    setTool({ ...tool, ...patch });
-    setMsg(`Saved ${tool.name}. Fact-checked ${today()}.`);
+    setMsg(
+      result.changes.length > 0
+        ? `Saved ${tool.name}. Changed: ${result.changes.map((c) => c.label).join(", ")}. History is written by the database trigger in the same transaction.`
+        : `Marked ${tool.name} as re-verified today. No facts changed.`
+    );
     setSaving(false);
   }
 
-  if (err) return <p role="status">{err}</p>;
+  async function removeTool() {
+    if (
+      !window.confirm(
+        `Delete ${tool.name}? This removes the tool from the directory and cannot be undone.`
+      )
+    )
+      return;
+    const result = await deleteTool(supabase, slug);
+    if (!result.ok) {
+      setErr(result.error);
+      return;
+    }
+    setMsg(`Deleted ${tool.name}.`);
+    onBack();
+  }
+
+  if (loadErr) return <p role="status">{loadErr}</p>;
   if (!tool || !form) return <p>Loading tool...</p>;
 
   return (
@@ -465,6 +659,23 @@ function ToolDetail({ slug, onBack, setMsg }) {
         </a>{" "}
         &middot; last checked {tool.last_checked || "unknown"}
       </p>
+      <p className="muted">
+        Website:{" "}
+        {tool.website ? (
+          <a href={tool.website} target="_blank" rel="noreferrer">
+            {tool.website}
+          </a>
+        ) : (
+          "not set"
+        )}{" "}
+        &middot; Logo URL: {tool.logo_url || "not set"}
+      </p>
+      <p className="muted">
+        Website and logo URL are editable below. Leave either blank to
+        store no value. Editing a fact does not change the last checked
+        date; only a re-verification with a source does.
+      </p>
+      {err && <p role="status">{err}</p>}
       <form onSubmit={save}>
         {FACT_FIELDS.map((fld) => (
           <div className="form-field" key={fld.key}>
@@ -478,10 +689,30 @@ function ToolDetail({ slug, onBack, setMsg }) {
                 }
                 rows={4}
               />
+            ) : fld.type === "select" ? (
+              <select
+                id={`edit-${fld.key}`}
+                value={form[fld.key]}
+                onChange={(e) =>
+                  setForm({ ...form, [fld.key]: e.target.value })
+                }
+              >
+                {COMM_STATUSES.map((s) => (
+                  <option key={s.value} value={s.value}>
+                    {s.label} ({s.value})
+                  </option>
+                ))}
+              </select>
             ) : (
               <input
                 id={`edit-${fld.key}`}
-                type={fld.type === "number" ? "number" : "text"}
+                type={
+                  fld.type === "number"
+                    ? "number"
+                    : fld.type === "url"
+                      ? "url"
+                      : "text"
+                }
                 step={fld.type === "number" ? "0.01" : undefined}
                 value={form[fld.key]}
                 onChange={(e) =>
@@ -502,11 +733,37 @@ function ToolDetail({ slug, onBack, setMsg }) {
             onChange={(e) => setSource(e.target.value)}
             placeholder="https://example.com/pricing"
           />
+          {reverify && !source.trim() && (
+            <p role="status" className="admin-warning">
+              A source URL is required to mark a tool re-verified. The
+              checked date only advances when a source is supplied.
+            </p>
+          )}
+        </div>
+        <div className="form-field">
+          <label>
+            <input
+              type="checkbox"
+              checked={reverify}
+              onChange={(e) => setReverify(e.target.checked)}
+            />{" "}
+            Mark re-verified today (the checked date only advances when a
+            source is supplied)
+          </label>
         </div>
         <button className="btn" type="submit" disabled={saving}>
           {saving ? "Saving..." : "Save facts"}
         </button>
       </form>
+      <p>
+        <button
+          type="button"
+          className="btn secondary"
+          onClick={removeTool}
+        >
+          Delete tool
+        </button>
+      </p>
       <h2>Fact-change history</h2>
       {history.length === 0 ? (
         <p className="muted">No changes logged for this tool yet.</p>
@@ -520,6 +777,12 @@ function ToolDetail({ slug, onBack, setMsg }) {
           ))}
         </ul>
       )}
+      <p className="muted">
+        Note: the tool update and the history entry are one transaction:
+        the database trigger writes the history row when the tool is
+        saved, so a failed save writes neither. If a save fails, the
+        error above says so and nothing was written.
+      </p>
     </>
   );
 }
@@ -531,6 +794,7 @@ function AddToolSection({ setMsg, goTools, prefill }) {
     category: "Chat & Writing",
     vendor: "",
     official_url: "",
+    logo_url: "",
     free_detail: "",
     free_short: "",
     paid_label: "",
@@ -558,57 +822,16 @@ function AddToolSection({ setMsg, goTools, prefill }) {
   async function save(e) {
     e.preventDefault();
     setErr("");
-    const slug = form.slug.trim().toLowerCase().replace(/[^a-z0-9-]/g, "-");
-    if (!slug || !form.name.trim()) {
-      setErr("Slug and tool name are required.");
-      return;
-    }
     setSaving(true);
-    const { data: existing } = await supabase
-      .from("tools")
-      .select("slug")
-      .eq("slug", slug)
-      .maybeSingle();
-    if (existing) {
-      setErr(`Slug "${slug}" already exists. Pick a different slug.`);
-      setSaving(false);
-      return;
-    }
-    const row = {
-      slug,
-      name: form.name.trim(),
-      category: form.category,
-      vendor: form.vendor.trim() || form.name.trim(),
-      official_url: form.official_url.trim() || null,
-      website: null,
-      free_detail: form.free_detail.trim() || null,
-      free_short: form.free_short.trim() || null,
-      paid_label: form.paid_label.trim() || null,
-      paid_num: form.paid_num === "" ? null : Number(form.paid_num),
-      comm_status: form.comm_status,
-      comm_label: form.comm_label.trim() || null,
-      catch_text: form.catch_text.trim() || null,
-      best_for: form.best_for.trim() || null,
-      has_free: form.has_free,
-      card_required: form.card_required,
-      added_at: today(),
-      last_checked: today(),
-    };
-    try {
-      row.website = row.official_url
-        ? new URL(row.official_url).origin
-        : null;
-    } catch { /* leave null */ }
-    const { error } = await supabase.from("tools").insert(row);
-    if (error) {
-      setErr("Add failed: " + error.message);
-      setSaving(false);
+    const result = await addTool(supabase, form);
+    setSaving(false);
+    if (!result.ok) {
+      setErr(result.errors.join(" "));
       return;
     }
     setMsg(
-      `${row.name} added to the database. It goes live on the site after the next build and deploy.`
+      `${result.name} added to the database. It goes live on the site after the next build and deploy.`
     );
-    setSaving(false);
     goTools();
   }
 
@@ -641,20 +864,7 @@ function AddToolSection({ setMsg, goTools, prefill }) {
           value={form.category}
           onChange={(e) => set("category", e.target.value)}
         >
-          {[
-            "Chat & Writing",
-            "Image & Design",
-            "Video & Audio",
-            "Developer Tools",
-            "Developer APIs",
-            "Automation & Agents",
-            "Marketing & SEO",
-            "Meetings & Transcription",
-            "Presentations",
-            "Productivity",
-            "Research",
-            "Translation",
-          ].map((c) => (
+          {TOOL_CATEGORIES.map((c) => (
             <option key={c} value={c}>
               {c}
             </option>
@@ -669,6 +879,17 @@ function AddToolSection({ setMsg, goTools, prefill }) {
           value={form.official_url}
           onChange={(e) => set("official_url", e.target.value)}
           placeholder="https://example.com/pricing"
+          required
+        />
+      </div>
+      <div className="form-field">
+        <label htmlFor="add-logo-url">Logo URL (optional)</label>
+        <input
+          id="add-logo-url"
+          type="url"
+          value={form.logo_url}
+          onChange={(e) => set("logo_url", e.target.value)}
+          placeholder="https://example.com/logo.png"
         />
       </div>
       <div className="form-field">
@@ -708,13 +929,19 @@ function AddToolSection({ setMsg, goTools, prefill }) {
       </div>
       <div className="form-field">
         <label htmlFor="add-comm-status">
-          Commercial use on free (yes / no / na)
+          Commercial use on free
         </label>
-        <input
+        <select
           id="add-comm-status"
           value={form.comm_status}
           onChange={(e) => set("comm_status", e.target.value)}
-        />
+        >
+          {COMM_STATUSES.map((s) => (
+            <option key={s.value} value={s.value}>
+              {s.label} ({s.value})
+            </option>
+          ))}
+        </select>
       </div>
       <div className="form-field">
         <label htmlFor="add-comm-label">Commercial label</label>
@@ -751,6 +978,16 @@ function AddToolSection({ setMsg, goTools, prefill }) {
           Has a free plan
         </label>
       </div>
+      <div className="form-field">
+        <label>
+          <input
+            type="checkbox"
+            checked={form.card_required}
+            onChange={(e) => set("card_required", e.target.checked)}
+          />{" "}
+          Free plan requires a card
+        </label>
+      </div>
       <button className="btn" type="submit" disabled={saving}>
         {saving ? "Adding..." : "Add tool"}
       </button>
@@ -760,30 +997,55 @@ function AddToolSection({ setMsg, goTools, prefill }) {
 
 function SubmissionsSection({ setMsg, onApprove }) {
   const [list, setList] = useState(null);
+  const [tools, setTools] = useState([]);
+  const [loadErr, setLoadErr] = useState("");
   const [err, setErr] = useState("");
   const [rejectId, setRejectId] = useState(null);
   const [reason, setReason] = useState("");
+  const [pubSlugs, setPubSlugs] = useState({});
+  // Last publication check per submission id: { status, evidence }.
+  // status is "published", "pending" (Pending Publication: slug absent
+  // from the live catalog) or "unknown" (Publication Unknown: the live
+  // catalog check failed). Nothing is marked published unless the live
+  // catalog check says published.
+  const [pubResults, setPubResults] = useState({});
 
   async function load() {
     const { data, error } = await supabase
       .from("submissions")
       .select("*")
       .order("created_at", { ascending: false });
-    if (error) setErr("Could not load submissions: " + error.message);
-    else setList(data || []);
+    if (error) {
+      setLoadErr("Could not load submissions: " + error.message);
+      return;
+    }
+    setList(data || []);
+    const { data: t } = await supabase
+      .from("tools")
+      .select("slug, name, official_url, website");
+    setTools(t || []);
   }
 
   useEffect(() => {
     load();
   }, []);
 
+  async function approve(s) {
+    const result = await approveSubmission(supabase, s);
+    if (!result.ok) {
+      setErr(result.error);
+      return;
+    }
+    setMsg(
+      "Submission approved. Add the tool with verified facts; nothing is published yet."
+    );
+    onApprove(result.prefill);
+  }
+
   async function reject(id) {
-    const { error } = await supabase
-      .from("submissions")
-      .update({ status: "rejected", reason: reason.trim() || null })
-      .eq("id", id);
-    if (error) {
-      setErr("Reject failed: " + error.message);
+    const result = await rejectSubmission(supabase, id, reason);
+    if (!result.ok) {
+      setErr(result.error);
       return;
     }
     setReason("");
@@ -792,77 +1054,176 @@ function SubmissionsSection({ setMsg, onApprove }) {
     load();
   }
 
-  if (err) return <p role="status">{err}</p>;
+  async function markPublished(s) {
+    const slug = String(pubSlugs[s.id] || "").trim();
+    if (!slug) {
+      setErr("Enter the published tool slug first.");
+      return;
+    }
+    setErr("");
+    const result = await markSubmissionPublished(supabase, s.id, slug);
+    setPubResults((prev) => ({ ...prev, [s.id]: result }));
+    if (!result.ok) {
+      // Pending Publication (slug not in the live catalog) and
+      // Publication Unknown (live catalog check failed) both leave the
+      // submission unmarked; the error text says which one it is.
+      setErr(result.error);
+      return;
+    }
+    setMsg(
+      `Submission marked published as ${result.published_slug} on ${result.published_at}. Evidence: ${result.published_evidence}`
+    );
+    load();
+  }
+
+  if (loadErr) return <p role="status">{loadErr}</p>;
   if (!list) return <p>Loading submissions...</p>;
   if (list.length === 0) return <p>No submissions yet.</p>;
 
   return (
-    <ul className="admin-list">
-      {list.map((s) => (
-        <li key={s.id} className="admin-list-item">
-          <strong>{s.name}</strong> &middot;{" "}
-          <a href={s.url} target="_blank" rel="noreferrer">
-            {s.url}
-          </a>
-          <br />
-          <span className="muted">
-            {s.category || "No category"} &middot; {s.status} &middot;{" "}
-            {new Date(s.created_at).toLocaleDateString()}
-          </span>
-          {s.notes && <p>{s.notes}</p>}
-          {s.reason && (
-            <p className="muted">Rejection reason: {s.reason}</p>
-          )}
-          {s.status === "pending" && (
-            <p>
-              <button
-                type="button"
-                className="btn"
-                onClick={() =>
-                  onApprove({
-                    name: s.name,
-                    official_url: s.url,
-                    category: s.category || "Chat & Writing",
-                  })
-                }
-              >
-                Approve (add tool)
-              </button>{" "}
-              <button
-                type="button"
-                className="btn secondary"
-                onClick={() => setRejectId(s.id)}
-              >
-                Reject
-              </button>
-            </p>
-          )}
-          {rejectId === s.id && (
-            <p>
-              <input
-                type="text"
-                placeholder="Reason (optional)"
-                value={reason}
-                onChange={(e) => setReason(e.target.value)}
-                aria-label="Rejection reason"
-              />{" "}
-              <button
-                type="button"
-                className="btn"
-                onClick={() => reject(s.id)}
-              >
-                Confirm rejection
-              </button>
-            </p>
-          )}
-        </li>
-      ))}
-    </ul>
+    <>
+      <p className="muted">
+        Approving only marks the submission approved and opens the Add Tool
+        form. Nothing publishes until the admin saves verified facts from
+        the official source. Mark published checks the live site sitemap
+        for the tool review page: a slug in the database but not on the
+        live site stays Pending Publication, and a failed live check
+        stays Publication Unknown. Nothing is marked published without
+        that live evidence.
+      </p>
+      {err && <p role="status">{err}</p>}
+      <ul className="admin-list">
+        {list.map((s) => {
+          const check = checkSubmission(s, tools, list);
+          return (
+            <li key={s.id} className="admin-list-item">
+              <strong>{s.name || "(no name)"}</strong> &middot;{" "}
+              {s.url ? (
+                <a href={s.url} target="_blank" rel="noreferrer">
+                  {s.url}
+                </a>
+              ) : (
+                "(no URL)"
+              )}
+              <br />
+              <span className="muted">
+                {s.category || "No category"} &middot; {s.status} &middot;{" "}
+                {new Date(s.created_at).toLocaleDateString()}
+              </span>
+              {s.notes && <p>{s.notes}</p>}
+              {s.status === "rejected" && s.reason && (
+                <p className="muted">Rejection reason: {s.reason}</p>
+              )}
+              {s.status === "approved" && s.reason && (
+                <p className="muted">Approval note: {s.reason}</p>
+              )}
+              {s.status === "approved" && s.published_slug && (
+                <p className="muted">
+                  Published as {s.published_slug}
+                  {s.published_at ? ` on ${s.published_at}` : ""}
+                  {s.published_evidence
+                    ? ` Evidence: ${s.published_evidence}`
+                    : ""}
+                </p>
+              )}
+              {s.status === "approved" && pubResults[s.id] && (
+                <p className="muted" role="status">
+                  {pubResults[s.id].status === "published"
+                    ? `Published with evidence: ${pubResults[s.id].published_evidence || ""}`
+                    : pubResults[s.id].status === "pending"
+                      ? "Pending Publication: the slug is not in the live catalog yet. Not marked published."
+                      : pubResults[s.id].status === "unknown"
+                        ? "Publication Unknown: the live catalog check failed, so nothing was marked published."
+                        : ""}
+                </p>
+              )}
+              {s.status === "approved" && (
+                <p>
+                  <input
+                    type="text"
+                    placeholder="Published tool slug"
+                    value={pubSlugs[s.id] || ""}
+                    onChange={(e) =>
+                      setPubSlugs((prev) => ({
+                        ...prev,
+                        [s.id]: e.target.value,
+                      }))
+                    }
+                    aria-label={`Published tool slug for ${s.name || "submission"}`}
+                  />{" "}
+                  <button
+                    type="button"
+                    className="btn"
+                    onClick={() => markPublished(s)}
+                  >
+                    Mark published
+                  </button>
+                </p>
+              )}
+              {check.issues.map((i) => (
+                <p key={i} className="admin-warning" role="status">
+                  Needs attention: {i}
+                </p>
+              ))}
+              {check.warnings.map((w) => (
+                <p key={w} className="admin-warning">
+                  {w}
+                </p>
+              ))}
+              {s.status === "pending" && (
+                <p>
+                  <button
+                    type="button"
+                    className="btn"
+                    disabled={check.issues.length > 0}
+                    title={
+                      check.issues.length > 0
+                        ? "Fix the missing or invalid name or URL before approving."
+                        : "Mark approved and open the Add Tool form."
+                    }
+                    onClick={() => approve(s)}
+                  >
+                    Approve (add tool)
+                  </button>{" "}
+                  <button
+                    type="button"
+                    className="btn secondary"
+                    onClick={() => setRejectId(s.id)}
+                  >
+                    Reject
+                  </button>
+                </p>
+              )}
+              {rejectId === s.id && (
+                <p>
+                  <input
+                    type="text"
+                    placeholder="Reason (optional)"
+                    value={reason}
+                    onChange={(e) => setReason(e.target.value)}
+                    aria-label="Rejection reason"
+                  />{" "}
+                  <button
+                    type="button"
+                    className="btn"
+                    onClick={() => reject(s.id)}
+                  >
+                    Confirm rejection
+                  </button>
+                </p>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </>
   );
 }
 
 function NewsletterSection({ setMsg }) {
   const [subs, setSubs] = useState(null);
+  const [q, setQ] = useState("");
+  const [loadErr, setLoadErr] = useState("");
   const [err, setErr] = useState("");
 
   async function load() {
@@ -870,7 +1231,7 @@ function NewsletterSection({ setMsg }) {
       .from("newsletter_subscribers")
       .select("id, email, source, created_at")
       .order("created_at", { ascending: false });
-    if (error) setErr("Could not load subscribers: " + error.message);
+    if (error) setLoadErr("Could not load subscribers: " + error.message);
     else setSubs(data || []);
   }
 
@@ -879,9 +1240,10 @@ function NewsletterSection({ setMsg }) {
   }, []);
 
   function exportCsv() {
-    if (!subs || subs.length === 0) return;
+    const shown = filterSubscribers(subs, q);
+    if (!shown || shown.length === 0) return;
     const rows = [["email", "source", "created_at"]].concat(
-      subs.map((s) => [s.email, s.source || "", s.created_at])
+      shown.map((s) => [s.email, s.source || "", s.created_at])
     );
     const csv = rows.map((r) => r.map(csvEscape).join(",")).join("\n");
     const blob = new Blob([csv], { type: "text/csv" });
@@ -906,33 +1268,45 @@ function NewsletterSection({ setMsg }) {
     load();
   }
 
-  if (err) return <p role="status">{err}</p>;
+  if (loadErr) return <p role="status">{loadErr}</p>;
   if (!subs) return <p>Loading subscribers...</p>;
+
+  const shown = filterSubscribers(subs, q);
 
   return (
     <>
       <p>
-        <strong>{subs.length}</strong> subscriber
-        {subs.length === 1 ? "" : "s"}.
+        <strong>{shown.length}</strong> of {subs.length} subscriber
+        {subs.length === 1 ? "" : "s"} shown.
       </p>
+      <div className="search-row">
+        <input
+          type="search"
+          placeholder="Search by email or source..."
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          aria-label="Search subscribers"
+        />
+      </div>
       <p>
         <button
           type="button"
           className="btn"
           onClick={exportCsv}
-          disabled={subs.length === 0}
+          disabled={shown.length === 0}
         >
-          Export CSV
+          Export CSV (shown)
         </button>
       </p>
       <p className="muted">
         Addresses are shown here only, for the digest. Never publish them.
       </p>
-      {subs.length === 0 ? (
-        <p>No subscribers yet.</p>
+      {err && <p role="status">{err}</p>}
+      {shown.length === 0 ? (
+        <p>No subscribers match.</p>
       ) : (
         <ul className="admin-list">
-          {subs.map((s) => (
+          {shown.map((s) => (
             <li key={s.id}>
               {s.email} &middot;{" "}
               <span className="muted">
@@ -990,30 +1364,33 @@ function SettingsSection({ setMsg }) {
   const [ga4, setGa4] = useState("");
   const [gsc, setGsc] = useState("");
   const [loaded, setLoaded] = useState(false);
+  const [loadErr, setLoadErr] = useState("");
   const [err, setErr] = useState("");
   const [saving, setSaving] = useState(false);
 
+  async function load() {
+    setLoadErr("");
+    const { values, error } = await loadSettings(supabase);
+    if (error) {
+      setLoadErr(error);
+      return;
+    }
+    setGa4(values.ga4_measurement_id || "");
+    setGsc(values.gsc_status || "");
+    setLoaded(true);
+  }
+
   useEffect(() => {
-    supabase
-      .from("site_settings")
-      .select("key, value")
-      .then(({ data, error }) => {
-        if (error) {
-          setErr("Could not load settings: " + error.message);
-          return;
-        }
-        const map = {};
-        (data || []).forEach((r) => {
-          map[r.key] = r.value;
-        });
-        setGa4(map.ga4_measurement_id || "");
-        setGsc(map.gsc_status || "");
-        setLoaded(true);
-      });
+    load();
   }, []);
 
   async function save(e) {
     e.preventDefault();
+    const guard = canSaveSettings(loaded, loadErr, ga4);
+    if (!guard.ok) {
+      setErr(guard.reason);
+      return;
+    }
     setSaving(true);
     setErr("");
     const { error } = await supabase.from("site_settings").upsert([
@@ -1025,7 +1402,24 @@ function SettingsSection({ setMsg }) {
     setSaving(false);
   }
 
-  if (!loaded && !err) return <p>Loading settings...</p>;
+  if (!loaded && !loadErr) return <p>Loading settings...</p>;
+
+  if (loadErr) {
+    return (
+      <>
+        <p role="status">{loadErr}</p>
+        <p className="muted">
+          Saving is disabled until settings load, so a failed load cannot
+          overwrite the stored values.
+        </p>
+        <button className="btn" type="button" onClick={load}>
+          Try again
+        </button>
+      </>
+    );
+  }
+
+  const guard = canSaveSettings(loaded, loadErr, ga4);
 
   return (
     <form onSubmit={save}>
@@ -1048,7 +1442,8 @@ function SettingsSection({ setMsg }) {
           rows={3}
         />
       </div>
-      <button className="btn" type="submit" disabled={saving}>
+      {!guard.ok && <p className="muted">{guard.reason}</p>}
+      <button className="btn" type="submit" disabled={saving || !guard.ok}>
         {saving ? "Saving..." : "Save settings"}
       </button>
     </form>

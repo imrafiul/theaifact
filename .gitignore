@@ -7,4 +7,11 @@ out
 .env.*.local
 data/.sync.lock
 data/backups/
+data/.sync-journal/
 data/.*.tmp
+
+# Credentials, keys and database dumps: never commit these.
+.pgpass
+*.pem
+*.key
+*.dump
