@@ -90,6 +90,7 @@ export default function Home() {
           free, and the catch. Pick any two or three tools on the compare
           page.
         </p>
+        <div className="table-wrap">
         <table>
           <thead>
             <tr>
@@ -122,6 +123,7 @@ export default function Home() {
             })}
           </tbody>
         </table>
+        </div>
         <p>
           <a href="/compare/">Compare all tools</a>
         </p>
