@@ -1256,12 +1256,19 @@ function NewsletterSection({ setMsg }) {
 
   async function remove(id, emailAddr) {
     if (!window.confirm(`Delete ${emailAddr}?`)) return;
-    const { error } = await supabase
+    const { data, error } = await supabase
       .from("newsletter_subscribers")
       .delete()
-      .eq("id", id);
+      .eq("id", id)
+      .select("id");
     if (error) {
       setErr("Delete failed: " + error.message);
+      return;
+    }
+    if (!data || data.length === 0) {
+      setErr(
+        "Delete failed: no subscriber was deleted. Check admin authorization and try again."
+      );
       return;
     }
     setMsg("Subscriber deleted.");
