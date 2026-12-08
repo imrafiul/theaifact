@@ -57,7 +57,7 @@ class MockQuery {
   }
   select(cols) {
     this.cols = cols;
-    this.mode = "select";
+    if (this.mode === "select") this.mode = "select";
     return this;
   }
   eq(col, val) {
@@ -1356,13 +1356,25 @@ describe("checkPublishedInLiveCatalog and live catalog states", () => {
 
 describe("deleteTool", () => {
   test("deletes the tool by slug", async () => {
-    const db = new MockClient(() => okRows([]));
+    const db = new MockClient((q) =>
+      q.mode === "delete" ? okRows([{ slug: "chatgpt" }]) : okRows([{ value: "off" }])
+    );
     const res = await deleteTool(db, "chatgpt");
     assert.equal(res.ok, true);
     const del = db.calls.find((c) => c.mode === "delete");
     assert.ok(del);
     assert.equal(del.table, "tools");
     assert.equal(del.filters.slug, "chatgpt");
+    assert.equal(del.cols, "slug");
+  });
+
+  test("a zero-row delete is reported, not treated as success", async () => {
+    const db = new MockClient((q) =>
+      q.mode === "delete" ? okRows([]) : okRows([{ value: "off" }])
+    );
+    const res = await deleteTool(db, "chatgpt");
+    assert.equal(res.ok, false);
+    assert.match(res.error, /no tool was deleted/);
   });
 
   test("a failed delete reports the error", async () => {
