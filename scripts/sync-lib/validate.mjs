@@ -100,10 +100,11 @@ export function validateStructure(tools, context = "catalog") {
     } else if (tool.paidNum === undefined) {
       errors.push(`${label}: paidNum is missing.`);
     }
-    for (const field of ["hasFree", "cardRequired"]) {
-      if (typeof tool[field] !== "boolean") {
-        errors.push(`${label}: ${field} must be a boolean, got ${typeof tool[field]}.`);
-      }
+    if (typeof tool.hasFree !== "boolean") {
+      errors.push(`${label}: hasFree must be a boolean, got ${typeof tool.hasFree}.`);
+    }
+    if (tool.cardRequired !== null && typeof tool.cardRequired !== "boolean") {
+      errors.push(`${label}: cardRequired must be a boolean or null, got ${typeof tool.cardRequired}.`);
     }
     if (!isValidDateString(tool.lastChecked)) {
       errors.push(`${label}: lastChecked is not a valid YYYY-MM-DD date: ${JSON.stringify(tool.lastChecked)}.`);
