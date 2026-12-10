@@ -1,0 +1,26 @@
+{
+    "approvedCommit": "bd3f8c523833361d0931ca488d6ad7bbbc19e36c",
+    "expected": {
+        "commercialBlocked": 42,
+        "emptySyncApprovals": true,
+        "noFreeAtAll": 155,
+        "tools": 558,
+        "withFree": 403
+    },
+    "files": {
+        "meta.json": {
+            "bytes": 6231,
+            "sha256": "191a8b7fb7f0c63120807da868f6a7431137a9c2ee5dc07ef8c139c784edfd68"
+        },
+        "sync-approvals.json": {
+            "bytes": 2057,
+            "sha256": "ffcf68a8e8f1bdba68d104cdd69d77fd82fb367e8b7e98737e79d0363cd115d4"
+        },
+        "tools.json": {
+            "bytes": 1449257,
+            "sha256": "ae046a4a6a3bbdb2027cbc07b7d93d73889821b4be6b16e92819e26ace8436c7"
+        }
+    },
+    "repository": "imrafiul/theaifact",
+    "version": 1
+}
