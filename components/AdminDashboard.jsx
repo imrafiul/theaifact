@@ -31,6 +31,7 @@ const FACT_FIELDS = [
   { key: "paid_num", label: "First paid price (number)", type: "number" },
   { key: "comm_status", label: "Commercial use on free", type: "select" },
   { key: "comm_label", label: "Commercial label", type: "text" },
+  { key: "card_required", label: "Card required for free", type: "tristate" },
   { key: "catch_text", label: "Catch", type: "textarea" },
   { key: "best_for", label: "Best for", type: "text" },
   { key: "website", label: "Website", type: "url" },
@@ -564,7 +565,7 @@ function ToolDetail({ slug, onBack, setMsg }) {
       setTool(data);
       const f = {};
       FACT_FIELDS.forEach((fld) => {
-        f[fld.key] = data[fld.key] ?? "";
+        f[fld.key] = fld.key === "card_required" ? (data[fld.key] ?? null) : (data[fld.key] ?? "");
       });
       setForm(f);
       const { data: h } = await supabase
@@ -689,15 +690,15 @@ function ToolDetail({ slug, onBack, setMsg }) {
                 }
                 rows={4}
               />
-            ) : fld.type === "select" ? (
+            ) : fld.type === "select" || fld.type === "tristate" ? (
               <select
                 id={`edit-${fld.key}`}
-                value={form[fld.key]}
+                value={fld.type === "tristate" ? (form[fld.key] === null ? "unknown" : String(form[fld.key])) : form[fld.key]}
                 onChange={(e) =>
-                  setForm({ ...form, [fld.key]: e.target.value })
+                  setForm({ ...form, [fld.key]: fld.type === "tristate" ? (e.target.value === "unknown" ? null : e.target.value === "true") : e.target.value })
                 }
               >
-                {COMM_STATUSES.map((s) => (
+                {fld.type === "tristate" ? (<><option value="unknown">Not stated</option><option value="true">Yes</option><option value="false">No</option></>) : COMM_STATUSES.map((s) => (
                   <option key={s.value} value={s.value}>
                     {s.label} ({s.value})
                   </option>
@@ -804,7 +805,7 @@ function AddToolSection({ setMsg, goTools, prefill }) {
     catch_text: "",
     best_for: "",
     has_free: true,
-    card_required: false,
+    card_required: null,
   };
   const [form, setForm] = useState(prefill || empty);
   const [saving, setSaving] = useState(false);
@@ -980,12 +981,15 @@ function AddToolSection({ setMsg, goTools, prefill }) {
       </div>
       <div className="form-field">
         <label>
-          <input
-            type="checkbox"
-            checked={form.card_required}
-            onChange={(e) => set("card_required", e.target.checked)}
-          />{" "}
-          Free plan requires a card
+          <select
+            value={form.card_required === null ? "unknown" : String(form.card_required)}
+            onChange={(e) => set("card_required", e.target.value === "unknown" ? null : e.target.value === "true")}
+          >
+            <option value="unknown">Not stated</option>
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+          </select>{" "}
+          Card required for free
         </label>
       </div>
       <button className="btn" type="submit" disabled={saving}>
