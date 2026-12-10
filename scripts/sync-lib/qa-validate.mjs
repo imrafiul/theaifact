@@ -163,6 +163,8 @@ export function validateCandidateImport(existing, candidates, options = {}) {
     const official = urlProblem(tool.officialUrl, { required: true });
     if (official) errors.push(`${label}: officialUrl ${official}.`);
     for (const field of ["website", "logoUrl"]) {
+      // Task 08: locally hosted logos use a site-relative /logos/ path.
+      if (field === "logoUrl" && typeof tool[field] === "string" && /^\/logos\/[a-z0-9-]+\.(png|webp|svg|ico|jpeg|gif)$/.test(tool[field])) continue;
       const problem = urlProblem(tool[field], { required: false });
       if (problem) errors.push(`${label}: ${field} ${problem}.`);
     }
