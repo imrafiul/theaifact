@@ -50,34 +50,15 @@ export const MAX_NOTES_LENGTH = 2000;
 export const MAX_SOURCE_LENGTH = 100;
 export const MIN_SUBMIT_MS = 3000;
 
-// Maximum request body size, 16 KiB. Enforced on the actual received
-// bytes in readJsonBody, before any parsing or database operation.
-// The longest legitimate submission is bounded by the field limits
-// (name 100, url 2048, category 100, notes 2000) plus the small fixed
-// fields, so a valid maximum-length body is well under this cap.
-export const MAX_REQUEST_BODY_BYTES = 16384;
-
-// The only origins allowed to read Edge Function responses from a
-// browser. Never reflect an arbitrary Origin header and never use a
-// wildcard. CORS is not authentication or bot protection: it only
-// controls whether a browser page from a given origin may read the
-// response. Every request is still validated, rate-limited, and
-// fail-closed whatever the Origin header says.
-export const ALLOWED_ORIGINS: readonly string[] = [
-  "https://theaifact.com",
-  "https://www.theaifact.com",
-];
-
-// Headers the frontend actually sends (lib/public-forms.js):
-// Content-Type: application/json, apikey, Authorization: Bearer.
-// x-client-info is allowed too because the Supabase client always
-// sends it and a future client switch must not break the preflight.
-export const ALLOWED_CORS_HEADERS =
-  "authorization, x-client-info, apikey, content-type";
-
 export const NEWSLETTER_IP_LIMIT_PER_HOUR = 5;
 export const NEWSLETTER_EMAIL_LIMIT_PER_DAY = 3;
 export const SUBMISSION_IP_LIMIT_PER_HOUR = 10;
+// Global limits: legitimate volume is a few submissions per day and
+// zero newsletter subscribers at Task 06 close, so these ceilings are
+// far above real traffic while bounding distributed spam per endpoint.
+export const NEWSLETTER_GLOBAL_LIMIT_PER_HOUR = 100;
+export const SUBMISSION_GLOBAL_LIMIT_PER_HOUR = 60;
+export const TURNSTILE_HOSTNAMES = ["theaifact.com", "www.theaifact.com"];
 
 export const GENERIC_SUCCESS = { ok: true } as const;
 export const RATE_LIMITED_SUBMISSION = {
@@ -109,11 +90,13 @@ export interface FormDb {
   // true when the new count is within the limit.
   checkRateLimit(args: {
     endpoint: "newsletter-signup" | "submit-tool";
-    scope: "ip" | "email";
+    scope: "ip" | "email" | "global";
     keyHash: string;
     windowStart: Date;
     limit: number;
   }): Promise<boolean>;
+  // Atomically claims a hashed CAPTCHA token; false means replay.
+  claimCaptchaToken(tokenHash: string): Promise<boolean>;
 }
 
 // Logger type. The default logs server-side only. Honeypot and
@@ -154,141 +137,19 @@ export async function sha256Hex(value: string, salt = ""): Promise<string> {
     .join("");
 }
 
-// Client IP for rate limiting, from the headers the Supabase
-// gateway supplies. Only cf-connecting-ip is spoof-proof: Cloudflare
-// terminates the TCP socket at the edge and strips and overwrites it
-// with the real remote address, whatever the caller sent. x-real-ip
-// is populated by the gateway (Kong) and is generally accurate.
-// x-forwarded-for is NOT trustworthy: the gateway preserves any
-// client-supplied value and appends the real IP to the right, so its
-// first entry is the spoofed value and its last entry is a shared
-// gateway egress IP. It is used only as a last resort when neither
-// protected header is present, and the resulting IP limit is
-// best-effort, not strong bot protection. The per-email newsletter
-// limit (the email is the key) is the reliable control; the IP limit
-// alone must never be presented as reliable abuse protection. Only
-// the hash of the result is ever stored; the raw address is never
-// logged.
+// First client IP from the headers the platform supplies. Only the
+// hash of the result is ever stored; the raw address is never logged.
 export function clientIp(headers: Headers): string {
-  const cf = headers.get("cf-connecting-ip");
-  if (cf && cf.trim()) return cf.trim();
-  const real = headers.get("x-real-ip");
-  if (real && real.trim()) return real.trim();
   const forwarded = headers.get("x-forwarded-for");
   if (forwarded) {
     const first = forwarded.split(",")[0].trim();
     if (first) return first;
   }
-  return "unknown";
-}
-
-export function isAllowedOrigin(origin: string | null): boolean {
-  return origin !== null && ALLOWED_ORIGINS.includes(origin);
-}
-
-// CORS headers for a normal (non-preflight) response. Always includes
-// Vary: Origin. Access-Control-Allow-Origin is set only for an allowed
-// origin; unapproved origins get no allow header, so the browser
-// blocks the page from reading the response.
-export function corsHeadersFor(origin: string | null): Record<string, string> {
-  const headers: Record<string, string> = { "Vary": "Origin" };
-  if (isAllowedOrigin(origin)) {
-    headers["Access-Control-Allow-Origin"] = origin as string;
-  }
-  return headers;
-}
-
-// CORS headers for an OPTIONS preflight response. Allowed origins get
-// the full set; unapproved origins get Vary only and no allow header,
-// so the browser blocks the actual request.
-export function corsPreflightHeaders(origin: string | null): Record<string, string> {
-  const headers: Record<string, string> = { "Vary": "Origin" };
-  if (isAllowedOrigin(origin)) {
-    headers["Access-Control-Allow-Origin"] = origin as string;
-    headers["Access-Control-Allow-Methods"] = "POST, OPTIONS";
-    headers["Access-Control-Allow-Headers"] = ALLOWED_CORS_HEADERS;
-    headers["Access-Control-Max-Age"] = "86400";
-  }
-  return headers;
-}
-
-export function jsonResponseWithCors(
-  status: number,
-  body: Record<string, unknown>,
-  origin: string | null,
-): Response {
-  return new Response(JSON.stringify(body), {
-    status,
-    headers: { "Content-Type": "application/json", ...corsHeadersFor(origin) },
-  });
-}
-
-export type BodyReadResult =
-  | { ok: true; body: unknown }
-  | { ok: false; status: number; error: string };
-
-// Read the request body with a hard cap on the ACTUAL received bytes,
-// not only on Content-Length (a chunked request has none). A
-// Content-Length above the cap is rejected before reading anything.
-// The body is streamed and counted, so a chunked transfer is capped
-// the same way. Returns 413 when the received body exceeds
-// MAX_REQUEST_BODY_BYTES, 415 for a missing or non-JSON content type,
-// and 400 for malformed JSON. The cap is enforced before any parsing
-// or database operation.
-export async function readJsonBody(req: Request): Promise<BodyReadResult> {
-  const contentType = req.headers.get("content-type");
-  const media = contentType === null
-    ? ""
-    : contentType.split(";")[0].trim().toLowerCase();
-  if (media !== "application/json") {
-    return { ok: false, status: 415, error: "Unsupported content type." };
-  }
-  const contentLength = req.headers.get("content-length");
-  if (contentLength !== null) {
-    const n = Number(contentLength);
-    if (Number.isFinite(n) && n > MAX_REQUEST_BODY_BYTES) {
-      return { ok: false, status: 413, error: "Request body too large." };
-    }
-  }
-  const reader = req.body?.getReader();
-  if (!reader) {
-    return { ok: false, status: 400, error: "Request body is required." };
-  }
-  const chunks: Uint8Array[] = [];
-  let total = 0;
-  while (true) {
-    const { done, value } = await reader.read();
-    if (done) break;
-    if (value) {
-      total += value.byteLength;
-      if (total > MAX_REQUEST_BODY_BYTES) {
-        try {
-          await reader.cancel();
-        } catch {
-          // Ignore: the stream is already over the cap.
-        }
-        return { ok: false, status: 413, error: "Request body too large." };
-      }
-      chunks.push(value);
-    }
-  }
-  const bytes = new Uint8Array(total);
-  let offset = 0;
-  for (const chunk of chunks) {
-    bytes.set(chunk, offset);
-    offset += chunk.byteLength;
-  }
-  let text: string;
-  try {
-    text = new TextDecoder().decode(bytes);
-  } catch {
-    return { ok: false, status: 400, error: "Request body is not valid UTF-8." };
-  }
-  try {
-    return { ok: true, body: JSON.parse(text) };
-  } catch {
-    return { ok: false, status: 400, error: "Request body is not valid JSON." };
-  }
+  return (
+    headers.get("cf-connecting-ip") ||
+    headers.get("x-real-ip") ||
+    "unknown"
+  );
 }
 
 function startOfHour(date: Date): Date {
@@ -321,10 +182,13 @@ function badRequest(error: string): JsonResponse {
   return { status: 400, body: { ok: false, error } };
 }
 
+export interface TurnstileResult { success: boolean; hostname?: string; action?: string; challenge_ts?: string; }
+export type TurnstileVerifier = (token: string, ip: string) => Promise<TurnstileResult>;
 export interface HandlerOptions {
   now?: Date;
   salt?: string;
   log?: Logger;
+  verifyTurnstile?: TurnstileVerifier;
 }
 
 function optionsWithDefaults(options: HandlerOptions): {
@@ -339,73 +203,22 @@ function optionsWithDefaults(options: HandlerOptions): {
   };
 }
 
-// Deno.serve handler for one public-form Edge Function. Owns the
-// transport layer so both entry files behave identically: method
-// gating (POST and OPTIONS only), CORS for the allowed origins only,
-// the 16 KiB body-size cap on actual received bytes, content-type
-// and JSON validation, and the adapter setup. The form handler owns
-// validation, honeypot, rate limiting, and the insert. getDb may
-// throw when a secret is missing; that returns the generic 500, never
-// a secret or a detail.
-export function createPublicFormHandler(
-  handle: (
-    body: unknown,
-    headers: Headers,
-    db: FormDb,
-    options: HandlerOptions,
-  ) => Promise<JsonResponse>,
-  getDb: () => FormDb,
-  options: { salt?: string; log?: Logger } = {},
-): (req: Request) => Promise<Response> {
-  return async (req: Request) => {
-    const origin = req.headers.get("Origin");
-    if (req.method === "OPTIONS") {
-      // Preflight: allowed origins get the CORS headers; unapproved
-      // origins get 403 with no CORS headers, so the browser blocks
-      // the actual request. This is not authentication: a non-browser
-      // caller is unaffected by CORS, and the POST path still
-      // validates and rate-limits every caller.
-      if (!isAllowedOrigin(origin)) {
-        return new Response(
-          JSON.stringify({ ok: false, error: "Origin not allowed." }),
-          {
-            status: 403,
-            headers: { "Content-Type": "application/json", "Vary": "Origin" },
-          },
-        );
-      }
-      return new Response(null, {
-        status: 200,
-        headers: { ...corsPreflightHeaders(origin) },
-      });
-    }
-    if (req.method !== "POST") {
-      return jsonResponseWithCors(
-        405,
-        { ok: false, error: "Method not allowed." },
-        origin,
-      );
-    }
-    const read = await readJsonBody(req);
-    if (!read.ok) {
-      return jsonResponseWithCors(
-        read.status,
-        { ok: false, error: read.error },
-        origin,
-      );
-    }
-    let db: FormDb;
-    try {
-      db = getDb();
-    } catch {
-      return jsonResponseWithCors(500, { ...SERVER_ERROR }, origin);
-    }
-    const result = await handle(read.body, req.headers, db, {
-      salt: options.salt ?? "",
-      log: options.log ?? noopLogger,
-    });
-    return jsonResponseWithCors(result.status, result.body, origin);
-  };
+async function captchaGate(input: Record<string, unknown>, headers: Headers, db: FormDb, options: HandlerOptions, action: string, salt: string, now: Date): Promise<JsonResponse | null> {
+  const token = typeof input.turnstile_token === "string" ? input.turnstile_token.trim() : "";
+  if (!token || token.length > 4096) return badRequest("Please complete the verification check.");
+  if (!options.verifyTurnstile) return { status: 503, body: { ok: false, error: "Verification is unavailable. Please try again later." } };
+  let result: TurnstileResult;
+  try { result = await options.verifyTurnstile(token, clientIp(headers)); }
+  catch { return { status: 503, body: { ok: false, error: "Verification is unavailable. Please try again later." } }; }
+  const ts = result.challenge_ts ? Date.parse(result.challenge_ts) : NaN;
+  if (!result.success || !TURNSTILE_HOSTNAMES.includes(result.hostname ?? "") || result.action !== action || !Number.isFinite(ts) || now.getTime() - ts > 5 * 60 * 1000 || ts - now.getTime() > 60 * 1000) {
+    return badRequest("Verification failed. Please try again.");
+  }
+  let claimed: boolean;
+  try { claimed = await db.claimCaptchaToken(await sha256Hex(token, salt)); }
+  catch { return { status: 503, body: { ok: false, error: "Verification is unavailable. Please try again later." } }; }
+  if (!claimed) return badRequest("Verification failed. Please try again.");
+  return null;
 }
 
 // POST /newsletter-signup with body { email, source, honeypot, rendered_at }.
@@ -438,6 +251,8 @@ export async function handleNewsletterSignup(
     return badRequest(`Source must be ${MAX_SOURCE_LENGTH} characters or fewer.`);
   }
 
+  const gate = await captchaGate(input, headers, db, options, "newsletter-signup", salt, now);
+  if (gate) return gate;
   try {
     const ipHash = await sha256Hex(clientIp(headers), salt);
     const emailHash = await sha256Hex(email, salt);
@@ -457,6 +272,8 @@ export async function handleNewsletterSignup(
       limit: NEWSLETTER_EMAIL_LIMIT_PER_DAY,
     });
     if (!emailAllowed) return { status: 200, body: { ...GENERIC_SUCCESS } };
+    const globalAllowed = await db.checkRateLimit({ endpoint: "newsletter-signup", scope: "global", keyHash: "global", windowStart: startOfHour(now), limit: NEWSLETTER_GLOBAL_LIMIT_PER_HOUR });
+    if (!globalAllowed) return { status: 429, body: { ...RATE_LIMITED_SUBMISSION } };
 
     const result = await db.insertNewsletter({
       email,
@@ -517,6 +334,8 @@ export async function handleSubmitTool(
     return badRequest(`Notes must be ${MAX_NOTES_LENGTH} characters or fewer.`);
   }
 
+  const gate = await captchaGate(input, headers, db, options, "submit-tool", salt, now);
+  if (gate) return gate;
   try {
     const ipHash = await sha256Hex(clientIp(headers), salt);
     const ipAllowed = await db.checkRateLimit({
@@ -527,6 +346,8 @@ export async function handleSubmitTool(
       limit: SUBMISSION_IP_LIMIT_PER_HOUR,
     });
     if (!ipAllowed) return { status: 429, body: { ...RATE_LIMITED_SUBMISSION } };
+    const globalAllowed = await db.checkRateLimit({ endpoint: "submit-tool", scope: "global", keyHash: "global", windowStart: startOfHour(now), limit: SUBMISSION_GLOBAL_LIMIT_PER_HOUR });
+    if (!globalAllowed) return { status: 429, body: { ...RATE_LIMITED_SUBMISSION } };
 
     const result = await db.insertSubmission({
       name,
@@ -541,4 +362,51 @@ export async function handleSubmitTool(
     log(`submit-tool error: ${err instanceof Error ? err.name : "unknown"}`);
     return { status: 500, body: { ...SERVER_ERROR } };
   }
+}
+
+// Transport protections reconciled to deployed production baseline:
+// exact approved origins, OPTIONS preflight, 16 KiB streamed body cap
+// before JSON parsing, content-type and method gating.
+export const MAX_REQUEST_BODY_BYTES = 16384;
+export const ALLOWED_ORIGINS: readonly string[] = ["https://theaifact.com", "https://www.theaifact.com"];
+export const ALLOWED_CORS_HEADERS = "authorization, x-client-info, apikey, content-type";
+function corsHeaders(origin: string | null): Record<string, string> {
+  const h: Record<string, string> = { Vary: "Origin" };
+  if (origin && ALLOWED_ORIGINS.includes(origin)) h["Access-Control-Allow-Origin"] = origin;
+  return h;
+}
+export function createPublicFormHandler(
+  handler: (body: unknown, headers: Headers, db: FormDb, options: HandlerOptions) => Promise<JsonResponse>,
+  getDb: () => FormDb,
+  options: HandlerOptions = {},
+) {
+  return async (req: Request): Promise<Response> => {
+    const origin = req.headers.get("origin");
+    const cors = corsHeaders(origin);
+    const json = (status: number, body: Record<string, unknown>) =>
+      new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
+    if (req.method === "OPTIONS") {
+      if (!origin || !ALLOWED_ORIGINS.includes(origin)) return json(403, { ok: false, error: "Origin not allowed." });
+      return new Response(null, { status: 200, headers: { ...cors, "Access-Control-Allow-Methods": "POST, OPTIONS", "Access-Control-Allow-Headers": ALLOWED_CORS_HEADERS, "Access-Control-Max-Age": "86400" } });
+    }
+    if (req.method !== "POST") return json(405, { ok: false, error: "Method not allowed." });
+    const media = (req.headers.get("content-type") ?? "").split(";")[0].trim().toLowerCase();
+    if (media !== "application/json") return json(415, { ok: false, error: "Unsupported content type." });
+    const len = Number(req.headers.get("content-length"));
+    if (Number.isFinite(len) && len > MAX_REQUEST_BODY_BYTES) return json(413, { ok: false, error: "Request body too large." });
+    if (!req.body) return json(400, { ok: false, error: "Request body is required." });
+    const reader = req.body.getReader(); const chunks: Uint8Array[] = []; let total = 0;
+    for (;;) { const { done, value } = await reader.read(); if (done) break; total += value.byteLength;
+      if (total > MAX_REQUEST_BODY_BYTES) { await reader.cancel(); return json(413, { ok: false, error: "Request body too large." }); }
+      chunks.push(value); }
+    let text: string;
+    try { const all = new Uint8Array(total); let off = 0; for (const c of chunks) { all.set(c, off); off += c.byteLength; } text = new TextDecoder("utf-8", { fatal: true }).decode(all); }
+    catch { return json(400, { ok: false, error: "Request body is not valid UTF-8." }); }
+    let body: unknown;
+    try { body = JSON.parse(text); } catch { return json(400, { ok: false, error: "Request body is not valid JSON." }); }
+    let db: FormDb;
+    try { db = getDb(); } catch { return json(500, { ...SERVER_ERROR }); }
+    const result = await handler(body, req.headers, db, options);
+    return json(result.status, result.body);
+  };
 }

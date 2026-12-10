@@ -90,6 +90,14 @@ export function createSupabaseAdapter(config: SupabaseAdapterConfig): FormDb {
       const allowed = await res.json();
       return allowed === true;
     },
+    async claimCaptchaToken(tokenHash) {
+      const res = await fetchImpl(`${base}/rest/v1/rpc/claim_captcha_token`, {
+        method: "POST", headers: { ...headers, Prefer: "return=representation" },
+        body: JSON.stringify({ p_token_hash: tokenHash }),
+      });
+      if (!res.ok) throw new Error(`captcha claim RPC failed: ${res.status}`);
+      return (await res.json()) === true;
+    },
   };
 }
 
@@ -103,4 +111,18 @@ export function adapterFromEnv(env: Record<string, string | undefined>): FormDb 
     throw new Error("SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY secrets are not set.");
   }
   return createSupabaseAdapter({ url, serviceRoleKey });
+}
+
+// Server-side Turnstile verification. Secret stays in Edge Function
+// secrets only. Any network or parse failure throws, and handlers
+// fail closed with 503.
+export function turnstileVerifierFromEnv(env: Record<string, string | undefined>, fetchImpl: typeof fetch = fetch) {
+  const secret = env.TURNSTILE_SECRET_KEY;
+  if (!secret) return undefined;
+  return async (token: string, ip: string) => {
+    const form = new URLSearchParams({ secret, response: token, remoteip: ip });
+    const res = await fetchImpl("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body: form, signal: AbortSignal.timeout(5000) });
+    if (!res.ok) throw new Error(`siteverify failed: ${res.status}`);
+    return await res.json();
+  };
 }
