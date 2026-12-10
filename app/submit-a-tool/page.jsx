@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import TurnstileWidget from "../../components/TurnstileWidget";
 import {
   GENERIC_FORM_ERROR_MESSAGE,
   MAX_NAME_LENGTH,
@@ -18,6 +19,8 @@ const SUBMIT_SUCCESS_MESSAGE =
 
 export default function SubmitTool() {
   const [name, setName] = useState("");
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileReset, setTurnstileReset] = useState(0);
   const [url, setUrl] = useState("");
   const [category, setCategory] = useState("");
   const [notes, setNotes] = useState("");
@@ -73,6 +76,7 @@ export default function SubmitTool() {
       const res = await submitToolViaEdgeFunction(checked.values, {
         honeypot,
         renderedAt: new Date(renderedAtRef.current).toISOString(),
+        turnstileToken,
       });
       if (!res.ok) {
         setMsg(res.error || GENERIC_FORM_ERROR_MESSAGE);
@@ -82,6 +86,7 @@ export default function SubmitTool() {
       lastCompletedRef.current = Date.now();
       clearForm();
     } finally {
+      setTurnstileReset((n) => n + 1);
       setSubmitting(false);
     }
   }
@@ -163,7 +168,8 @@ export default function SubmitTool() {
             autoComplete="off"
           />
         </div>
-        <button className="btn" type="submit" disabled={submitting}>
+        <TurnstileWidget action="submit-tool" onToken={setTurnstileToken} resetKey={turnstileReset} />
+        <button className="btn" type="submit" disabled={submitting || !turnstileToken}>
           Submit for verification
         </button>
       </form>
