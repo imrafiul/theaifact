@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { supabase } from "../lib/supabase";
+import metadataCandidates from "../docs/task08-pilot-manifest.json";
 import {
   COMM_STATUSES,
   TOOL_CATEGORIES,
@@ -46,6 +47,7 @@ const SECTIONS = [
   "Submissions",
   "Newsletter",
   "Price Changes",
+  "Metadata",
   "Site Settings",
 ];
 
@@ -330,6 +332,7 @@ export default function AdminDashboard() {
         )}
         {section === "Newsletter" && <NewsletterSection setMsg={setMsg} />}
         {section === "Price Changes" && <PriceChangesSection />}
+        {section === "Metadata" && <MetadataSection />}
         {section === "Site Settings" && (
           <SettingsSection setMsg={setMsg} />
         )}
@@ -1478,5 +1481,32 @@ function SettingsSection({ setMsg }) {
         {saving ? "Saving..." : "Save settings"}
       </button>
     </form>
+  );
+}
+
+// Task 08 local pilot: preview and approval state only. Approving here
+// records a local decision; it writes nothing to the database and
+// publishes nothing. Production application needs separate approval.
+function MetadataSection() {
+  const [decisions, setDecisions] = useState({});
+  return (
+    <div>
+      <p className="muted">Website and logo candidates from official sources. Local pilot only, nothing is saved or published from this section yet.</p>
+      <div className="admin-table-wrap"><table className="admin-table">
+        <thead><tr><th>Logo</th><th>Tool</th><th>Homepage</th><th>Status</th><th>Decision</th></tr></thead>
+        <tbody>{metadataCandidates.map((c) => (
+          <tr key={c.slug}>
+            <td>{c.logoSourceUrl ? <img src={c.logoSourceUrl} alt="" width={32} height={32} loading="lazy" /> : "Fallback initials"}</td>
+            <td>{c.name}</td>
+            <td>{c.homepage || "Not found"}</td>
+            <td>{c.status}{c.checkedAt ? ` (${c.checkedAt})` : ""}</td>
+            <td>
+              <button type="button" disabled={c.status !== "candidate"} onClick={() => setDecisions({ ...decisions, [c.slug]: "approved" })}>Approve</button>{" "}
+              <button type="button" onClick={() => setDecisions({ ...decisions, [c.slug]: "rejected" })}>Reject</button>{" "}
+              {decisions[c.slug] || ""}
+            </td>
+          </tr>))}</tbody>
+      </table></div>
+    </div>
   );
 }
