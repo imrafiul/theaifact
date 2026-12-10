@@ -35,7 +35,12 @@
   "test:backup-06c": "node --test scripts/backup-06c.test.mjs",
   "backup:archive": "node scripts/backup.mjs archive",
   "backup:verify-archive": "node scripts/backup.mjs verify-archive",
-  "backup:mark-drive-verified": "node scripts/backup.mjs mark-drive-verified"
+  "backup:mark-drive-verified": "node scripts/backup.mjs mark-drive-verified",
+  "test:qa": "node --test scripts/qa-validate.test.mjs scripts/catalog-qa-integration.test.mjs",
+  "runner-catalog:check": "node scripts/align-backup-runner-catalog.mjs --check",
+  "runner-catalog:align": "node scripts/align-backup-runner-catalog.mjs --align",
+  "runner-catalog:write-manifest": "node scripts/align-backup-runner-catalog.mjs --write-manifest",
+  "test:runner-catalog": "node --test scripts/runner-catalog.test.mjs"
  },
  "version": "1.0.0",
  "devDependencies": {
