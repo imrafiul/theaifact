@@ -678,10 +678,6 @@ function ToolDetail({ slug, onBack, setMsg }) {
         date; only a re-verification with a source does.
       </p>
       {err && <p role="status">{err}</p>}
-      <p>{REVIEW_STATUSES.map((x) => `${x.label}: ${statusCounts(list)[x.value]}`).join(" · ")}</p>
-      <p><input type="search" placeholder="Search submissions" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search submissions" />{" "}
-      <select value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)} aria-label="Status filter"><option value="all">All statuses</option>{REVIEW_STATUSES.map((x) => <option key={x.value} value={x.value}>{x.label}</option>)}</select></p>
-      {history.length > 0 && <p className="muted">Persistent review history: {history.map((h) => `#${h.submission_id} ${h.from_status} to ${h.to_status} at ${h.created_at}`).join("; ")}</p>}
       <form onSubmit={save}>
         {FACT_FIELDS.map((fld) => (
           <div className="form-field" key={fld.key}>
@@ -1110,6 +1106,10 @@ function SubmissionsSection({ setMsg, onApprove }) {
         that live evidence.
       </p>
       {err && <p role="status">{err}</p>}
+      <p>{REVIEW_STATUSES.map((x) => `${x.label}: ${statusCounts(list)[x.value]}`).join(" · ")}</p>
+      <p><input type="search" placeholder="Search submissions" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search submissions" />{" "}
+      <select value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)} aria-label="Status filter"><option value="all">All statuses</option>{REVIEW_STATUSES.map((x) => <option key={x.value} value={x.value}>{x.label}</option>)}</select></p>
+      <p className="muted">Persistent review history: {history.length ? history.map((h) => `#${h.submission_id} ${h.from_status} to ${h.to_status} at ${h.created_at}`).join("; ") : "no review decisions recorded yet"}</p>
       <ul className="admin-list">
         {filterQueue(list, { q, status: statusFilter }).map((s) => {
           const check = checkSubmission(s, tools, list);
