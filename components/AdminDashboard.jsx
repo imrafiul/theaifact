@@ -23,6 +23,7 @@ import {
   rejectSubmission,
   saveToolFacts,
 } from "../lib/admin-utils";
+import { REVIEW_STATUSES, TRANSITIONS, statusCounts, filterQueue, displayStatus, transitionSubmission, buildFactSheet, validateFactSheet } from "../lib/submission-review";
 
 const FACT_FIELDS = [
   { key: "free_detail", label: "Free detail", type: "textarea" },
@@ -677,6 +678,10 @@ function ToolDetail({ slug, onBack, setMsg }) {
         date; only a re-verification with a source does.
       </p>
       {err && <p role="status">{err}</p>}
+      <p>{REVIEW_STATUSES.map((x) => `${x.label}: ${statusCounts(list)[x.value]}`).join(" · ")}</p>
+      <p><input type="search" placeholder="Search submissions" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search submissions" />{" "}
+      <select value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)} aria-label="Status filter"><option value="all">All statuses</option>{REVIEW_STATUSES.map((x) => <option key={x.value} value={x.value}>{x.label}</option>)}</select></p>
+      {history.length > 0 && <p className="muted">Persistent review history: {history.map((h) => `#${h.submission_id} ${h.from_status} to ${h.to_status} at ${h.created_at}`).join("; ")}</p>}
       <form onSubmit={save}>
         {FACT_FIELDS.map((fld) => (
           <div className="form-field" key={fld.key}>
@@ -1013,6 +1018,9 @@ function SubmissionsSection({ setMsg, onApprove }) {
   // catalog check failed). Nothing is marked published unless the live
   // catalog check says published.
   const [pubResults, setPubResults] = useState({});
+  const [q, setQ] = useState("");
+  const [statusFilter, setStatusFilter] = useState("all");
+  const [history, setHistory] = useState([]);
 
   async function load() {
     const { data, error } = await supabase
@@ -1028,6 +1036,12 @@ function SubmissionsSection({ setMsg, onApprove }) {
       .from("tools")
       .select("slug, name, official_url, website");
     setTools(t || []);
+    const { data: h } = await supabase
+      .from("submission_review_history")
+      .select("*")
+      .order("created_at", { ascending: false })
+      .limit(100);
+    setHistory(h || []);
   }
 
   useEffect(() => {
@@ -1097,7 +1111,7 @@ function SubmissionsSection({ setMsg, onApprove }) {
       </p>
       {err && <p role="status">{err}</p>}
       <ul className="admin-list">
-        {list.map((s) => {
+        {filterQueue(list, { q, status: statusFilter }).map((s) => {
           const check = checkSubmission(s, tools, list);
           return (
             <li key={s.id} className="admin-list-item">
@@ -1174,7 +1188,13 @@ function SubmissionsSection({ setMsg, onApprove }) {
                   {w}
                 </p>
               ))}
-              {s.status === "pending" && (
+              {(TRANSITIONS[displayStatus(s)] || []).filter((t) => t !== "approved" && t !== "rejected").length > 0 && (
+                <p>{(TRANSITIONS[displayStatus(s)] || []).filter((t) => t !== "approved" && t !== "rejected").map((t) => (
+                  <span key={t}><button type="button" className="btn secondary" onClick={async () => { const r = await transitionSubmission(supabase, s, t, reason || "Review update"); if (!r.ok) setErr(r.error); else { load(); } }}>{REVIEW_STATUSES.find((x) => x.value === t)?.label}</button>{" "}</span>
+                ))}</p>
+              )}
+              <p className="muted">Fact sheet: slug {buildFactSheet(s).slug || "(none)"}, card requirement unknown (null) until verified. QA: {validateFactSheet(buildFactSheet(s, { sourceVerified: true }), tools, list, s).errors.join(" ") || "pass"}</p>
+              {(s.status === "pending" || s.status === "under_review") && (
                 <p>
                   <button
                     type="button"
