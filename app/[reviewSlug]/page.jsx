@@ -85,7 +85,7 @@ export default function ToolReview({ params }) {
       {tool.cardRequired !== undefined && (
         <p>
           <strong>Card required for free:</strong>{" "}
-          {tool.cardRequired ? "Yes" : "No"}
+          {tool.cardRequired === null ? "Not stated" : tool.cardRequired ? "Yes" : "No"}
         </p>
       )}
       {tool.freePros && tool.freePros.length > 0 && (
