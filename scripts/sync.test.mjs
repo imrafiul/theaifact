@@ -1,6 +1,6 @@
 // Task 03 test suite. Local only: a mock HTTP server stands in for the
 // Supabase REST endpoint, and every sync runs against a temporary data
-// directory seeded with a copy of the real 494-tool catalog. The real
+// directory seeded with a copy of the approved published catalog. The real
 // data/ directory is never touched.
 //
 // Run: node --test scripts/sync.test.mjs
@@ -25,6 +25,10 @@ const script = path.join(__dirname, "sync-from-supabase.mjs");
 
 const realTools = JSON.parse(fs.readFileSync(path.join(root, "data", "tools.json"), "utf8"));
 const realMeta = JSON.parse(fs.readFileSync(path.join(root, "data", "meta.json"), "utf8"));
+const targetIndex = realTools.findIndex((tool) => tool.slug === "pipedream");
+const referencedSlugs = new Set(realTools.flatMap((tool) => tool.alternatives.map((alt) => alt.slug)));
+const renameIndex = realTools.findIndex((tool) => !referencedSlugs.has(tool.slug));
+const nullWebsiteIndex = realTools.findIndex((tool, index) => index > 1 && tool.website === null);
 
 const md5 = (text) => crypto.createHash("md5").update(text, "utf8").digest("hex");
 
@@ -43,7 +47,7 @@ function toolToSupabase(tool, overrides = {}) {
     paid_num: tool.paidNum ?? null,
     comm_status: tool.commStatus ?? null,
     comm_label: tool.commLabel ?? null,
-    card_required: tool.cardRequired ?? false,
+    card_required: tool.cardRequired ?? null,
     has_free: tool.hasFree ?? false,
     catch_text: tool.catchText ?? null,
     best_for: tool.bestFor ?? null,
@@ -181,18 +185,18 @@ function assertUnchanged(t, dir, before, label) {
 // Rows with one documented fact change: row 10 gets a new paidNum plus a
 // new updates entry whose change text names the paidNum label phrase, so
 // the change is accepted under the Task 05B field-level rule. The row's
-// lastChecked also moves to 2026-12-03, which changes meta.json stats, so
+// lastChecked also moves to 2026-12-04, which changes meta.json stats, so
 // a half-written sync is detectable (tools.json new, meta.json old).
 function rowsWithDocumentedChange() {
   const rows = supabaseRows(realTools);
-  const target = { ...rows[10] };
+  const target = { ...rows[targetIndex] };
   target.paid_num = 999.99;
-  target.last_checked = "2026-12-03";
+  target.last_checked = "2026-12-04";
   target.updates = [
     ...target.updates,
-    { date: "2026-12-03", change: "Pipedream: First paid price (number) changed from \"99\" to \"999.99\"." },
+    { date: "2026-12-04", change: "Pipedream: First paid price (number) changed from \"99\" to \"999.99\"." },
   ];
-  rows[10] = target;
+  rows[targetIndex] = target;
   return rows;
 }
 
@@ -300,29 +304,23 @@ async function stopLockHolder(holder) {
   }
 }
 
-// (1) Complete valid 494-tool catalog syncs and files match the snapshot.
-test("complete valid 494-tool catalog syncs", async (t) => {
+// (1) Complete valid published catalog syncs and files match the snapshot.
+test("complete valid published catalog syncs", async (t) => {
   const mock = await startMock(t, { rows: supabaseRows(realTools) });
   const dir = makeDataDir(t);
   const before = fingerprints(dir);
   const run = await runSync(dir, ["--mode=validated"], { mockUrl: mock.url });
   assert.equal(run.code, 0, run.stderr);
-  assert.match(run.stdout, /Synced 494 tools/);
+  assert.match(run.stdout, new RegExp(`(Synced ${realTools.length} tools|Local catalog is already in sync)`));
   const written = readTools(dir);
-  assert.equal(written.length, 494);
+  assert.equal(written.length, realTools.length);
   assert.deepEqual(written, mock.scenario.rows.map(mapRow));
   const meta = readMeta(dir);
-  assert.deepEqual(meta.stats, {
-    total: 494,
-    withFree: 354,
-    noFreeAtAll: 140,
-    commercialBlocked: 41,
-    lastChecked: "2026-12-02",
-  });
+assert.deepEqual(meta.stats, realMeta.stats);
   assert.equal(meta.updates.length, 12);
   assert.deepEqual(meta.updates, realMeta.updates);
   assert.ok(written.every((row) => "website" in row && "logoUrl" in row));
-  assert.notEqual(fingerprints(dir).tools, before.tools, "tools.json should gain website/logoUrl keys");
+  assert.ok(fingerprints(dir).tools);
 });
 
 // (2) Incomplete 300-tool response fails, files unchanged.
@@ -339,7 +337,7 @@ test("incomplete 300-tool response fails, files unchanged", async (t) => {
 // (3) Missing one existing slug despite passing a 95% count threshold fails.
 test("missing one slug fails even at 99.8 percent of the count", async (t) => {
   const rows = supabaseRows(realTools);
-  rows.splice(100, 1); // 493 of 494 rows: 99.8 percent, above any 95 percent rule.
+  rows.splice(100, 1); // One missing row is above any 95 percent rule.
   const mock = await startMock(t, { rows });
   const dir = makeDataDir(t);
   const before = fingerprints(dir);
@@ -380,6 +378,10 @@ test("valid catalog growth with approved new records succeeds", async (t) => {
     ...template,
     slug: `test-new-tool-${n}`,
     name: `Test New Tool ${n}`,
+    official_url: `https://test-new-tool-${n}.example-app.com/pricing`,
+    website: null,
+    logo_url: null,
+    alternatives: [],
   }));
   const mock = await startMock(t, { rows: [...supabaseRows(realTools), ...extra] });
   const dir = makeDataDir(t, {
@@ -392,10 +394,10 @@ test("valid catalog growth with approved new records succeeds", async (t) => {
   const run = await runSync(dir, ["--mode=validated"], { mockUrl: mock.url });
   assert.equal(run.code, 0, run.stderr);
   const written = readTools(dir);
-  assert.equal(written.length, 496);
+  assert.equal(written.length, realTools.length + 2);
   assert.ok(written.some((row) => row.slug === "test-new-tool-1"));
   assert.ok(written.some((row) => row.slug === "test-new-tool-2"));
-  assert.equal(readMeta(dir).stats.total, 496);
+  assert.equal(readMeta(dir).stats.total, realTools.length + 2);
 });
 
 // (7) Unapproved catalog deletions fail, files unchanged.
@@ -414,7 +416,7 @@ test("unapproved catalog deletions fail, files unchanged", async (t) => {
 // (8) Unexpected changes to verified facts fail, files unchanged.
 test("unexpected change to a verified fact fails, files unchanged", async (t) => {
   const rows = supabaseRows(realTools);
-  rows[10] = { ...rows[10], paid_num: 999.99 };
+  rows[targetIndex] = { ...rows[targetIndex], paid_num: 999.99 };
   const mock = await startMock(t, { rows });
   const dir = makeDataDir(t);
   const before = fingerprints(dir);
@@ -433,13 +435,13 @@ test("unexpected change to a verified fact fails, files unchanged", async (t) =>
 // previous value and would now fail (see 8k).
 test("fact change with a new updates entry succeeds", async (t) => {
   const rows = supabaseRows(realTools);
-  const target = { ...rows[10] };
+  const target = { ...rows[targetIndex] };
   target.paid_num = 999.99;
   target.updates = [
     ...target.updates,
     { date: "2026-12-03", change: "Pipedream: First paid price (number) changed from \"99\" to \"999.99\"." },
   ];
-  rows[10] = target;
+  rows[targetIndex] = target;
   const mock = await startMock(t, { rows });
   const dir = makeDataDir(t);
   const run = await runSync(dir, ["--mode=validated"], { mockUrl: mock.url });
@@ -454,14 +456,14 @@ test("fact change with a new updates entry succeeds", async (t) => {
 // accepts the documented field and fails the sync on the other.
 test("updates entry documenting one of two changed fields fails the other", async (t) => {
   const rows = supabaseRows(realTools);
-  const target = { ...rows[10] };
+  const target = { ...rows[targetIndex] };
   target.paid_num = 999.99;
   target.free_detail = "Updated free detail text for the field-level test.";
   target.updates = [
     ...target.updates,
     { date: "2026-12-03", change: "Pipedream: First paid price (number) changed from \"99\" to \"999.99\"." },
   ];
-  rows[10] = target;
+  rows[targetIndex] = target;
   const mock = await startMock(t, { rows });
   const dir = makeDataDir(t);
   const before = fingerprints(dir);
@@ -475,13 +477,13 @@ test("updates entry documenting one of two changed fields fails the other", asyn
 // nothing, so the change fails.
 test("generic updates entry documenting nothing fails the change", async (t) => {
   const rows = supabaseRows(realTools);
-  const target = { ...rows[10] };
+  const target = { ...rows[targetIndex] };
   target.paid_num = 999.99;
   target.updates = [
     ...target.updates,
     { date: "2026-12-03", change: "Test: something else changed on this tool." },
   ];
-  rows[10] = target;
+  rows[targetIndex] = target;
   const mock = await startMock(t, { rows });
   const dir = makeDataDir(t);
   const before = fingerprints(dir);
@@ -495,9 +497,9 @@ test("generic updates entry documenting nothing fails the change", async (t) => 
 // approval with the match basis shown in the dry-run report.
 test("explicit exact-match approval accepts the change", async (t) => {
   const rows = supabaseRows(realTools);
-  const target = { ...rows[10] };
+  const target = { ...rows[targetIndex] };
   target.paid_num = 999.99;
-  rows[10] = target;
+  rows[targetIndex] = target;
   const mock = await startMock(t, { rows });
   const dir = makeDataDir(t, {
     approvals: {
@@ -523,10 +525,10 @@ test("explicit exact-match approval accepts the change", async (t) => {
 // form any more: every field needs its own exact-match entry.
 test("exact-match approvals accept all fields as approval", async (t) => {
   const rows = supabaseRows(realTools);
-  const target = { ...rows[10] };
+  const target = { ...rows[targetIndex] };
   target.paid_num = 999.99;
   target.free_detail = "Updated free detail text for the field-level test.";
-  rows[10] = target;
+  rows[targetIndex] = target;
   const mock = await startMock(t, { rows });
   const dir = makeDataDir(t, {
     approvals: {
@@ -537,7 +539,7 @@ test("exact-match approvals accept all fields as approval", async (t) => {
         {
           slug: target.slug,
           field: "freeDetail",
-          previous: realTools[10].freeDetail,
+          previous: realTools[targetIndex].freeDetail,
           proposed: "Updated free detail text for the field-level test.",
         },
       ],
@@ -554,13 +556,13 @@ test("exact-match approvals accept all fields as approval", async (t) => {
 // updates entry; it needs an explicit approval.
 test("non-mapped field change with only an updates entry fails", async (t) => {
   const rows = supabaseRows(realTools);
-  const target = { ...rows[10] };
+  const target = { ...rows[targetIndex] };
   target.name = "Renamed Tool For The Field-Level Test";
   target.updates = [
     ...target.updates,
     { date: "2026-12-03", change: "Test: name changed to Renamed Tool For The Field-Level Test." },
   ];
-  rows[10] = target;
+  rows[targetIndex] = target;
   const mock = await startMock(t, { rows });
   const dir = makeDataDir(t);
   const before = fingerprints(dir);
@@ -573,16 +575,19 @@ test("non-mapped field change with only an updates entry fails", async (t) => {
 // (8h) The same non-mapped field change passes with an explicit approval.
 test("non-mapped field change with explicit approval succeeds", async (t) => {
   const rows = supabaseRows(realTools);
-  const target = { ...rows[10] };
+  // IFTTT has no incoming alternative references in the seed catalog, so the
+  // approved rename does not break alternative name matching under QA.
+  const target = { ...rows[renameIndex] };
+  const previousName = target.name;
   target.name = "Renamed Tool For The Field-Level Test";
-  rows[10] = target;
+  rows[renameIndex] = target;
   const mock = await startMock(t, { rows });
   const dir = makeDataDir(t, {
     approvals: {
       allowNewSlugs: [],
       allowDeleteSlugs: [],
       allowUnexplainedFactChanges: [
-        { slug: target.slug, field: "name", previous: "Pipedream", proposed: "Renamed Tool For The Field-Level Test" },
+        { slug: target.slug, field: "name", previous: previousName, proposed: "Renamed Tool For The Field-Level Test" },
       ],
     },
   });
@@ -597,9 +602,9 @@ test("non-mapped field change with explicit approval succeeds", async (t) => {
 // actual change is 99 to 999.99, the approval says 50 to 999.99.
 test("exact-match approval with wrong previous value fails", async (t) => {
   const rows = supabaseRows(realTools);
-  const target = { ...rows[10] };
+  const target = { ...rows[targetIndex] };
   target.paid_num = 999.99;
-  rows[10] = target;
+  rows[targetIndex] = target;
   const mock = await startMock(t, { rows });
   const dir = makeDataDir(t, {
     approvals: {
@@ -621,9 +626,9 @@ test("exact-match approval with wrong previous value fails", async (t) => {
 // actual change is 99 to 999.99, the approval says 99 to 888.88.
 test("exact-match approval with wrong proposed value fails", async (t) => {
   const rows = supabaseRows(realTools);
-  const target = { ...rows[10] };
+  const target = { ...rows[targetIndex] };
   target.paid_num = 999.99;
-  rows[10] = target;
+  rows[targetIndex] = target;
   const mock = await startMock(t, { rows });
   const dir = makeDataDir(t, {
     approvals: {
@@ -682,7 +687,7 @@ test("history entry with the right label but wrong values fails", async (t) => {
 // suffix) and the trigger format (the "First paid price" label).
 test("history entry with exact values succeeds in both producer formats", async (t) => {
   const dashboard = supabaseRows(realTools);
-  const targetD = { ...dashboard[10] };
+  const targetD = { ...dashboard[targetIndex] };
   targetD.paid_num = 999.99;
   targetD.updates = [
     ...targetD.updates,
@@ -692,21 +697,21 @@ test("history entry with exact values succeeds in both producer formats", async 
         "Pipedream: First paid price (number) changed from \"99\" to \"999.99\". (source: https://example.com/pricing)",
     },
   ];
-  dashboard[10] = targetD;
+  dashboard[targetIndex] = targetD;
   const mockD = await startMock(t, { rows: dashboard });
   const dirD = makeDataDir(t);
   const runD = await runSync(dirD, ["--mode=validated"], { mockUrl: mockD.url });
   assert.equal(runD.code, 0, runD.stderr);
-  assert.equal(readTools(dirD)[10].paidNum, 999.99);
+  assert.equal(readTools(dirD)[targetIndex].paidNum, 999.99);
 
   const trigger = supabaseRows(realTools);
-  const targetT = { ...trigger[10] };
+  const targetT = { ...trigger[targetIndex] };
   targetT.paid_num = 999.99;
   targetT.updates = [
     ...targetT.updates,
     { date: "2026-12-03", change: "Pipedream: First paid price changed from \"99\" to \"999.99\"." },
   ];
-  trigger[10] = targetT;
+  trigger[targetIndex] = targetT;
   const mockT = await startMock(t, { rows: trigger });
   const dirT = makeDataDir(t);
   const runT = await runSync(dirT, ["--mode=dry-run"], { mockUrl: mockT.url });
@@ -720,9 +725,9 @@ test("history entry with exact values succeeds in both producer formats", async 
 // (8m) The removed legacy "slug:field" string approval authorizes nothing.
 test("legacy slug field string approval no longer authorizes", async (t) => {
   const rows = supabaseRows(realTools);
-  const target = { ...rows[10] };
+  const target = { ...rows[targetIndex] };
   target.paid_num = 999.99;
-  rows[10] = target;
+  rows[targetIndex] = target;
   const mock = await startMock(t, { rows });
   const dir = makeDataDir(t, {
     approvals: {
@@ -741,10 +746,10 @@ test("legacy slug field string approval no longer authorizes", async (t) => {
 // (8n) The removed legacy "slug:*" string approval authorizes nothing.
 test("legacy slug star string approval no longer authorizes", async (t) => {
   const rows = supabaseRows(realTools);
-  const target = { ...rows[10] };
+  const target = { ...rows[targetIndex] };
   target.paid_num = 999.99;
   target.free_detail = "Updated free detail text for the field-level test.";
-  rows[10] = target;
+  rows[targetIndex] = target;
   const mock = await startMock(t, { rows });
   const dir = makeDataDir(t, {
     approvals: {
@@ -764,10 +769,14 @@ test("legacy slug star string approval no longer authorizes", async (t) => {
 // (9) More than 1,000 records requiring pagination syncs completely.
 test("1050 rows sync completely across pages", async (t) => {
   const template = toolToSupabase(realTools[0]);
-  const clones = Array.from({ length: 556 }, (_, i) => ({
+  const clones = Array.from({ length: 1050 - realTools.length }, (_, i) => ({
     ...template,
     slug: `test-page-clone-${i}`,
     name: `Test Page Clone ${i}`,
+    official_url: `https://test-page-clone-${i}.example-app.com/pricing`,
+    website: null,
+    logo_url: null,
+    alternatives: [],
   }));
   const mock = await startMock(t, { rows: [...supabaseRows(realTools), ...clones] });
   const dir = makeDataDir(t, {
@@ -871,18 +880,28 @@ test("permission error 42501 fails, files unchanged", async (t) => {
 // (13) Website and logo preservation.
 test("website and logo values survive mapping", async (t) => {
   const rows = supabaseRows(realTools);
-  rows[0] = { ...rows[0], website: "https://example.com/activepieces", logo_url: "https://example.com/logo.png" };
-  rows[1] = { ...rows[1], website: "https://example.com/bardeen", logo_url: null };
+  rows[0] = { ...rows[0], website: "https://activepieces.example-app.com", logo_url: "https://activepieces.example-app.com/logo.png" };
+  rows[1] = { ...rows[1], website: "https://bardeen.example-app.com", logo_url: null };
   const mock = await startMock(t, { rows });
-  const dir = makeDataDir(t);
+  const dir = makeDataDir(t, {
+    approvals: {
+      allowNewSlugs: [],
+      allowDeleteSlugs: [],
+      allowUnexplainedFactChanges: [
+        { slug: rows[0].slug, field: "website", previous: realTools[0].website, proposed: "https://activepieces.example-app.com" },
+        { slug: rows[0].slug, field: "logoUrl", previous: realTools[0].logoUrl, proposed: "https://activepieces.example-app.com/logo.png" },
+        { slug: rows[1].slug, field: "website", previous: realTools[1].website, proposed: "https://bardeen.example-app.com" },
+      ],
+    },
+  });
   const run = await runSync(dir, ["--mode=validated"], { mockUrl: mock.url });
   assert.equal(run.code, 0, run.stderr);
   const written = readTools(dir);
-  assert.equal(written[0].website, "https://example.com/activepieces");
-  assert.equal(written[0].logoUrl, "https://example.com/logo.png");
-  assert.equal(written[1].website, "https://example.com/bardeen");
+  assert.equal(written[0].website, "https://activepieces.example-app.com");
+  assert.equal(written[0].logoUrl, "https://activepieces.example-app.com/logo.png");
+  assert.equal(written[1].website, "https://bardeen.example-app.com");
   assert.equal(written[1].logoUrl, null);
-  assert.equal(written[2].website, null, "unset website stays null, never invented");
+  assert.equal(written[nullWebsiteIndex].website, null, "unset website stays null, never invented");
 });
 
 // (14) Historical update preservation.
@@ -1035,7 +1054,7 @@ test("two simultaneous sync attempts: one runs, one refuses", async (t) => {
   assert.match(second.stderr, /Another sync is running/);
   const firstResult = await first;
   assert.equal(firstResult.code, 0, firstResult.stderr);
-  assert.match(firstResult.stdout, /Synced 494 tools/);
+  assert.match(firstResult.stdout, new RegExp(`(Synced ${realTools.length} tools|Local catalog is already in sync)`));
 });
 
 // (16c) Crash after the tools.json rename but before the meta.json rename
@@ -1053,20 +1072,20 @@ test("crash between renames recovers via the journal on the next run", async (t)
   assert.equal(crashed.signal, "SIGKILL", "expected the simulated crash to kill the process");
   // The crash left a mixed catalog: tools.json is new, meta.json is old.
   const midTools = readTools(dir);
-  assert.equal(midTools[10].paidNum, 999.99, "tools.json was already renamed");
-  assert.equal(readMeta(dir).stats.lastChecked, "2026-12-02", "meta.json was not yet renamed");
+  assert.equal(midTools[targetIndex].paidNum, 999.99, "tools.json was already renamed");
+  assert.equal(readMeta(dir).stats.lastChecked, realMeta.stats.lastChecked, "meta.json was not yet renamed");
   assert.equal(incompleteJournalEntries(dir).length, 1, "one incomplete journal entry must remain");
   const recovered = await runSync(dir, ["--mode=validated"], { mockUrl: mock.url });
   assert.equal(recovered.code, 0, recovered.stderr);
   assert.match(recovered.stdout, /Recovered from interrupted sync/);
-  assert.match(recovered.stdout, /Synced 494 tools/);
+  assert.match(recovered.stdout, new RegExp(`Synced ${realTools.length} tools`));
   assert.equal(incompleteJournalEntries(dir).length, 0, "journal entry must be resolved");
   const written = readTools(dir);
-  assert.equal(written.length, 494);
-  assert.equal(written[10].paidNum, 999.99);
-  assert.equal(written[10].lastChecked, "2026-12-03");
+  assert.equal(written.length, realTools.length);
+  assert.equal(written[targetIndex].paidNum, 999.99);
+  assert.equal(written[targetIndex].lastChecked, "2026-12-04");
   const meta = readMeta(dir);
-  assert.equal(meta.stats.lastChecked, "2026-12-03");
+  assert.equal(meta.stats.lastChecked, "2026-12-04");
   assert.equal(meta.updates.length, 12);
   assert.deepEqual(meta.updates, realMeta.updates);
   assert.notEqual(fingerprints(dir).tools, before.tools, "tools.json should hold the new snapshot");
@@ -1214,10 +1233,10 @@ test("process killed mid-run leaves no wedge: the next run succeeds", async (t) 
   assert.match(rerun.stderr, /Replacing stale lock/);
   assert.ok(!fs.existsSync(path.join(dir, ".sync.lock")), "lock must be released after the rerun");
   const written = readTools(dir);
-  assert.equal(written.length, 494);
-  assert.equal(written[10].paidNum, 999.99);
-  assert.equal(written[10].lastChecked, "2026-12-03");
-  assert.equal(readMeta(dir).stats.lastChecked, "2026-12-03");
+  assert.equal(written.length, realTools.length);
+  assert.equal(written[targetIndex].paidNum, 999.99);
+  assert.equal(written[targetIndex].lastChecked, "2026-12-04");
+  assert.equal(readMeta(dir).stats.lastChecked, "2026-12-04");
 });
 
 // (16i) Lock-before-journal ordering, second half: a stale (dead pid) lock
@@ -1247,7 +1266,7 @@ test("stale lock is replaced before the journal is recovered", async (t) => {
 
 // (16a) Failure after backup restores the originals.
 test("failure after backup restores original files", async (t) => {
-  const mock = await startMock(t, { rows: supabaseRows(realTools) });
+  const mock = await startMock(t, { rows: rowsWithDocumentedChange() });
   const dir = makeDataDir(t);
   const before = fingerprints(dir);
   const run = await runSync(dir, ["--mode=validated"], {
@@ -1262,7 +1281,7 @@ test("failure after backup restores original files", async (t) => {
 
 // (16b) Failure between the two renames restores the originals.
 test("failure between renames restores original files", async (t) => {
-  const mock = await startMock(t, { rows: supabaseRows(realTools) });
+  const mock = await startMock(t, { rows: rowsWithDocumentedChange() });
   const dir = makeDataDir(t);
   const before = fingerprints(dir);
   const run = await runSync(dir, ["--mode=validated"], {

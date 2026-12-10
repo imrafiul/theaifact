@@ -12,6 +12,11 @@
 //   counts, unique slugs, no missing or unexpected slugs, required fields
 //   and types, valid JSON arrays, pricing and commercial-status fields,
 //   verification timestamps, and unexplained changes to verified facts.
+// - Phase 2 Task 02 adds the full-catalog QA gate to offline, dry-run and
+//   validated modes: category whitelist, duplicate slugs and names, URL
+//   validity, alternative references and the em dash rule. Because prebuild
+//   runs validated mode and build:offline runs offline mode, the build
+//   pipeline is gated by the same checks.
 // - New slugs and deletions need approval in data/sync-approvals.json.
 //   Nothing is ever silently removed because it is missing from a response.
 // - Writes are staged (temp files, fsync, atomic rename) from one snapshot,
@@ -39,6 +44,7 @@ import {
   validateAgainstLocal,
   validateMeta,
 } from "./sync-lib/validate.mjs";
+import { validateCatalog } from "./sync-lib/qa-validate.mjs";
 import { fetchAllTools, SyncError } from "./sync-lib/fetch.mjs";
 import {
   acquireLock,
@@ -67,6 +73,14 @@ function fail(message) {
 function reportErrors(errors, warnings) {
   for (const w of warnings) console.warn(`[sync] warning: ${w}`);
   for (const e of errors) fail(e);
+}
+
+function qaCategories(meta) {
+  return Array.isArray(meta?.categories) &&
+    meta.categories.length > 0 &&
+    meta.categories.every((c) => typeof c === "string" && c.trim() !== "")
+    ? meta.categories
+    : undefined;
 }
 
 async function main() {
@@ -148,14 +162,16 @@ async function main() {
     if (mode === "offline") {
       const { errors, warnings } = validateStructure(local.tools, "local");
       const metaErrors = validateMeta(local.meta, local.tools);
-      reportErrors([...errors, ...metaErrors], warnings);
-      if (errors.length > 0 || metaErrors.length > 0) {
-        fail(`Offline validation failed with ${errors.length + metaErrors.length} error(s).`);
+      const qa = validateCatalog(local.tools, { categories: qaCategories(local.meta) });
+      const allErrors = [...errors, ...metaErrors, ...qa.errors];
+      reportErrors(allErrors, [...warnings, ...qa.warnings]);
+      if (allErrors.length > 0) {
+        fail(`Offline validation failed with ${allErrors.length} error(s).`);
         process.exitCode = 1;
         return;
       }
       console.log(
-        `[sync] Offline validation passed: ${local.tools.length} tools, stats match meta.json. No fetch was made.`
+        `[sync] Offline validation passed: ${local.tools.length} tools, stats match meta.json, QA gate passed. No fetch was made.`
       );
       return;
     }
@@ -182,8 +198,9 @@ async function main() {
 
     const structure = validateStructure(tools, "fetched");
     const against = validateAgainstLocal(tools, local.tools, approvals);
-    const errors = [...structure.errors, ...against.errors];
-    const warnings = [...structure.warnings, ...against.warnings];
+    const qa = validateCatalog(tools, { categories: qaCategories(local.meta) });
+    const errors = [...structure.errors, ...against.errors, ...qa.errors];
+    const warnings = [...structure.warnings, ...against.warnings, ...qa.warnings];
     reportErrors(errors, warnings);
     if (errors.length > 0) {
       fail(`Validation failed with ${errors.length} error(s). No files were changed.`);

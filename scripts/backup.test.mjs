@@ -69,7 +69,7 @@ function supabaseRows() {
     paid_num: t.paidNum ?? null,
     comm_status: t.commStatus ?? null,
     comm_label: t.commLabel ?? null,
-    card_required: !!t.cardRequired,
+    card_required: t.cardRequired ?? null,
     has_free: !!t.hasFree,
     catch_text: t.catchText ?? null,
     best_for: t.bestFor ?? null,
