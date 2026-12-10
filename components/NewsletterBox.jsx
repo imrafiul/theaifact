@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import TurnstileWidget from "./TurnstileWidget";
 import { saveSignup } from "../lib/newsletter";
 import {
   MAX_EMAIL_LENGTH,
@@ -13,6 +14,8 @@ import {
 
 export default function NewsletterBox({ source }) {
   const [email, setEmail] = useState("");
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileReset, setTurnstileReset] = useState(0);
   const [msg, setMsg] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [honeypot, setHoneypot] = useState("");
@@ -50,6 +53,7 @@ export default function NewsletterBox({ source }) {
       const res = await saveSignup(checked.email, source, {
         honeypot,
         renderedAt: new Date(renderedAtRef.current).toISOString(),
+        turnstileToken,
       });
       if (res.ok) {
         // The same message for a new signup and for a repeat signup,
@@ -61,6 +65,7 @@ export default function NewsletterBox({ source }) {
         setMsg(res.error || "Something went wrong. Please try again.");
       }
     } finally {
+      setTurnstileReset((n) => n + 1);
       setSubmitting(false);
     }
   }
@@ -96,7 +101,8 @@ export default function NewsletterBox({ source }) {
             autoComplete="off"
           />
         </div>
-        <button className="btn" type="submit" disabled={submitting}>
+        <TurnstileWidget action="newsletter-signup" onToken={setTurnstileToken} resetKey={turnstileReset} />
+        <button className="btn" type="submit" disabled={submitting || !turnstileToken}>
           Sign up
         </button>
       </form>
