@@ -23,8 +23,8 @@ export const PG_SEQUENCES = ["price_changes_id_seq", "newsletter_subscribers_id_
 // table after a restore only resets the limits), so it has no
 // fingerprint function, and the four functions are verified by
 // existence in the dump listing and in the restored database.
-export const PG_EXTRA_TABLES = ["form_rate_limits"];
-export const PG_FUNCTIONS = ["check_form_rate_limit", "tools_fact_change_history", "catalog_write_freeze_guard", "is_admin"];
+export const PG_EXTRA_TABLES = ["form_rate_limits", "submission_review_history"];
+export const PG_FUNCTIONS = ["check_form_rate_limit", "tools_fact_change_history", "catalog_write_freeze_guard", "is_admin", "review_submission", "submissions_review_guard"];
 export const PG_DIRECT_HOST = "db.grtryeptmwyxidomvzzi.supabase.co";
 export const PG_DIRECT_PORT = 5432;
 export const PG_DATABASE = "postgres";
