@@ -117,8 +117,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://actordo.com/",
+  "logoUrl": "/logos/actor.webp"
  },
  {
   "slug": "adcreative-ai",
@@ -4651,7 +4651,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://bolt.new",
-  "logoUrl": null
+  "logoUrl": "/logos/bolt.webp"
  },
  {
   "slug": "boom-design",
@@ -8509,7 +8509,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://cursor.com",
-  "logoUrl": null
+  "logoUrl": "/logos/cursor.webp"
  },
  {
   "slug": "cutout-pro",
@@ -11487,8 +11487,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://ezfoto.org/",
+  "logoUrl": "/logos/ezfoto-ai.webp"
  },
  {
   "slug": "fal-ai",
@@ -13269,7 +13269,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://genially.com",
-  "logoUrl": null
+  "logoUrl": "/logos/genially.webp"
  },
  {
   "slug": "genie-007",
@@ -23757,8 +23757,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://notpeople.ai/",
+  "logoUrl": "/logos/notpeople-mcp.webp"
  },
  {
   "slug": "notrilo",
@@ -25890,7 +25890,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://docs.perplexity.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/perplexity-api.webp"
  },
  {
   "slug": "petal",
