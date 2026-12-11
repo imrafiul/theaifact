@@ -324,7 +324,7 @@ describe("honeypot, minimum time-to-submit, throttle", () => {
       assert.ok(src.includes("isHoneypotFilled"), rel);
       assert.ok(src.includes("isTooFastSubmit"), rel);
       assert.ok(src.includes("isThrottled"), rel);
-      assert.ok(src.includes("disabled={submitting}"), rel);
+      assert.ok(src.includes("disabled={submitting || !turnstileToken}"), rel);
       assert.ok(src.includes("aria-hidden"), rel);
     }
   });
@@ -359,6 +359,7 @@ describe("Edge Function request shape", () => {
     const fetchImpl = mockFetch({ status: 200, body: { ok: true } });
     await saveSignup("shape@example.com", "footer", {
       honeypot: "",
+        turnstile_token: '',
       renderedAt: OLD_RENDERED_AT,
       fetchImpl,
     });
@@ -373,6 +374,7 @@ describe("Edge Function request shape", () => {
       email: "shape@example.com",
       source: "footer",
       honeypot: "",
+        turnstile_token: '',
       rendered_at: OLD_RENDERED_AT,
     });
   });
@@ -389,7 +391,8 @@ describe("Edge Function request shape", () => {
         reason: "sneaky",
         created_at: "2999-01-01T00:00:00Z",
       },
-      { honeypot: "", renderedAt: OLD_RENDERED_AT, fetchImpl },
+      { honeypot: "",
+        turnstile_token: '', renderedAt: OLD_RENDERED_AT, fetchImpl },
     );
     assert.deepEqual(res, { ok: true, status: 200 });
     assert.equal(fetchImpl.calls.length, 1);
@@ -405,6 +408,7 @@ describe("Edge Function request shape", () => {
       "name",
       "notes",
       "rendered_at",
+      "turnstile_token",
       "url",
     ]);
     assert.equal(body.name, "Shape Tool");
@@ -423,6 +427,7 @@ describe("Edge Function request shape", () => {
       "honeypot",
       "rendered_at",
       "source",
+      "turnstile_token",
     ]);
     const submissionBody = buildSubmissionRequestBody(
       {

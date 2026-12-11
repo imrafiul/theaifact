@@ -26,7 +26,7 @@ export function generateMetadata({ params }) {
     title,
     description: compareVerdict(list),
     alternates: {
-      canonical: `https://theaifact.com/compare/${params.pair}/`,
+      canonical: `https://www.theaifact.com/compare/${params.pair}/`,
     },
   };
 }
@@ -65,7 +65,7 @@ export default function ComparePage({ params }) {
       </div>
 
       <ShareButtons
-        url={`https://theaifact.com/compare/${params.pair}/`}
+        url={`https://www.theaifact.com/compare/${params.pair}/`}
         text={`${names.join(" vs ")}: Free Plans, Prices, and the Catch | The AI Fact`}
         label="Share this comparison"
       />

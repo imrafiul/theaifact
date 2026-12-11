@@ -19,7 +19,7 @@ export default function CompareIndex() {
       </p>
 
       <ShareButtons
-        url="https://theaifact.com/compare/"
+        url="https://www.theaifact.com/compare/"
         text="Compare AI Tools: Free Plans, Prices, and Commercial Use | The AI Fact"
         label="Share this page"
       />

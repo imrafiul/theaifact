@@ -49,7 +49,7 @@ export default function Top5NewTools() {
       </div>
 
       <ShareButtons
-        url="https://theaifact.com/top-5-new-tools/"
+        url="https://www.theaifact.com/top-5-new-tools/"
         text={`Top 5 AI tools of ${label} | The AI Fact`}
         label="Share this page"
       />

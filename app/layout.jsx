@@ -8,7 +8,7 @@ export const metadata = {
   title: "The AI Fact: AI Tools Facts Directory",
   description:
     "Verified free limits, first paid prices, and commercial-use facts for 494 AI tools. Checked 2026-12-02 against official pricing pages.",
-  metadataBase: new URL("https://theaifact.com"),
+  metadataBase: new URL("https://www.theaifact.com"),
   icons: { icon: "/mark-green-square.png" },
   verification: {
     google: "-Qj3QkYBdzMr2J_jz7IEao2jTj7nu75v-TNEJzkSSd0",
@@ -135,7 +135,7 @@ gtag('config', 'G-TSTM8FKTDH');`,
             </div>
           </div>
           <ShareButtons
-            url="https://theaifact.com/"
+            url="https://www.theaifact.com/"
             text="The AI Fact: verified free limits, first paid prices, and commercial-use facts for 494 AI tools."
             label="Share this directory"
           />
