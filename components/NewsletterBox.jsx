@@ -75,8 +75,8 @@ export default function NewsletterBox({ source }) {
       <h2>Get the weekly free-tools digest</h2>
       <p>
         One email a week: new verified free AI tools, price changes, and
-        free-plan catches. No emails are sent yet. We will start sending once
-        an email service is connected.
+        free-plan catches. Confirm your subscription from the email we send
+you.
       </p>
       <form onSubmit={submit}>
         <input

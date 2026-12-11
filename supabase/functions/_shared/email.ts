@@ -187,7 +187,7 @@ export async function startDoubleOptIn(
 }
 
 const CORS_ORIGINS = ["https://www.theaifact.com", "https://theaifact.com"];
-function corsHeaders(req: Request): Record<string, string> {
+function emailCorsHeaders(req: Request): Record<string, string> {
   const origin = req.headers.get("origin") ?? "";
   if (!CORS_ORIGINS.includes(origin)) return {};
   return {
@@ -201,7 +201,7 @@ function corsHeaders(req: Request): Record<string, string> {
 // visits and mail-client one-click posts.
 function respond(req: Request, code: string, title: string, message: string): Response {
   const ok = code === "confirmed" || code === "already-confirmed" || code === "unsubscribed";
-  const headers = { "Cache-Control": "no-store", ...corsHeaders(req) };
+  const headers = { "Cache-Control": "no-store", ...emailCorsHeaders(req) };
   if ((req.headers.get("accept") ?? "").includes("application/json")) {
     return new Response(JSON.stringify({ ok, code, title, message }), {
       status: 200,
@@ -213,7 +213,7 @@ function respond(req: Request, code: string, title: string, message: string): Re
 }
 function preflight(req: Request): Response | null {
   if (req.method !== "OPTIONS") return null;
-  return new Response(null, { status: 204, headers: corsHeaders(req) });
+  return new Response(null, { status: 204, headers: emailCorsHeaders(req) });
 }
 async function tokenFrom(req: Request): Promise<string> {
   try {
