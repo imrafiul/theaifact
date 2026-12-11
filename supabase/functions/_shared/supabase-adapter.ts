@@ -126,3 +126,102 @@ export function turnstileVerifierFromEnv(env: Record<string, string | undefined>
     return await res.json();
   };
 }
+
+// Stage 02 email adapter: subscriber lookup/update, suppression and
+// the email_sends log, over PostgREST with the same server-side
+// credential. Requires the Stage 02 migration grants (service_role
+// SELECT/INSERT/UPDATE on the three email tables). Type-only import
+// is erased at bundle time.
+import type { EmailDb, Subscriber } from "./email.ts";
+
+export function createEmailAdapter(config: SupabaseAdapterConfig): EmailDb {
+  const base = config.url.replace(/\/$/, "");
+  const fetchImpl = config.fetchImpl ?? fetch;
+  const headers = {
+    apikey: config.serviceRoleKey,
+    Authorization: `Bearer ${config.serviceRoleKey}`,
+    "Content-Type": "application/json",
+  };
+  async function getOne(path: string): Promise<Record<string, unknown> | null> {
+    const res = await fetchImpl(`${base}/rest/v1/${path}`, { headers });
+    if (!res.ok) throw new Error(`email adapter GET failed: ${res.status}`);
+    const rows = (await res.json()) as Array<Record<string, unknown>>;
+    return rows[0] ?? null;
+  }
+  function toSubscriber(row: Record<string, unknown> | null): Subscriber | null {
+    if (!row) return null;
+    return {
+      email: String(row.email),
+      status: row.status as Subscriber["status"],
+      confirmation_expires_at: (row.confirmation_expires_at as string | null) ?? null,
+    };
+  }
+  const select = "select=email,status,confirmation_expires_at";
+  return {
+    async getSubscriberByEmail(email) {
+      return toSubscriber(await getOne(`newsletter_subscribers?${select}&email=eq.${encodeURIComponent(email)}&limit=1`));
+    },
+    async getSubscriberByConfirmationHash(hash) {
+      return toSubscriber(await getOne(`newsletter_subscribers?${select}&confirmation_token_hash=eq.${hash}&limit=1`));
+    },
+    async getSubscriberByUnsubscribeHash(hash) {
+      return toSubscriber(await getOne(`newsletter_subscribers?${select}&unsubscribe_token_hash=eq.${hash}&limit=1`));
+    },
+    async updateSubscriber(email, patch) {
+      const res = await fetchImpl(`${base}/rest/v1/newsletter_subscribers?email=eq.${encodeURIComponent(email)}`, {
+        method: "PATCH",
+        headers: { ...headers, Prefer: "return=minimal" },
+        body: JSON.stringify(patch),
+      });
+      if (!res.ok) throw new Error(`email adapter PATCH failed: ${res.status}`);
+    },
+    async isSuppressed(email) {
+      return (await getOne(`email_suppressions?select=email&email=eq.${encodeURIComponent(email)}&limit=1`)) !== null;
+    },
+    async addSuppression(email, reason) {
+      const res = await fetchImpl(`${base}/rest/v1/email_suppressions?on_conflict=email`, {
+        method: "POST",
+        headers: { ...headers, Prefer: "resolution=ignore-duplicates,return=minimal" },
+        body: JSON.stringify({ email, reason }),
+      });
+      if (!res.ok) throw new Error(`email adapter suppression failed: ${res.status}`);
+    },
+    async countSendsToday(dayStartIso) {
+      const res = await fetchImpl(
+        `${base}/rest/v1/email_sends?select=id&created_at=gte.${encodeURIComponent(dayStartIso)}&status=in.(queued,sent)`,
+        { method: "HEAD", headers: { ...headers, Prefer: "count=exact" } },
+      );
+      if (!res.ok) throw new Error(`email adapter count failed: ${res.status}`);
+      const range = res.headers.get("content-range") ?? "";
+      const total = Number(range.split("/")[1]);
+      return Number.isFinite(total) ? total : 0;
+    },
+    async claimSend(row) {
+      const res = await fetchImpl(`${base}/rest/v1/email_sends`, {
+        method: "POST",
+        headers: { ...headers, Prefer: "return=minimal" },
+        body: JSON.stringify({ ...row, status: "queued" }),
+      });
+      if (res.ok) return true;
+      if (res.status === 409) return false;
+      throw new Error(`email adapter claim failed: ${res.status}`);
+    },
+    async finishSend(idempotencyKey, patch) {
+      const res = await fetchImpl(`${base}/rest/v1/email_sends?idempotency_key=eq.${encodeURIComponent(idempotencyKey)}`, {
+        method: "PATCH",
+        headers: { ...headers, Prefer: "return=minimal" },
+        body: JSON.stringify(patch),
+      });
+      if (!res.ok) throw new Error(`email adapter finish failed: ${res.status}`);
+    },
+  };
+}
+
+export function emailAdapterFromEnv(env: Record<string, string | undefined>): EmailDb {
+  const url = env.SUPABASE_URL;
+  const serviceRoleKey = env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!url || !serviceRoleKey) {
+    throw new Error("SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY secrets are not set.");
+  }
+  return createEmailAdapter({ url, serviceRoleKey });
+}

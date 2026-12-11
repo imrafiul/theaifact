@@ -189,6 +189,10 @@ export interface HandlerOptions {
   salt?: string;
   log?: Logger;
   verifyTurnstile?: TurnstileVerifier;
+  // Stage 02 double opt-in hook. Called after the signup row exists
+  // (new or duplicate). Failures are caught here so email problems
+  // never break signup or change the generic response.
+  onNewsletterSignup?: (email: string, source: string | null) => Promise<unknown>;
 }
 
 function optionsWithDefaults(options: HandlerOptions): {
@@ -279,10 +283,15 @@ export async function handleNewsletterSignup(
       email,
       source: source || null,
     });
-    if (result.ok) return { status: 200, body: { ...GENERIC_SUCCESS } };
-    // Unique violation: already subscribed. Same generic success as a
-    // new signup, so the caller cannot enumerate subscribers.
-    if (result.code === "23505") {
+    if (result.ok || result.code === "23505") {
+      // Unique violation: already subscribed. Same generic success as
+      // a new signup, so the caller cannot enumerate subscribers. The
+      // double opt-in hook itself skips confirmed, unsubscribed and
+      // suppressed addresses, and its failure changes nothing here.
+      if (options.onNewsletterSignup) {
+        try { await options.onNewsletterSignup(email, source || null); }
+        catch (err) { log(`newsletter opt-in hook failed: ${err instanceof Error ? err.name : "unknown"}`); }
+      }
       return { status: 200, body: { ...GENERIC_SUCCESS } };
     }
     log(`newsletter-signup insert failed with code ${result.code ?? "unknown"}`);
