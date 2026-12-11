@@ -1,0 +1,1002 @@
+[
+  {
+    "slug": "adcreative-ai",
+    "status": "fallback",
+    "homepage": "https://www.adcreative.ai"
+  },
+  {
+    "slug": "adject",
+    "status": "fallback",
+    "homepage": "https://adject.ai"
+  },
+  {
+    "slug": "adobe-express",
+    "status": "fallback",
+    "homepage": "https://www.adobe.com"
+  },
+  {
+    "slug": "adobe-firefly",
+    "status": "fallback",
+    "homepage": "https://www.adobe.com"
+  },
+  {
+    "slug": "aera",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "ahacut",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "ahrefs",
+    "status": "fallback",
+    "homepage": "https://ahrefs.com"
+  },
+  {
+    "slug": "ai3d-studio",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "aider",
+    "status": "fallback",
+    "homepage": "https://aider.chat"
+  },
+  {
+    "slug": "alitu",
+    "status": "fallback",
+    "homepage": "https://alitu.com"
+  },
+  {
+    "slug": "animoto",
+    "status": "fallback",
+    "homepage": "https://animoto.com"
+  },
+  {
+    "slug": "answerthis",
+    "status": "fallback",
+    "homepage": "https://answerthis.io"
+  },
+  {
+    "slug": "anything",
+    "status": "fallback",
+    "homepage": "https://create.xyz"
+  },
+  {
+    "slug": "arcdemo",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "asana",
+    "status": "fallback",
+    "homepage": "https://asana.com"
+  },
+  {
+    "slug": "askyourpdf",
+    "status": "fallback",
+    "homepage": "https://askyourpdf.com"
+  },
+  {
+    "slug": "atlaso-memory-gateway",
+    "status": "fallback",
+    "homepage": "https://www.atlaso.ai"
+  },
+  {
+    "slug": "autx",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "beautiful-ai",
+    "status": "fallback",
+    "homepage": "https://www.beautiful.ai"
+  },
+  {
+    "slug": "blogseo",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "brand-studio",
+    "status": "fallback",
+    "homepage": "https://kb.stability.ai"
+  },
+  {
+    "slug": "brevo",
+    "status": "fallback",
+    "homepage": "https://www.brevo.com"
+  },
+  {
+    "slug": "calendly",
+    "status": "fallback",
+    "homepage": "https://calendly.com"
+  },
+  {
+    "slug": "canva",
+    "status": "fallback",
+    "homepage": "https://www.canva.com"
+  },
+  {
+    "slug": "cerebras",
+    "status": "fallback",
+    "homepage": "https://cerebras.ai"
+  },
+  {
+    "slug": "character-ai",
+    "status": "fallback",
+    "homepage": "https://character.ai"
+  },
+  {
+    "slug": "chatbase",
+    "status": "fallback",
+    "homepage": "https://www.chatbase.co"
+  },
+  {
+    "slug": "chatgpt",
+    "status": "fallback",
+    "homepage": "https://chatgpt.com"
+  },
+  {
+    "slug": "chrupio",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "chui",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "circleback",
+    "status": "fallback",
+    "homepage": "https://circleback.ai"
+  },
+  {
+    "slug": "clarifai",
+    "status": "fallback",
+    "homepage": "https://www.clarifai.com"
+  },
+  {
+    "slug": "cleanvoice-ai",
+    "status": "fallback",
+    "homepage": "https://cleanvoice.ai"
+  },
+  {
+    "slug": "clickup",
+    "status": "fallback",
+    "homepage": "https://clickup.com"
+  },
+  {
+    "slug": "clousd",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "codeant-ai",
+    "status": "fallback",
+    "homepage": "https://codeant.ai"
+  },
+  {
+    "slug": "coderabbit",
+    "status": "fallback",
+    "homepage": "https://coderabbit.ai"
+  },
+  {
+    "slug": "codesandbox",
+    "status": "fallback",
+    "homepage": "https://codesandbox.io"
+  },
+  {
+    "slug": "cohere",
+    "status": "fallback",
+    "homepage": "https://cohere.com"
+  },
+  {
+    "slug": "convertkit",
+    "status": "fallback",
+    "homepage": "https://kit.com"
+  },
+  {
+    "slug": "coolors",
+    "status": "fallback",
+    "homepage": "https://coolors.co"
+  },
+  {
+    "slug": "copymatic",
+    "status": "fallback",
+    "homepage": "https://copymatic.ai"
+  },
+  {
+    "slug": "craiyon",
+    "status": "fallback",
+    "homepage": "https://www.craiyon.com"
+  },
+  {
+    "slug": "creatide-ai",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "crewai",
+    "status": "fallback",
+    "homepage": "https://crewai.com"
+  },
+  {
+    "slug": "cutout-pro",
+    "status": "fallback",
+    "homepage": "https://cutout.pro"
+  },
+  {
+    "slug": "decktopus",
+    "status": "fallback",
+    "homepage": "https://decktopus.com"
+  },
+  {
+    "slug": "deepgram",
+    "status": "fallback",
+    "homepage": "https://deepgram.com"
+  },
+  {
+    "slug": "deepinfra",
+    "status": "fallback",
+    "homepage": "https://deepinfra.com"
+  },
+  {
+    "slug": "devin",
+    "status": "fallback",
+    "homepage": "https://devin.ai"
+  },
+  {
+    "slug": "earmark",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "elai-io",
+    "status": "fallback",
+    "homepage": "https://elai.io"
+  },
+  {
+    "slug": "elevenlabs",
+    "status": "fallback",
+    "homepage": "https://elevenlabs.io"
+  },
+  {
+    "slug": "elicit",
+    "status": "fallback",
+    "homepage": "https://elicit.com"
+  },
+  {
+    "slug": "ellie",
+    "status": "fallback",
+    "homepage": "https://ellieplanner.com"
+  },
+  {
+    "slug": "evoto-ai",
+    "status": "fallback",
+    "homepage": "https://test.evoto.ai"
+  },
+  {
+    "slug": "exa",
+    "status": "fallback",
+    "homepage": "https://exa.ai"
+  },
+  {
+    "slug": "fal-ai",
+    "status": "fallback",
+    "homepage": "https://fal.ai"
+  },
+  {
+    "slug": "fayna",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "fellow",
+    "status": "fallback",
+    "homepage": "https://fellow.app"
+  },
+  {
+    "slug": "firecrawl",
+    "status": "fallback",
+    "homepage": "https://www.firecrawl.dev"
+  },
+  {
+    "slug": "fireflies-ai",
+    "status": "fallback",
+    "homepage": "https://fireflies.ai"
+  },
+  {
+    "slug": "frase",
+    "status": "fallback",
+    "homepage": "https://www.frase.io"
+  },
+  {
+    "slug": "gamma",
+    "status": "fallback",
+    "homepage": "https://www.gamma-app.ai"
+  },
+  {
+    "slug": "gemini",
+    "status": "fallback",
+    "homepage": "https://gemini.google"
+  },
+  {
+    "slug": "genjutsu-ai",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "genspark",
+    "status": "fallback",
+    "homepage": "https://www.genspark.ai"
+  },
+  {
+    "slug": "github-copilot",
+    "status": "fallback",
+    "homepage": "https://github.com"
+  },
+  {
+    "slug": "gomind",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "grammarly",
+    "status": "fallback",
+    "homepage": "https://www.grammarly.com"
+  },
+  {
+    "slug": "graphite",
+    "status": "fallback",
+    "homepage": "https://graphite.dev"
+  },
+  {
+    "slug": "grok",
+    "status": "fallback",
+    "homepage": "https://x.ai"
+  },
+  {
+    "slug": "growthbar",
+    "status": "fallback",
+    "homepage": "https://www.growthbarseo.com"
+  },
+  {
+    "slug": "gumloop",
+    "status": "fallback",
+    "homepage": "https://www.gumloop.com"
+  },
+  {
+    "slug": "hailuo",
+    "status": "fallback",
+    "homepage": "https://hailuoai.video"
+  },
+  {
+    "slug": "happy-scribe",
+    "status": "fallback",
+    "homepage": "https://www.happyscribe.com"
+  },
+  {
+    "slug": "hex",
+    "status": "fallback",
+    "homepage": "https://hex.tech"
+  },
+  {
+    "slug": "heygen",
+    "status": "fallback",
+    "homepage": "https://www.heygen.com"
+  },
+  {
+    "slug": "hicreator",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "hix-ai",
+    "status": "fallback",
+    "homepage": "https://hix.ai"
+  },
+  {
+    "slug": "holr",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "ideogram",
+    "status": "fallback",
+    "homepage": "https://ideogram.ai"
+  },
+  {
+    "slug": "ifttt",
+    "status": "fallback",
+    "homepage": "https://ifttt.com"
+  },
+  {
+    "slug": "jenni-ai",
+    "status": "fallback",
+    "homepage": "https://jenni.ai"
+  },
+  {
+    "slug": "julius-ai",
+    "status": "fallback",
+    "homepage": "https://julius.ai"
+  },
+  {
+    "slug": "kilo-code",
+    "status": "fallback",
+    "homepage": "https://kilo.ai"
+  },
+  {
+    "slug": "kiro",
+    "status": "fallback",
+    "homepage": "https://kiro.dev"
+  },
+  {
+    "slug": "kits-ai",
+    "status": "fallback",
+    "homepage": "https://www.kits.ai"
+  },
+  {
+    "slug": "krea",
+    "status": "fallback",
+    "homepage": "https://krea.ai"
+  },
+  {
+    "slug": "langfuse",
+    "status": "fallback",
+    "homepage": "https://langfuse.com"
+  },
+  {
+    "slug": "lara-translate",
+    "status": "fallback",
+    "homepage": "https://laratranslate.com"
+  },
+  {
+    "slug": "later",
+    "status": "fallback",
+    "homepage": "https://later.com"
+  },
+  {
+    "slug": "leonardo",
+    "status": "fallback",
+    "homepage": "https://leonardo.ai"
+  },
+  {
+    "slug": "linguix",
+    "status": "fallback",
+    "homepage": "https://linguix.com"
+  },
+  {
+    "slug": "listnr",
+    "status": "fallback",
+    "homepage": "https://listnr.ai"
+  },
+  {
+    "slug": "localhero-ai",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "lokalise",
+    "status": "fallback",
+    "homepage": "https://lokalise.com"
+  },
+  {
+    "slug": "looka",
+    "status": "fallback",
+    "homepage": "https://looka.com"
+  },
+  {
+    "slug": "lovable",
+    "status": "fallback",
+    "homepage": "https://lovable.dev"
+  },
+  {
+    "slug": "magic3d",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "magnific",
+    "status": "fallback",
+    "homepage": "https://magnific.com"
+  },
+  {
+    "slug": "mareel-ai",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "maxai",
+    "status": "fallback",
+    "homepage": "https://maxai.me"
+  },
+  {
+    "slug": "meetgeek",
+    "status": "fallback",
+    "homepage": "https://meetgeek.ai"
+  },
+  {
+    "slug": "mellow",
+    "status": "fallback",
+    "homepage": "https://apps.apple.com"
+  },
+  {
+    "slug": "mentimeter",
+    "status": "fallback",
+    "homepage": "https://www.mentimeter.com"
+  },
+  {
+    "slug": "merlin",
+    "status": "fallback",
+    "homepage": "https://getmerlin.in"
+  },
+  {
+    "slug": "merrylet",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "meshy-ai",
+    "status": "fallback",
+    "homepage": "https://www.meshy.ai"
+  },
+  {
+    "slug": "meta-ai",
+    "status": "fallback",
+    "homepage": "https://www.meta.com"
+  },
+  {
+    "slug": "metricool",
+    "status": "fallback",
+    "homepage": "https://metricool.com"
+  },
+  {
+    "slug": "midjourney",
+    "status": "fallback",
+    "homepage": "https://docs.midjourney.com"
+  },
+  {
+    "slug": "mimiczip",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "miro",
+    "status": "fallback",
+    "homepage": "https://miro.com"
+  },
+  {
+    "slug": "monday-com",
+    "status": "fallback",
+    "homepage": "https://monday.com"
+  },
+  {
+    "slug": "monica",
+    "status": "fallback",
+    "homepage": "https://monica.im"
+  },
+  {
+    "slug": "mytunes",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "nanonets",
+    "status": "fallback",
+    "homepage": "https://nanonets.com"
+  },
+  {
+    "slug": "neuraltext",
+    "status": "fallback",
+    "homepage": "https://www.neuraltext.com"
+  },
+  {
+    "slug": "nevermind",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "nightcafe",
+    "status": "fallback",
+    "homepage": "https://creator.nightcafe.studio"
+  },
+  {
+    "slug": "novelai",
+    "status": "fallback",
+    "homepage": "https://docs.novelai.net"
+  },
+  {
+    "slug": "one",
+    "status": "fallback",
+    "homepage": "https://www.withone.ai"
+  },
+  {
+    "slug": "openart",
+    "status": "fallback",
+    "homepage": "https://openart.ai"
+  },
+  {
+    "slug": "orthogonal",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "outranking",
+    "status": "fallback",
+    "homepage": "https://outranking.io"
+  },
+  {
+    "slug": "pabbly-connect",
+    "status": "fallback",
+    "homepage": "https://www.pabbly.com"
+  },
+  {
+    "slug": "particle-news",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "paseo-hub",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "photoroom",
+    "status": "fallback",
+    "homepage": "https://www.photoroom.com"
+  },
+  {
+    "slug": "piclumen",
+    "status": "fallback",
+    "homepage": "https://www.piclumen.com"
+  },
+  {
+    "slug": "picsart",
+    "status": "fallback",
+    "homepage": "https://picsart.com"
+  },
+  {
+    "slug": "pika",
+    "status": "fallback",
+    "homepage": "https://pika.art"
+  },
+  {
+    "slug": "pipedream",
+    "status": "fallback",
+    "homepage": "https://pipedream.com"
+  },
+  {
+    "slug": "pitch",
+    "status": "fallback",
+    "homepage": "https://pitch.com"
+  },
+  {
+    "slug": "placeit",
+    "status": "fallback",
+    "homepage": "https://placeit.net"
+  },
+  {
+    "slug": "poe",
+    "status": "fallback",
+    "homepage": "https://poe.com"
+  },
+  {
+    "slug": "portkey",
+    "status": "fallback",
+    "homepage": "https://portkey.ai"
+  },
+  {
+    "slug": "psl-rating",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "publer",
+    "status": "fallback",
+    "homepage": "https://publer.com"
+  },
+  {
+    "slug": "qdrant",
+    "status": "fallback",
+    "homepage": "https://qdrant.tech"
+  },
+  {
+    "slug": "qodo",
+    "status": "fallback",
+    "homepage": "https://www.qodo.ai"
+  },
+  {
+    "slug": "quillbot",
+    "status": "fallback",
+    "homepage": "https://quillbot.com"
+  },
+  {
+    "slug": "qwen",
+    "status": "fallback",
+    "homepage": "https://chat.qwen.ai"
+  },
+  {
+    "slug": "relume",
+    "status": "fallback",
+    "homepage": "https://www.relume.ai"
+  },
+  {
+    "slug": "remove-bg",
+    "status": "fallback",
+    "homepage": "https://www.remove.bg"
+  },
+  {
+    "slug": "renderforest",
+    "status": "fallback",
+    "homepage": "https://www.renderforest.com"
+  },
+  {
+    "slug": "replit",
+    "status": "fallback",
+    "homepage": "https://replit.com"
+  },
+  {
+    "slug": "reverso",
+    "status": "fallback",
+    "homepage": "https://documents.reverso.net"
+  },
+  {
+    "slug": "rootkey-mcp",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "runway",
+    "status": "fallback",
+    "homepage": "https://runway.com"
+  },
+  {
+    "slug": "saner-ai",
+    "status": "fallback",
+    "homepage": "https://www.saner.ai"
+  },
+  {
+    "slug": "scholar-search",
+    "status": "fallback",
+    "homepage": "https://www.context.dev"
+  },
+  {
+    "slug": "scholarai",
+    "status": "fallback",
+    "homepage": "https://scholarai.io"
+  },
+  {
+    "slug": "scholarcy",
+    "status": "fallback",
+    "homepage": "https://www.scholarcy.com"
+  },
+  {
+    "slug": "scichat-ai",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "scispace",
+    "status": "fallback",
+    "homepage": "https://scispace.com"
+  },
+  {
+    "slug": "scite",
+    "status": "fallback",
+    "homepage": "https://scite.ai"
+  },
+  {
+    "slug": "se-ranking",
+    "status": "fallback",
+    "homepage": "https://seranking.com"
+  },
+  {
+    "slug": "seaart-ai",
+    "status": "fallback",
+    "homepage": "https://www.seaart.ai"
+  },
+  {
+    "slug": "sider",
+    "status": "fallback",
+    "homepage": "https://sider.ai"
+  },
+  {
+    "slug": "slazzer",
+    "status": "fallback",
+    "homepage": "https://www.slazzer.com"
+  },
+  {
+    "slug": "slidesgpt",
+    "status": "fallback",
+    "homepage": "https://slidesgpt.com"
+  },
+  {
+    "slug": "slidespeak",
+    "status": "fallback",
+    "homepage": "https://slidespeak.co"
+  },
+  {
+    "slug": "smartcat",
+    "status": "fallback",
+    "homepage": "https://www.smartcat.com"
+  },
+  {
+    "slug": "smodin",
+    "status": "fallback",
+    "homepage": "https://smodin.io"
+  },
+  {
+    "slug": "speechify",
+    "status": "fallback",
+    "homepage": "https://speechify.com"
+  },
+  {
+    "slug": "stability-ai-api",
+    "status": "fallback",
+    "homepage": "https://docs.stability.ai"
+  },
+  {
+    "slug": "storylink",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "sudowrite",
+    "status": "fallback",
+    "homepage": "https://www.sudowrite.com"
+  },
+  {
+    "slug": "superhuman",
+    "status": "fallback",
+    "homepage": "https://superhuman.com"
+  },
+  {
+    "slug": "supermaven",
+    "status": "fallback",
+    "homepage": "https://supermaven.com"
+  },
+  {
+    "slug": "supernormal",
+    "status": "fallback",
+    "homepage": "https://supernormal.com"
+  },
+  {
+    "slug": "surfer-seo",
+    "status": "fallback",
+    "homepage": "https://surferseo.com"
+  },
+  {
+    "slug": "synthesia",
+    "status": "fallback",
+    "homepage": "https://www.synthesia.io"
+  },
+  {
+    "slug": "tabnine",
+    "status": "fallback",
+    "homepage": "https://tabnine.com"
+  },
+  {
+    "slug": "taskade",
+    "status": "fallback",
+    "homepage": "https://www.taskade.com"
+  },
+  {
+    "slug": "tensor-art",
+    "status": "fallback",
+    "homepage": "https://www.tensor.art"
+  },
+  {
+    "slug": "textcortex",
+    "status": "fallback",
+    "homepage": "https://textcortex.com"
+  },
+  {
+    "slug": "tldv",
+    "status": "fallback",
+    "homepage": "https://tldv.io"
+  },
+  {
+    "slug": "together-ai",
+    "status": "fallback",
+    "homepage": "https://together.ai"
+  },
+  {
+    "slug": "transkriptor",
+    "status": "fallback",
+    "homepage": "https://transkriptor.com"
+  },
+  {
+    "slug": "tray-ai",
+    "status": "fallback",
+    "homepage": "https://tray.ai"
+  },
+  {
+    "slug": "turboscribe",
+    "status": "fallback",
+    "homepage": "https://turboscribe.ai"
+  },
+  {
+    "slug": "ubersuggest",
+    "status": "fallback",
+    "homepage": "https://ubersuggest.com"
+  },
+  {
+    "slug": "uipath",
+    "status": "fallback",
+    "homepage": "https://www.uipath.com"
+  },
+  {
+    "slug": "uscale",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "v0",
+    "status": "fallback",
+    "homepage": "https://v0.app"
+  },
+  {
+    "slug": "videoleap",
+    "status": "fallback",
+    "homepage": "https://www.videoleapapp.com"
+  },
+  {
+    "slug": "vistacreate",
+    "status": "fallback",
+    "homepage": "https://create.vista.com"
+  },
+  {
+    "slug": "wick",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "willow",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "windsurf",
+    "status": "fallback",
+    "homepage": "https://devin.ai"
+  },
+  {
+    "slug": "wondering",
+    "status": "fallback",
+    "homepage": null
+  },
+  {
+    "slug": "wrike",
+    "status": "fallback",
+    "homepage": "https://www.wrike.com"
+  },
+  {
+    "slug": "writeninja",
+    "status": "fallback",
+    "homepage": "https://writeninja.ai"
+  },
+  {
+    "slug": "writer",
+    "status": "fallback",
+    "homepage": "https://writer.com"
+  },
+  {
+    "slug": "you-com",
+    "status": "fallback",
+    "homepage": "https://you.com"
+  },
+  {
+    "slug": "zed",
+    "status": "fallback",
+    "homepage": "https://zed.dev"
+  },
+  {
+    "slug": "zeniscan",
+    "status": "fallback",
+    "homepage": null
+  }
+]

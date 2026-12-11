@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { supabase } from "../lib/supabase";
-import metadataCandidates from "../docs/task08-pilot-manifest.json";
+import metadataCandidates from "../docs/metadata-fallback-queue.json";
 import {
   COMM_STATUSES,
   TOOL_CATEGORIES,
