@@ -1,8 +1,9 @@
 import { JOBS } from "../../lib/derived";
-import { stats } from "../../lib/data";
+import { stats, siteUrl } from "../../lib/data";
 
 export const metadata = {
   title: "Free AI Tools by Job",
+  alternates: { canonical: `${siteUrl}/free-ai-tools/` },
   description: `Free AI tools by job, real free plans only, verified ${stats.lastChecked}. Trials are named separately.`,
 };
 

@@ -1,4 +1,4 @@
-import { tools, getTool } from "../../../lib/data";
+import { tools, getTool, siteUrl } from "../../../lib/data";
 import { ToolCard } from "../../../components/ToolCard";
 
 export function generateStaticParams() {
@@ -10,6 +10,7 @@ export function generateMetadata({ params }) {
   if (!tool) return { title: "Alternatives not found" };
   return {
     title: `${tool.name} Alternatives: Free and Paid Options`,
+    alternates: { canonical: `${siteUrl}/alternatives/${tool.slug}/` },
     description: `Verified alternatives to ${tool.name} with free limits, first paid prices, and commercial-use facts.`,
   };
 }

@@ -1,4 +1,4 @@
-import { tools, lastChecked } from "../../../lib/data";
+import { tools, lastChecked, siteUrl } from "../../../lib/data";
 import { JOBS, jobTools } from "../../../lib/derived";
 import { ToolCard } from "../../../components/ToolCard";
 
@@ -11,6 +11,7 @@ export function generateMetadata({ params }) {
   if (!job) return { title: "Page not found" };
   return {
     title: `${job.title} (Real Free Plans Only)`,
+    alternates: { canonical: `${siteUrl}/free-ai-tools/${job.slug}/` },
     description: `Free AI tools for ${job.label.toLowerCase()} with real free plans verified ${lastChecked}. Trials are named separately, never counted as free.`,
   };
 }
