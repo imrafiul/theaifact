@@ -58,7 +58,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.activepieces.com",
-  "logoUrl": null
+  "logoUrl": "/logos/activepieces.svg"
  },
  {
   "slug": "actor",
@@ -241,7 +241,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://adctrl-verification.vercel.app",
-  "logoUrl": null
+  "logoUrl": "/logos/adctrl.svg"
  },
  {
   "slug": "adject",
@@ -343,7 +343,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://adlab.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/adlab-ai.svg"
  },
  {
   "slug": "adobe-express",
@@ -534,7 +534,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://podcast.adobe.com",
-  "logoUrl": null
+  "logoUrl": "/logos/adobe-podcast.svg"
  },
  {
   "slug": "adsgroom",
@@ -600,7 +600,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://adsgroom.pyratz.com",
-  "logoUrl": null
+  "logoUrl": "/logos/adsgroom.svg"
  },
  {
   "slug": "aeosome",
@@ -663,7 +663,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://aeosome.com",
-  "logoUrl": null
+  "logoUrl": "/logos/aeosome.svg"
  },
  {
   "slug": "aera",
@@ -794,8 +794,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://agentapigate.ai/",
+  "logoUrl": "/logos/agent-api-gate.svg"
  },
  {
   "slug": "agentceres",
@@ -852,8 +852,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://agentceres.com/",
+  "logoUrl": "/logos/agentceres.svg"
  },
  {
   "slug": "agentos",
@@ -917,8 +917,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://tryagentos.net/",
+  "logoUrl": "/logos/agentos.svg"
  },
  {
   "slug": "ahacut",
@@ -1045,7 +1045,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://ahaslides.com",
-  "logoUrl": null
+  "logoUrl": "/logos/ahaslides.svg"
  },
  {
   "slug": "ahrefs",
@@ -1165,8 +1165,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://familylawservice.co.uk/",
+  "logoUrl": "/logos/ai-barrister-review.svg"
  },
  {
   "slug": "ai-context-flow",
@@ -1220,8 +1220,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://plurality.network/",
+  "logoUrl": "/logos/ai-context-flow.svg"
  },
  {
   "slug": "ai-kitchen-design",
@@ -1269,8 +1269,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://ai-kitchen-design.io/",
+  "logoUrl": "/logos/ai-kitchen-design.svg"
  },
  {
   "slug": "ai-music-detection-api",
@@ -1334,8 +1334,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.modulate.ai/",
+  "logoUrl": "/logos/ai-music-detection-api.svg"
  },
  {
   "slug": "ai-sprite-maker",
@@ -1399,8 +1399,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://aispritemaker.com/",
+  "logoUrl": "/logos/ai-sprite-maker.svg"
  },
  {
   "slug": "ai-studios",
@@ -1465,7 +1465,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.deepbrain.io",
-  "logoUrl": null
+  "logoUrl": "/logos/ai-studios.svg"
  },
  {
   "slug": "ai3d-studio",
@@ -1646,7 +1646,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.aippt.com",
-  "logoUrl": null
+  "logoUrl": "/logos/aippt.svg"
  },
  {
   "slug": "airtable",
@@ -1711,7 +1711,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://airtable.com",
-  "logoUrl": null
+  "logoUrl": "/logos/airtable.svg"
  },
  {
   "slug": "aiva",
@@ -1775,7 +1775,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.aiva.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/aiva.svg"
  },
  {
   "slug": "akiflow",
@@ -1836,7 +1836,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://akiflow.com",
-  "logoUrl": null
+  "logoUrl": "/logos/akiflow.svg"
  },
  {
   "slug": "alitu",
@@ -1965,7 +1965,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://aws.amazon.com",
-  "logoUrl": null
+  "logoUrl": "/logos/amazon-q-developer.svg"
  },
  {
   "slug": "amp",
@@ -2028,7 +2028,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://ampcode.com",
-  "logoUrl": null
+  "logoUrl": "/logos/amp.svg"
  },
  {
   "slug": "anara",
@@ -2103,7 +2103,7 @@
   ],
   "addedAt": "2026-11-30",
   "website": "https://www.unriddle.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/anara.svg"
  },
  {
   "slug": "anchor-browser",
@@ -2166,8 +2166,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://docs.anchorbrowser.io/introduction",
+  "logoUrl": "/logos/anchor-browser.svg"
  },
  {
   "slug": "animaker",
@@ -2232,7 +2232,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://animaker.com",
-  "logoUrl": null
+  "logoUrl": "/logos/animaker.svg"
  },
  {
   "slug": "animoto",
@@ -2410,8 +2410,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-08",
-  "website": null,
-  "logoUrl": null
+  "website": "https://ante.io/",
+  "logoUrl": "/logos/ante.svg"
  },
  {
   "slug": "anthropic-api",
@@ -2473,7 +2473,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://platform.claude.com",
-  "logoUrl": null
+  "logoUrl": "/logos/anthropic-api.svg"
  },
  {
   "slug": "any-do",
@@ -2534,7 +2534,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.any.do",
-  "logoUrl": null
+  "logoUrl": "/logos/any-do.svg"
  },
  {
   "slug": "anything",
@@ -2665,7 +2665,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.anyword.com",
-  "logoUrl": null
+  "logoUrl": "/logos/anyword.svg"
  },
  {
   "slug": "apidog",
@@ -2730,7 +2730,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://apidog.com",
-  "logoUrl": null
+  "logoUrl": "/logos/apidog.svg"
  },
  {
   "slug": "arcangel",
@@ -2776,7 +2776,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.arcangel.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/arcangel.svg"
  },
  {
   "slug": "arcdemo",
@@ -2889,8 +2889,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://archelier.co/",
+  "logoUrl": "/logos/archelier.svg"
  },
  {
   "slug": "arkviz",
@@ -2954,8 +2954,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://arkviz.io/",
+  "logoUrl": "/logos/arkviz.svg"
  },
  {
   "slug": "artbreeder",
@@ -3016,7 +3016,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.artbreeder.com",
-  "logoUrl": null
+  "logoUrl": "/logos/artbreeder.svg"
  },
  {
   "slug": "asana",
@@ -3151,7 +3151,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.askcodi.com",
-  "logoUrl": null
+  "logoUrl": "/logos/askcodi.svg"
  },
  {
   "slug": "askui",
@@ -3205,8 +3205,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.askui.com/",
+  "logoUrl": "/logos/askui.svg"
  },
  {
   "slug": "askyourpdf",
@@ -3330,7 +3330,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.assemblyai.com",
-  "logoUrl": null
+  "logoUrl": "/logos/assemblyai.svg"
  },
  {
   "slug": "atlaso-memory-gateway",
@@ -3440,7 +3440,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://augmentcode.com",
-  "logoUrl": null
+  "logoUrl": "/logos/augment-code.svg"
  },
  {
   "slug": "auphonic",
@@ -3501,7 +3501,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://auphonic.com",
-  "logoUrl": null
+  "logoUrl": "/logos/auphonic.svg"
  },
  {
   "slug": "autohive",
@@ -3563,7 +3563,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.autohive.com",
-  "logoUrl": null
+  "logoUrl": "/logos/autohive.svg"
  },
  {
   "slug": "autx",
@@ -3684,7 +3684,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://avidnote.com",
-  "logoUrl": null
+  "logoUrl": "/logos/avidnote.svg"
  },
  {
   "slug": "avoma",
@@ -3754,7 +3754,7 @@
   ],
   "addedAt": "2026-11-29",
   "website": "https://avoma.com",
-  "logoUrl": null
+  "logoUrl": "/logos/avoma.svg"
  },
  {
   "slug": "awda-ai",
@@ -3799,8 +3799,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.awda.ai/",
+  "logoUrl": "/logos/awda-ai.svg"
  },
  {
   "slug": "axiom-ai",
@@ -3862,7 +3862,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://axiom.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/axiom-ai.svg"
  },
  {
   "slug": "bardeen",
@@ -3926,7 +3926,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.bardeen.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/bardeen.svg"
  },
  {
   "slug": "baseten",
@@ -3988,7 +3988,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.baseten.co",
-  "logoUrl": null
+  "logoUrl": "/logos/baseten.svg"
  },
  {
   "slug": "beautiful-ai",
@@ -4110,7 +4110,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.befunky.com",
-  "logoUrl": null
+  "logoUrl": "/logos/befunky.svg"
  },
  {
   "slug": "besydr",
@@ -4170,7 +4170,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://besydr.com",
-  "logoUrl": null
+  "logoUrl": "/logos/besydr.svg"
  },
  {
   "slug": "bettershell",
@@ -4229,8 +4229,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://bettershell.ai/",
+  "logoUrl": "/logos/bettershell.svg"
  },
  {
   "slug": "billverge",
@@ -4284,8 +4284,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.billverge.com/",
+  "logoUrl": "/logos/billverge.svg"
  },
  {
   "slug": "bitebye",
@@ -4349,8 +4349,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://bitebye.app/",
+  "logoUrl": "/logos/bitebye.svg"
  },
  {
   "slug": "bito-ai",
@@ -4411,7 +4411,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://bito.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/bito-ai.svg"
  },
  {
   "slug": "blogseo",
@@ -4524,8 +4524,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://bloxcanvas.com/",
+  "logoUrl": "/logos/bloxcanvas.svg"
  },
  {
   "slug": "bluedot",
@@ -4587,7 +4587,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://bluedothq.com",
-  "logoUrl": null
+  "logoUrl": "/logos/bluedot.svg"
  },
  {
   "slug": "bolt",
@@ -4715,8 +4715,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://boom.design/",
+  "logoUrl": "/logos/boom-design.svg"
  },
  {
   "slug": "boomy",
@@ -4778,7 +4778,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://boomy.com",
-  "logoUrl": null
+  "logoUrl": "/logos/boomy.svg"
  },
  {
   "slug": "botpress",
@@ -4839,7 +4839,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://botpress.com",
-  "logoUrl": null
+  "logoUrl": "/logos/botpress.svg"
  },
  {
   "slug": "bounce-sessions",
@@ -4901,7 +4901,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://bouncesessions.com",
-  "logoUrl": null
+  "logoUrl": "/logos/bounce-sessions.svg"
  },
  {
   "slug": "brand-studio",
@@ -5026,7 +5026,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://brand24.com",
-  "logoUrl": null
+  "logoUrl": "/logos/brand24.svg"
  },
  {
   "slug": "brave-leo",
@@ -5087,7 +5087,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://brave.com",
-  "logoUrl": null
+  "logoUrl": "/logos/brave-leo.svg"
  },
  {
   "slug": "brevo",
@@ -5207,8 +5207,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://bridgedev.io/",
+  "logoUrl": "/logos/bridge-app.svg"
  },
  {
   "slug": "bubbles",
@@ -5273,7 +5273,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.usebubbles.com",
-  "logoUrl": null
+  "logoUrl": "/logos/bubbles.svg"
  },
  {
   "slug": "buffer",
@@ -5334,7 +5334,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://buffer.com",
-  "logoUrl": null
+  "logoUrl": "/logos/buffer.svg"
  },
  {
   "slug": "buzzsumo",
@@ -5399,7 +5399,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://buzzsumo.com",
-  "logoUrl": null
+  "logoUrl": "/logos/buzzsumo.svg"
  },
  {
   "slug": "cadlingo",
@@ -5448,8 +5448,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.cadlingo.com/",
+  "logoUrl": "/logos/cadlingo.svg"
  },
  {
   "slug": "caelario",
@@ -5508,8 +5508,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://caelario.com/",
+  "logoUrl": "/logos/caelario.svg"
  },
  {
   "slug": "calendly",
@@ -5699,7 +5699,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://capacities.io",
-  "logoUrl": null
+  "logoUrl": "/logos/capacities.svg"
  },
  {
   "slug": "capcut",
@@ -5763,7 +5763,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.capcut.com",
-  "logoUrl": null
+  "logoUrl": "/logos/capcut.svg"
  },
  {
   "slug": "captions",
@@ -5824,7 +5824,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://captions.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/captions.svg"
  },
  {
   "slug": "carry",
@@ -5886,7 +5886,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://carry.md",
-  "logoUrl": null
+  "logoUrl": "/logos/carry.svg"
  },
  {
   "slug": "cerebras",
@@ -6308,8 +6308,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.chunkyard.net/",
+  "logoUrl": "/logos/chunkyard.svg"
  },
  {
   "slug": "circleback",
@@ -6431,7 +6431,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.claap.io",
-  "logoUrl": null
+  "logoUrl": "/logos/claap.svg"
  },
  {
   "slug": "clarifai",
@@ -6552,7 +6552,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://claude.com",
-  "logoUrl": null
+  "logoUrl": "/logos/claude.svg"
  },
  {
   "slug": "claude-code",
@@ -6613,7 +6613,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://claude.com",
-  "logoUrl": null
+  "logoUrl": "/logos/claude-code.svg"
  },
  {
   "slug": "cleanup-pictures",
@@ -6674,7 +6674,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://cleanup.pictures",
-  "logoUrl": null
+  "logoUrl": "/logos/cleanup-pictures.svg"
  },
  {
   "slug": "cleanvoice-ai",
@@ -6795,7 +6795,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.clearscope.io",
-  "logoUrl": null
+  "logoUrl": "/logos/clearscope.svg"
  },
  {
   "slug": "clickup",
@@ -6934,7 +6934,7 @@
   ],
   "addedAt": "2026-11-30",
   "website": "https://cline.bot",
-  "logoUrl": null
+  "logoUrl": "/logos/cline.svg"
  },
  {
   "slug": "clipchamp",
@@ -6997,7 +6997,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://clipchamp.com",
-  "logoUrl": null
+  "logoUrl": "/logos/clipchamp.svg"
  },
  {
   "slug": "clipdrop",
@@ -7059,7 +7059,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://clipdrop.co",
-  "logoUrl": null
+  "logoUrl": "/logos/clipdrop.svg"
  },
  {
   "slug": "cloudflare",
@@ -7118,7 +7118,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://developers.cloudflare.com",
-  "logoUrl": null
+  "logoUrl": "/logos/cloudflare.svg"
  },
  {
   "slug": "clousd",
@@ -7408,8 +7408,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://codesearch.pro/",
+  "logoUrl": "/logos/codesearch.svg"
  },
  {
   "slug": "cohere",
@@ -7518,8 +7518,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.colorz.ai/",
+  "logoUrl": "/logos/colorz-ai.svg"
  },
  {
   "slug": "colossyan",
@@ -7595,7 +7595,7 @@
   ],
   "addedAt": "2026-11-29",
   "website": "https://www.colossyan.com",
-  "logoUrl": null
+  "logoUrl": "/logos/colossyan.svg"
  },
  {
   "slug": "connected-papers",
@@ -7656,7 +7656,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.connectedpapers.com",
-  "logoUrl": null
+  "logoUrl": "/logos/connected-papers.svg"
  },
  {
   "slug": "consensus",
@@ -7714,7 +7714,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://consensus.app",
-  "logoUrl": null
+  "logoUrl": "/logos/consensus.svg"
  },
  {
   "slug": "contentin-for-agents",
@@ -7773,7 +7773,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://contentin.io",
-  "logoUrl": null
+  "logoUrl": "/logos/contentin-for-agents.svg"
  },
  {
   "slug": "continue",
@@ -7842,7 +7842,7 @@
   ],
   "addedAt": "2026-11-29",
   "website": "https://continue.dev",
-  "logoUrl": null
+  "logoUrl": "/logos/continue.svg"
  },
  {
   "slug": "convertkit",
@@ -7969,7 +7969,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.conveythis.com",
-  "logoUrl": null
+  "logoUrl": "/logos/conveythis.svg"
  },
  {
   "slug": "coolors",
@@ -8088,7 +8088,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.copy.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/copy-ai.svg"
  },
  {
   "slug": "copymatic",
@@ -8201,8 +8201,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://aitattoocoverup.com/",
+  "logoUrl": "/logos/coverink.svg"
  },
  {
   "slug": "craft-rpgs",
@@ -8261,8 +8261,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.craftrpgs.com/",
+  "logoUrl": "/logos/craft-rpgs.svg"
  },
  {
   "slug": "craiyon",
@@ -8635,7 +8635,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.d-id.com",
-  "logoUrl": null
+  "logoUrl": "/logos/d-id.svg"
  },
  {
   "slug": "dark-studio",
@@ -8699,8 +8699,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://darkstud.io/",
+  "logoUrl": "/logos/dark-studio.svg"
  },
  {
   "slug": "dashword",
@@ -8761,7 +8761,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.dashword.com",
-  "logoUrl": null
+  "logoUrl": "/logos/dashword.svg"
  },
  {
   "slug": "datapipe",
@@ -8825,8 +8825,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://trydatapipe.com/",
+  "logoUrl": "/logos/datapipe.svg"
  },
  {
   "slug": "decktopus",
@@ -9071,7 +9071,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.deepl.com",
-  "logoUrl": null
+  "logoUrl": "/logos/deepl.svg"
  },
  {
   "slug": "deepseek",
@@ -9135,7 +9135,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.deepseek.com",
-  "logoUrl": null
+  "logoUrl": "/logos/deepseek.svg"
  },
  {
   "slug": "deepseek-api",
@@ -9196,7 +9196,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://api-docs.deepseek.com",
-  "logoUrl": null
+  "logoUrl": "/logos/deepseek-api.svg"
  },
  {
   "slug": "depost-ai",
@@ -9255,8 +9255,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://depost.ai/",
+  "logoUrl": "/logos/depost-ai.svg"
  },
  {
   "slug": "descript",
@@ -9314,7 +9314,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.descript.com",
-  "logoUrl": null
+  "logoUrl": "/logos/descript.svg"
  },
  {
   "slug": "designkit-free-background-remover",
@@ -9378,8 +9378,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.designkit.com/",
+  "logoUrl": "/logos/designkit-free-background-remover.svg"
  },
  {
   "slug": "devin",
@@ -9504,8 +9504,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://devworkspacepro.com/",
+  "logoUrl": "/logos/devworkspace-pro.svg"
  },
  {
   "slug": "dify",
@@ -9568,7 +9568,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://dify.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/dify.svg"
  },
  {
   "slug": "dl-new",
@@ -9631,8 +9631,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://dl.new/",
+  "logoUrl": "/logos/dl-new.svg"
  },
  {
   "slug": "doodle",
@@ -9696,8 +9696,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-06",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.getdoodle.app/",
+  "logoUrl": "/logos/doodle.svg"
  },
  {
   "slug": "draftbit",
@@ -9760,7 +9760,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://draftbit.com",
-  "logoUrl": null
+  "logoUrl": "/logos/draftbit.svg"
  },
  {
   "slug": "dream-by-wombo",
@@ -9825,7 +9825,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://dream.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/dream-by-wombo.svg"
  },
  {
   "slug": "dripraven",
@@ -9871,7 +9871,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://dripraven.com",
-  "logoUrl": null
+  "logoUrl": "/logos/dripraven.svg"
  },
  {
   "slug": "dropslop",
@@ -9934,8 +9934,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://dropslop.ai/",
+  "logoUrl": "/logos/dropslop.svg"
  },
  {
   "slug": "duck-ai",
@@ -9996,7 +9996,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://duckduckgo.com",
-  "logoUrl": null
+  "logoUrl": "/logos/duck-ai.svg"
  },
  {
   "slug": "dust",
@@ -10057,7 +10057,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://dust.tt",
-  "logoUrl": null
+  "logoUrl": "/logos/dust.svg"
  },
  {
   "slug": "dzine",
@@ -10118,7 +10118,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.dzine.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/dzine.svg"
  },
  {
   "slug": "earmark",
@@ -10242,8 +10242,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://easelpaw.org/",
+  "logoUrl": "/logos/easelpaw.svg"
  },
  {
   "slug": "easyruncraft",
@@ -10302,8 +10302,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://easyruncraft.com/",
+  "logoUrl": "/logos/easyruncraft.svg"
  },
  {
   "slug": "echoia",
@@ -10367,8 +10367,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.echoia.io/",
+  "logoUrl": "/logos/echoia.svg"
  },
  {
   "slug": "eden-ai",
@@ -10430,7 +10430,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.edenai.co",
-  "logoUrl": null
+  "logoUrl": "/logos/eden-ai.svg"
  },
  {
   "slug": "eevi",
@@ -10494,8 +10494,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://eevi.ai/",
+  "logoUrl": "/logos/eevi.svg"
  },
  {
   "slug": "elai-io",
@@ -10805,7 +10805,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.emaze.com",
-  "logoUrl": null
+  "logoUrl": "/logos/emaze.svg"
  },
  {
   "slug": "endroll",
@@ -10869,8 +10869,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://endroll.ai/",
+  "logoUrl": "/logos/endroll.svg"
  },
  {
   "slug": "episode",
@@ -10938,7 +10938,7 @@
   ],
   "addedAt": "2026-12-01",
   "website": "https://www.useepisode.com",
-  "logoUrl": null
+  "logoUrl": "/logos/episode.svg"
  },
  {
   "slug": "eraser",
@@ -10999,7 +10999,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.eraser.io",
-  "logoUrl": null
+  "logoUrl": "/logos/eraser.svg"
  },
  {
   "slug": "esek",
@@ -11047,8 +11047,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://esek.io/",
+  "logoUrl": "/logos/esek.svg"
  },
  {
   "slug": "evernote",
@@ -11113,7 +11113,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://evernote.com",
-  "logoUrl": null
+  "logoUrl": "/logos/evernote.svg"
  },
  {
   "slug": "evonx",
@@ -11177,8 +11177,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://evonx.ai/",
+  "logoUrl": "/logos/evonx.svg"
  },
  {
   "slug": "evoto-ai",
@@ -11363,7 +11363,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.excellent.so",
-  "logoUrl": null
+  "logoUrl": "/logos/excellent.svg"
  },
  {
   "slug": "explainpaper",
@@ -11424,7 +11424,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.explainpaper.com",
-  "logoUrl": null
+  "logoUrl": "/logos/explainpaper.svg"
  },
  {
   "slug": "ezfoto-ai",
@@ -11603,8 +11603,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://faraday.email/",
+  "logoUrl": "/logos/faraday.svg"
  },
  {
   "slug": "fathom",
@@ -11665,7 +11665,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.fathom.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/fathom.svg"
  },
  {
   "slug": "fayna",
@@ -11851,7 +11851,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://felo.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/felo.svg"
  },
  {
   "slug": "filmora",
@@ -11914,7 +11914,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://filmora.wondershare.com",
-  "logoUrl": null
+  "logoUrl": "/logos/filmora.svg"
  },
  {
   "slug": "finerd-split",
@@ -11962,8 +11962,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://finerd.ai/",
+  "logoUrl": "/logos/finerd-split.svg"
  },
  {
   "slug": "firecrawl",
@@ -12144,7 +12144,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://fireworks.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/fireworks-ai.svg"
  },
  {
   "slug": "firmable-for-developers",
@@ -12208,8 +12208,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://developer.firmable.ai/",
+  "logoUrl": "/logos/firmable-for-developers.svg"
  },
  {
   "slug": "flair-ai",
@@ -12273,7 +12273,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://flair.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/flair-ai.svg"
  },
  {
   "slug": "flexclip",
@@ -12335,7 +12335,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.flexclip.com",
-  "logoUrl": null
+  "logoUrl": "/logos/flexclip.svg"
  },
  {
   "slug": "fliki",
@@ -12404,7 +12404,7 @@
   ],
   "addedAt": "2026-11-29",
   "website": "https://fliki.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/fliki.svg"
  },
  {
   "slug": "flirtune",
@@ -12458,8 +12458,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://flirtune.app/",
+  "logoUrl": "/logos/flirtune.svg"
  },
  {
   "slug": "flurra",
@@ -12523,8 +12523,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://flurra.io/",
+  "logoUrl": "/logos/flurra.svg"
  },
  {
   "slug": "flux",
@@ -12586,7 +12586,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://bfl.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/flux.svg"
  },
  {
   "slug": "formalm",
@@ -12650,8 +12650,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.formalm.app/",
+  "logoUrl": "/logos/formalm.svg"
  },
  {
   "slug": "fotor",
@@ -12713,7 +12713,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.fotor.com",
-  "logoUrl": null
+  "logoUrl": "/logos/fotor.svg"
  },
  {
   "slug": "frank-ai-researcher",
@@ -12772,8 +12772,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.hifrank.ai/",
+  "logoUrl": "/logos/frank-ai-researcher.svg"
  },
  {
   "slug": "frase",
@@ -12898,8 +12898,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://gab.ai/",
+  "logoUrl": "/logos/gab-ai.svg"
  },
  {
   "slug": "gamma",
@@ -13079,7 +13079,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://ai.google.dev",
-  "logoUrl": null
+  "logoUrl": "/logos/geminiapi.svg"
  },
  {
   "slug": "gendia",
@@ -13143,8 +13143,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.gendia.ai/",
+  "logoUrl": "/logos/gendia.svg"
  },
  {
   "slug": "genei",
@@ -13206,7 +13206,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://genei.io",
-  "logoUrl": null
+  "logoUrl": "/logos/genei.svg"
  },
  {
   "slug": "genially",
@@ -13323,8 +13323,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://genie007.com/",
+  "logoUrl": "/logos/genie-007.svg"
  },
  {
   "slug": "genjutsu-ai",
@@ -13515,7 +13515,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://getimg.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/getimg-ai.svg"
  },
  {
   "slug": "ginger-software",
@@ -13580,7 +13580,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.gingersoftware.com",
-  "logoUrl": null
+  "logoUrl": "/logos/ginger-software.svg"
  },
  {
   "slug": "github-copilot",
@@ -13699,7 +13699,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://about.gitlab.com",
-  "logoUrl": null
+  "logoUrl": "/logos/gitlab-duo.svg"
  },
  {
   "slug": "glaido",
@@ -13744,8 +13744,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-06",
-  "website": null,
-  "logoUrl": null
+  "website": "https://glaido.com/",
+  "logoUrl": "/logos/glaido.svg"
  },
  {
   "slug": "glen",
@@ -13809,8 +13809,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://tryglen.com/",
+  "logoUrl": "/logos/glen.svg"
  },
  {
   "slug": "gling",
@@ -13871,7 +13871,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://gling.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/gling.svg"
  },
  {
   "slug": "goatedit",
@@ -13930,8 +13930,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://goatedit.com/",
+  "logoUrl": "/logos/goatedit.svg"
  },
  {
   "slug": "gomind",
@@ -14047,7 +14047,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://grain.com",
-  "logoUrl": null
+  "logoUrl": "/logos/grain.svg"
  },
  {
   "slug": "grammarly",
@@ -14167,7 +14167,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://granola.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/granola.svg"
  },
  {
   "slug": "graphite",
@@ -14291,7 +14291,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://greptile.com",
-  "logoUrl": null
+  "logoUrl": "/logos/greptile.svg"
  },
  {
   "slug": "grok",
@@ -14411,7 +14411,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://console.groq.com",
-  "logoUrl": null
+  "logoUrl": "/logos/groq.svg"
  },
  {
   "slug": "growthbar",
@@ -14594,7 +14594,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.haikudeck.com",
-  "logoUrl": null
+  "logoUrl": "/logos/haiku-deck.svg"
  },
  {
   "slug": "hailuo",
@@ -14783,7 +14783,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.hedra.com",
-  "logoUrl": null
+  "logoUrl": "/logos/hedra.svg"
  },
  {
   "slug": "heptabase",
@@ -14853,7 +14853,7 @@
   ],
   "addedAt": "2026-11-30",
   "website": "https://heptabase.com",
-  "logoUrl": null
+  "logoUrl": "/logos/heptabase.svg"
  },
  {
   "slug": "hex",
@@ -14978,7 +14978,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://hexby.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/hexby.svg"
  },
  {
   "slug": "hey-interpreter",
@@ -15037,8 +15037,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://heyinterpreter.com/",
+  "logoUrl": "/logos/hey-interpreter.svg"
  },
  {
   "slug": "heyarlo",
@@ -15101,7 +15101,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://heyarlo.co",
-  "logoUrl": null
+  "logoUrl": "/logos/heyarlo.svg"
  },
  {
   "slug": "heygen",
@@ -15414,8 +15414,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-08",
-  "website": null,
-  "logoUrl": null
+  "website": "https://hookdemo.com/",
+  "logoUrl": "/logos/hook-demo.svg"
  },
  {
   "slug": "hootsuite",
@@ -15480,7 +15480,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.hootsuite.com",
-  "logoUrl": null
+  "logoUrl": "/logos/hootsuite.svg"
  },
  {
   "slug": "hotpot-ai",
@@ -15541,7 +15541,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://hotpot.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/hotpot-ai.svg"
  },
  {
   "slug": "hourtick",
@@ -15589,8 +15589,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://hourtick.com/",
+  "logoUrl": "/logos/hourtick.svg"
  },
  {
   "slug": "hugging-face",
@@ -15649,7 +15649,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://huggingface.co",
-  "logoUrl": null
+  "logoUrl": "/logos/hugging-face.svg"
  },
  {
   "slug": "huggingchat",
@@ -15710,7 +15710,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://huggingface.co",
-  "logoUrl": null
+  "logoUrl": "/logos/huggingchat.svg"
  },
  {
   "slug": "humata",
@@ -15774,7 +15774,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://humata.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/humata.svg"
  },
  {
   "slug": "hyperwrite",
@@ -15835,7 +15835,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://hyperwriteai.com",
-  "logoUrl": null
+  "logoUrl": "/logos/hyperwrite.svg"
  },
  {
   "slug": "ideogram",
@@ -16020,8 +16020,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-06",
-  "website": null,
-  "logoUrl": null
+  "website": "https://igen3d.com/",
+  "logoUrl": "/logos/igen3d.svg"
  },
  {
   "slug": "image-layered",
@@ -16084,8 +16084,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://image-layered.app/en",
+  "logoUrl": "/logos/image-layered.svg"
  },
  {
   "slug": "inciteful",
@@ -16148,7 +16148,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://inciteful.xyz",
-  "logoUrl": null
+  "logoUrl": "/logos/inciteful.svg"
  },
  {
   "slug": "inferray",
@@ -16202,8 +16202,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://inferray.com/",
+  "logoUrl": "/logos/inferray.svg"
  },
  {
   "slug": "inngest",
@@ -16265,7 +16265,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://inngest.com",
-  "logoUrl": null
+  "logoUrl": "/logos/inngest.svg"
  },
  {
   "slug": "invideo",
@@ -16330,7 +16330,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://invideo.io",
-  "logoUrl": null
+  "logoUrl": "/logos/invideo.svg"
  },
  {
   "slug": "ironstone",
@@ -16389,8 +16389,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://ironstonedesign.com/",
+  "logoUrl": "/logos/ironstone.svg"
  },
  {
   "slug": "iwantmy-app",
@@ -16454,8 +16454,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://iwantmy.app/",
+  "logoUrl": "/logos/iwantmy-app.svg"
  },
  {
   "slug": "jamie",
@@ -16529,7 +16529,7 @@
   ],
   "addedAt": "2026-11-30",
   "website": "https://www.meetjamie.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/jamie.svg"
  },
  {
   "slug": "jasper",
@@ -16585,7 +16585,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.jasper.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/jasper.svg"
  },
  {
   "slug": "jenni-ai",
@@ -16708,7 +16708,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.jetbrains.com",
-  "logoUrl": null
+  "logoUrl": "/logos/jetbrains-ai.svg"
  },
  {
   "slug": "jina-ai",
@@ -16769,7 +16769,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://jina.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/jina-ai.svg"
  },
  {
   "slug": "jofae-ai",
@@ -16817,8 +16817,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://jofaeai.com/",
+  "logoUrl": "/logos/jofae-ai.svg"
  },
  {
   "slug": "julius-ai",
@@ -16944,7 +16944,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://junia.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/junia-ai.svg"
  },
  {
   "slug": "kai",
@@ -17008,8 +17008,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://hirekai.ai/",
+  "logoUrl": "/logos/kai.svg"
  },
  {
   "slug": "kaiber",
@@ -17079,7 +17079,7 @@
   ],
   "addedAt": "2026-11-29",
   "website": "https://kaiber.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/kaiber.svg"
  },
  {
   "slug": "kanbanq",
@@ -17143,8 +17143,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.kanbanq.app/",
+  "logoUrl": "/logos/kanbanq.svg"
  },
  {
   "slug": "kapwing",
@@ -17206,7 +17206,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.kapwing.com",
-  "logoUrl": null
+  "logoUrl": "/logos/kapwing.svg"
  },
  {
   "slug": "kazkar-ai",
@@ -17263,8 +17263,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-06",
-  "website": null,
-  "logoUrl": null
+  "website": "https://kazkar.ai/",
+  "logoUrl": "/logos/kazkar-ai.svg"
  },
  {
   "slug": "kcap",
@@ -17317,7 +17317,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.kurrent.io",
-  "logoUrl": null
+  "logoUrl": "/logos/kcap.svg"
  },
  {
   "slug": "keenious",
@@ -17378,7 +17378,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.keenious.com",
-  "logoUrl": null
+  "logoUrl": "/logos/keenious.svg"
  },
  {
   "slug": "kilo-code",
@@ -17503,7 +17503,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.kimi.com",
-  "logoUrl": null
+  "logoUrl": "/logos/kimi.svg"
  },
  {
   "slug": "kiro",
@@ -17688,7 +17688,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://kittl.com",
-  "logoUrl": null
+  "logoUrl": "/logos/kittl.svg"
  },
  {
   "slug": "kling-ai",
@@ -17752,7 +17752,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://kling.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/kling-ai.svg"
  },
  {
   "slug": "knockin",
@@ -17811,8 +17811,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://knockin.info/",
+  "logoUrl": "/logos/knockin.svg"
  },
  {
   "slug": "koala-ai",
@@ -17873,7 +17873,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://koala.sh",
-  "logoUrl": null
+  "logoUrl": "/logos/koala-ai.svg"
  },
  {
   "slug": "kogvio",
@@ -17926,7 +17926,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.kogvio.com",
-  "logoUrl": null
+  "logoUrl": "/logos/kogvio.svg"
  },
  {
   "slug": "krayon-ai",
@@ -17988,7 +17988,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://krayon-ai.com",
-  "logoUrl": null
+  "logoUrl": "/logos/krayon-ai.svg"
  },
  {
   "slug": "krea",
@@ -18116,7 +18116,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://krisp.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/krisp.svg"
  },
  {
   "slug": "lalal-ai",
@@ -18177,7 +18177,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.lalal.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/lalal-ai.svg"
  },
  {
   "slug": "landbase",
@@ -18236,8 +18236,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.landbase.com/",
+  "logoUrl": "/logos/landbase.svg"
  },
  {
   "slug": "langfuse",
@@ -18365,7 +18365,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://languagetool.org",
-  "logoUrl": null
+  "logoUrl": "/logos/languagetool.svg"
  },
  {
   "slug": "lara-translate",
@@ -18486,8 +18486,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://larven.ai/",
+  "logoUrl": "/logos/larven.svg"
  },
  {
   "slug": "latenode",
@@ -18548,7 +18548,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://latenode.com",
-  "logoUrl": null
+  "logoUrl": "/logos/latenode.svg"
  },
  {
   "slug": "later",
@@ -18675,7 +18675,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.laxis.com",
-  "logoUrl": null
+  "logoUrl": "/logos/laxis.svg"
  },
  {
   "slug": "le-chat",
@@ -18739,7 +18739,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://mistral.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/le-chat.svg"
  },
  {
   "slug": "leonardo",
@@ -18859,7 +18859,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://letsenhance.io",
-  "logoUrl": null
+  "logoUrl": "/logos/lets-enhance.svg"
  },
  {
   "slug": "lex",
@@ -18923,7 +18923,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://lex.page",
-  "logoUrl": null
+  "logoUrl": "/logos/lex.svg"
  },
  {
   "slug": "limewire-ai-studio",
@@ -18988,7 +18988,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://limewire.com",
-  "logoUrl": null
+  "logoUrl": "/logos/limewire-ai-studio.svg"
  },
  {
   "slug": "lindy",
@@ -19052,7 +19052,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.lindy.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/lindy.svg"
  },
  {
   "slug": "linguise",
@@ -19117,7 +19117,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.linguise.com",
-  "logoUrl": null
+  "logoUrl": "/logos/linguise.svg"
  },
  {
   "slug": "linguix",
@@ -19307,7 +19307,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://litmaps.com",
-  "logoUrl": null
+  "logoUrl": "/logos/litmaps.svg"
  },
  {
   "slug": "localhero-ai",
@@ -19419,8 +19419,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-06",
-  "website": null,
-  "logoUrl": null
+  "website": "https://locuspilot.com/",
+  "logoUrl": "/logos/locus-pilot.svg"
  },
  {
   "slug": "logically",
@@ -19481,7 +19481,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://afforai.com",
-  "logoUrl": null
+  "logoUrl": "/logos/logically.svg"
  },
  {
   "slug": "lokalise",
@@ -19666,7 +19666,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.loom.com",
-  "logoUrl": null
+  "logoUrl": "/logos/loom.svg"
  },
  {
   "slug": "loupe",
@@ -19730,8 +19730,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://useloupe.dev/",
+  "logoUrl": "/logos/loupe.svg"
  },
  {
   "slug": "lovable",
@@ -19853,7 +19853,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://lumalabs.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/luma.svg"
  },
  {
   "slug": "lumen5",
@@ -19917,7 +19917,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://lumen5.com",
-  "logoUrl": null
+  "logoUrl": "/logos/lumen5.svg"
  },
  {
   "slug": "lyricfast",
@@ -19976,8 +19976,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://lyricfast.com/",
+  "logoUrl": "/logos/lyricfast.svg"
  },
  {
   "slug": "lyriks",
@@ -20041,8 +20041,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://lyriks.io/",
+  "logoUrl": "/logos/lyriks.svg"
  },
  {
   "slug": "magic3d",
@@ -20230,8 +20230,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://microsoft.ai/",
+  "logoUrl": "/logos/mai-transcribe-2-5.svg"
  },
  {
   "slug": "mailchimp",
@@ -20292,7 +20292,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://mailchimp.com",
-  "logoUrl": null
+  "logoUrl": "/logos/mailchimp.svg"
  },
  {
   "slug": "mailerlite",
@@ -20354,7 +20354,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.mailerlite.com",
-  "logoUrl": null
+  "logoUrl": "/logos/mailerlite.svg"
  },
  {
   "slug": "make",
@@ -20418,7 +20418,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://make.com",
-  "logoUrl": null
+  "logoUrl": "/logos/make.svg"
  },
  {
   "slug": "make-lyric-video",
@@ -20481,7 +20481,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://makelyricvideo.com",
-  "logoUrl": null
+  "logoUrl": "/logos/make-lyric-video.svg"
  },
  {
   "slug": "makemods",
@@ -20544,7 +20544,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://makemods.app",
-  "logoUrl": null
+  "logoUrl": "/logos/makemods.svg"
  },
  {
   "slug": "mangools",
@@ -20607,7 +20607,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://mangools.com",
-  "logoUrl": null
+  "logoUrl": "/logos/mangools.svg"
  },
  {
   "slug": "manus",
@@ -20668,7 +20668,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://manus.im",
-  "logoUrl": null
+  "logoUrl": "/logos/manus.svg"
  },
  {
   "slug": "mareel-ai",
@@ -20791,8 +20791,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-06",
-  "website": null,
-  "logoUrl": null
+  "website": "https://getmarsell.com/",
+  "logoUrl": "/logos/marsell.svg"
  },
  {
   "slug": "matecat",
@@ -20852,7 +20852,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.matecat.com",
-  "logoUrl": null
+  "logoUrl": "/logos/matecat.svg"
  },
  {
   "slug": "maxai",
@@ -21050,7 +21050,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://meeting.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/meeting-ai.svg"
  },
  {
   "slug": "meetnotes",
@@ -21112,8 +21112,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://getmeetnotes.com/",
+  "logoUrl": "/logos/meetnotes.svg"
  },
  {
   "slug": "mellow",
@@ -21237,7 +21237,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://get.mem.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/mem.svg"
  },
  {
   "slug": "mentimeter",
@@ -21676,7 +21676,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.microsoft.com",
-  "logoUrl": null
+  "logoUrl": "/logos/microsoft-copilot.svg"
  },
  {
   "slug": "microsoft-designer",
@@ -21735,7 +21735,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://designer.microsoft.com",
-  "logoUrl": null
+  "logoUrl": "/logos/microsoft-designer.svg"
  },
  {
   "slug": "midjourney",
@@ -21915,7 +21915,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.mintlify.com",
-  "logoUrl": null
+  "logoUrl": "/logos/mintlify.svg"
  },
  {
   "slug": "mira",
@@ -21979,8 +21979,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://mira.pro/",
+  "logoUrl": "/logos/mira.svg"
  },
  {
   "slug": "miro",
@@ -22109,7 +22109,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://mistral.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/mistral-ai-api.svg"
  },
  {
   "slug": "modal",
@@ -22171,7 +22171,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://modal.com",
-  "logoUrl": null
+  "logoUrl": "/logos/modal.svg"
  },
  {
   "slug": "monday-com",
@@ -22355,7 +22355,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.morgen.so",
-  "logoUrl": null
+  "logoUrl": "/logos/morgen.svg"
  },
  {
   "slug": "motion",
@@ -22415,7 +22415,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.usemotion.com",
-  "logoUrl": null
+  "logoUrl": "/logos/motion.svg"
  },
  {
   "slug": "mubert",
@@ -22478,7 +22478,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://mubert.com",
-  "logoUrl": null
+  "logoUrl": "/logos/mubert.svg"
  },
  {
   "slug": "munito-ai",
@@ -22539,7 +22539,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://docs.munito.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/munito-ai.svg"
  },
  {
   "slug": "murf-ai",
@@ -22593,7 +22593,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://murf.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/murf-ai.svg"
  },
  {
   "slug": "mytunes",
@@ -22721,7 +22721,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://n8n.io",
-  "logoUrl": null
+  "logoUrl": "/logos/n8n.svg"
  },
  {
   "slug": "namedrop",
@@ -22784,8 +22784,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://namedrop.coreaex.com/",
+  "logoUrl": "/logos/namedrop.svg"
  },
  {
   "slug": "nanonets",
@@ -22914,7 +22914,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.napkin.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/napkin-ai.svg"
  },
  {
   "slug": "narakeet",
@@ -22979,7 +22979,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.narakeet.com",
-  "logoUrl": null
+  "logoUrl": "/logos/narakeet.svg"
  },
  {
   "slug": "naturalreader",
@@ -23042,7 +23042,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.naturalreaders.com",
-  "logoUrl": null
+  "logoUrl": "/logos/naturalreader.svg"
  },
  {
   "slug": "neuraltext",
@@ -23163,7 +23163,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://neuronwriter.com",
-  "logoUrl": null
+  "logoUrl": "/logos/neuronwriter.svg"
  },
  {
   "slug": "nevermind",
@@ -23287,8 +23287,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.newdialogue.com/",
+  "logoUrl": "/logos/new-dialogue.svg"
  },
  {
   "slug": "newo",
@@ -23352,8 +23352,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://newo.ai/",
+  "logoUrl": "/logos/newo.svg"
  },
  {
   "slug": "nexfield",
@@ -23412,8 +23412,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://nexfield.pro/",
+  "logoUrl": "/logos/nexfield.svg"
  },
  {
   "slug": "nextbeing",
@@ -23461,8 +23461,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://nextbeing.ai/",
+  "logoUrl": "/logos/nextbeing.svg"
  },
  {
   "slug": "nightcafe",
@@ -23585,7 +23585,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://notebooklm.google.com",
-  "logoUrl": null
+  "logoUrl": "/logos/notebooklm.svg"
  },
  {
   "slug": "notion-ai",
@@ -23641,7 +23641,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.notion.com",
-  "logoUrl": null
+  "logoUrl": "/logos/notion-ai.svg"
  },
  {
   "slug": "notiv",
@@ -23703,7 +23703,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.notiv.com",
-  "logoUrl": null
+  "logoUrl": "/logos/notiv.svg"
  },
  {
   "slug": "notpeople-mcp",
@@ -23822,8 +23822,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://notrilo.com/",
+  "logoUrl": "/logos/notrilo.svg"
  },
  {
   "slug": "notta",
@@ -23884,7 +23884,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.notta.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/notta.svg"
  },
  {
   "slug": "novelai",
@@ -24009,7 +24009,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://novita.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/novita-ai.svg"
  },
  {
   "slug": "nutrig",
@@ -24056,8 +24056,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-06",
-  "website": null,
-  "logoUrl": null
+  "website": "https://nutrig.app/",
+  "logoUrl": "/logos/nutrig.svg"
  },
  {
   "slug": "obvious",
@@ -24119,7 +24119,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.obvious.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/obvious.svg"
  },
  {
   "slug": "offstage-cloud",
@@ -24167,8 +24167,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://offstage.cloud/",
+  "logoUrl": "/logos/offstage-cloud.svg"
  },
  {
   "slug": "ona",
@@ -24229,7 +24229,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://ona.com",
-  "logoUrl": null
+  "logoUrl": "/logos/ona.svg"
  },
  {
   "slug": "onbiom",
@@ -24288,8 +24288,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://onbiom.com/",
+  "logoUrl": "/logos/onbiom.svg"
  },
  {
   "slug": "one",
@@ -24410,7 +24410,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://openknowledgemaps.org",
-  "logoUrl": null
+  "logoUrl": "/logos/open-knowledge-maps.svg"
  },
  {
   "slug": "openai-api",
@@ -24472,7 +24472,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://platform.openai.com",
-  "logoUrl": null
+  "logoUrl": "/logos/openai-api.svg"
  },
  {
   "slug": "openart",
@@ -24586,7 +24586,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://getopencrawl.com",
-  "logoUrl": null
+  "logoUrl": "/logos/opencrawl.svg"
  },
  {
   "slug": "openread",
@@ -24647,7 +24647,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.openread.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/openread.svg"
  },
  {
   "slug": "openrouter",
@@ -24706,7 +24706,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://openrouter.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/openrouter.svg"
  },
  {
   "slug": "optimate",
@@ -24765,8 +24765,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.optimatesocial.com/",
+  "logoUrl": "/logos/optimate.svg"
  },
  {
   "slug": "opus-clip",
@@ -24827,7 +24827,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://opus.pro",
-  "logoUrl": null
+  "logoUrl": "/logos/opus-clip.svg"
  },
  {
   "slug": "orchestra-personal",
@@ -24885,7 +24885,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://orchestrahq.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/orchestra-personal.svg"
  },
  {
   "slug": "orthogonal",
@@ -24998,8 +24998,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://otari.ai/",
+  "logoUrl": "/logos/otari.svg"
  },
  {
   "slug": "otter-ai",
@@ -25056,7 +25056,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://otter.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/otter-ai.svg"
  },
  {
   "slug": "outranking",
@@ -25176,8 +25176,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://outrun.to/",
+  "logoUrl": "/logos/outrun.svg"
  },
  {
   "slug": "pabbly-connect",
@@ -25286,8 +25286,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.pagent.ai/",
+  "logoUrl": "/logos/pagent.svg"
  },
  {
   "slug": "pairaphrase",
@@ -25349,7 +25349,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.pairaphrase.com",
-  "logoUrl": null
+  "logoUrl": "/logos/pairaphrase.svg"
  },
  {
   "slug": "paperguide",
@@ -25410,7 +25410,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://paperguide.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/paperguide.svg"
  },
  {
   "slug": "paperpal",
@@ -25471,7 +25471,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://paperpal.com",
-  "logoUrl": null
+  "logoUrl": "/logos/paperpal.svg"
  },
  {
   "slug": "paperpile",
@@ -25536,7 +25536,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://paperpile.com",
-  "logoUrl": null
+  "logoUrl": "/logos/paperpile.svg"
  },
  {
   "slug": "paragraphai",
@@ -25598,7 +25598,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://paragraphai.com",
-  "logoUrl": null
+  "logoUrl": "/logos/paragraphai.svg"
  },
  {
   "slug": "particle-news",
@@ -25766,8 +25766,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://peacify.app/",
+  "logoUrl": "/logos/peacify.svg"
  },
  {
   "slug": "perplexity",
@@ -25826,7 +25826,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.perplexity.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/perplexity.svg"
  },
  {
   "slug": "perplexity-api",
@@ -25952,7 +25952,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://petal.org",
-  "logoUrl": null
+  "logoUrl": "/logos/petal.svg"
  },
  {
   "slug": "phanera",
@@ -26000,8 +26000,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.phanera.com/",
+  "logoUrl": "/logos/phanera.svg"
  },
  {
   "slug": "photopea",
@@ -26062,7 +26062,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.photopea.com",
-  "logoUrl": null
+  "logoUrl": "/logos/photopea.svg"
  },
  {
   "slug": "photoroom",
@@ -26187,7 +26187,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://phrase.com",
-  "logoUrl": null
+  "logoUrl": "/logos/phrase.svg"
  },
  {
   "slug": "piclumen",
@@ -26313,7 +26313,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.picmonkey.com",
-  "logoUrl": null
+  "logoUrl": "/logos/picmonkey.svg"
  },
  {
   "slug": "picsart",
@@ -26436,7 +26436,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://pictory.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/pictory.svg"
  },
  {
   "slug": "pieces-for-developers",
@@ -26497,7 +26497,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://pieces.app",
-  "logoUrl": null
+  "logoUrl": "/logos/pieces-for-developers.svg"
  },
  {
   "slug": "pika",
@@ -26618,7 +26618,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://piktochart.com",
-  "logoUrl": null
+  "logoUrl": "/logos/piktochart.svg"
  },
  {
   "slug": "pinecone",
@@ -26683,7 +26683,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.pinecone.io",
-  "logoUrl": null
+  "logoUrl": "/logos/pinecone.svg"
  },
  {
   "slug": "pipedream",
@@ -26792,8 +26792,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://pipeyield.com/",
+  "logoUrl": "/logos/pipeyield.svg"
  },
  {
   "slug": "pitch",
@@ -26926,7 +26926,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://pixelcut.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/pixelcut.svg"
  },
  {
   "slug": "pixlr",
@@ -26988,7 +26988,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://pixlr.com",
-  "logoUrl": null
+  "logoUrl": "/logos/pixlr.svg"
  },
  {
   "slug": "pixverse",
@@ -27052,7 +27052,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://pixverse.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/pixverse.svg"
  },
  {
   "slug": "placeit",
@@ -27191,7 +27191,7 @@
   ],
   "addedAt": "2026-11-29",
   "website": "https://playgroundai.com",
-  "logoUrl": null
+  "logoUrl": "/logos/playground-ai.svg"
  },
  {
   "slug": "plinth",
@@ -27245,8 +27245,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://useplinth.cloud/",
+  "logoUrl": "/logos/plinth.svg"
  },
  {
   "slug": "plot-party",
@@ -27310,8 +27310,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://plotparty.ai/",
+  "logoUrl": "/logos/plot-party.svg"
  },
  {
   "slug": "plus-ai",
@@ -27372,7 +27372,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://plusdocs.com",
-  "logoUrl": null
+  "logoUrl": "/logos/plus-ai.svg"
  },
  {
   "slug": "podcastle",
@@ -27433,7 +27433,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://podcastle.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/podcastle.svg"
  },
  {
   "slug": "poe",
@@ -27557,7 +27557,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://poeditor.com",
-  "logoUrl": null
+  "logoUrl": "/logos/poeditor.svg"
  },
  {
   "slug": "poliris",
@@ -27621,8 +27621,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://poliris.io/en/",
+  "logoUrl": "/logos/poliris.svg"
  },
  {
   "slug": "portkey",
@@ -27750,8 +27750,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-06",
-  "website": null,
-  "logoUrl": null
+  "website": "https://postigniter.com/",
+  "logoUrl": "/logos/postigniter.svg"
  },
  {
   "slug": "powtoon",
@@ -27814,7 +27814,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://powtoon.com",
-  "logoUrl": null
+  "logoUrl": "/logos/powtoon.svg"
  },
  {
   "slug": "predis-ai",
@@ -27875,7 +27875,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://predis.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/predis-ai.svg"
  },
  {
   "slug": "presentations-ai",
@@ -27936,7 +27936,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.presentations.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/presentations-ai.svg"
  },
  {
   "slug": "prezi",
@@ -28010,7 +28010,7 @@
   ],
   "addedAt": "2026-11-29",
   "website": "https://prezi.com",
-  "logoUrl": null
+  "logoUrl": "/logos/prezi.svg"
  },
  {
   "slug": "proton-lumo",
@@ -28071,7 +28071,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://proton.me",
-  "logoUrl": null
+  "logoUrl": "/logos/proton-lumo.svg"
  },
  {
   "slug": "prowritingaid",
@@ -28133,7 +28133,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://prowritingaid.com",
-  "logoUrl": null
+  "logoUrl": "/logos/prowritingaid.svg"
  },
  {
   "slug": "psl-rating",
@@ -28434,7 +28434,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://quickvoc.com",
-  "logoUrl": null
+  "logoUrl": "/logos/quickvoc.svg"
  },
  {
   "slug": "quillbot",
@@ -28554,7 +28554,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://quso.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/quso-ai.svg"
  },
  {
   "slug": "qwen",
@@ -28674,8 +28674,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://ragworks.ai/",
+  "logoUrl": "/logos/ragworks-ai-sdr.svg"
  },
  {
   "slug": "rake",
@@ -28734,8 +28734,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.rakelabs.ai/",
+  "logoUrl": "/logos/rake.svg"
  },
  {
   "slug": "ramble",
@@ -28797,7 +28797,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.meetramble.com",
-  "logoUrl": null
+  "logoUrl": "/logos/ramble.svg"
  },
  {
   "slug": "ranketta",
@@ -28841,8 +28841,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://ranketta.com/",
+  "logoUrl": "/logos/ranketta.svg"
  },
  {
   "slug": "rask-ai",
@@ -28903,7 +28903,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://rask.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/rask-ai.svg"
  },
  {
   "slug": "read-ai",
@@ -28967,7 +28967,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://read.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/read-ai.svg"
  },
  {
   "slug": "read-to-me",
@@ -29031,8 +29031,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://readtomeai.com/",
+  "logoUrl": "/logos/read-to-me.svg"
  },
  {
   "slug": "reclaim-ai",
@@ -29095,7 +29095,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://reclaim.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/reclaim-ai.svg"
  },
  {
   "slug": "reclaimd",
@@ -29157,7 +29157,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://reclaimdai.com",
-  "logoUrl": null
+  "logoUrl": "/logos/reclaimd.svg"
  },
  {
   "slug": "recordmeeting",
@@ -29219,7 +29219,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://support.recordmeeting.com",
-  "logoUrl": null
+  "logoUrl": "/logos/recordmeeting.svg"
  },
  {
   "slug": "recpix",
@@ -29268,7 +29268,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://recpix.app",
-  "logoUrl": null
+  "logoUrl": "/logos/recpix.svg"
  },
  {
   "slug": "recraft",
@@ -29332,7 +29332,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://recraft.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/recraft.svg"
  },
  {
   "slug": "relevance-ai",
@@ -29392,7 +29392,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://relevanceai.com",
-  "logoUrl": null
+  "logoUrl": "/logos/relevance-ai.svg"
  },
  {
   "slug": "relume",
@@ -29651,8 +29651,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://renoise.ai/",
+  "logoUrl": "/logos/renoise-ai.svg"
  },
  {
   "slug": "replicate",
@@ -29713,7 +29713,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://replicate.com",
-  "logoUrl": null
+  "logoUrl": "/logos/replicate.svg"
  },
  {
   "slug": "replika",
@@ -29777,7 +29777,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://replika.com",
-  "logoUrl": null
+  "logoUrl": "/logos/replika.svg"
  },
  {
   "slug": "replit",
@@ -29895,7 +29895,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://replypen.com",
-  "logoUrl": null
+  "logoUrl": "/logos/replypen.svg"
  },
  {
   "slug": "research-rabbit",
@@ -29957,7 +29957,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.researchrabbit.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/research-rabbit.svg"
  },
  {
   "slug": "researchpal",
@@ -30018,7 +30018,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://researchpal.co",
-  "logoUrl": null
+  "logoUrl": "/logos/researchpal.svg"
  },
  {
   "slug": "resemble-ai",
@@ -30082,7 +30082,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.resemble.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/resemble-ai.svg"
  },
  {
   "slug": "responsly-ai",
@@ -30128,7 +30128,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://responsly.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/responsly-ai.svg"
  },
  {
   "slug": "rev",
@@ -30190,7 +30190,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.rev.com",
-  "logoUrl": null
+  "logoUrl": "/logos/rev.svg"
  },
  {
   "slug": "reverso",
@@ -30315,7 +30315,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://www.revix.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/revix.svg"
  },
  {
   "slug": "ripply-notes",
@@ -30379,8 +30379,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://ripplynotes.com/",
+  "logoUrl": "/logos/ripply-notes.svg"
  },
  {
   "slug": "ritemark",
@@ -30444,8 +30444,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://ritemark.app/en/",
+  "logoUrl": "/logos/ritemark.svg"
  },
  {
   "slug": "river-ai",
@@ -30505,8 +30505,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-06",
-  "website": null,
-  "logoUrl": null
+  "website": "https://river.ai/",
+  "logoUrl": "/logos/river-ai.svg"
  },
  {
   "slug": "riverside",
@@ -30567,7 +30567,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://riverside.fm",
-  "logoUrl": null
+  "logoUrl": "/logos/riverside.svg"
  },
  {
   "slug": "rook-agent-assurance",
@@ -30631,8 +30631,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.testmuai.com/",
+  "logoUrl": "/logos/rook-agent-assurance.svg"
  },
  {
   "slug": "roomsgen",
@@ -30696,8 +30696,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://roomsgen.com/en/",
+  "logoUrl": "/logos/roomsgen.svg"
  },
  {
   "slug": "rootkey-mcp",
@@ -30822,7 +30822,7 @@
   ],
   "addedAt": "2026-11-30",
   "website": "https://routine.co",
-  "logoUrl": null
+  "logoUrl": "/logos/routine.svg"
  },
  {
   "slug": "runpod",
@@ -30884,7 +30884,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.runpod.io",
-  "logoUrl": null
+  "logoUrl": "/logos/runpod.svg"
  },
  {
   "slug": "runway",
@@ -31006,7 +31006,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://www.rystic.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/rystic.svg"
  },
  {
   "slug": "rytr",
@@ -31070,7 +31070,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://rytr.me",
-  "logoUrl": null
+  "logoUrl": "/logos/rytr.svg"
  },
  {
   "slug": "samva",
@@ -31117,7 +31117,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://samva.dev",
-  "logoUrl": null
+  "logoUrl": "/logos/samva.svg"
  },
  {
   "slug": "saner-ai",
@@ -31243,7 +31243,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://sapling.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/sapling.svg"
  },
  {
   "slug": "scalenut",
@@ -31304,7 +31304,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.scalenut.com",
-  "logoUrl": null
+  "logoUrl": "/logos/scalenut.svg"
  },
  {
   "slug": "scalereach",
@@ -31368,8 +31368,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.scalereach.ai/",
+  "logoUrl": "/logos/scalereach.svg"
  },
  {
   "slug": "scholar-search",
@@ -31677,7 +31677,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.scinapse.io",
-  "logoUrl": null
+  "logoUrl": "/logos/scinapse.svg"
  },
  {
   "slug": "scispace",
@@ -31801,7 +31801,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://scisummary.com",
-  "logoUrl": null
+  "logoUrl": "/logos/scisummary.svg"
  },
  {
   "slug": "scite",
@@ -32064,7 +32064,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.semanticscholar.org",
-  "logoUrl": null
+  "logoUrl": "/logos/semantic-scholar.svg"
  },
  {
   "slug": "sembly-ai",
@@ -32125,7 +32125,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.sembly.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/sembly-ai.svg"
  },
  {
   "slug": "semgrep",
@@ -32190,7 +32190,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://semgrep.dev",
-  "logoUrl": null
+  "logoUrl": "/logos/semgrep.svg"
  },
  {
   "slug": "semrush",
@@ -32251,7 +32251,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.semrush.com",
-  "logoUrl": null
+  "logoUrl": "/logos/semrush.svg"
  },
  {
   "slug": "sendsteps",
@@ -32316,7 +32316,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.sendsteps.com",
-  "logoUrl": null
+  "logoUrl": "/logos/sendsteps.svg"
  },
  {
   "slug": "seo-ai",
@@ -32376,7 +32376,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://seo.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/seo-ai.svg"
  },
  {
   "slug": "seo-writing-ai",
@@ -32438,7 +32438,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://seowriting.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/seo-writing-ai.svg"
  },
  {
   "slug": "serpstat",
@@ -32500,7 +32500,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://serpstat.com",
-  "logoUrl": null
+  "logoUrl": "/logos/serpstat.svg"
  },
  {
   "slug": "shot-video",
@@ -32564,8 +32564,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://shot.video/",
+  "logoUrl": "/logos/shot-video.svg"
  },
  {
   "slug": "sider",
@@ -32688,7 +32688,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://sigship.dev",
-  "logoUrl": null
+  "logoUrl": "/logos/sigship.svg"
  },
  {
   "slug": "silixon",
@@ -32751,8 +32751,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://silixon.io/",
+  "logoUrl": "/logos/silixon.svg"
  },
  {
   "slug": "sim-ai",
@@ -32816,8 +32816,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.sim.ai/",
+  "logoUrl": "/logos/sim-ai.svg"
  },
  {
   "slug": "skedpal",
@@ -32879,7 +32879,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://skedpal.com",
-  "logoUrl": null
+  "logoUrl": "/logos/skedpal.svg"
  },
  {
   "slug": "skillland",
@@ -32936,7 +32936,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://skillland.io",
-  "logoUrl": null
+  "logoUrl": "/logos/skillland.svg"
  },
  {
   "slug": "skin-ai",
@@ -32984,8 +32984,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://skinailab.com/",
+  "logoUrl": "/logos/skin-ai.svg"
  },
  {
   "slug": "slazzer",
@@ -33108,7 +33108,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://slidebean.com",
-  "logoUrl": null
+  "logoUrl": "/logos/slidebean.svg"
  },
  {
   "slug": "slidesai",
@@ -33171,7 +33171,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.slidesai.io",
-  "logoUrl": null
+  "logoUrl": "/logos/slidesai.svg"
  },
  {
   "slug": "slidesgpt",
@@ -33346,8 +33346,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://smallest.ai/",
+  "logoUrl": "/logos/smallest-ai.svg"
  },
  {
   "slug": "smartcat",
@@ -33535,7 +33535,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://snappa.com",
-  "logoUrl": null
+  "logoUrl": "/logos/snappa.svg"
  },
  {
   "slug": "snyk",
@@ -33600,7 +33600,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://snyk.io",
-  "logoUrl": null
+  "logoUrl": "/logos/snyk.svg"
  },
  {
   "slug": "socialpilot",
@@ -33665,7 +33665,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.socialpilot.co",
-  "logoUrl": null
+  "logoUrl": "/logos/socialpilot.svg"
  },
  {
   "slug": "socialtap",
@@ -33729,8 +33729,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://socialtap.dev/",
+  "logoUrl": "/logos/socialtap.svg"
  },
  {
   "slug": "soduwork",
@@ -33794,8 +33794,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.soduwork.ai/",
+  "logoUrl": "/logos/soduwork.svg"
  },
  {
   "slug": "sonix",
@@ -33859,7 +33859,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://sonix.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/sonix.svg"
  },
  {
   "slug": "soundraw",
@@ -33936,7 +33936,7 @@
   ],
   "addedAt": "2026-11-29",
   "website": "https://soundraw.io",
-  "logoUrl": null
+  "logoUrl": "/logos/soundraw.svg"
  },
  {
   "slug": "sourcegraph-cody",
@@ -33998,7 +33998,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://sourcegraph.com",
-  "logoUrl": null
+  "logoUrl": "/logos/sourcegraph-cody.svg"
  },
  {
   "slug": "sourcely",
@@ -34060,7 +34060,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://sourcely.net",
-  "logoUrl": null
+  "logoUrl": "/logos/sourcely.svg"
  },
  {
   "slug": "sourcery",
@@ -34122,7 +34122,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://sourcery.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/sourcery.svg"
  },
  {
   "slug": "speak-ai",
@@ -34184,7 +34184,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://speakai.co",
-  "logoUrl": null
+  "logoUrl": "/logos/speak-ai.svg"
  },
  {
   "slug": "speechify",
@@ -34312,8 +34312,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://spelo.ai/",
+  "logoUrl": "/logos/spelo.svg"
  },
  {
   "slug": "spyfu",
@@ -34375,7 +34375,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://spyfu.com",
-  "logoUrl": null
+  "logoUrl": "/logos/spyfu.svg"
  },
  {
   "slug": "stability-ai-api",
@@ -34503,7 +34503,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://stackblitz.com",
-  "logoUrl": null
+  "logoUrl": "/logos/stackblitz.svg"
  },
  {
   "slug": "stockimg-ai",
@@ -34564,7 +34564,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://stockimg.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/stockimg-ai.svg"
  },
  {
   "slug": "storylink",
@@ -34689,7 +34689,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.submagic.co",
-  "logoUrl": null
+  "logoUrl": "/logos/submagic.svg"
  },
  {
   "slug": "sudowrite",
@@ -34812,7 +34812,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://suno.com",
-  "logoUrl": null
+  "logoUrl": "/logos/suno.svg"
  },
  {
   "slug": "sunsama",
@@ -34872,7 +34872,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.sunsama.com",
-  "logoUrl": null
+  "logoUrl": "/logos/sunsama.svg"
  },
  {
   "slug": "suparagent",
@@ -34926,8 +34926,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://suparagent.ai/",
+  "logoUrl": "/logos/suparagent.svg"
  },
  {
   "slug": "superhuman",
@@ -35174,8 +35174,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://superrelay.com/",
+  "logoUrl": "/logos/superrelay.svg"
  },
  {
   "slug": "superserve",
@@ -35237,7 +35237,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://www.superserve.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/superserve.svg"
  },
  {
   "slug": "surfer-seo",
@@ -35351,8 +35351,8 @@
   "alternatives": [],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://sweetsplit.app/",
+  "logoUrl": "/logos/sweetsplit.svg"
  },
  {
   "slug": "sybill",
@@ -35417,7 +35417,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://help.sybill.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/sybill.svg"
  },
  {
   "slug": "synthesia",
@@ -35539,7 +35539,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.systransoft.com",
-  "logoUrl": null
+  "logoUrl": "/logos/systran.svg"
  },
  {
   "slug": "t-scriptor",
@@ -35602,7 +35602,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://t-scriptor.app",
-  "logoUrl": null
+  "logoUrl": "/logos/t-scriptor.svg"
  },
  {
   "slug": "tabnine",
@@ -35725,7 +35725,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://tactiq.io",
-  "logoUrl": null
+  "logoUrl": "/logos/tactiq.svg"
  },
  {
   "slug": "tailwing",
@@ -35789,8 +35789,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.tailwing.co/",
+  "logoUrl": "/logos/tailwing.svg"
  },
  {
   "slug": "tana",
@@ -35856,7 +35856,7 @@
   ],
   "addedAt": "2026-11-29",
   "website": "https://tana.inc",
-  "logoUrl": null
+  "logoUrl": "/logos/tana.svg"
  },
  {
   "slug": "taskade",
@@ -35981,7 +35981,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.tavily.com",
-  "logoUrl": null
+  "logoUrl": "/logos/tavily.svg"
  },
  {
   "slug": "tempo",
@@ -36042,7 +36042,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.tempo.new",
-  "logoUrl": null
+  "logoUrl": "/logos/tempo.svg"
  },
  {
   "slug": "tensor-art",
@@ -36162,8 +36162,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.tesbo.io/",
+  "logoUrl": "/logos/tesbo.svg"
  },
  {
   "slug": "tessl",
@@ -36226,8 +36226,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://tessl.io/",
+  "logoUrl": "/logos/tessl.svg"
  },
  {
   "slug": "textcortex",
@@ -36351,8 +36351,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://thenewblack.ai/",
+  "logoUrl": "/logos/the-new-black.svg"
  },
  {
   "slug": "there-there",
@@ -36411,8 +36411,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://there-there.app/",
+  "logoUrl": "/logos/there-there.svg"
  },
  {
   "slug": "ticktick",
@@ -36473,7 +36473,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://ticktick.com",
-  "logoUrl": null
+  "logoUrl": "/logos/ticktick.svg"
  },
  {
   "slug": "timehero",
@@ -36535,7 +36535,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.timehero.com",
-  "logoUrl": null
+  "logoUrl": "/logos/timehero.svg"
  },
  {
   "slug": "tldv",
@@ -36668,7 +36668,7 @@
   ],
   "addedAt": "2026-11-29",
   "website": "https://todoist.com",
-  "logoUrl": null
+  "logoUrl": "/logos/todoist.svg"
  },
  {
   "slug": "together-ai",
@@ -36784,7 +36784,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.topazlabs.com",
-  "logoUrl": null
+  "logoUrl": "/logos/topaz-photo-ai.svg"
  },
  {
   "slug": "topaz-video-ai",
@@ -36849,7 +36849,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.topazlabs.com",
-  "logoUrl": null
+  "logoUrl": "/logos/topaz-video-ai.svg"
  },
  {
   "slug": "trae",
@@ -36910,7 +36910,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.trae.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/trae.svg"
  },
  {
   "slug": "transept-ai",
@@ -36974,8 +36974,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://transept.ai/",
+  "logoUrl": "/logos/transept-ai.svg"
  },
  {
   "slug": "transkriptor",
@@ -37161,7 +37161,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://trevorai.com",
-  "logoUrl": null
+  "logoUrl": "/logos/trevor-ai.svg"
  },
  {
   "slug": "trint",
@@ -37225,7 +37225,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://trint.com",
-  "logoUrl": null
+  "logoUrl": "/logos/trint.svg"
  },
  {
   "slug": "trotta-mail",
@@ -37289,8 +37289,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://trotta.email/",
+  "logoUrl": "/logos/trotta-mail.svg"
  },
  {
   "slug": "tsenta",
@@ -37349,8 +37349,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://tsenta.com/",
+  "logoUrl": "/logos/tsenta.svg"
  },
  {
   "slug": "turboscribe",
@@ -37475,8 +37475,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://tweenery.com/",
+  "logoUrl": "/logos/tweenery.svg"
  },
  {
   "slug": "typecast",
@@ -37537,7 +37537,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://typecast.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/typecast.svg"
  },
  {
   "slug": "typefully",
@@ -37598,7 +37598,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://typefully.com",
-  "logoUrl": null
+  "logoUrl": "/logos/typefully.svg"
  },
  {
   "slug": "typingmind",
@@ -37659,7 +37659,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.typingmind.com",
-  "logoUrl": null
+  "logoUrl": "/logos/typingmind.svg"
  },
  {
   "slug": "ubersuggest",
@@ -37778,7 +37778,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.udio.com",
-  "logoUrl": null
+  "logoUrl": "/logos/udio.svg"
  },
  {
   "slug": "uipath",
@@ -37905,7 +37905,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://uizard.io",
-  "logoUrl": null
+  "logoUrl": "/logos/uizard.svg"
  },
  {
   "slug": "undermind",
@@ -37969,7 +37969,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://undermind.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/undermind.svg"
  },
  {
   "slug": "unrealphotos",
@@ -38030,8 +38030,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-07",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.unrealphotos.io/",
+  "logoUrl": "/logos/unrealphotos.svg"
  },
  {
   "slug": "uscale",
@@ -38209,7 +38209,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://vectorizer.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/vectorizer-ai.svg"
  },
  {
   "slug": "vectorshift",
@@ -38270,7 +38270,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.vectorshift.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/vectorshift.svg"
  },
  {
   "slug": "veed",
@@ -38334,7 +38334,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.veed.io",
-  "logoUrl": null
+  "logoUrl": "/logos/veed.svg"
  },
  {
   "slug": "velma-api",
@@ -38398,8 +38398,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.modulate.ai/",
+  "logoUrl": "/logos/velma-api.svg"
  },
  {
   "slug": "veltix-ai",
@@ -38456,8 +38456,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://veltixautomation.com/",
+  "logoUrl": "/logos/veltix-ai.svg"
  },
  {
   "slug": "venngage",
@@ -38519,7 +38519,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://venngage.com",
-  "logoUrl": null
+  "logoUrl": "/logos/venngage.svg"
  },
  {
   "slug": "vfxsmith",
@@ -38581,7 +38581,7 @@
   "updates": [],
   "addedAt": "2026-12-01",
   "website": "https://vfxsmith.com",
-  "logoUrl": null
+  "logoUrl": "/logos/vfxsmith.svg"
  },
  {
   "slug": "videly",
@@ -38645,8 +38645,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://videly.io/",
+  "logoUrl": "/logos/videly.svg"
  },
  {
   "slug": "videofn",
@@ -38710,8 +38710,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-05",
-  "website": null,
-  "logoUrl": null
+  "website": "https://videofn.com/",
+  "logoUrl": "/logos/videofn.svg"
  },
  {
   "slug": "videoleap",
@@ -38839,7 +38839,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://vidnoz.com",
-  "logoUrl": null
+  "logoUrl": "/logos/vidnoz-ai.svg"
  },
  {
   "slug": "viggle-ai",
@@ -38900,7 +38900,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://viggle.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/viggle-ai.svg"
  },
  {
   "slug": "vimcal",
@@ -38961,7 +38961,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.vimcal.com",
-  "logoUrl": null
+  "logoUrl": "/logos/vimcal.svg"
  },
  {
   "slug": "visme",
@@ -39031,7 +39031,7 @@
   ],
   "addedAt": "2026-11-29",
   "website": "https://www.visme.co",
-  "logoUrl": null
+  "logoUrl": "/logos/visme.svg"
  },
  {
   "slug": "vistacreate",
@@ -39158,7 +39158,7 @@
   ],
   "addedAt": "2026-11-29",
   "website": "https://vizard.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/vizard.svg"
  },
  {
   "slug": "voiceflow",
@@ -39218,7 +39218,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.voiceflow.com",
-  "logoUrl": null
+  "logoUrl": "/logos/voiceflow.svg"
  },
  {
   "slug": "voicemod",
@@ -39280,7 +39280,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.voicemod.net",
-  "logoUrl": null
+  "logoUrl": "/logos/voicemod.svg"
  },
  {
   "slug": "vomo-ai",
@@ -39345,7 +39345,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://vomo.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/vomo-ai.svg"
  },
  {
   "slug": "wafflenote",
@@ -39409,8 +39409,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://www.wafflenote.com/",
+  "logoUrl": "/logos/wafflenote.svg"
  },
  {
   "slug": "warp",
@@ -39473,7 +39473,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.warp.dev",
-  "logoUrl": null
+  "logoUrl": "/logos/warp.svg"
  },
  {
   "slug": "watari",
@@ -39525,7 +39525,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://watari.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/watari.svg"
  },
  {
   "slug": "weaviate",
@@ -39590,7 +39590,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://weaviate.io",
-  "logoUrl": null
+  "logoUrl": "/logos/weaviate.svg"
  },
  {
   "slug": "weglot",
@@ -39651,7 +39651,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.weglot.com",
-  "logoUrl": null
+  "logoUrl": "/logos/weglot.svg"
  },
  {
   "slug": "wellows",
@@ -39715,8 +39715,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://wellows.com/",
+  "logoUrl": "/logos/wellows.svg"
  },
  {
   "slug": "wellsaid-labs",
@@ -39803,7 +39803,7 @@
   ],
   "addedAt": "2026-11-29",
   "website": "https://www.wellsaidlabs.com",
-  "logoUrl": null
+  "logoUrl": "/logos/wellsaid-labs.svg"
  },
  {
   "slug": "wick",
@@ -40051,8 +40051,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://wink.ai/",
+  "logoUrl": "/logos/wink.svg"
  },
  {
   "slug": "winly",
@@ -40111,8 +40111,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://getwinly.ai/",
+  "logoUrl": "/logos/winly.svg"
  },
  {
   "slug": "wiro-ai",
@@ -40176,8 +40176,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-04",
-  "website": null,
-  "logoUrl": null
+  "website": "https://wiro.ai/",
+  "logoUrl": "/logos/wiro-ai.svg"
  },
  {
   "slug": "wisecut",
@@ -40238,7 +40238,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://wisecut.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/wisecut.svg"
  },
  {
   "slug": "witness",
@@ -40292,8 +40292,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-03",
-  "website": null,
-  "logoUrl": null
+  "website": "https://witness.vision/",
+  "logoUrl": "/logos/witness.svg"
  },
  {
   "slug": "wondering",
@@ -40420,7 +40420,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://wordhero.co",
-  "logoUrl": null
+  "logoUrl": "/logos/wordhero.svg"
  },
  {
   "slug": "wordtune",
@@ -40484,7 +40484,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://www.wordtune.com",
-  "logoUrl": null
+  "logoUrl": "/logos/wordtune.svg"
  },
  {
   "slug": "workato",
@@ -40549,7 +40549,7 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.workato.com",
-  "logoUrl": null
+  "logoUrl": "/logos/workato.svg"
  },
  {
   "slug": "wrike",
@@ -40676,7 +40676,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.writecream.com",
-  "logoUrl": null
+  "logoUrl": "/logos/writecream.svg"
  },
  {
   "slug": "writeninja",
@@ -40861,8 +40861,8 @@
   ],
   "updates": [],
   "addedAt": "2026-12-06",
-  "website": null,
-  "logoUrl": null
+  "website": "https://writermode.io/",
+  "logoUrl": "/logos/writer-mode.svg"
  },
  {
   "slug": "writesonic",
@@ -40925,7 +40925,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://writesonic.com",
-  "logoUrl": null
+  "logoUrl": "/logos/writesonic.svg"
  },
  {
   "slug": "wudpecker",
@@ -40987,7 +40987,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://wudpecker.io",
-  "logoUrl": null
+  "logoUrl": "/logos/wudpecker.svg"
  },
  {
   "slug": "xai-api",
@@ -41048,7 +41048,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://docs.x.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/xai-api.svg"
  },
  {
   "slug": "you-com",
@@ -41155,7 +41155,7 @@
   "updates": [],
   "addedAt": "2026-11-29",
   "website": "https://zapier.com",
-  "logoUrl": null
+  "logoUrl": "/logos/zapier.svg"
  },
  {
   "slug": "zed",
@@ -41284,7 +41284,7 @@
   ],
   "addedAt": "2026-11-30",
   "website": "https://zencoder.ai",
-  "logoUrl": null
+  "logoUrl": "/logos/zencoder.svg"
  },
  {
   "slug": "zeniscan",
@@ -41410,7 +41410,7 @@
   "updates": [],
   "addedAt": "2026-11-30",
   "website": "https://www.zoho.com",
-  "logoUrl": null
+  "logoUrl": "/logos/zoho-show.svg"
  },
  {
   "slug": "zotero",
@@ -41475,6 +41475,6 @@
   "updates": [],
   "addedAt": "2026-12-02",
   "website": "https://www.zotero.org",
-  "logoUrl": null
+  "logoUrl": "/logos/zotero.svg"
  }
 ]

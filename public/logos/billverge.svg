@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" role="img" aria-label="BillVerge">
+  <defs>
+    <linearGradient id="bvB" x1="0.3" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#2A8CF0"/>
+      <stop offset="1" stop-color="#16C47F"/>
+    </linearGradient>
+    <linearGradient id="bvV" x1="0.35" y1="1" x2="0.85" y2="0">
+      <stop offset="0" stop-color="#2A8CF0"/>
+      <stop offset="1" stop-color="#16C47F"/>
+    </linearGradient>
+    <clipPath id="bvClip"><path d="M4 2H46C60 2 68 11 68 23C68 32 64 38 58 42C67 45 73 53 73 65C73 84 61 98 44 98H4Z"/></clipPath>
+  </defs>
+  <path fill="url(#bvB)" fill-rule="evenodd" d="M4 2H46C60 2 68 11 68 23C68 32 64 38 58 42C67 45 73 53 73 65C73 84 61 98 44 98H4ZM24 19V39H38C43 39 46 35.5 46 29C46 22.5 43 19 38 19ZM24 54V80H39C45 80 48 74 48 67C48 59 45 54 39 54Z"/>
+  <path clip-path="url(#bvClip)" fill="#0B1F33" fill-opacity="0.25" d="M44 44H62L72 76L95 20H115L81 100H58Z"/>
+  <path fill="url(#bvV)" d="M48 44H66L76 76L99 20H119L85 100H62Z"/>
+</svg>

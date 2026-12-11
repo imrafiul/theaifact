@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" color="#F8F8F6">
+  <rect width="1000" height="1000" rx="120" fill="#0B0F14"/>
+  <g transform="translate(500 500) scale(1.18) translate(-500 -500)">
+    <g fill="currentColor">
+      <path d="M 182 431 L 182 309 A 127 127 0 0 1 309 182 L 431 182 A 33.5 33.5 0 0 1 431 249 L 309 249 A 60 60 0 0 0 249 309 L 249 431 A 33.5 33.5 0 0 1 182 431 Z" />
+      <path d="M 182 431 L 182 309 A 127 127 0 0 1 309 182 L 431 182 A 33.5 33.5 0 0 1 431 249 L 309 249 A 60 60 0 0 0 249 309 L 249 431 A 33.5 33.5 0 0 1 182 431 Z" transform="translate(1000,0) scale(-1,1)"/>
+      <path d="M 182 431 L 182 309 A 127 127 0 0 1 309 182 L 431 182 A 33.5 33.5 0 0 1 431 249 L 309 249 A 60 60 0 0 0 249 309 L 249 431 A 33.5 33.5 0 0 1 182 431 Z" transform="translate(0,1000) scale(1,-1)"/>
+      <path d="M 182 431 L 182 309 A 127 127 0 0 1 309 182 L 431 182 A 33.5 33.5 0 0 1 431 249 L 309 249 A 60 60 0 0 0 249 309 L 249 431 A 33.5 33.5 0 0 1 182 431 Z" transform="translate(1000,1000) scale(-1,-1)"/>
+    </g>
+    <circle cx="650" cy="366" r="56" fill="#FF4B3A"/>
+  </g>
+</svg>
