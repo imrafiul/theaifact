@@ -420,7 +420,6 @@ export function createPublicFormHandler(
   };
 }
 
-
 // Phase 3 Stage 02: double opt-in email logic (Brevo Free).
 // Pure logic with injected db and mailer, so tests need no network,
 // no database and no credential. No secret is read here; entry files
@@ -441,6 +440,10 @@ export const EMAIL_DAILY_CAP = 250;
 export const EMAIL_SENDER = { name: "The AI Fact", email: "newsletter@theaifact.com" } as const;
 export const CONFIRMATION_TTL_MS = 48 * 60 * 60 * 1000;
 export const FUNCTIONS_BASE = "https://grtryeptmwyxidomvzzi.supabase.co/functions/v1";
+// Email links point at static site pages, not the Edge Functions:
+// the Supabase gateway serves function HTML as text/plain, so users
+// saw raw HTML. The site pages call the functions with fetch.
+export const SITE_BASE = "https://www.theaifact.com";
 
 export type SubscriberStatus = "pending" | "confirmed" | "unsubscribed";
 export interface Subscriber {
@@ -461,12 +464,13 @@ export interface EmailDb {
   finishSend(idempotencyKey: string, patch: Record<string, unknown>): Promise<void>;
 }
 export interface Mailer {
-  send(msg: { to: string; subject: string; html: string; text: string; idempotencyKey: string; unsubscribeUrl?: string }): Promise<{ messageId?: string }>;
+  send(msg: { to: string; subject: string; html: string; text: string; idempotencyKey: string; unsubscribeUrl?: string; unsubscribeHeaderUrl?: string }): Promise<{ messageId?: string }>;
 }
 export interface EmailOptions {
   now?: Date;
   log?: (message: string) => void;
   functionsBase?: string;
+  siteBase?: string;
   dailyCap?: number;
 }
 
@@ -504,9 +508,10 @@ export function brevoMailer(apiKey: string, fetchImpl: typeof fetch = fetch): Ma
         textContent: msg.text,
         tags: ["theaifact", msg.idempotencyKey.split(":")[0]],
       };
-      if (msg.unsubscribeUrl) {
+      const headerUrl = msg.unsubscribeHeaderUrl ?? msg.unsubscribeUrl;
+      if (headerUrl) {
         body.headers = {
-          "List-Unsubscribe": `<${msg.unsubscribeUrl}>`,
+          "List-Unsubscribe": `<${headerUrl}>`,
           "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
         };
       }
@@ -539,7 +544,7 @@ export function brevoMailer(apiKey: string, fetchImpl: typeof fetch = fetch): Ma
 async function sendCapped(
   db: EmailDb,
   mailer: Mailer,
-  args: { to: string; kind: string; idempotencyKey: string; subject: string; html: string; text: string; unsubscribeUrl?: string },
+  args: { to: string; kind: string; idempotencyKey: string; subject: string; html: string; text: string; unsubscribeUrl?: string; unsubscribeHeaderUrl?: string },
   options: EmailOptions,
 ): Promise<"sent" | "skipped-suppressed" | "skipped-cap" | "skipped-duplicate" | "failed"> {
   const now = options.now ?? new Date();
@@ -557,7 +562,7 @@ async function sendCapped(
   });
   if (!claimed) return "skipped-duplicate";
   try {
-    const result = await mailer.send({ to: args.to, subject: args.subject, html: args.html, text: args.text, idempotencyKey: args.idempotencyKey, unsubscribeUrl: args.unsubscribeUrl });
+    const result = await mailer.send({ to: args.to, subject: args.subject, html: args.html, text: args.text, idempotencyKey: args.idempotencyKey, unsubscribeUrl: args.unsubscribeUrl, unsubscribeHeaderUrl: args.unsubscribeHeaderUrl });
     await db.finishSend(args.idempotencyKey, { status: "sent", provider_message_id: result.messageId ?? null, sent_at: now.toISOString() });
     return "sent";
   } catch (err) {
@@ -590,8 +595,8 @@ export async function startDoubleOptIn(
     confirmation_expires_at: new Date(now.getTime() + CONFIRMATION_TTL_MS).toISOString(),
   });
   if (!mailer) return "pending-no-mailer";
-  const base = options.functionsBase ?? FUNCTIONS_BASE;
-  const confirmUrl = `${base}/confirm-subscription?token=${token}`;
+  const base = options.siteBase ?? SITE_BASE;
+  const confirmUrl = `${base}/confirm/?token=${token}`;
   const tokenHash = await sha256HexEmail(token);
   return sendCapped(db, mailer, {
     to: email,
@@ -603,31 +608,64 @@ export async function startDoubleOptIn(
   }, options);
 }
 
-function page(title: string, message: string): Response {
-  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} | The AI Fact</title></head><body style="font-family:system-ui,sans-serif;max-width:560px;margin:40px auto;padding:0 20px;line-height:1.6"><h1 style="font-size:24px">${title}</h1><p>${message}</p><p><a href="https://www.theaifact.com/">Back to The AI Fact</a></p></body></html>`;
-  return new Response(html, { status: 200, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } });
+const CORS_ORIGINS = ["https://www.theaifact.com", "https://theaifact.com"];
+function corsHeaders(req: Request): Record<string, string> {
+  const origin = req.headers.get("origin") ?? "";
+  if (!CORS_ORIGINS.includes(origin)) return {};
+  return {
+    "Access-Control-Allow-Origin": origin,
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type, Accept",
+    Vary: "Origin",
+  };
 }
-function tokenFrom(req: Request): string {
-  try {
-    return new URL(req.url).searchParams.get("token") ?? "";
-  } catch {
-    return "";
+// JSON when the site page asks for it, HTML fallback for direct
+// visits and mail-client one-click posts.
+function respond(req: Request, code: string, title: string, message: string): Response {
+  const ok = code === "confirmed" || code === "already-confirmed" || code === "unsubscribed";
+  const headers = { "Cache-Control": "no-store", ...corsHeaders(req) };
+  if ((req.headers.get("accept") ?? "").includes("application/json")) {
+    return new Response(JSON.stringify({ ok, code, title, message }), {
+      status: 200,
+      headers: { ...headers, "Content-Type": "application/json; charset=utf-8" },
+    });
   }
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} | The AI Fact</title></head><body style="font-family:system-ui,sans-serif;max-width:560px;margin:40px auto;padding:0 20px;line-height:1.6"><h1 style="font-size:24px">${title}</h1><p>${message}</p><p><a href="https://www.theaifact.com/">Back to The AI Fact</a></p></body></html>`;
+  return new Response(html, { status: 200, headers: { ...headers, "Content-Type": "text/html; charset=utf-8" } });
+}
+function preflight(req: Request): Response | null {
+  if (req.method !== "OPTIONS") return null;
+  return new Response(null, { status: 204, headers: corsHeaders(req) });
+}
+async function tokenFrom(req: Request): Promise<string> {
+  try {
+    const fromQuery = new URL(req.url).searchParams.get("token");
+    if (fromQuery) return fromQuery;
+  } catch { /* fall through to body */ }
+  if (req.method === "POST") {
+    try {
+      const body = await req.clone().json() as Record<string, unknown>;
+      if (typeof body.token === "string") return body.token;
+    } catch { /* not JSON; one-click posts carry the token in the query */ }
+  }
+  return "";
 }
 function validTokenShape(token: string): boolean {
   return /^[0-9a-f]{64}$/.test(token);
 }
 
 export async function handleConfirm(req: Request, db: EmailDb, mailer: Mailer | null, options: EmailOptions = {}): Promise<Response> {
+  const pre = preflight(req);
+  if (pre) return pre;
   const now = options.now ?? new Date();
-  const token = tokenFrom(req);
-  if (!validTokenShape(token)) return page("Link not valid", "This confirmation link is not valid. Please sign up again on the website.");
+  const token = await tokenFrom(req);
+  if (!validTokenShape(token)) return respond(req, "invalid", "Link not valid", "This confirmation link is not valid. Please sign up again on the website.");
   const sub = await db.getSubscriberByConfirmationHash(await sha256HexEmail(token));
-  if (!sub) return page("Link not valid", "This confirmation link is not valid or has already been used. If you already confirmed, you are subscribed.");
-  if (sub.status === "confirmed") return page("Already confirmed", "You are already subscribed to The AI Fact weekly digest.");
-  if (sub.status === "unsubscribed") return page("Unsubscribed", "This address is unsubscribed. Sign up again on the website if you want to rejoin.");
+  if (!sub) return respond(req, "invalid", "Link not valid", "This confirmation link is not valid or has already been used. If you already confirmed, you are subscribed.");
+  if (sub.status === "confirmed") return respond(req, "already-confirmed", "Already confirmed", "You are already subscribed to The AI Fact weekly digest.");
+  if (sub.status === "unsubscribed") return respond(req, "unsubscribed-address", "Unsubscribed", "This address is unsubscribed. Sign up again on the website if you want to rejoin.");
   if (sub.confirmation_expires_at && Date.parse(sub.confirmation_expires_at) < now.getTime()) {
-    return page("Link expired", "This confirmation link has expired. Please sign up again on the website to get a fresh link.");
+    return respond(req, "expired", "Link expired", "This confirmation link has expired. Please sign up again on the website to get a fresh link.");
   }
   const unsubToken = newToken();
   await db.updateSubscriber(sub.email, {
@@ -638,8 +676,8 @@ export async function handleConfirm(req: Request, db: EmailDb, mailer: Mailer | 
     unsubscribe_token_hash: await sha256HexEmail(unsubToken),
   });
   if (mailer) {
-    const base = options.functionsBase ?? FUNCTIONS_BASE;
-    const unsubscribeUrl = `${base}/unsubscribe?token=${unsubToken}`;
+    const base = options.siteBase ?? SITE_BASE;
+    const unsubscribeUrl = `${base}/unsubscribe/?token=${unsubToken}`;
     const recipientHash = await sha256HexEmail(sub.email);
     await sendCapped(db, mailer, {
       to: sub.email,
@@ -649,17 +687,21 @@ export async function handleConfirm(req: Request, db: EmailDb, mailer: Mailer | 
       text: `Welcome to The AI Fact. Once a week we send verified AI tool facts: free limits, pricing changes and commercial-use traps, checked against official sources.\n\nUnsubscribe at any time: ${unsubscribeUrl}`,
       html: `<p>Welcome to <strong>The AI Fact</strong>.</p><p>Once a week we send verified AI tool facts: free limits, pricing changes and commercial-use traps, checked against official sources.</p><p style="font-size:13px;color:#555">No longer want these emails? <a href="${unsubscribeUrl}">Unsubscribe</a>.</p>`,
       unsubscribeUrl,
+      // One-click POST must hit the function; a static page cannot process it.
+      unsubscribeHeaderUrl: `${options.functionsBase ?? FUNCTIONS_BASE}/unsubscribe?token=${unsubToken}`,
     }, options).catch(() => "failed");
   }
-  return page("Subscription confirmed", "Thank you. You are now subscribed to The AI Fact weekly digest.");
+  return respond(req, "confirmed", "Subscription confirmed", "Thank you. You are now subscribed to The AI Fact weekly digest.");
 }
 
 export async function handleUnsubscribe(req: Request, db: EmailDb, options: EmailOptions = {}): Promise<Response> {
+  const pre = preflight(req);
+  if (pre) return pre;
   const now = options.now ?? new Date();
-  const token = tokenFrom(req);
-  if (!validTokenShape(token)) return page("Link not valid", "This unsubscribe link is not valid.");
+  const token = await tokenFrom(req);
+  if (!validTokenShape(token)) return respond(req, "invalid", "Link not valid", "This unsubscribe link is not valid.");
   const sub = await db.getSubscriberByUnsubscribeHash(await sha256HexEmail(token));
-  if (!sub) return page("Link not valid", "This unsubscribe link is not valid or has already been used.");
+  if (!sub) return respond(req, "invalid", "Link not valid", "This unsubscribe link is not valid or has already been used.");
   await db.updateSubscriber(sub.email, {
     status: "unsubscribed",
     unsubscribed_at: now.toISOString(),
@@ -668,9 +710,8 @@ export async function handleUnsubscribe(req: Request, db: EmailDb, options: Emai
     confirmation_expires_at: null,
   });
   await db.addSuppression(sub.email, "unsubscribe");
-  return page("Unsubscribed", "You have been unsubscribed and will not receive further emails from The AI Fact.");
+  return respond(req, "unsubscribed", "Unsubscribed", "You have been unsubscribed and will not receive further emails from The AI Fact.");
 }
-
 
 // Production database adapter for the public-form Edge Functions
 // (Phase 1, Task 05B, Point 5 corrections).
@@ -897,7 +938,6 @@ export function emailAdapterFromEnv(env: Record<string, string | undefined>): Em
   }
   return createEmailAdapter({ url, serviceRoleKey });
 }
-
 
 const env = () => ({ SUPABASE_URL: Deno.env.get("SUPABASE_URL"), SUPABASE_SERVICE_ROLE_KEY: Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") });
 

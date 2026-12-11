@@ -107,7 +107,7 @@ test("confirm flow: confirms once, sends one welcome, replay is harmless", async
   assert.equal(db.subs.get("h@example.com").status, "confirmed");
   assert.equal(mailer.sent.length, 2);
   assert.match(mailer.sent[1].subject, /Welcome/);
-  assert.ok(mailer.sent[1].unsubscribeUrl.includes("/unsubscribe?token="));
+  assert.ok(mailer.sent[1].unsubscribeUrl.startsWith("https://www.theaifact.com/unsubscribe/?token="));
   const replay = await handleConfirm(req, db, mailer, { now: NOW });
   assert.match(await replay.text(), /not valid or has already been used/);
   assert.equal(mailer.sent.length, 2, "no second welcome");
@@ -171,4 +171,34 @@ test("newsletter handler: hook failure still returns generic success", async () 
     },
   );
   assert.deepEqual(res, { status: 200, body: { ok: true } });
+});
+
+test("email links point at static site pages, not Edge Functions", async () => {
+  const db = makeDb(); db.add("m@example.com");
+  const mailer = makeMailer();
+  await startDoubleOptIn("m@example.com", null, db, mailer, { now: NOW });
+  assert.ok(mailer.sent[0].text.includes("https://www.theaifact.com/confirm/?token="));
+  assert.ok(!mailer.sent[0].text.includes("supabase.co"));
+});
+
+test("JSON body token with Accept json returns JSON and CORS headers", async () => {
+  const db = makeDb(); db.add("n@example.com");
+  const mailer = makeMailer();
+  await startDoubleOptIn("n@example.com", null, db, mailer, { now: NOW });
+  const token = tokenFromUrl(mailer.sent[0].text.match(/https:\/\/\S+/)[0]);
+  const res = await handleConfirm(new Request("https://example.test/confirm-subscription", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json", Origin: "https://www.theaifact.com" },
+    body: JSON.stringify({ token }),
+  }), db, mailer, { now: NOW });
+  assert.match(res.headers.get("content-type"), /application\/json/);
+  assert.equal(res.headers.get("access-control-allow-origin"), "https://www.theaifact.com");
+  const data = await res.json();
+  assert.equal(data.ok, true);
+  assert.equal(data.code, "confirmed");
+  const pre = await handleUnsubscribe(new Request("https://example.test/unsubscribe", {
+    method: "OPTIONS", headers: { Origin: "https://www.theaifact.com" },
+  }), db, { now: NOW });
+  assert.equal(pre.status, 204);
+  assert.equal(pre.headers.get("access-control-allow-origin"), "https://www.theaifact.com");
 });
