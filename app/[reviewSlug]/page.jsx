@@ -77,6 +77,19 @@ export default function ToolReview({ params }) {
         <strong>Best for:</strong> {tool.bestFor}
       </p>
 
+
+      {["cursor","chatgpt","claude","midjourney","runway","elevenlabs","grammarly","canva","notion-ai","perplexity"].includes(tool.slug) && (
+        <>
+          <h2>Should you pay for {tool.name}?</h2>
+          <p>
+            Start free if the free plan covers your real workload: {tool.freeShort}. Pay only when you hit that limit regularly. First paid plan: {tool.paidLabel}. Commercial use on free: {tool.commLabel}. The catch to check first: {tool.catchText}
+          </p>
+          <p>
+            Compare <a href={`/alternatives/${tool.slug}/`}>{tool.name} alternatives</a> before paying.
+          </p>
+        </>
+      )}
+
       <h2>Free plan</h2>
       <p>
         <strong>Free:</strong> {tool.freeShort}
