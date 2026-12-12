@@ -2,6 +2,7 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { stats } from "../lib/data";
 import BackToTop from "../components/BackToTop";
+import NewsletterBox from "../components/NewsletterBox";
 import ShareButtons from "../components/ShareButtons";
 
 export const metadata = {
@@ -66,6 +67,7 @@ gtag('config', 'G-TSTM8FKTDH');`,
               </div>
             </div>
             <a href="/price-changes/">Price changes</a>
+            <a href="/saved/">Saved</a>
             <a className="nav-submit" href="/submit-a-tool/">
               Submit a tool
             </a>
@@ -143,6 +145,7 @@ gtag('config', 'G-TSTM8FKTDH');`,
             text="The AI Fact: verified free limits, first paid prices, and commercial-use facts for 494 AI tools."
             label="Share this directory"
           />
+          <NewsletterBox source="footer" />
           <div className="footer-bottom">
             <p>
               &copy; 2026 The AI Fact &middot; theaifact.com
