@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { READY_STACKS } from "../lib/derived";
 import { lastChecked } from "../lib/data";
 import NewsletterBox from "./NewsletterBox";
+import { stackSummary } from "../lib/product";
 
 function emptySlot(n) {
   return { role: `Slot ${n}`, slug: "" };
@@ -24,21 +25,7 @@ export default function StackBuilderClient({ tools }) {
 
   const members = slots.map((s) => (s.slug ? bySlug[s.slug] : null));
 
-  const paidMembers = members.filter((t) => t && !t.hasFree);
-  const blockedMembers = members.filter(
-    (t) => t && t.commStatus === "no"
-  );
-  const allFree = members.length > 0 && members.every((t) => t && t.hasFree);
-
-  const totalLine = useMemo(() => {
-    if (members.length === 0) return "Add tools to your stack.";
-    if (allFree) return "Total: $0 a month. Every tool in this stack has a free plan.";
-    return (
-      "Total: not $0. Paid members: " +
-      paidMembers.map((t) => `${t.name} (${t.paidLabel})`).join(", ") +
-      ". Free members cost $0."
-    );
-  }, [allFree, paidMembers, members.length]);
+  const { blockedMembers, unknownCommMembers, totalLine } = stackSummary(members);
 
   function loadStack(stack) {
     setGoal(stack.name);
@@ -165,6 +152,14 @@ export default function StackBuilderClient({ tools }) {
           <strong>Watch out:</strong>{" "}
           {blockedMembers.map((t) => t.name).join(", ")} ban commercial use
           on the free plan. Do not sell work made with their free plans.
+        </div>
+      )}
+
+      {unknownCommMembers.length > 0 && (
+        <div className="warning">
+          <strong>Check first:</strong>{" "}
+          {unknownCommMembers.map((t) => t.name).join(", ")} do not clearly
+          state commercial use on the free plan. Unknown is not permission.
         </div>
       )}
 

@@ -1,16 +1,18 @@
 "use client";
 
 import { useState } from "react";
+import { comparePath } from "../lib/product";
 
 export default function ComparePicker({ tools }) {
   const [a, setA] = useState("chatgpt");
   const [b, setB] = useState("claude");
   const [c, setC] = useState("");
 
+  const [error, setError] = useState("");
   function go() {
-    if (!a || !b || a === b) return;
-    const parts = c && c !== a && c !== b ? [a, b, c] : [a, b];
-    window.location.href = `/compare/${parts.join("-vs-")}/`;
+    const path = comparePath(a, b, c);
+    if (!path) { setError("Pick two different tools to compare."); return; }
+    window.location.href = path;
   }
 
   function options(exclude) {
@@ -66,6 +68,8 @@ export default function ComparePicker({ tools }) {
       <button className="btn" onClick={go}>
         Compare
       </button>
+      {error && <p role="alert">{error}</p>}
+      <p className="muted">The comparison URL is shareable: it names the tools being compared.</p>
     </section>
   );
 }

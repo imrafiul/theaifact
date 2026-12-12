@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { scoreTool } from "../lib/derived";
+import { quizPool } from "../lib/product";
 import { lastChecked } from "../lib/data";
 import NewsletterBox from "./NewsletterBox";
 
@@ -42,7 +43,7 @@ const QUIZ_FAQS = [
   },
   {
     q: "What if I will sell what I make?",
-    a: "Tools whose free plan bans commercial use are removed from your results, so your matches are safe to monetise on free.",
+    a: "Only tools whose free plan clearly allows commercial use are shown. Tools that ban it, or do not state it clearly, are removed.",
   },
   {
     q: "Are the prices in the results current?",
@@ -63,12 +64,7 @@ export default function QuizClient({ tools }) {
 
   const results = useMemo(() => {
     if (step < 3) return null;
-    let pool = tools.filter((t) => t.category === q1);
-    if (q3 === "free") pool = pool.filter((t) => t.hasFree);
-    if (q2 === "sell")
-      pool = pool.filter((t) => t.commStatus !== "no");
-    if (q3 === "cheap")
-      pool = pool.filter((t) => t.hasFree || (t.paidNum > 0 && t.paidNum <= 20));
+    const pool = quizPool(tools, { category: q1, sell: q2 === "sell", budget: q3 });
     const ranked = [...pool].sort(
       (a, b) => scoreTool(b) - scoreTool(a) || a.name.localeCompare(b.name)
     );

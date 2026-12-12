@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { ToolCard } from "./ToolCard";
+import { directoryFilter } from "../lib/product";
 
 const PAGE = 24;
 
@@ -10,28 +11,14 @@ export default function DirectoryBrowser({ tools, categories }) {
   const [category, setCategory] = useState("All");
   const [freeOnly, setFreeOnly] = useState(false);
   const [commercialOk, setCommercialOk] = useState(false);
+  const [noCard, setNoCard] = useState(false);
+  const [sort, setSort] = useState("default");
   const [shown, setShown] = useState(PAGE);
 
-  const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return tools.filter((t) => {
-      if (category !== "All" && t.category !== category) return false;
-      if (freeOnly && !t.hasFree) return false;
-      if (
-        commercialOk &&
-        !(t.commStatus === "yes" || t.commStatus === "yes-caveat")
-      )
-        return false;
-      if (
-        q &&
-        !`${t.name} ${t.tagline} ${t.bestFor} ${t.category}`
-          .toLowerCase()
-          .includes(q)
-      )
-        return false;
-      return true;
-    });
-  }, [tools, query, category, freeOnly, commercialOk]);
+  const filtered = useMemo(
+    () => directoryFilter(tools, { query, category, freeOnly, commercialOk, noCard, sort }),
+    [tools, query, category, freeOnly, commercialOk, noCard, sort]
+  );
 
   const visible = filtered.slice(0, shown);
   const total = filtered.length;
@@ -91,6 +78,30 @@ export default function DirectoryBrowser({ tools, categories }) {
           />{" "}
           Commercial use on free
         </label>
+        <label>
+          <input
+            type="checkbox"
+            checked={noCard}
+            onChange={(e) => {
+              setNoCard(e.target.checked);
+              resetShown();
+            }}
+          />{" "}
+          No card required
+        </label>
+        <select
+          value={sort}
+          onChange={(e) => {
+            setSort(e.target.value);
+            resetShown();
+          }}
+          aria-label="Sort tools"
+        >
+          <option value="default">Sort: featured</option>
+          <option value="name">Sort: name A to Z</option>
+          <option value="cheapest">Sort: cheapest paid plan</option>
+          <option value="checked">Sort: recently checked</option>
+        </select>
       </div>
       <p className="muted">
         Showing {visible.length} of {total} tools.

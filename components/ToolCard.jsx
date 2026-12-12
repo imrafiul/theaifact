@@ -1,4 +1,5 @@
 import { initials } from "../lib/data";
+import ShortlistButton from "./ShortlistButton";
 
 // A card shows a "Watch out:" line only where a real catch applies: no free
 // plan, a commercial ban on free, or a one-time credit pot that never refills.
@@ -78,7 +79,8 @@ export function ToolCard({ tool }) {
       <p className="meta">Facts checked {tool.lastChecked}</p>
       <a className="btn" href={`/${tool.slug}-review/`}>
         Full facts
-      </a>
+      </a>{" "}
+      <ShortlistButton slug={tool.slug} name={tool.name} />
     </article>
   );
 }

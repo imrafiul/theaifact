@@ -2,6 +2,7 @@ import { tools, getTool, readingMinutes, reviewUrl } from "../../lib/data";
 import { attractiveTitle, toolFaqs, quickAnswer } from "../../lib/derived";
 import { LogoTile } from "../../components/ToolCard";
 import ShareButtons from "../../components/ShareButtons";
+import { reviewDecision } from "../../lib/product";
 
 export function generateStaticParams() {
   return tools.map((t) => ({ reviewSlug: `${t.slug}-review` }));
@@ -78,17 +79,24 @@ export default function ToolReview({ params }) {
       </p>
 
 
-      {["cursor","chatgpt","claude","midjourney","runway","elevenlabs","grammarly","canva","notion-ai","perplexity"].includes(tool.slug) && (
+      {(() => { const d = reviewDecision(tool); return (
         <>
           <h2>Should you pay for {tool.name}?</h2>
+          <ul>
+            <li><strong>Who should use it:</strong> {d.whoShouldUse}</li>
+            <li><strong>Who should avoid paying:</strong> {d.whoShouldAvoidPaying}</li>
+            <li><strong>Free versus paid:</strong> {d.freeVsPaid}</li>
+            <li><strong>Limits and hidden costs:</strong> {d.limitsAndCatch}</li>
+            <li><strong>Card required for free:</strong> {d.cardRequired}</li>
+            <li><strong>Commercial use on free:</strong> {d.commercialUse}</li>
+          </ul>
           <p>
-            Start free if the free plan covers your real workload: {tool.freeShort}. Pay only when you hit that limit regularly. First paid plan: {tool.paidLabel}. Commercial use on free: {tool.commLabel}. The catch to check first: {tool.catchText}
-          </p>
-          <p>
-            Compare <a href={`/alternatives/${tool.slug}/`}>{tool.name} alternatives</a> before paying.
+            Evidence: <a href={d.pricingUrl} rel="noopener noreferrer">official pricing page</a>,
+            facts checked {d.lastChecked}. Compare{" "}
+            <a href={d.alternativesPath}>{tool.name} alternatives</a> before paying.
           </p>
         </>
-      )}
+      ); })()}
 
       <h2>Free plan</h2>
       <p>
