@@ -10,3 +10,4 @@ Automation: daily backup 04:00, backup check 05:00, new-tool watch about 09:06,
 catalog report Mon/Thu, weekly content batch Wed, monthly growth report 2nd,
 weekly Drive upload Sunday with approval. All Asia/Dhaka.
 Reports in GitHub repo imrafiul/theaifact docs/ folder. No credentials in this file.
+Programmatic SEO engine prepared locally 12 Dec 2026: 28-article initial batch, weekly batch approval, 2+2/day schedule design, not deployed.

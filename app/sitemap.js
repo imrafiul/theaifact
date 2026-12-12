@@ -4,6 +4,7 @@
 
 import { tools, siteUrl, stats } from "../lib/data";
 import { COMPARE_PAIRS, COMPARE_TRIPLES, JOBS } from "../lib/derived";
+import articles from "../data/articles.json";
 
 export const dynamic = "force-static";
 
@@ -70,6 +71,11 @@ export default function sitemap() {
       changeFrequency: "monthly",
       priority: 0.7,
     });
+  }
+
+  for (const a of articles) {
+    const base = a.section === "best-for" ? "best-for" : "free-ai-tools-for";
+    entries.push({ url: `${siteUrl}/${base}/${a.slug}/`, lastModified: a.modifiedDate, changeFrequency: "monthly", priority: 0.7 });
   }
 
   for (const page of SECTION_PAGES) {
