@@ -1,0 +1,229 @@
+{
+  "prepared": "2026-12-12",
+  "status": "local only, not published",
+  "batch": [
+    {
+      "slug": "blogseo",
+      "name": "BlogSEO",
+      "score": 7,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown",
+        "empty alternatives list"
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "slug": "clousd",
+      "name": "Clousd",
+      "score": 7,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown",
+        "empty alternatives list"
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "slug": "uscale",
+      "name": "uscale",
+      "score": 7,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown",
+        "empty alternatives list"
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "slug": "aera",
+      "name": "Aera",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "slug": "arcdemo",
+      "name": "ArcDemo",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "slug": "autx",
+      "name": "AUTX",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "slug": "earmark",
+      "name": "Earmark",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "slug": "fayna",
+      "name": "Fayna",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "slug": "gomind",
+      "name": "Gomind",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "slug": "hicreator",
+      "name": "hiCreator",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "slug": "holr",
+      "name": "holr",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "slug": "localhero-ai",
+      "name": "Localhero.ai",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "slug": "mareel-ai",
+      "name": "Mareel AI",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "slug": "mimiczip",
+      "name": "MimicZip",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "slug": "rootkey-mcp",
+      "name": "ROOTKey MCP",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "slug": "scichat-ai",
+      "name": "SciChat.ai",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-03"
+    },
+    {
+      "slug": "storylink",
+      "name": "Storylink",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "slug": "wick",
+      "name": "Wick",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "slug": "willow",
+      "name": "Willow",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-09"
+    },
+    {
+      "slug": "wondering",
+      "name": "Wondering",
+      "score": 6,
+      "reasons": [
+        "no logo",
+        "no website",
+        "commercial use unknown"
+      ],
+      "lastChecked": "2026-12-09"
+    }
+  ]
+}

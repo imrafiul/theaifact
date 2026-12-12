@@ -1,4 +1,5 @@
-import { tools, getTool, readingMinutes, reviewUrl } from "../../lib/data";
+import { tools, getTool, readingMinutes, reviewUrl, siteUrl } from "../../lib/data";
+import { reviewJsonLd } from "../../lib/growth";
 import { attractiveTitle, toolFaqs, quickAnswer } from "../../lib/derived";
 import { LogoTile } from "../../components/ToolCard";
 import ShareButtons from "../../components/ShareButtons";
@@ -42,6 +43,7 @@ export default function ToolReview({ params }) {
 
   return (
     <article>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewJsonLd(tool, siteUrl)) }} />
       <p className="breadcrumb">
         <a href="/">Home</a> / <a href="/#directory">Directory</a> /{" "}
         {tool.category} / {tool.name} Review
@@ -94,6 +96,11 @@ export default function ToolReview({ params }) {
             Evidence: <a href={d.pricingUrl} rel="noopener noreferrer">official pricing page</a>,
             facts checked {d.lastChecked}. Compare{" "}
             <a href={d.alternativesPath}>{tool.name} alternatives</a> before paying.
+          </p>
+          <p>
+            Check <a href="/commercial-use-checker/">commercial-use rights</a>, estimate
+            your <a href="/subscription-cost-calculator/">subscription cost</a>, or find{" "}
+            <a href="/alternative-finder/">alternatives by budget</a>.
           </p>
         </>
       ); })()}
