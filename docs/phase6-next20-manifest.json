@@ -1,0 +1,173 @@
+{
+  "prepared": "2026-12-12",
+  "status": "manifest only, not published",
+  "rows": [
+    {
+      "slug": "blogseo",
+      "source": "https://apps.shopify.com/blogseo",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Ambition $97/mo",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "clousd",
+      "source": "https://clousd.com/pricing/",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Pay as you go $0.004/min",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "uscale",
+      "source": "https://app.uscale.ai/auto-repair-marketing",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "$29.99/mo",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "aera",
+      "source": "https://www.getaera.app/pricing",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Pro $20/mo",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "arcdemo",
+      "source": "https://arcdemo.io/pricing",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Pro $29/editor/mo",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "autx",
+      "source": "https://autx.ai",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Full report $49 one-time",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "earmark",
+      "source": "https://www.tryearmark.com/",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Pro $20/mo",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "fayna",
+      "source": "https://fayna.ai/pricing",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Paid extras, price not stated",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "gomind",
+      "source": "https://gominddb.ai/en/pricing",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Starter $29/mo",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "hicreator",
+      "source": "https://hicreator.ai/en/pricing",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Plus $59/mo",
+      "result": "change proposed",
+      "changes": [
+        {
+          "field": "paidLabel",
+          "from": "Plus $59/mo",
+          "to": "Light $19/mo",
+          "evidence": "Official pricing page lists Light $19/month as cheapest paid plan"
+        }
+      ]
+    },
+    {
+      "slug": "holr",
+      "source": "https://holr.ai/plans",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Starter $9.99/mo",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "localhero-ai",
+      "source": "https://localhero.ai/pricing",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Starter $29/mo",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "mareel-ai",
+      "source": "https://mareel.ai/pricing",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Starter $15/mo",
+      "result": "source failure, no readable pricing text, no change",
+      "changes": []
+    },
+    {
+      "slug": "mimiczip",
+      "source": "https://mimiczip.com/car-shootout",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "1 video $6.99 one-time",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "rootkey-mcp",
+      "source": "https://rootkey.ai/platform/pricing",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Pro EUR 199/mo excl. VAT",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "scichat-ai",
+      "source": "https://scichat.ai/pricing",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Starter (price not published on the official pricing page)",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "storylink",
+      "source": "https://storylink.pro",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Pro $190/yr (about $15.83/mo billed annually)",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "wick",
+      "source": "https://apps.apple.com/us/app/wick-ai-trading-chart-analysis/id6794272531",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Wick Pro $8.99/week",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "willow",
+      "source": "https://willowvoice.com/pricing",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Pro $15/mo",
+      "result": "confirmed unchanged",
+      "changes": []
+    },
+    {
+      "slug": "wondering",
+      "source": "https://wondering.app/compare/nerdsip",
+      "checked": "2026-12-12",
+      "paidLabel_catalog": "Pro $14.99/mo",
+      "result": "confirmed unchanged",
+      "changes": []
+    }
+  ]
+}

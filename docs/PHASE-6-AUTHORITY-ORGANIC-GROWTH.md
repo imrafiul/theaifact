@@ -136,3 +136,27 @@ docs/phase6-next20-batch.json
 
 Note: app/[reviewSlug]/page.jsx in this clone may also carry earlier
 deployed changes; push current file content, do not revert.
+
+## Phase 6 completion addendum (12 December 2026)
+
+### 20-page batch verification
+All 20 tools rechecked against official pricing or listing pages on 12 December 2026. Exact manifest: docs/phase6-next20-manifest.json. Result: 19 of 20 paid labels confirmed unchanged; 1 change proposed (hicreator paidLabel Plus $59/mo to Light $19/mo, the cheapest paid plan on the official pricing page). Free, card and commercial fields confirmed as recorded; commercial use remains unknown for all 20 and stays unknown. Mareel AI pricing page returned no readable text, recorded as source failure, no change. Website and logo remain null for all 20 (initials fallback); decision section is already live for all tools, so no content publish is needed beyond the one manifest field change, which needs catalog approval before production.
+
+### Baselines (12 December 2026)
+- GSC www: sitemap Success, 1,407 discovered, indexing report still processing at 24h checkpoint, no manual action or security issues.
+- GSC apex (old data): 1 indexed, 98 not indexed.
+- Bing: unknown, no data recorded locally.
+- GA4: unknown locally, no export available in this workspace.
+- Subscribers: 2 confirmed. Catalog: 673 tools, 473 logos, 12 price-history records.
+
+### Weekly content optimization workflow (proposal, cron not created here)
+Weekly, Monday 11:30 Asia/Dhaka, report-only: take next 20 from growth queue, reverify against official sources, produce exact manifest, request consolidated approval, never auto-publish. Cron body proposal: "theaifact weekly content optimization: run growth audit, pick next 20 weak pages, verify free/paid/card/commercial/website/logo against official sources, write manifest with source and date, unknown stays unknown, report for approval. No production changes, no paid tools."
+
+### Gaps and deferred
+- Keyword volume, Bing and GA4 baselines unavailable locally.
+- 363 weak-linked reviews, 36 empty alternatives lists, 200 logo fallbacks remain.
+- Backlink, topical and AI search strategies are queues, not outcomes.
+- Next-20 website/logo metadata still missing.
+
+### Phase 7
+DEFERRED. Revenue readiness complete (Phase 3 Stage 04), activation pending sufficient traffic and explicit approval. Vercel Hobby unchanged, affiliate, ads, sponsored, payments and auto-publish disabled.
