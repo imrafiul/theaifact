@@ -1,7 +1,8 @@
 import articles from "../../../data/articles.json";
 import { siteUrl } from "../../../lib/data";
 import { ArticleGuide } from "../../../components/ArticleGuide";
-const list = articles.filter((a) => a.section === "free-by-job");
+const today = new Date().toISOString().slice(0, 10);
+const list = articles.filter((a) => a.section === "free-by-job" && (a.published || a.publishDate <= today));
 export function generateStaticParams() { return list.map((a) => ({ slug: a.slug })); }
 export function generateMetadata({ params }) {
   const a = list.find((x) => x.slug === params.slug);

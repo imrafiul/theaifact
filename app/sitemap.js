@@ -73,7 +73,8 @@ export default function sitemap() {
     });
   }
 
-  for (const a of articles) {
+  const today = new Date().toISOString().slice(0, 10);
+  for (const a of articles.filter((x) => x.published || x.publishDate <= today)) {
     const base = a.section === "best-for" ? "best-for" : "free-ai-tools-for";
     entries.push({ url: `${siteUrl}/${base}/${a.slug}/`, lastModified: a.modifiedDate, changeFrequency: "monthly", priority: 0.7 });
   }
