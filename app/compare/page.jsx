@@ -1,4 +1,4 @@
-import { tools, getTool, stats } from "../../lib/data";
+import { pickerTools, getTool, stats } from "../../lib/data";
 import { COMPARE_PAIRS, COMPARE_TRIPLES } from "../../lib/derived";
 import ComparePicker from "../../components/ComparePicker";
 import ShareButtons from "../../components/ShareButtons";
@@ -24,7 +24,7 @@ export default function CompareIndex() {
         label="Share this page"
       />
 
-      <ComparePicker tools={tools} />
+      <ComparePicker tools={pickerTools} />
 
       <h2>Popular comparisons</h2>
       <ul>

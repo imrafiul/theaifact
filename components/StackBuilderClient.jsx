@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { READY_STACKS } from "../lib/derived";
-import { lastChecked } from "../lib/data";
+import { lastChecked } from "../lib/shared";
 import NewsletterBox from "./NewsletterBox";
 import { stackSummary } from "../lib/product";
 

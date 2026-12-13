@@ -1,7 +1,7 @@
 // Share buttons: X, Facebook, LinkedIn, WhatsApp. Plain share links that
 // open the network's share page for the given theaifact.com URL.
 // No em dash anywhere in this file.
-import { siteUrl } from "../lib/data";
+import { siteUrl } from "../lib/shared";
 
 const ICONS = {
   X: (

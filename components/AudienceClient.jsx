@@ -1,6 +1,5 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
-import { tools, categories } from "../lib/data";
 import { SHORTLIST_KEY, parseShortlist, toggleShortlist } from "../lib/product";
 import {
   SAVED_COMPARISONS_KEY, ALERT_PREFS_KEY, TOPIC_PREFS_KEY, INTERESTS_KEY,
@@ -14,7 +13,7 @@ function read(key, parse, fallback) {
 }
 function write(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} }
 
-export default function AudienceClient() {
+export default function AudienceClient({ tools, categories }) {
   const [slugs, setSlugs] = useState([]);
   const [comparisons, setComparisons] = useState([]);
   const [alerts, setAlerts] = useState({ enabled: false, fields: [], slugs: [] });

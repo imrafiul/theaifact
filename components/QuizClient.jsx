@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import { scoreTool } from "../lib/derived";
 import { quizPool } from "../lib/product";
-import { lastChecked } from "../lib/data";
+import { lastChecked } from "../lib/shared";
 import NewsletterBox from "./NewsletterBox";
 
 const Q1 = [

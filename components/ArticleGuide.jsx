@@ -1,10 +1,9 @@
 import { siteUrl } from "../lib/data";
+import { homeBreadcrumb } from "../lib/breadcrumb";
 export function ArticleGuide({ article }) {
   const base = article.section === "best-for" ? "best-for" : "free-ai-tools-for";
   const url = `${siteUrl}/${base}/${article.slug}/`;
-  const jsonLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
-    { "@type": "ListItem", position: 2, name: article.title, item: url } ] };
+  const jsonLd = homeBreadcrumb(siteUrl, article.title, `/${base}/${article.slug}/`);
   return (<article>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     <p className="breadcrumb"><a href="/">Home</a> / {article.title}</p>

@@ -1,3 +1,4 @@
+import { homeBreadcrumb } from "../../lib/breadcrumb";
 import { JOBS } from "../../lib/derived";
 import { stats, siteUrl } from "../../lib/data";
 
@@ -10,6 +11,7 @@ export const metadata = {
 export default function FreeByJobIndex() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeBreadcrumb(siteUrl, "Free AI Tools by Job", "/free-ai-tools/")) }} />
       <h1>Free AI Tools by Job</h1>
       <p>
         Pick a job to see tools with real free plans. Trials are named

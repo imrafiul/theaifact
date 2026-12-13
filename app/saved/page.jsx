@@ -1,5 +1,5 @@
 import AudienceClient from "../../components/AudienceClient";
-import { siteUrl } from "../../lib/data";
+import { siteUrl, audienceTools, categories } from "../../lib/data";
 
 export const metadata = {
   title: "Saved tools and watchlist | The AI Fact",
@@ -13,7 +13,7 @@ export default function SavedPage() {
     <section className="hero">
       <h1>Saved tools and watchlist</h1>
       <p>Account-free and private: everything on this page is stored only in your browser.</p>
-      <AudienceClient />
+      <AudienceClient tools={audienceTools} categories={categories} />
     </section>
   );
 }

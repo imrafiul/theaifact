@@ -1,3 +1,4 @@
+import { breadcrumbJsonLd } from "../../../lib/breadcrumb";
 import { tools, lastChecked, siteUrl } from "../../../lib/data";
 import { JOBS, jobTools } from "../../../lib/derived";
 import { ToolCard } from "../../../components/ToolCard";
@@ -39,6 +40,7 @@ export default function FreeByJob({ params }) {
 
   return (
     <article>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd([{ name: "Home", item: `${siteUrl}/` }, { name: "Free AI Tools by Job", item: `${siteUrl}/free-ai-tools/` }, { name: job.label, item: `${siteUrl}/free-ai-tools/${job.slug}/` }])) }} />
       <p className="breadcrumb">
         <a href="/">Home</a> / Free by job / {job.label}
       </p>

@@ -1,4 +1,6 @@
-import { tools } from "../../lib/data";
+import { quizTools } from "../../lib/data";
+import { siteUrl } from "../../lib/shared";
+import { homeBreadcrumb } from "../../lib/breadcrumb";
 import QuizClient from "../../components/QuizClient";
 
 export const metadata = {
@@ -8,5 +10,5 @@ export const metadata = {
 };
 
 export default function ToolFinderPage() {
-  return <QuizClient tools={tools} />;
+  return (<><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeBreadcrumb(siteUrl, "Tool Finder Quiz", "/tool-finder/")) }} /><QuizClient tools={quizTools} /></>);
 }

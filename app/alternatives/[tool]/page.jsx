@@ -1,3 +1,4 @@
+import { homeBreadcrumb } from "../../../lib/breadcrumb";
 import { tools, getTool, siteUrl } from "../../../lib/data";
 import { ToolCard } from "../../../components/ToolCard";
 
@@ -34,6 +35,7 @@ export default function Alternatives({ params }) {
 
   return (
     <article>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeBreadcrumb(siteUrl, `${tool.name} Alternatives`, `/alternatives/${tool.slug}/`)) }} />
       <p className="breadcrumb">
         <a href="/">Home</a> / Alternatives / {tool.name}
       </p>

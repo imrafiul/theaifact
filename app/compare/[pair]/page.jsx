@@ -1,3 +1,4 @@
+import { breadcrumbJsonLd } from "../../../lib/breadcrumb";
 import { getTool } from "../../../lib/data";
 import {
   COMPARE_PAIRS,
@@ -51,6 +52,7 @@ export default function ComparePage({ params }) {
 
   return (
     <article>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd([{ name: "Home", item: "https://www.theaifact.com/" }, { name: "Compare", item: "https://www.theaifact.com/compare/" }, { name: names.join(" vs "), item: `https://www.theaifact.com/compare/${params.pair}/` }])) }} />
       <p className="breadcrumb">
         <a href="/">Home</a> / <a href="/compare/">Compare</a> /{" "}
         {names.join(" vs ")}

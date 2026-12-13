@@ -1,4 +1,5 @@
-import { tools, lastChecked } from "../lib/data";
+import { tools, lastChecked, siteUrl } from "../lib/data";
+import { homeBreadcrumb } from "../lib/breadcrumb";
 import { AUDIENCES, rankForAudience } from "../lib/derived";
 import { ToolCard } from "./ToolCard";
 
@@ -43,6 +44,7 @@ export function BestForGuide({ audienceSlug }) {
 
   return (
     <article>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeBreadcrumb(siteUrl, `Best for ${aud.label}`, `/best-free-ai-tools-for-${aud.slug}/`)) }} />
       <p className="breadcrumb">
         <a href="/">Home</a> / Best for {aud.label}
       </p>

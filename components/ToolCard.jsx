@@ -1,4 +1,4 @@
-import { initials } from "../lib/data";
+import { initials } from "../lib/shared";
 import ShortlistButton from "./ShortlistButton";
 
 // A card shows a "Watch out:" line only where a real catch applies: no free

@@ -1,5 +1,7 @@
 import {
   tools,
+  slimTools,
+  slimTool,
   categories,
   stats,
   getTool,
@@ -19,7 +21,7 @@ import WhatsNew from "../components/WhatsNew";
 import NewsletterBox from "../components/NewsletterBox";
 
 export default function Home() {
-  const whatsNew = WHATS_NEW_SLUGS.map(getTool).filter(Boolean);
+  const whatsNew = WHATS_NEW_SLUGS.map(getTool).filter(Boolean).map(slimTool);
   const firstPairs = COMPARE_PAIRS.slice(0, 12);
   const latestMonth = tools
     .map((t) => (t.addedAt || "").slice(0, 7))
@@ -59,7 +61,7 @@ export default function Home() {
 
       <NewsletterBox source="homepage" />
 
-      <DirectoryBrowser tools={tools} categories={categories} />
+      <DirectoryBrowser tools={slimTools} categories={categories} />
 
       <WhatsNew tools={whatsNew} />
 

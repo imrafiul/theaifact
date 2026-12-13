@@ -1,3 +1,4 @@
+import { homeBreadcrumb } from "../../lib/breadcrumb";
 import { siteUrl } from "../../lib/data";
 import { ApiCalculator } from "../../components/InteractiveTools";
 
@@ -10,6 +11,7 @@ export const metadata = {
 export default function Page() {
   return (
     <section className="hero">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeBreadcrumb(siteUrl, "AI API Cost Calculator", "/api-cost-calculator/")) }} />
       <h1>AI API Cost Calculator</h1>
       <p>Estimate monthly API cost from input tokens, output tokens and request volume across OpenAI, Anthropic and Google models with official pricing sources.</p>
       <ApiCalculator  />
