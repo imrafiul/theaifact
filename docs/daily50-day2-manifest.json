@@ -1,0 +1,3430 @@
+{
+ "pilot": "daily50",
+ "day": 2,
+ "date": "2026-12-13",
+ "status": "prepared, not published, awaiting consolidated batch approval",
+ "catalogBefore": 723,
+ "catalogAfterIfApproved": 773,
+ "metrics": {
+  "discovered": 108,
+  "initialCandidates": 100,
+  "substitutesChecked": 8,
+  "duplicates": 0,
+  "rejected": 36,
+  "verified": 72,
+  "selected": 50,
+  "reserveVerifiedNotSelected": 22,
+  "byCategory": {
+   "Productivity": 10,
+   "Chat & Writing": 5,
+   "Research": 1,
+   "Image & Design": 6,
+   "Presentations": 2,
+   "Video & Audio": 9,
+   "Meetings & Transcription": 2,
+   "Developer Tools": 3,
+   "Developer APIs": 4,
+   "Marketing & SEO": 6,
+   "Automation & Agents": 1,
+   "Translation": 1
+  }
+ },
+ "qa": {
+  "validator": "scripts/sync-lib/qa-validate.mjs validateCandidateImport",
+  "errors": 0,
+  "warnings": 3,
+  "detail": {
+   "errors": [],
+   "warnings": [
+    "pre-existing: duplicate officialUrl (normalized) \"https://claude.com/pricing\" is shared by claude, claude-code.",
+    "pre-existing: duplicate officialUrl (normalized) \"https://devin.ai/pricing\" is shared by devin, windsurf.",
+    "pre-existing: duplicate officialUrl (normalized) \"https://huggingface.co/pricing\" is shared by hugging-face, huggingchat."
+   ],
+   "summary": {
+    "existing": 723,
+    "candidates": 50,
+    "merged": 773,
+    "candidateAlternativeRefs": 150,
+    "categories": 12
+   }
+  }
+ },
+ "caveats": [
+  "Substitutes added for rejected candidates, each checked as missing from the 723-tool catalog first: Bear (for Reflect), GitBook, Originality.ai and Joplin. Dynalist and Logseq were considered but not included because no official-domain price was verified for them.",
+  "Coda pricing now presents the product as Superhuman Docs, so the record is named Coda (Superhuman Docs) with slug coda.",
+  "Confluence and Jira displayed prices are Atlassian calculator figures that vary by team size and billing cycle, not universal small-team rates. Third-party small-team figures were not used.",
+  "Winston AI free access is a 14-day trial, not a permanent free plan, and its official page displayed half-price promotional figures on 2026-12-13 alongside list prices. The record uses list prices and flags the promo.",
+  "GPTZero, EndNote, Bear, GitBook, Originality.ai and Joplin prices came from official-domain search snippets because pricing cards were JavaScript-rendered, pages failed to extract, or browser-open hit a rate limit. No third-party prices were used as verified facts.",
+  "Obsidian main pricing cards did not render in extraction, so Sync prices came from the official Obsidian Sync page. No Publish or licence price is claimed.",
+  "Copyleaks and EndNote have hasFree false because no permanent free plan was listed on the official pricing or buy page. EndNote mentions a free trial only.",
+  "Card requirement is null where the official pricing page did not state it, and commercial status is na with the standard label where not stated. Obsidian is the exception, with commercial use stated on its official pricing FAQ.",
+  "Joplin Cloud prices are in euros as shown on the official plans page, so paidNum 2.4 is euros per month billed yearly, not USD.",
+  "Substitutes: Slidesgo replaces Smartmockups and Artlist replaces Tome, both checked as missing from the 723-tool catalog and verified on official pages. The other rejected candidates were not substituted because the slice already exceeds the 10 verified target.",
+  "DesignEvo and Turbologo show sale prices against higher struck-through prices; the paid labels record the shown sale figures.",
+  "Turbologo help pages describe 3-month and 1-year editing periods, but the pricing page extraction did not state which period the displayed package prices carry.",
+  "VanceAI prices are the annual-billing view from the official pricing page; monthly-billing prices were not readable in the extraction.",
+  "Facetune feature pages showed promotional figures that differ from the dedicated pricing page; the pricing page figures were used.",
+  "iSpring Suite AI was shown during a weekly special; the record leads with the standard iSpring Suite price of $970 per author per year.",
+  "Creative Fabrica prices are promotional against a normal rate of $35.09/mo and exclude VAT; the renewal price should be rechecked before publication.",
+  "Depositphotos pricing was read from the official DepositPhotos blog announcement of the Unlimited plan, not the main pricing page; prices vary by region, currency and billing option.",
+  "Artlist pricing was read from the official Artlist pricing guide article, which states the pricing page is the live reference; Max plan pricing is credit and currency dependent.",
+  "Slidesgo free limits follow the official pricing page (3 downloads and 3 AI presentations a month); an official FAQ snippet mentioned 5 free templates, so the pricing page figure was preferred.",
+  "Envato Elements and Storyblocks official pricing fetches were blocked in this run and were not retried through other routes.",
+  "Substitutes added for rejected defunct or unverifiable candidates, checked against the 723 tool catalog and not duplicates: VideoScribe and Restream, both Video & Audio.",
+  "Stable Audio pricing page renders in JavaScript and returned no plan text; figures come from the official Stability AI explainer table dated 3 Dec 2026 on stability.ai. Recheck before import.",
+  "Wave.video pricing table renders in JavaScript; free limits come from the official pricing page FAQ text and plan prices were cross-checked against official-domain Wave.video pages. Recheck before import.",
+  "Musicfy Starter, Professional and Studio prices are end of year sale prices billed annually, shown on the official pricing page with higher list yearly prices. Sale ends Dec 31 per the page.",
+  "Gong and Jiminny publish no dollar prices; both are recorded as custom quote with paidNum 0, matching existing catalog convention for quote only tools.",
+  "Doodly annual price, trial card rule and commercial terms were not stated in the official page text read and are left unknown.",
+  "VideoScribe trial, download caps and commercial rights details come from official-domain pricing summaries; the pricing page snippet confirms Lite, Core and Max annual prices. Recheck before import.",
+  "Restream annual billing figures differ across official pages, so monthly billing prices from the official pricing snippet are quoted.",
+  "logoUrl null for all records, initials fallback until metadata discovery runs.",
+  "Weights & Biases: official CoreWeave Forge pricing page text rendered plan limits and overages but not the Free $0 or Pro $60/mo headline prices (JavaScript rendered cards); those figures need a visual recheck before import.",
+  "AI21 Labs: official pricing page text rendered the free trial and plan structure but not the Jamba per-token prices (JavaScript rendered); Jamba Mini $0.20/$0.40 and Jamba Large $2/$8 per 1M tokens need a visual recheck before import.",
+  "turbopuffer: official pricing page text rendered the FAQ but not the rate table; rates and minimums were read from the official turbopuffer pricing text returned in search results (turbopuffer.com llms-full) and need a visual recheck before import.",
+  "Typesense: official pricing calculator renders prices in JavaScript; the about $51/mo 2 GB example and one-time 720 node hour free tier are from the official Typesense comparison page, and the exact smallest-cluster hourly rate was not stated there.",
+  "Ellipsis: paidNum is the compute unit rate only ($0.0504 per CPU core-hour); total session cost also includes model tokens at per-model rates, explained in catchText.",
+  "Labelbox officialUrl points to official docs limits page, which states the Starter $0.10 per LBU rate; no public marketing pricing page with that rate was found.",
+  "Applitools officialUrl is the official support-domain pricing page; it lists no free plan or trial length.",
+  "logoUrl null for all records, initials fallback until metadata discovery runs.",
+  "Prices verified 2026-12-13 against official pricing pages or official-domain snippets where pages render prices in JavaScript: MeetEdgar, ActiveCampaign, Retool, Bubble and Tolgee entry prices rely in part on official-domain snippets and comparison pages, recheck before import.",
+  "Non-USD prices labelled in paidLabel: Screaming Frog GBP per year, Microsoft Power Automate euros excluding VAT with USD licensing figure noted, Tolgee euros. paidNum carries the labelled currency figure, matching Day 1 convention.",
+  "Social Champ pricing page shows a holiday deal ending 15 December 2026 and Klaviyo shows a $1 first month Marketing offer to 31 December 2026, both flagged in records and not used as entry prices.",
+  "GetResponse annual figure uses $15.58/mo from official trial and blog pages, while one official pricing snippet showed $13.24/mo under a promo, recheck before import.",
+  "Retool AI credit pool figures differ between Retool pages, and Zoho Social and Webflow prices vary by region and taxes.",
+  "logoUrl null for all records, initials fallback until metadata discovery runs.",
+  "No substitutes added: 15 of 20 candidates verified, above the 10 minimum, so rejected tools were not replaced in this slice."
+ ],
+ "rejected": [
+  {
+   "name": "Reflect",
+   "reason": "No readable current official paid pricing found. The official Reflect Open announcement says the Mac app is free and open source and the iPhone app price was undecided, with no current subscription price stated."
+  },
+  {
+   "name": "Roam Research",
+   "reason": "Official homepage contained no pricing and official-domain search returned no pricing result. Third-party prices cannot be used under the official-only rule."
+  },
+  {
+   "name": "Pi (Inflection)",
+   "reason": "No paid consumer tier found. Pi is free with no paid plan to verify, so it fails the paid-tier requirement."
+  },
+  {
+   "name": "ChatPDF",
+   "reason": "Official homepage confirms a free plan and a Plus plan, but no public official Plus price was found. Third-party reports conflict and say pricing appears only in an upgrade window."
+  },
+  {
+   "name": "PDF.ai",
+   "reason": "Official pricing page failed to extract readable text and official-domain search returned no pricing snippet. Third-party prices cannot be used under the official-only rule."
+  },
+  {
+   "name": "Mendeley",
+   "reason": "No current official-domain pricing snippet found, and third-party sources conflict between storage plans and Elsevier LeapSpace pricing. No price was invented or chosen between conflicting claims."
+  },
+  {
+   "name": "Iris.ai",
+   "reason": "Official snippets show a pivot to enterprise products such as Axion and RSpace, with no clear public individual Researcher Workspace price or free plan verified."
+  },
+  {
+   "name": "Tailor Brands",
+   "reason": "No readable official pricing for the logo and branding plans; official pages found front the LLC formation plans, and logo prices appear only inside the design flow. Third-party logo prices were not used."
+  },
+  {
+   "name": "Remini",
+   "reason": "No readable official price list; pricing appears to be set per user, region and promotion behind the app and web paywall."
+  },
+  {
+   "name": "Smartmockups",
+   "reason": "Standalone product is defunct as a separate service; it became Canva Mockups, and Canva AI is already in the catalog. Substituted with Slidesgo."
+  },
+  {
+   "name": "Infogram",
+   "reason": "Official pricing page plan cards are JavaScript-rendered and no prices were readable from the official page or official-domain snippets; only FAQ and terms text was readable."
+  },
+  {
+   "name": "Easelly",
+   "reason": "No readable official pricing page found, and the site now mixes the infographic tool with an outsourced design service, so plan pricing could not be verified officially."
+  },
+  {
+   "name": "Tome",
+   "reason": "Original Tome presentation product is defunct, having closed in 2025; no official pricing page exists. Substituted with Artlist."
+  },
+  {
+   "name": "Envato Elements",
+   "reason": "Official pricing page could not be read in this run (fetch blocked), and third-party prices were not accepted as verified."
+  },
+  {
+   "name": "Shutterstock",
+   "reason": "No readable official pricing page or official-domain pricing snippet was retrieved in this run; third-party prices were not accepted as verified."
+  },
+  {
+   "name": "Storyblocks",
+   "reason": "Official pricing page could not be read in this run (fetch blocked), and third-party prices were not accepted as verified."
+  },
+  {
+   "name": "Epidemic Sound",
+   "reason": "Official pricing page prices are JavaScript-rendered and localised, so no plan prices were readable from the official page; plan rules were readable but prices were not."
+  },
+  {
+   "name": "PlayHT (Play.ai)",
+   "reason": "Defunct. Standalone service shut down after Meta acquisition in July 2025; play.ai and play.ht no longer serve a pricing page, so no official price can be verified."
+  },
+  {
+   "name": "Lovo AI",
+   "reason": "Unverifiable and risky. Official pricing page returned homepage text with no plan prices in the fetch, and a November 2026 source reports a Chapter 7 bankruptcy filing in May 2026 while subscriptions still sell. Not listed without official price confirmation."
+  },
+  {
+   "name": "Beatoven.ai",
+   "reason": "Unverifiable. Official pricing URL returned 404 and third party prices conflict widely, so no figure could be confirmed against the official pricing page."
+  },
+  {
+   "name": "Soundful",
+   "reason": "Defunct for the public. Official site states Soundful Studio will no longer be available to the public."
+  },
+  {
+   "name": "Steve AI",
+   "reason": "Unverifiable. Official pages confirm a free plan but paid prices conflict across official blog posts and third party reads of the pricing page, with no single official figure confirmed."
+  },
+  {
+   "name": "Moovly",
+   "reason": "Defunct. Platform stopped working in mid 2025 with no official shutdown notice and login failures reported."
+  },
+  {
+   "name": "Hour One",
+   "reason": "Defunct as a standalone product. Acquired by Wix in May 2025 and its own site states the platform has been discontinued and is no longer accessible."
+  },
+  {
+   "name": "Reface",
+   "reason": "Unverifiable. Official pages confirm token based pricing under the Unboring brand but publish no plan prices in the text read, and third party figures conflict between app and web plans."
+  },
+  {
+   "name": "Helicone",
+   "reason": "Official pricing page fetched shows Hobby free with 10,000 requests and Team $799/mo, but the Pro price did not render in page text and no official-domain snippet confirmed it, so the cheapest paid tier could not be verified from official sources only. Page also states Helicone is now part of Experiential Labs with details to come."
+  },
+  {
+   "name": "Vellum",
+   "reason": "Official pricing now describes a personal AI assistant (Mighty $30/mo, Super $100/mo, Ultra $200/mo), not a developer tool or developer API, so it does not fit the assigned categories."
+  },
+  {
+   "name": "Scale AI",
+   "reason": "No published price, free plan or self-serve sign-up; pricing is quote only through a sales intro call, so no verifiable paid price exists."
+  },
+  {
+   "name": "Chroma",
+   "reason": "Official wind-down notice: Chroma Cloud writes disabled 7 Dec 2026 and reads disabled 22 Dec 2026, so listing the cloud pricing would mislead new users days before shutdown."
+  },
+  {
+   "name": "Sweep",
+   "reason": "Reported shut down in October 2026 and sweep.dev no longer loads, so no current official pricing page could be verified."
+  },
+  {
+   "name": "Testim",
+   "reason": "Official pricing page lists a free Community plan after trial but all paid Web, Mobile and Salesforce plans are custom quotes with no published price, so no verifiable paid price exists."
+  },
+  {
+   "name": "MarketMuse",
+   "reason": "Official pricing snippets confirm a free account but publish no current paid price, and third-party figures conflict, so no verified paid price could be recorded from official sources"
+  },
+  {
+   "name": "Sitebulb",
+   "reason": "Official desktop pricing page renders Lite and Pro prices in JavaScript that did not extract, and only the Cloud from \u00a395/mo figure is stated in text, which is not the entry plan"
+  },
+  {
+   "name": "AccuRanker",
+   "reason": "Official snippets still show an old $116/mo for 1,000 keywords figure that conflicts with current plan structure, and no current entry price could be verified from official pages"
+  },
+  {
+   "name": "Mention",
+   "reason": "Official blog pricing for Solo, Pro and ProPlus is stale, and current standalone availability and price could not be verified from official pricing pages"
+  },
+  {
+   "name": "Transifex",
+   "reason": "Official pages confirm plans and AI word add-on prices but publish no verifiable entry plan price in the pricing snippets, only hosted-words tiers and trial mentions"
+  }
+ ],
+ "reserve": [
+  {
+   "slug": "gitbook",
+   "name": "GitBook",
+   "paidLabel": "Essential $65/site/mo billed annually plus $12/user/mo"
+  },
+  {
+   "slug": "ispring-suite",
+   "name": "iSpring Suite",
+   "paidLabel": "iSpring Suite $970/author/yr, Suite AI shown at $1,097/author/yr on a weekly special, lifetime licence $4,990"
+  },
+  {
+   "slug": "articulate-360",
+   "name": "Articulate 360",
+   "paidLabel": "Personal Standard $1,199/user/yr, Personal AI $1,449/user/yr, Teams Standard $1,499/user/yr (USD, taxes excluded)"
+  },
+  {
+   "slug": "depositphotos",
+   "name": "Depositphotos",
+   "paidLabel": "Unlimited $29/mo on the US month-to-month plan, annual billing options priced by region"
+  },
+  {
+   "slug": "doodly",
+   "name": "Doodly",
+   "paidLabel": "Standard $49/mo"
+  },
+  {
+   "slug": "gong",
+   "name": "Gong",
+   "paidLabel": "Custom quote, per user licence plus platform fee"
+  },
+  {
+   "slug": "jiminny",
+   "name": "Jiminny",
+   "paidLabel": "Custom quote, bespoke per team by seat type"
+  },
+  {
+   "slug": "videoscribe",
+   "name": "VideoScribe",
+   "paidLabel": "Lite $12.50/mo per licence billed annually ($150/year)"
+  },
+  {
+   "slug": "labelbox",
+   "name": "Labelbox",
+   "paidLabel": "Starter $0.10 per LBU, usage based"
+  },
+  {
+   "slug": "typesense",
+   "name": "Typesense",
+   "paidLabel": "Typesense Cloud usage based, for example about $51/mo for a 2 GB burst single-node cluster, plus bandwidth"
+  },
+  {
+   "slug": "hyperbolic",
+   "name": "Hyperbolic",
+   "paidLabel": "On-demand GPUs from $3.19 per GPU-hour for H100 SXM"
+  },
+  {
+   "slug": "lambda-cloud",
+   "name": "Lambda Cloud",
+   "paidLabel": "Instances from $0.79 per GPU-hour for Tesla V100; H100 $4.59 per GPU-hour"
+  },
+  {
+   "slug": "vast-ai",
+   "name": "Vast.ai",
+   "paidLabel": "Marketplace rates from $0.13/hr for consumer GPUs, per-second billing"
+  },
+  {
+   "slug": "ellipsis",
+   "name": "Ellipsis",
+   "paidLabel": "Usage based: $0.0504 per CPU core-hour and $0.0162 per GiB-hour, plus model tokens"
+  },
+  {
+   "slug": "applitools",
+   "name": "Applitools",
+   "paidLabel": "Starter $667/mo paid annually"
+  },
+  {
+   "slug": "meetedgar",
+   "name": "MeetEdgar",
+   "paidLabel": "Eddie $24.91/mo billed annually ($299/year, $29.99 billed monthly)"
+  },
+  {
+   "slug": "vista-social",
+   "name": "Vista Social",
+   "paidLabel": "Professional $99/mo ($950/year), 15 profiles, 2 users"
+  },
+  {
+   "slug": "sendible",
+   "name": "Sendible",
+   "paidLabel": "Core $30/mo billed annually ($35 billed monthly), 1 workspace, 6 profiles"
+  },
+  {
+   "slug": "activecampaign",
+   "name": "ActiveCampaign",
+   "paidLabel": "Starter $15/mo billed annually for 1,000 contacts ($19 billed monthly)"
+  },
+  {
+   "slug": "retool",
+   "name": "Retool",
+   "paidLabel": "Team $10/builder/mo plus $5/internal user/mo billed annually"
+  },
+  {
+   "slug": "bubble",
+   "name": "Bubble",
+   "paidLabel": "Starter Web $32/mo billed annually ($39 billed monthly) per project"
+  },
+  {
+   "slug": "webflow",
+   "name": "Webflow",
+   "paidLabel": "Basic $15/mo billed yearly per site ($25 billed monthly), no CMS"
+  }
+ ],
+ "records": [
+  {
+   "slug": "obsidian",
+   "name": "Obsidian",
+   "category": "Productivity",
+   "vendor": "Obsidian",
+   "tagline": "Local-first notes app with linked Markdown files stored on your own device.",
+   "freeShort": "Free app, commercial use does not require payment",
+   "paidLabel": "Sync Standard $4/user/mo billed annually",
+   "paidNum": 4,
+   "commStatus": "yes",
+   "commLabel": "Commercial use does not require payment, per the official pricing FAQ; organisations are encouraged to buy a commercial licence",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "The app itself is free, but official Sync and Publish are paid add-ons. Sync Standard covers 1 vault and 1 GB, so heavy attachments push you to Plus.",
+   "bestFor": "Personal knowledge base and linked notes kept in local files",
+   "officialUrl": "https://obsidian.md/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Obsidian is free to use and its pricing FAQ says commercial use does not require payment, although organisations are encouraged to buy a commercial licence. Data is stored locally.",
+   "freePros": [
+    "Free for personal and commercial use with local data storage",
+    "No subscription needed to use the core notes app"
+   ],
+   "freeCons": [
+    "Official Sync and Publish are paid add-ons",
+    "Sync Standard is limited to 1 vault, 1 GB storage and 5 MB files"
+   ],
+   "paidPros": [
+    "Sync Standard adds end-to-end encrypted sync for 1 vault at $4/user/mo billed annually",
+    "Sync Plus at $8/user/mo billed annually raises limits to 10 vaults, 10 GB and 200 MB files",
+    "Students, faculty and nonprofit employees get 40% off Sync and Publish"
+   ],
+   "paidCons": [
+    "Sync is priced per user and billed annually",
+    "Catalyst, Commercial licences and Obsidian Credit are non-refundable"
+   ],
+   "useCases": [
+    "Building a linked personal knowledge base",
+    "Keeping research notes in local Markdown files",
+    "Syncing notes across devices with end-to-end encryption"
+   ],
+   "alternatives": [
+    {
+     "name": "Capacities",
+     "slug": "capacities",
+     "category": "Productivity"
+    },
+    {
+     "name": "Heptabase",
+     "slug": "heptabase",
+     "category": "Productivity"
+    },
+    {
+     "name": "Mem",
+     "slug": "mem",
+     "category": "Productivity"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://obsidian.md",
+   "logoUrl": null
+  },
+  {
+   "slug": "craft",
+   "name": "Craft",
+   "category": "Productivity",
+   "vendor": "Craft",
+   "tagline": "Document and notes app for structured pages, spaces and sharing.",
+   "freeShort": "Starter free: 1,500 blocks, 1 GB storage",
+   "paidLabel": "Plus $8/mo billed annually ($96/year) or $10/mo billed monthly",
+   "paidNum": 8,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Free Starter caps at 1,500 content blocks and 1 GB storage. Prices shown are USD base prices and regional pricing may differ. The Family plan is for personal, non-commercial use.",
+   "bestFor": "Polished personal documents and small team spaces",
+   "officialUrl": "https://support.craft.do/en/account-and-subscription/subscription-plans/plans-and-pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Starter is free with up to 1,500 content blocks, 1 GB storage, 25 MB media upload per file, 7-day version history and 15 AI Assistant credits. Education is free for eligible students, faculty and staff with a school email.",
+   "freePros": [
+    "Free Starter includes documents, spaces and 15 AI Assistant credits",
+    "Free Education plan for eligible school email holders"
+   ],
+   "freeCons": [
+    "Only 1,500 content blocks and 1 GB storage on Starter",
+    "Version history is only 7 days on free"
+   ],
+   "paidPros": [
+    "Plus gives unlimited documents, up to 10 spaces and 1 TB storage per space",
+    "Plus includes 50 monthly AI Assistant credits, custom domains and 30-day version history",
+    "Team is $6 per member per month billed annually for 3 to 99 members"
+   ],
+   "paidCons": [
+    "Plus is $96 a year or $10 a month, so monthly billing costs more",
+    "Family at $180/year is limited to personal, non-commercial use"
+   ],
+   "useCases": [
+    "Writing structured personal documents",
+    "Sharing a small team knowledge space",
+    "Publishing pages with a custom domain on Plus"
+   ],
+   "alternatives": [
+    {
+     "name": "Notion AI",
+     "slug": "notion-ai",
+     "category": "Productivity"
+    },
+    {
+     "name": "Capacities",
+     "slug": "capacities",
+     "category": "Productivity"
+    },
+    {
+     "name": "Evernote",
+     "slug": "evernote",
+     "category": "Productivity"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://craft.do",
+   "logoUrl": null
+  },
+  {
+   "slug": "workflowy",
+   "name": "Workflowy",
+   "category": "Productivity",
+   "vendor": "Workflowy",
+   "tagline": "Outliner for nested lists, notes and tasks in one zoomable document.",
+   "freeShort": "Basic free forever: 100 nodes/mo, 100 MB uploads",
+   "paidLabel": "Pro $6.99/mo billed annually or $8.99/mo monthly",
+   "paidNum": 6.99,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Free Basic is capped at 100 nodes per month and 100 MB of file uploads, so daily outliners hit the ceiling quickly.",
+   "bestFor": "Nested lists and thinking in outlines",
+   "officialUrl": "https://workflowy.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Basic is free forever with all features, 100 nodes per month and 100 MB of file uploads.",
+   "freePros": [
+    "Free forever with all features included",
+    "Simple nested outline for notes and tasks"
+   ],
+   "freeCons": [
+    "Only 100 nodes per month on free",
+    "Only 100 MB of file uploads on free"
+   ],
+   "paidPros": [
+    "Pro removes node and upload limits",
+    "Pro has a 7-day free trial",
+    "Students get Pro free for their course and faculty free for life; nonprofits get 50% off"
+   ],
+   "paidCons": [
+    "Pro costs more on monthly billing at $8.99/mo",
+    "The free node cap is low for heavy daily use"
+   ],
+   "useCases": [
+    "Planning projects as nested lists",
+    "Keeping meeting notes in an outline",
+    "Managing personal tasks by zooming into branches"
+   ],
+   "alternatives": [
+    {
+     "name": "Todoist",
+     "slug": "todoist",
+     "category": "Productivity"
+    },
+    {
+     "name": "Taskade",
+     "slug": "taskade",
+     "category": "Productivity"
+    },
+    {
+     "name": "Notion AI",
+     "slug": "notion-ai",
+     "category": "Productivity"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://workflowy.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "coda",
+   "name": "Coda (Superhuman Docs)",
+   "category": "Productivity",
+   "vendor": "Superhuman",
+   "tagline": "Collaborative docs with tables, formulas, automations and AI, now presented as Superhuman Docs.",
+   "freeShort": "Free $0: collaborative docs, limited shared docs",
+   "paidLabel": "Pro $12/Doc Maker/mo billed annually or $15 monthly",
+   "paidNum": 12,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Pricing is per Doc Maker, not per viewer seat as labelled on the page. Free shared docs have limited pages and objects, a low automation quota and 1 GB attachments per doc.",
+   "bestFor": "Team docs that mix writing, tables and automations",
+   "officialUrl": "https://coda.io/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0 with collaborative docs, trial access to the Go AI assistant and MCP, connected tables, views, forms, formulas and automations. Free limits include 1 GB attachments per doc and 7-day version history.",
+   "freePros": [
+    "Free collaborative docs with tables, forms and formulas",
+    "Trial access to Go AI assistant and MCP"
+   ],
+   "freeCons": [
+    "Shared doc pages and objects are limited on free",
+    "Low automation quota and 7-day version history on free"
+   ],
+   "paidPros": [
+    "Pro adds unlimited doc size, AI writing and building features in beta, and 30-day version history",
+    "Business at $33/Doc Maker/mo billed annually adds unlimited automations, attachments and version history"
+   ],
+   "paidCons": [
+    "Per Doc Maker pricing adds up across a team",
+    "AI writing and building features are labelled beta on Pro"
+   ],
+   "useCases": [
+    "Running a team wiki with live tables",
+    "Tracking projects inside a doc",
+    "Automating doc workflows and forms"
+   ],
+   "alternatives": [
+    {
+     "name": "Notion AI",
+     "slug": "notion-ai",
+     "category": "Productivity"
+    },
+    {
+     "name": "Airtable",
+     "slug": "airtable",
+     "category": "Productivity"
+    },
+    {
+     "name": "ClickUp AI",
+     "slug": "clickup",
+     "category": "Productivity"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://coda.io",
+   "logoUrl": null
+  },
+  {
+   "slug": "confluence",
+   "name": "Confluence",
+   "category": "Productivity",
+   "vendor": "Atlassian",
+   "tagline": "Team wiki and knowledge base from Atlassian for pages, whiteboards and documentation.",
+   "freeShort": "Free forever for up to 10 users",
+   "paidLabel": "Standard from $5.78/user/mo as displayed on the official calculator page; varies by team size and billing cycle",
+   "paidNum": 5.78,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Atlassian prices depend on team size and billing cycle, so the displayed $5.78 Standard and $11.16 Premium figures are calculator figures, not a universal small-team rate. Free is capped at 10 users and 2 GB storage and excludes Rovo.",
+   "bestFor": "Team knowledge base alongside Jira",
+   "officialUrl": "https://www.atlassian.com/software/confluence/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free forever for up to 10 users at $0, with up to 2 GB file storage, 3 active whiteboards per user and 50 automation steps per subscription per month. Rovo is not included. The official FAQ says no payment information is required for trials and free use.",
+   "freePros": [
+    "Free forever for teams up to 10 users",
+    "Whiteboards and automation steps included on free"
+   ],
+   "freeCons": [
+    "Only 2 GB storage and 10 users on free",
+    "No Rovo AI on the free plan"
+   ],
+   "paidPros": [
+    "Standard raises storage to 250 GB and adds 25 Rovo credits per user per month",
+    "Premium adds unlimited storage, unlimited whiteboards, 24/7 Premium Support and a 99.9% uptime SLA"
+   ],
+   "paidCons": [
+    "Displayed prices vary with team size and billing cycle",
+    "Usage-based billing applies from 3 December 2026 per the official page"
+   ],
+   "useCases": [
+    "Building a team wiki",
+    "Documenting processes and decisions",
+    "Planning on whiteboards next to project pages"
+   ],
+   "alternatives": [
+    {
+     "name": "Notion AI",
+     "slug": "notion-ai",
+     "category": "Productivity"
+    },
+    {
+     "name": "ClickUp AI",
+     "slug": "clickup",
+     "category": "Productivity"
+    },
+    {
+     "name": "Miro",
+     "slug": "miro",
+     "category": "Productivity"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.atlassian.com/software/confluence",
+   "logoUrl": null
+  },
+  {
+   "slug": "jira",
+   "name": "Jira",
+   "category": "Productivity",
+   "vendor": "Atlassian",
+   "tagline": "Issue and project tracking for software and business teams from Atlassian.",
+   "freeShort": "Free forever for up to 10 users",
+   "paidLabel": "Standard from $8.48/user/mo as displayed on the official calculator page; varies by team size and billing cycle",
+   "paidNum": 8.48,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Atlassian prices depend on team size and billing cycle, so the displayed $8.48 Standard and $15.56 Premium figures are calculator figures, not a universal small-team rate. Free is capped at 10 users and 2 GB storage and excludes Rovo.",
+   "bestFor": "Software issue tracking and sprint planning",
+   "officialUrl": "https://www.atlassian.com/software/jira/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free forever for up to 10 users at $0, with 2 GB storage, 150 automation steps per subscription per month and 100 emails per day. Rovo is not included. The official FAQ says no payment information is required for trials and free use.",
+   "freePros": [
+    "Free forever for teams up to 10 users",
+    "Automation steps included on free"
+   ],
+   "freeCons": [
+    "Only 10 users and 2 GB storage on free",
+    "No Rovo AI on the free plan"
+   ],
+   "paidPros": [
+    "Standard raises storage to 250 GB, automation to 400 steps per user per month and adds 25 Rovo credits per user per month",
+    "Premium adds unlimited storage, 70 Rovo credits per user per month, 24/7 Premium Support and a 99.9% uptime SLA"
+   ],
+   "paidCons": [
+    "Displayed prices vary with team size and billing cycle",
+    "Usage-based billing applies from 3 December 2026 per the official page"
+   ],
+   "useCases": [
+    "Tracking software issues and bugs",
+    "Planning sprints and releases",
+    "Running business projects with workflows"
+   ],
+   "alternatives": [
+    {
+     "name": "Linear",
+     "slug": "linear",
+     "category": "Productivity"
+    },
+    {
+     "name": "Asana",
+     "slug": "asana",
+     "category": "Productivity"
+    },
+    {
+     "name": "ClickUp AI",
+     "slug": "clickup",
+     "category": "Productivity"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.atlassian.com/software/jira",
+   "logoUrl": null
+  },
+  {
+   "slug": "basecamp",
+   "name": "Basecamp",
+   "category": "Productivity",
+   "vendor": "Basecamp",
+   "tagline": "Project management with message boards, to-dos, schedules and chat in one place.",
+   "freeShort": "Free: 1 project, 1 GB, up to 3 users, no card",
+   "paidLabel": "Freelancer $29/mo",
+   "paidNum": 29,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "Every person added counts toward the user limit, including clients, contractors and guests. Lower tiers cap projects, storage and users, and templates and time tracking are gated to higher tiers.",
+   "bestFor": "Small teams that want calm, all-in-one project management",
+   "officialUrl": "https://basecamp.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free includes 1 project, 1 GB storage, a maximum of 3 users, bring-your-own AI agents and ChatGPT and Claude connectors. No credit card is required for the free account or free trials, and trial users are not automatically charged.",
+   "freePros": [
+    "Free account with no credit card required",
+    "AI connectors included on free"
+   ],
+   "freeCons": [
+    "Only 1 project, 1 GB storage and 3 users on free",
+    "Guests and clients count toward user limits"
+   ],
+   "paidPros": [
+    "Freelancer at $29/mo covers 3 projects, 10 GB and up to 5 users",
+    "Pro Unlimited at $199/mo billed annually covers unlimited projects, 1 TB storage and unlimited users",
+    "Templates, multiple tools per project and time tracking unlock on higher tiers"
+   ],
+   "paidCons": [
+    "Pro Unlimited is $329/mo on monthly billing per the official FAQ example",
+    "Extra 1 TB storage on Pro Unlimited costs $50/mo more"
+   ],
+   "useCases": [
+    "Managing client projects in one place",
+    "Running a small team without separate chat and task apps",
+    "Replacing status meetings with message boards and check-ins"
+   ],
+   "alternatives": [
+    {
+     "name": "Asana",
+     "slug": "asana",
+     "category": "Productivity"
+    },
+    {
+     "name": "monday.com",
+     "slug": "monday-com",
+     "category": "Productivity"
+    },
+    {
+     "name": "Trello",
+     "slug": "trello",
+     "category": "Productivity"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://basecamp.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "shortcut",
+   "name": "Shortcut",
+   "category": "Productivity",
+   "vendor": "Shortcut",
+   "tagline": "Project management for software teams with stories, iterations, roadmaps and docs.",
+   "freeShort": "Free $0: up to 10 users, 1 team, 5 GB",
+   "paidLabel": "Team $8.50/user/mo prepaid annually or $10 monthly",
+   "paidNum": 8.5,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "Free is limited to 10 users, 1 team, 1 workspace, 1 workflow and 5 GB storage. Annual prepay is needed for the lower per-user prices.",
+   "bestFor": "Software team planning with stories and iterations",
+   "officialUrl": "https://www.shortcut.com/pricing/",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0 per user per month for up to 10 users, with 1 team, 1 workspace, 1 customizable workflow and 5 GB storage, plus Kanban views, roadmap, reports, iterations, Docs and GitHub, Slack and Figma integrations. A 14-day trial is offered and the official FAQ snippet states no credit card for the trial.",
+   "freePros": [
+    "Free for up to 10 users with roadmap and iterations",
+    "GitHub, Slack and Figma integrations on free"
+   ],
+   "freeCons": [
+    "Only 1 team, 1 workspace and 1 workflow on free",
+    "Only 5 GB storage on free"
+   ],
+   "paidPros": [
+    "Team at $8.50/user/mo prepaid annually allows unlimited users, up to 5 teams and 250 GB storage",
+    "Business at $12/user/mo prepaid annually adds unlimited teams, workspaces and workflows plus objectives and key results",
+    "Qualifying nonprofits can use Shortcut free and startups under 50 employees can get 12 months free"
+   ],
+   "paidCons": [
+    "Monthly billing costs more: Team $10 and Business $16 per user per month",
+    "Enterprise features such as SSO and SCIM need a custom plan"
+   ],
+   "useCases": [
+    "Planning sprints with iterations",
+    "Tracking stories across engineering teams",
+    "Roadmapping product work"
+   ],
+   "alternatives": [
+    {
+     "name": "Linear",
+     "slug": "linear",
+     "category": "Productivity"
+    },
+    {
+     "name": "Asana",
+     "slug": "asana",
+     "category": "Productivity"
+    },
+    {
+     "name": "ClickUp AI",
+     "slug": "clickup",
+     "category": "Productivity"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.shortcut.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "harpa-ai",
+   "name": "Harpa AI",
+   "category": "Chat & Writing",
+   "vendor": "HARPA AI",
+   "tagline": "Browser AI assistant for page-aware chat, commands, automations and agent runs.",
+   "freeShort": "Free $0, no card: own AI login plus limited cloud requests",
+   "paidLabel": "S1 $11.67/mo billed yearly ($140/year)",
+   "paidNum": 11.67,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "Free chat runs on your own ChatGPT, Claude or Gemini login, with only about 15 HARPA cloud requests to try. Paid plans are not refunded and run to the end of the paid term. The X Lifetime plan is personal use only.",
+   "bestFor": "AI help inside the browser on any page",
+   "officialUrl": "https://harpa.ai/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0 with no card needed. It includes page-aware AI chat using your own ChatGPT, Claude or Gemini login, 100 chat messages per day on that login, 25 power messages per month, 3 custom commands, 3 automations and about 15 HARPA cloud requests to try.",
+   "freePros": [
+    "No card needed for free",
+    "Page-aware chat using your existing AI login"
+   ],
+   "freeCons": [
+    "Free chat depends on your own AI account login",
+    "Only about 15 HARPA cloud requests to try on free"
+   ],
+   "paidPros": [
+    "S1 includes HARPA cloud models and about 2,300 cloud requests per year",
+    "Unlimited commands, automations and agent runs on S1",
+    "X Lifetime is $240 once for one seat, personal use"
+   ],
+   "paidCons": [
+    "Paid plans are not refunded if you cancel",
+    "Cloud requests are metered, about 2,300 per year on S1"
+   ],
+   "useCases": [
+    "Summarising and questioning web pages",
+    "Running repeatable browser commands and automations",
+    "Monitoring pages with scheduled agent runs"
+   ],
+   "alternatives": [
+    {
+     "name": "Merlin",
+     "slug": "merlin",
+     "category": "Chat & Writing"
+    },
+    {
+     "name": "Monica",
+     "slug": "monica",
+     "category": "Chat & Writing"
+    },
+    {
+     "name": "Sider",
+     "slug": "sider",
+     "category": "Chat & Writing"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://harpa.ai",
+   "logoUrl": null
+  },
+  {
+   "slug": "gptzero",
+   "name": "GPTZero",
+   "category": "Chat & Writing",
+   "vendor": "GPTZero",
+   "tagline": "AI content detection and writing feedback for students, teachers and publishers.",
+   "freeShort": "Free: 10,000 words scanned/mo, no card",
+   "paidLabel": "Premium $12.99/mo billed annually",
+   "paidNum": 12.99,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "Free scanning is capped at 10,000 words per month. Premium annual billing is $12.99/mo while monthly billing was listed at $23.99/mo on the official site, so billing cycle matters.",
+   "bestFor": "Checking whether text was AI generated",
+   "officialUrl": "https://gptzero.me/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "The free plan needs no credit card and allows up to 10,000 words scanned per month, per official gptzero.me snippets. Individual plan cards on the pricing page did not render in text extraction.",
+   "freePros": [
+    "No credit card required for free",
+    "10,000 words scanned per month on free"
+   ],
+   "freeCons": [
+    "Free word allowance is small for bulk checking",
+    "Advanced AI Scan is a paid feature"
+   ],
+   "paidPros": [
+    "Premium raises scanning to 300,000 words per month with Advanced AI Scan and multilingual detection",
+    "Premium includes downloadable AI reports",
+    "Professional Team includes 500,000 words per member per month with shared credits and a 2-seat minimum"
+   ],
+   "paidCons": [
+    "Monthly billing is much higher than annual billing",
+    "Team plans require a minimum of 2 seats"
+   ],
+   "useCases": [
+    "Screening student submissions",
+    "Checking articles before publishing",
+    "Producing downloadable detection reports"
+   ],
+   "alternatives": [
+    {
+     "name": "Grammarly",
+     "slug": "grammarly",
+     "category": "Chat & Writing"
+    },
+    {
+     "name": "ProWritingAid",
+     "slug": "prowritingaid",
+     "category": "Chat & Writing"
+    },
+    {
+     "name": "QuillBot",
+     "slug": "quillbot",
+     "category": "Chat & Writing"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://gptzero.me",
+   "logoUrl": null
+  },
+  {
+   "slug": "winston-ai",
+   "name": "Winston AI",
+   "category": "Chat & Writing",
+   "vendor": "Winston AI",
+   "tagline": "AI content, image and deepfake detection with plagiarism checking and PDF reports.",
+   "freeShort": "Free 14-day trial: 2,000 credits",
+   "paidLabel": "Essential $10/mo billed annually ($18/mo billed monthly; page also displayed half-price promo figures)",
+   "paidNum": 10,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Free is a 14-day trial with 2,000 credits, not a permanent free plan. The official page also displayed half-price promotional figures on 2026-12-13, so check whether the promo still applies before buying.",
+   "bestFor": "AI and plagiarism detection in one report",
+   "officialUrl": "https://gowinston.ai/pricing/",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is a 14-day trial with 2,000 credits covering AI content detection, AI image and deepfake detection, document scanning, OCR, shareable PDF reports and advanced plagiarism detection as listed on the official page.",
+   "freePros": [
+    "Trial includes AI, image, deepfake and plagiarism detection",
+    "Shareable PDF reports during the trial"
+   ],
+   "freeCons": [
+    "Free access ends after the 14-day trial",
+    "Only 2,000 trial credits"
+   ],
+   "paidPros": [
+    "Essential includes 100,000 credits per month",
+    "Advanced at $16/mo annual equivalent includes 200,000 credits and up to 5 team members",
+    "Elite at $26/mo annual equivalent includes 500,000 credits and unlimited team members"
+   ],
+   "paidCons": [
+    "List prices are higher on monthly billing",
+    "Promotional half-price figures on the page may end"
+   ],
+   "useCases": [
+    "Checking essays and assignments",
+    "Verifying images and deepfakes",
+    "Scanning documents with OCR and PDF reports"
+   ],
+   "alternatives": [
+    {
+     "name": "Grammarly",
+     "slug": "grammarly",
+     "category": "Chat & Writing"
+    },
+    {
+     "name": "ProWritingAid",
+     "slug": "prowritingaid",
+     "category": "Chat & Writing"
+    },
+    {
+     "name": "QuillBot",
+     "slug": "quillbot",
+     "category": "Chat & Writing"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://gowinston.ai",
+   "logoUrl": null
+  },
+  {
+   "slug": "copyleaks",
+   "name": "Copyleaks",
+   "category": "Chat & Writing",
+   "vendor": "Copyleaks",
+   "tagline": "AI and plagiarism detection for text and images with unified credits.",
+   "freeShort": "No free plan listed on the official pricing page",
+   "paidLabel": "Personal $13.99/mo billed annually or $16.99 monthly",
+   "paidNum": 13.99,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": false,
+   "catchText": "No free plan was listed on the official pricing page. Credits are metered: 1 credit covers up to 250 words or 1 image, and refunds require requesting within 10 days with no credits used.",
+   "bestFor": "Combined AI and plagiarism scanning at volume",
+   "officialUrl": "https://copyleaks.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "No free plan was listed on the official pricing page on 2026-12-13. Personal and Pro are paid plans using unified credits.",
+   "freePros": [
+    "No free allowance to rely on, so budget from the paid tiers",
+    "One credit system covers both words and images"
+   ],
+   "freeCons": [
+    "No free plan listed to test before paying",
+    "Credits run out with heavy scanning"
+   ],
+   "paidPros": [
+    "Personal includes 1,200 unified credits a year, enough for up to 300,000 words or 1,200 images",
+    "AI and plagiarism detection in one report, in 30+ and 100+ languages respectively",
+    "Pro adds whole-website scanning, cross-language detection and an analytics dashboard"
+   ],
+   "paidCons": [
+    "Pro is $74.99/mo billed annually, a big step up from Personal",
+    "Refund only within 10 days and only if no credits were used"
+   ],
+   "useCases": [
+    "Checking student work for AI and plagiarism",
+    "Scanning a whole website on Pro",
+    "Detecting AI images alongside text"
+   ],
+   "alternatives": [
+    {
+     "name": "Grammarly",
+     "slug": "grammarly",
+     "category": "Chat & Writing"
+    },
+    {
+     "name": "ProWritingAid",
+     "slug": "prowritingaid",
+     "category": "Chat & Writing"
+    },
+    {
+     "name": "QuillBot",
+     "slug": "quillbot",
+     "category": "Chat & Writing"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://copyleaks.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "endnote",
+   "name": "EndNote",
+   "category": "Research",
+   "vendor": "EndNote",
+   "tagline": "Reference manager for collecting citations and formatting bibliographies.",
+   "freeShort": "Free trial mentioned; no permanent free desktop plan stated",
+   "paidLabel": "Full licence $275 one-time (student $150, upgrade $125)",
+   "paidNum": 275,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": false,
+   "catchText": "EndNote is a one-time licence purchase, not a subscription, and the standard first purchase is $275. Student pricing needs eligibility verification and multi-user pricing requires contacting sales.",
+   "bestFor": "Academic reference management and citation formatting",
+   "officialUrl": "https://endnote.com/buy/",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "A free trial is mentioned on the official buy page snippet, but no permanent free desktop plan was stated there.",
+   "freePros": [
+    "Free trial mentioned on the official buy page",
+    "One-time licence instead of a subscription"
+   ],
+   "freeCons": [
+    "No permanent free desktop plan stated",
+    "Full licence is $275 for first-time buyers"
+   ],
+   "paidPros": [
+    "Full licence is a $275 one-time purchase",
+    "Student licence is $150 one-time with eligibility verification",
+    "Upgrade licence is $125 one-time for EndNote 21 or earlier users"
+   ],
+   "paidCons": [
+    "Student price needs eligibility verification",
+    "Multi-user licence pricing requires contacting sales"
+   ],
+   "useCases": [
+    "Managing a thesis reference library",
+    "Formatting citations and bibliographies",
+    "Upgrading an older EndNote library"
+   ],
+   "alternatives": [
+    {
+     "name": "Zotero",
+     "slug": "zotero",
+     "category": "Research"
+    },
+    {
+     "name": "Paperpile",
+     "slug": "paperpile",
+     "category": "Research"
+    },
+    {
+     "name": "SciSpace",
+     "slug": "scispace",
+     "category": "Research"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://endnote.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "bear",
+   "name": "Bear",
+   "category": "Productivity",
+   "vendor": "Bear",
+   "tagline": "Notes app with core features free and a Pro tier for sync and Bear Web.",
+   "freeShort": "Core notes features free",
+   "paidLabel": "Pro $3.99/mo or $39.99/year, 7-day free trial",
+   "paidNum": 3.99,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Bear Pro pricing rose on 24 November 2026 to $3.99/mo or $39.99/year, with Bear Web included. Existing subscribers who do not need Bear Web keep their prior price while subscribed.",
+   "bestFor": "Simple, polished personal notes",
+   "officialUrl": "https://bear.app/",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Bear says its core features are always free to use. Pro adds sync and Bear Web according to the official pricing announcement context.",
+   "freePros": [
+    "Core notes features are free",
+    "7-day Pro free trial"
+   ],
+   "freeCons": [
+    "Sync and Bear Web are Pro features",
+    "New Pro price applies to new subscribers"
+   ],
+   "paidPros": [
+    "Pro is $3.99/mo or $39.99/year USD",
+    "Bear Web is included in the new Pro pricing"
+   ],
+   "paidCons": [
+    "Pro price increased in November 2026",
+    "Existing subscribers without Bear Web keep old pricing only while subscribed"
+   ],
+   "useCases": [
+    "Capturing everyday notes",
+    "Syncing notes across devices with Pro",
+    "Writing in a clean, focused editor"
+   ],
+   "alternatives": [
+    {
+     "name": "Evernote",
+     "slug": "evernote",
+     "category": "Productivity"
+    },
+    {
+     "name": "Capacities",
+     "slug": "capacities",
+     "category": "Productivity"
+    },
+    {
+     "name": "Mem",
+     "slug": "mem",
+     "category": "Productivity"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://bear.app",
+   "logoUrl": null
+  },
+  {
+   "slug": "originality-ai",
+   "name": "Originality.ai",
+   "category": "Chat & Writing",
+   "vendor": "Originality.ai",
+   "tagline": "AI detection, plagiarism checks and readability scoring with credit-based scanning.",
+   "freeShort": "Free $0: 100 credits one time (10,000 words)",
+   "paidLabel": "Pro $12.95/mo billed yearly or $14.95 monthly",
+   "paidNum": 12.95,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Free credits are one time, not monthly: 100 credits covering 10,000 words at 1 credit per 100 words. Scan history is kept 30 days on Pro and 365 days on Enterprise.",
+   "bestFor": "Publishers checking content for AI and plagiarism",
+   "officialUrl": "https://originality.ai/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0 with no subscription required, for limited use: 10,000 words from 100 one-time credits, with the option to buy more credits. 1 credit equals 100 words, per the official pricing snippet.",
+   "freePros": [
+    "Free credits with no subscription required",
+    "All features included on the free plan per the official snippet"
+   ],
+   "freeCons": [
+    "Free credits are one time only",
+    "1 credit covers only 100 words"
+   ],
+   "paidPros": [
+    "Pro includes 200,000 words (2,000 credits) per month",
+    "Additional team seats are $8.62/mo on Pro",
+    "Enterprise includes 1.5M words (15,000 credits) per month"
+   ],
+   "paidCons": [
+    "Credits are consumed per 100 words, so long content costs more",
+    "Pro scan history is limited to 30 days"
+   ],
+   "useCases": [
+    "Checking blog content before publishing",
+    "Screening freelance submissions",
+    "Running plagiarism and readability checks together"
+   ],
+   "alternatives": [
+    {
+     "name": "Grammarly",
+     "slug": "grammarly",
+     "category": "Chat & Writing"
+    },
+    {
+     "name": "ProWritingAid",
+     "slug": "prowritingaid",
+     "category": "Chat & Writing"
+    },
+    {
+     "name": "QuillBot",
+     "slug": "quillbot",
+     "category": "Chat & Writing"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://originality.ai",
+   "logoUrl": null
+  },
+  {
+   "slug": "joplin",
+   "name": "Joplin",
+   "category": "Productivity",
+   "vendor": "Joplin",
+   "tagline": "Free open-source note taking and to-do app with optional Joplin Cloud sync.",
+   "freeShort": "Free open-source app; sync via third parties or Joplin Cloud",
+   "paidLabel": "Joplin Cloud Basic 2.40 EUR/mo billed yearly (2.99 EUR monthly)",
+   "paidNum": 2.4,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "The app is free and open source, but Joplin Cloud sync is a paid subscription priced in euros. Basic limits notes and attachments to 10 MB and storage to 2 GB.",
+   "bestFor": "Open-source notes with self-host or cloud sync options",
+   "officialUrl": "https://joplinapp.org/plans/",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Joplin is a free, open-source note taking and to-do application. Synchronisation is possible with Joplin Cloud, Nextcloud, S3, WebDAV, Dropbox, OneDrive or the local filesystem, per official snippets.",
+   "freePros": [
+    "Free open-source app with many sync options",
+    "Self-hosting is possible with Joplin Server"
+   ],
+   "freeCons": [
+    "Joplin Cloud sync is a paid subscription",
+    "Basic cloud storage is only 2 GB with 10 MB per note or attachment"
+   ],
+   "paidPros": [
+    "Basic is 2.40 EUR/mo billed yearly with 2 GB storage",
+    "Pro is 4.79 EUR/mo billed yearly",
+    "Teams is 6.69 EUR per user per month billed yearly, minimum 2 users"
+   ],
+   "paidCons": [
+    "Cloud prices are in euros, so USD cost varies",
+    "A 14-day free trial applies to cloud plans, then payment is due"
+   ],
+   "useCases": [
+    "Keeping notes in an open-source app",
+    "Syncing notes via Joplin Cloud or self-hosting",
+    "Sharing notebooks with a team on Teams"
+   ],
+   "alternatives": [
+    {
+     "name": "Evernote",
+     "slug": "evernote",
+     "category": "Productivity"
+    },
+    {
+     "name": "Capacities",
+     "slug": "capacities",
+     "category": "Productivity"
+    },
+    {
+     "name": "Mem",
+     "slug": "mem",
+     "category": "Productivity"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://joplinapp.org",
+   "logoUrl": null
+  },
+  {
+   "slug": "designevo",
+   "name": "DesignEvo",
+   "category": "Image & Design",
+   "vendor": "PearlMountain Limited",
+   "tagline": "Online logo maker with one-time logo packages instead of a subscription.",
+   "freeShort": "Free logo with credit required, high-resolution files capped at 300 px",
+   "paidLabel": "Basic $24.99 one-time per logo, Plus $49.99 one-time per logo (shown reduced from $49.99 and $99.99)",
+   "paidNum": 24.99,
+   "commStatus": "paid",
+   "commLabel": "Paid only in practice: copyright ownership is listed for the Plus package, and the free logo requires credit",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "The price is per logo, not for a library, and copyright ownership sits in the dearer Plus package.",
+   "bestFor": "A single small-business logo bought once, with no monthly bill.",
+   "officialUrl": "https://www.designevo.com/pricing.html",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "The free package gives a logo you may use if you give credit, with high-resolution files limited to 300 px. Basic and Plus raise JPG and PNG output to 5000 x 5000 px for one logo with lifetime access to that logo.",
+   "freePros": [
+    "A usable logo costs nothing if you accept the credit requirement",
+    "One-time pricing, so there is no subscription to cancel"
+   ],
+   "freeCons": [
+    "Free files are small and credit is required",
+    "Copyright ownership is not part of the free or Basic package"
+   ],
+   "paidPros": [
+    "Basic adds high-resolution files up to 5000 x 5000 px for $24.99 once",
+    "Plus at $49.99 once adds vector files and copyright ownership",
+    "Lifetime access to the purchased logo"
+   ],
+   "paidCons": [
+    "Each package covers one logo only",
+    "The cheaper Basic tier still leaves out vectors and copyright ownership"
+   ],
+   "useCases": [
+    "A first logo for a new shop or side project",
+    "Refreshing a logo without hiring a designer",
+    "Social profiles and simple print where one mark is enough"
+   ],
+   "alternatives": [
+    {
+     "name": "Looka",
+     "slug": "looka",
+     "category": "Image & Design"
+    },
+    {
+     "name": "Brandmark",
+     "slug": "brandmark",
+     "category": "Image & Design"
+    },
+    {
+     "name": "Canva AI",
+     "slug": "canva",
+     "category": "Image & Design"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.designevo.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "turbologo",
+   "name": "Turbologo",
+   "category": "Image & Design",
+   "vendor": "Turbologo",
+   "tagline": "AI logo generator with unlimited free variations and one-time download packages.",
+   "freeShort": "Unlimited logo variations free to design, downloads are paid",
+   "paidLabel": "Lite $19.99 one-time, Standard $39.99 one-time, Business $79.99 one-time (sale prices shown)",
+   "paidNum": 19.99,
+   "commStatus": "paid",
+   "commLabel": "Paid only in practice: the official FAQ says you own full commercial rights after purchase, even after the edit period ends, and free designs cannot be downloaded",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Designing is free but every download is paid, and the cheap Lite tier is a low-resolution file only.",
+   "bestFor": "Trying many logo directions free, then paying once for the files.",
+   "officialUrl": "https://turbologo.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "You can generate and edit unlimited logo variations for free. Downloading files requires a paid package, starting with Lite at $19.99 one-time for a low-resolution logo file for digital use.",
+   "freePros": [
+    "Unlimited variations to explore before paying anything",
+    "Full commercial rights are promised once you buy"
+   ],
+   "freeCons": [
+    "No free download, so the free tier gives no usable file",
+    "Lite is low resolution (1000 x 1000 px PNG) with a background"
+   ],
+   "paidPros": [
+    "Standard at $39.99 one-time adds 2000 x 2000 px PNG plus PDF and SVG, including transparent versions",
+    "Business at $79.99 one-time adds a brand book, documents and social media layouts",
+    "One-time payment with a 7-day refund guarantee shown"
+   ],
+   "paidCons": [
+    "Sale pricing dominates the page, so check the final price at checkout",
+    "Font names and full brand assets need the Business tier or a subscription"
+   ],
+   "useCases": [
+    "Naming-stage logo exploration for a startup",
+    "A complete mini brand kit from the Business package",
+    "Marketplace and social avatars from one mark"
+   ],
+   "alternatives": [
+    {
+     "name": "Looka",
+     "slug": "looka",
+     "category": "Image & Design"
+    },
+    {
+     "name": "Brandmark",
+     "slug": "brandmark",
+     "category": "Image & Design"
+    },
+    {
+     "name": "Canva AI",
+     "slug": "canva",
+     "category": "Image & Design"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://turbologo.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "upscale-media",
+   "name": "Upscale.media",
+   "category": "Image & Design",
+   "vendor": "PixelBin",
+   "tagline": "AI image upscaler sold as simple credit packs, with a small free allowance.",
+   "freeShort": "3 free credits on sign-up, plus one free image a day without an account",
+   "paidLabel": "Credit packs from $7.99 for 36 credits, billed once (78 credits $11.99, 300 credits $29.99, 720 credits $54.99)",
+   "paidNum": 7.99,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "Credits are the currency and harder images can cost more than one credit, so a pack drains faster than the headline maths suggests.",
+   "bestFor": "Occasional upscaling where a subscription would sit unused.",
+   "officialUrl": "https://www.upscale.media/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Sign-up brings 3 free credits and no payment is required for them. Without an account you can upscale one image per day for free, while bulk work and the full console need sign-up.",
+   "freePros": [
+    "No payment required for the free credits",
+    "One free image a day even without an account"
+   ],
+   "freeCons": [
+    "Only 3 free credits, so testing is brief",
+    "Bulk transformations need an account and paid credits"
+   ],
+   "paidPros": [
+    "Pay once per pack, with no automatic charge when free credits run out",
+    "Per-credit cost falls to $0.08 on the 720-credit pack",
+    "Simple pricing: most upscales cost 1 credit"
+   ],
+   "paidCons": [
+    "Complex images can use more than 1 credit",
+    "Monthly-plan credits expire at the end of the billing cycle"
+   ],
+   "useCases": [
+    "Enlarging product photos for a listing",
+    "Rescuing a small logo or screenshot for print",
+    "Batch upscaling a folder of images with a credit pack"
+   ],
+   "alternatives": [
+    {
+     "name": "Let's Enhance",
+     "slug": "lets-enhance",
+     "category": "Image & Design"
+    },
+    {
+     "name": "Topaz Photo AI",
+     "slug": "topaz-photo-ai",
+     "category": "Image & Design"
+    },
+    {
+     "name": "Cutout.pro",
+     "slug": "cutout-pro",
+     "category": "Image & Design"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.upscale.media",
+   "logoUrl": null
+  },
+  {
+   "slug": "vanceai",
+   "name": "VanceAI",
+   "category": "Image & Design",
+   "vendor": "VanceAI",
+   "tagline": "AI photo and video enhancer with credit subscriptions and a desktop licence.",
+   "freeShort": "No free plan, 10 free trial credits to test the tools",
+   "paidLabel": "Starter $15/mo billed annually ($180/yr) for 260 credits/mo, up to Studio $75/mo billed annually ($900/yr)",
+   "paidNum": 15,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": false,
+   "catchText": "Everything runs on credits, and unused credits vanish when the subscription ends.",
+   "bestFor": "Regular photo restoration and upscaling across many images.",
+   "officialUrl": "https://vanceai.com/pricing/",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "There is no standing free plan. New users can try the tools with 10 free credits, which covers a few test jobs such as a 2x upscale at 1 credit.",
+   "freePros": [
+    "10 trial credits are enough to judge output quality",
+    "Credit costs per tool are published, so tests are predictable"
+   ],
+   "freeCons": [
+    "Trial credits run out after a handful of images",
+    "Free jobs sit in a queue behind paid work"
+   ],
+   "paidPros": [
+    "260 credits a month on Starter, including the 30 percent bonus allocation",
+    "Credits roll over while the subscription stays active",
+    "A desktop option offers unlimited local processing on one Windows PC"
+   ],
+   "paidCons": [
+    "Credits expire when the subscription ends",
+    "Higher scales and 4K restoration cost several credits per image"
+   ],
+   "useCases": [
+    "Restoring old family photos in batches",
+    "Upscaling images for print or large displays",
+    "Enhancing short video clips frame by frame"
+   ],
+   "alternatives": [
+    {
+     "name": "Let's Enhance",
+     "slug": "lets-enhance",
+     "category": "Image & Design"
+    },
+    {
+     "name": "Topaz Photo AI",
+     "slug": "topaz-photo-ai",
+     "category": "Image & Design"
+    },
+    {
+     "name": "Cutout.pro",
+     "slug": "cutout-pro",
+     "category": "Image & Design"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://vanceai.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "facetune",
+   "name": "Facetune",
+   "category": "Image & Design",
+   "vendor": "Lightricks",
+   "tagline": "Portrait retouching app with free basic tools and a VIP subscription for AI features.",
+   "freeShort": "Free to download with basic tools, 7-day free trial of premium features",
+   "paidLabel": "VIP from $25/mo, $40 every 3 months, or $77.99/yr",
+   "paidNum": 25,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "The headline monthly price is steep for a phone editor, and the annual plan is where the value sits.",
+   "bestFor": "Portrait and selfie retouching on mobile.",
+   "officialUrl": "https://www.facetuneapp.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Facetune is free to download and basic tools work without paying in the app and online editor. Premium features can be previewed, but applying them needs the 7-day free trial or a VIP subscription.",
+   "freePros": [
+    "Basic editing is genuinely free, not just a preview",
+    "A 7-day trial unlocks the full premium suite"
+   ],
+   "freeCons": [
+    "Premium effects can be previewed free but not applied",
+    "The trial converts into an auto-renewing subscription if not cancelled"
+   ],
+   "paidPros": [
+    "VIP unlocks the full AI tool suite and early access to new effects",
+    "Annual billing at $77.99/yr is far cheaper than paying monthly",
+    "Website purchases carry a 14-day refund window on the first purchase"
+   ],
+   "paidCons": [
+    "$25/mo is expensive next to general photo editors",
+    "Cancellation must land at least 48 hours before renewal"
+   ],
+   "useCases": [
+    "Polishing profile photos and headshots",
+    "Skin and lighting fixes for social posts",
+    "Quick portrait edits without desktop software"
+   ],
+   "alternatives": [
+    {
+     "name": "Picsart",
+     "slug": "picsart",
+     "category": "Image & Design"
+    },
+    {
+     "name": "Photoroom",
+     "slug": "photoroom",
+     "category": "Image & Design"
+    },
+    {
+     "name": "Fotor",
+     "slug": "fotor",
+     "category": "Image & Design"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.facetuneapp.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "chronicle",
+   "name": "Chronicle",
+   "category": "Presentations",
+   "vendor": "ChronicleHQ",
+   "tagline": "Presentation maker with a real free tier and AI help on paid plans.",
+   "freeShort": "Free plan with up to 10 decks, PDF export and 3 guest editors",
+   "paidLabel": "Pro $12/user/mo billed annually ($15 monthly), Plus $25/user/mo billed annually, Max $45/user/mo billed annually",
+   "paidNum": 12,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "AI features are locked behind paid plans and run on monthly tokens that expire.",
+   "bestFor": "Teams that want designed decks without starting from a blank slide.",
+   "officialUrl": "https://chroniclehq.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "The free plan covers up to 10 decks with professional editing tools, basic preset themes, publish to web, PDF and social export, and 3 guest editors. AI features need an upgrade.",
+   "freePros": [
+    "10 decks and PDF export on the free plan",
+    "Guest editors included without paying"
+   ],
+   "freeCons": [
+    "No AI features on the free plan",
+    "Chronicle watermark stays until Pro"
+   ],
+   "paidPros": [
+    "Pro removes the watermark and adds unlimited decks and custom themes",
+    "Plus adds the Muse AI editing agent and PowerPoint export",
+    "Annual billing saves up to 20 percent"
+   ],
+   "paidCons": [
+    "AI tokens are per seat and unused tokens expire monthly",
+    "Extra workspace members are charged as seats on Plus"
+   ],
+   "useCases": [
+    "Sales and investor decks built from themes",
+    "Team presentations with guest editors",
+    "Publishing a deck to the web as a link"
+   ],
+   "alternatives": [
+    {
+     "name": "Gamma",
+     "slug": "gamma",
+     "category": "Presentations"
+    },
+    {
+     "name": "Beautiful.ai",
+     "slug": "beautiful-ai",
+     "category": "Presentations"
+    },
+    {
+     "name": "Pitch",
+     "slug": "pitch",
+     "category": "Presentations"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://chroniclehq.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "creative-fabrica",
+   "name": "Creative Fabrica",
+   "category": "Image & Design",
+   "vendor": "Creative Fabrica",
+   "tagline": "Subscription library of fonts, graphics and craft files with commercial licences included.",
+   "freeShort": "Free trial with 10 premium downloads, no standing free plan",
+   "paidLabel": "All Access Yearly $3.99/mo billed as $47/yr, or $9/mo monthly (promotional, normally $35.09/mo, VAT excluded)",
+   "paidNum": 3.99,
+   "commStatus": "yes-caveat",
+   "commLabel": "Yes, with a caveat: All Access includes a commercial licence plus basic and full print-on-demand licences, within the licence terms for each asset",
+   "cardRequired": null,
+   "hasFree": false,
+   "catchText": "The low yearly price is promotional against a much higher normal monthly rate, so watch the renewal.",
+   "bestFor": "Crafters and designers who download fonts and graphics every week.",
+   "officialUrl": "https://www.creativefabrica.com/subscription/",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "A free trial gives 10 premium downloads with cancel-anytime terms. After the trial, All Access is the paid route into a library the site puts at over 11.7 million creative assets.",
+   "freePros": [
+    "10 premium downloads free during the trial",
+    "Commercial and print-on-demand licences are included on All Access"
+   ],
+   "freeCons": [
+    "The trial is a funnel into a renewing subscription",
+    "Promotional pricing makes the long-term cost easy to misread"
+   ],
+   "paidPros": [
+    "Unlimited downloads of creative assets on All Access",
+    "Fonts, graphics, embroidery and craft files in one subscription",
+    "Unlimited Studio access is bundled in"
+   ],
+   "paidCons": [
+    "VAT is excluded from the shown prices",
+    "The normal rate of $35.09/mo is far above the promotional yearly rate"
+   ],
+   "useCases": [
+    "Fonts and graphics for print-on-demand products",
+    "Craft files for cutting machines and embroidery",
+    "Stock graphics for client design work"
+   ],
+   "alternatives": [
+    {
+     "name": "Canva AI",
+     "slug": "canva",
+     "category": "Image & Design"
+    },
+    {
+     "name": "Kittl",
+     "slug": "kittl",
+     "category": "Image & Design"
+    },
+    {
+     "name": "Placeit",
+     "slug": "placeit",
+     "category": "Image & Design"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.creativefabrica.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "slidesgo",
+   "name": "Slidesgo",
+   "category": "Presentations",
+   "vendor": "Slidesgo",
+   "tagline": "Template library for PowerPoint and Google Slides, now with AI presentation generation.",
+   "freeShort": "Free account with 3 template downloads and 3 AI presentations a month",
+   "paidLabel": "Premium $3.00/mo billed annually ($35.99/yr), or $5.99/mo billed monthly, VAT may apply",
+   "paidNum": 3,
+   "commStatus": "paid",
+   "commLabel": "Paid only in practice: Premium includes a full licence with no attribution required, and the pricing page does not state free-plan commercial terms",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Unlimited Premium still caps at 150 downloads and 150 AI generations a month.",
+   "bestFor": "Teachers and students who live in slide templates.",
+   "officialUrl": "https://slidesgo.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "A free account allows 3 template downloads and 3 AI-generated presentations per month. Premium opens the full library of 30,000+ templates with ad-free use and no attribution.",
+   "freePros": [
+    "Real downloads on the free account, not just previews",
+    "AI presentation generation is included free in small numbers"
+   ],
+   "freeCons": [
+    "Only 3 downloads a month free",
+    "Premium templates and the full library stay locked"
+   ],
+   "paidPros": [
+    "$35.99/yr is cheap for 15,000+ Premium templates",
+    "No attribution and no ads on Premium",
+    "Team discounts grow with more users"
+   ],
+   "paidCons": [
+    "Fair-use caps of 150 downloads and 150 AI generations a month",
+    "VAT and local taxes may be added"
+   ],
+   "useCases": [
+    "Classroom lessons from ready-made templates",
+    "Student project decks in Google Slides",
+    "Team presentations with shared Premium seats"
+   ],
+   "alternatives": [
+    {
+     "name": "Gamma",
+     "slug": "gamma",
+     "category": "Presentations"
+    },
+    {
+     "name": "Beautiful.ai",
+     "slug": "beautiful-ai",
+     "category": "Presentations"
+    },
+    {
+     "name": "Presentations.ai",
+     "slug": "presentations-ai",
+     "category": "Presentations"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://slidesgo.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "artlist",
+   "name": "Artlist",
+   "category": "Video & Audio",
+   "vendor": "Artlist",
+   "tagline": "Royalty-free music, sound effects, footage and AI creation tools under one licence.",
+   "freeShort": "No free plan listed, AI generators can be tried before choosing a plan",
+   "paidLabel": "Music & SFX from $9.99/mo billed annually ($14.99 monthly), AI Starter $11.99/mo billed annually (USD, VAT excluded)",
+   "paidNum": 9.99,
+   "commStatus": "yes-caveat",
+   "commLabel": "Yes, with a caveat: AI plans include a commercial licence, while stock plans split into a Social licence for one personal channel per platform and a Pro licence covering commercial and client work",
+   "cardRequired": null,
+   "hasFree": false,
+   "catchText": "The right licence depends on the plan, and the Social tier does not cover client or commercial work.",
+   "bestFor": "Video creators who need music, effects and footage cleared for monetised channels.",
+   "officialUrl": "https://artlist.io/blog/artlist-pricing-and-plans-explained/",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "No free plan is listed in the official pricing guide. Entry is Music and SFX from $9.99 a month billed annually, or AI Starter at $11.99 a month billed annually with 16,500 credits.",
+   "freePros": [
+    "Published USD pricing for every plan tier",
+    "AI generators can be tried before choosing a plan"
+   ],
+   "freeCons": [
+    "No free downloads or free tier",
+    "VAT is excluded from all shown prices"
+   ],
+   "paidPros": [
+    "Music, sound effects, footage, templates and AI tools under one roof",
+    "Pro licence covers commercial use, client work and global distribution",
+    "Yearly billing saves 40 percent on the AI plans"
+   ],
+   "paidCons": [
+    "Max pricing depends on credits and currency, so it needs the pricing page",
+    "Unlimited generation is yearly-plan only and capped by a fast limit"
+   ],
+   "useCases": [
+    "Background music for monetised YouTube videos",
+    "Sound effects and footage for client edits",
+    "AI voiceover, image and video generation from one credit pool"
+   ],
+   "alternatives": [
+    {
+     "name": "Mubert",
+     "slug": "mubert",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "Soundraw",
+     "slug": "soundraw",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "ElevenLabs",
+     "slug": "elevenlabs",
+     "category": "Video & Audio"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://artlist.io",
+   "logoUrl": null
+  },
+  {
+   "slug": "loudly",
+   "name": "Loudly",
+   "category": "Video & Audio",
+   "vendor": "Loudly",
+   "tagline": "AI music generator for creating, splitting, mastering and releasing tracks with a commercial licence on paid plans.",
+   "freeShort": "Free $0, no card, 0.5 minute previews and 1 download a day, non-commercial",
+   "paidLabel": "Personal $8/mo billed annually ($96/year)",
+   "paidNum": 8,
+   "commStatus": "no",
+   "commLabel": "No, free is non-commercial use under a basic licence for 1 social media channel; commercial use starts on Personal",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "Free previews are capped at 0.5 minutes with 1 basic quality MP3 download a day and no distribution. Personal covers social channels, livestreams and podcasts; ads, client work, apps and games need the Pro licence at $24/mo billed annually.",
+   "bestFor": "Creators who want AI songs they can also release to streaming services",
+   "officialUrl": "https://www.loudly.com/music/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0 with no credit card required: limited track creations, 0.5 minute song previews, 1 download per day, limited stem splitter minutes, basic quality MP3, shared queue and non-commercial use.",
+   "freePros": [
+    "No card required and a real download each day",
+    "Stem splitter minutes are included even on free"
+   ],
+   "freeCons": [
+    "Previews are only 0.5 minutes and non-commercial",
+    "Basic quality MP3, shared queue and no distribution"
+   ],
+   "paidPros": [
+    "Personal gives 2,500 credits a month, songs up to 7 minutes and MP3 plus WAV",
+    "Annual plans include Distro Plus with 200 releases a month and 100% streaming royalty payout",
+    "Pro at $24/mo billed annually covers ads, client work, apps, websites and indie games"
+   ],
+   "paidCons": [
+    "The $8 rate needs annual billing at $96 a year",
+    "The wider commercial licence is Pro only, not Personal"
+   ],
+   "useCases": [
+    "Making a song for YouTube or a podcast",
+    "Releasing AI tracks to Spotify and other streaming services",
+    "Background music for client videos on Pro"
+   ],
+   "alternatives": [
+    {
+     "name": "Soundraw",
+     "slug": "soundraw",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "Mubert",
+     "slug": "mubert",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "Suno",
+     "slug": "suno",
+     "category": "Video & Audio"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.loudly.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "ecrett-music",
+   "name": "Ecrett Music",
+   "category": "Video & Audio",
+   "vendor": "Ecrett Music",
+   "tagline": "AI background music maker that builds royalty free tracks from a scene, mood and genre for videos, games and podcasts.",
+   "freeShort": "Free $0 preview downloads only, no commercial use",
+   "paidLabel": "Individual $4.99/mo billed annually",
+   "paidNum": 4.99,
+   "commStatus": "no",
+   "commLabel": "No, free is preview downloads only; commercial use and YouTube monetization start on Individual",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Free downloads are previews, not a licence to publish. The licence covers music inside content such as a game, video or podcast, not selling or distributing the music file itself. Business at $14.99/mo billed annually is the company licence.",
+   "bestFor": "Cheap royalty free background music for monetized videos",
+   "officialUrl": "https://ecrettmusic.com/#pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0: download preview music for free, save and manage music you created, and receive updates and promos.",
+   "freePros": [
+    "Preview tracks before paying anything",
+    "Simple scene, mood and genre workflow"
+   ],
+   "freeCons": [
+    "Previews are not licensed for publication or commercial use",
+    "Card requirement is not stated on the official pricing page"
+   ],
+   "paidPros": [
+    "Unlimited royalty free downloads with commercial use and YouTube monetization",
+    "Business plan licenses the company rather than one individual"
+   ],
+   "paidCons": [
+    "The $4.99 rate is billed annually",
+    "You may not sell or distribute the music as a music file"
+   ],
+   "useCases": [
+    "Background music for a monetized YouTube video",
+    "Music for a game or podcast episode",
+    "Ad and wedding video soundtracks"
+   ],
+   "alternatives": [
+    {
+     "name": "Soundraw",
+     "slug": "soundraw",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "Mubert",
+     "slug": "mubert",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "AIVA",
+     "slug": "aiva",
+     "category": "Video & Audio"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://ecrettmusic.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "stable-audio",
+   "name": "Stable Audio",
+   "category": "Video & Audio",
+   "vendor": "Stability AI",
+   "tagline": "AI music and sound generator from Stability AI, in the browser and as a DAW plugin, metered by monthly credits.",
+   "freeShort": "Free $0 with 50 credits, commercial licence listed",
+   "paidLabel": "Solo $12/mo",
+   "paidNum": 12,
+   "commStatus": "yes",
+   "commLabel": "Yes, the official Stability AI explainer table lists commercial use as permitted on Free and every paid plan",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Credits meter generation on every plan, so the free 50 credits cover only a small number of generations. Higher tiers are Session $30/mo, Producer $90/mo and Studio $199/mo. Card requirement is not stated on the official pricing page text read.",
+   "bestFor": "Instrumental tracks, loops and sound effects with a commercial licence",
+   "officialUrl": "https://stableaudio.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0 with 50 credits and commercial use permitted, per the official Stability AI explainer dated 3 Dec 2026. The pricing page itself renders in JavaScript and returned no plan text.",
+   "freePros": [
+    "Commercial use is permitted even on free",
+    "Works in the browser and as a DAW plugin"
+   ],
+   "freeCons": [
+    "Only 50 free credits, so few generations",
+    "Card requirement is not stated on the official pricing page"
+   ],
+   "paidPros": [
+    "Solo gives 660 credits a month for $12",
+    "Session, Producer and Studio scale to 1,800, 6,000 and 14,000 credits"
+   ],
+   "paidCons": [
+    "Credits are consumed per generation, so heavy use needs a higher tier",
+    "Studio at $199/mo is a steep top tier"
+   ],
+   "useCases": [
+    "Loops and beds for video",
+    "Game sound effects and cues",
+    "Drafting instrumental tracks in a DAW"
+   ],
+   "alternatives": [
+    {
+     "name": "Suno",
+     "slug": "suno",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "Udio",
+     "slug": "udio",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "AIVA",
+     "slug": "aiva",
+     "category": "Video & Audio"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://stableaudio.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "musicfy",
+   "name": "Musicfy",
+   "category": "Video & Audio",
+   "vendor": "Musicfy",
+   "tagline": "AI voice and song tool for custom voices, voice conversion and AI songs, sold in monthly song allowances.",
+   "freeShort": "Free start advertised, limits not stated on the official pricing page",
+   "paidLabel": "Starter $8/mo billed annually ($95.99/year, end of year sale)",
+   "paidNum": 8,
+   "commStatus": "paid",
+   "commLabel": "Paid only from Professional: Starter lists no commercial licence, Professional and Studio list a Commercial License",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "The $8 Starter price is an end of year sale billed annually at $95.99, shown against $190/year, and Starter has no commercial licence and no voice targeting. Commercial use starts on Professional at $20/mo billed annually on sale. Free limits are not stated on the official pricing page.",
+   "bestFor": "Custom singing voices and AI song covers on a budget",
+   "officialUrl": "https://musicfy.lol/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "A free start with no credit card is advertised, but the official pricing page lists no free plan and does not state free song, voice or export limits.",
+   "freePros": [
+    "Free start with no card required",
+    "Custom voices are included from Starter"
+   ],
+   "freeCons": [
+    "Free limits are not published on the pricing page",
+    "No commercial licence on free or Starter"
+   ],
+   "paidPros": [
+    "Starter gives 150 songs a month, 2 custom voices and master quality output",
+    "Professional gives 400 songs a month, 100 with voice targeting, and a commercial licence"
+   ],
+   "paidCons": [
+    "Sale pricing is billed annually up front",
+    "Starter songs have no voice targeting and a 25 MB upload limit"
+   ],
+   "useCases": [
+    "Training a custom singing voice",
+    "Making AI song covers",
+    "Generating songs with a trained voice on Professional"
+   ],
+   "alternatives": [
+    {
+     "name": "Kits AI",
+     "slug": "kits-ai",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "Suno",
+     "slug": "suno",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "ElevenLabs",
+     "slug": "elevenlabs",
+     "category": "Video & Audio"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://musicfy.lol",
+   "logoUrl": null
+  },
+  {
+   "slug": "wave-video",
+   "name": "Wave.video",
+   "category": "Video & Audio",
+   "vendor": "Animatron",
+   "tagline": "Video editor, live streaming studio and video hosting in one browser platform for marketers.",
+   "freeShort": "Free $0, edit up to 15 seconds with watermark, 5 embeds and 10 GB traffic",
+   "paidLabel": "Streamer $16/mo billed annually ($20 billed monthly)",
+   "paidNum": 16,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "The pricing page table renders in JavaScript, so plan prices were cross-checked against official-domain Wave.video pages. Free editing is capped at 15 seconds with a watermark and MP4 downloads need a paid plan. Creator at $24/mo billed annually is the first tier with 30 minute edits, captions and text to speech.",
+   "bestFor": "Marketers who edit, stream and host video in one tool",
+   "officialUrl": "https://wave.video/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0: edit videos up to 15 seconds with a watermark, publish to social platforms, 2M stock assets, 5 hosted embeds, 10 GB storage and 10 GB monthly traffic, plus watermarked live streaming.",
+   "freePros": [
+    "Unlimited videos created and social publishing on free",
+    "Editor, streaming and hosting in one account"
+   ],
+   "freeCons": [
+    "Free edits are capped at 15 seconds and watermarked",
+    "No MP4 downloads and no extra bandwidth purchases on free"
+   ],
+   "paidPros": [
+    "Streamer removes the watermark and streams to 5 channels for up to 4 hours",
+    "Creator adds 30 minute edits, 200M stock assets, captions, background removal and text to speech"
+   ],
+   "paidCons": [
+    "The $16 rate needs annual billing",
+    "Hosting overages for embeds, traffic and storage are charged on top"
+   ],
+   "useCases": [
+    "Editing short social videos",
+    "Multistreaming a live show",
+    "Hosting embedded marketing videos"
+   ],
+   "alternatives": [
+    {
+     "name": "FlexClip",
+     "slug": "flexclip",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "Kapwing",
+     "slug": "kapwing",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "VEED",
+     "slug": "veed",
+     "category": "Video & Audio"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://wave.video",
+   "logoUrl": null
+  },
+  {
+   "slug": "promo-com",
+   "name": "Promo.com",
+   "category": "Video & Audio",
+   "vendor": "Promo AI Marketing Ltd",
+   "tagline": "Marketing video maker with PromoAI generated videos, Getty stock clips, licensed music and brand kits.",
+   "freeShort": "No free plan, 7 day money back guarantee if no videos published",
+   "paidLabel": "Basic $29/user/mo billed annually ($59 billed monthly)",
+   "paidNum": 29,
+   "commStatus": "paid",
+   "commLabel": "Paid plans include commercial usage rights and a lifetime licence for online advertising, marketing, promotions and publications, excluding editorial content",
+   "cardRequired": null,
+   "hasFree": false,
+   "catchText": "There is no free plan. Basic includes no PromoAI videos and only 10 premium clips a month in the comparison table, so AI video generation effectively starts on Standard at $59/user/mo billed annually. Resell and white label rights are Pro only at $199/user/mo billed annually.",
+   "bestFor": "Ad and social videos from licensed stock and AI generation",
+   "officialUrl": "https://promo.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "No free plan is listed. The official pricing page offers a 7 day money back guarantee if you cancel within 7 days and did not publish any videos.",
+   "freePros": [
+    "7 day money back guarantee when nothing is published",
+    "Licensed Getty clips and music are included on paid plans"
+   ],
+   "freeCons": [
+    "No free plan or free trial to test with",
+    "Basic has no PromoAI videos"
+   ],
+   "paidPros": [
+    "Standard gives 300 PromoAI videos and 3,000 premium clips a month",
+    "Commercial usage rights and a lifetime licence are included"
+   ],
+   "paidCons": [
+    "Per user pricing with annual billing for the headline rate",
+    "Pro at $199/user/mo billed annually for white label and reselling rights"
+   ],
+   "useCases": [
+    "Making social ad variants",
+    "Product videos from stock footage",
+    "Agency videos with white label sharing on Pro"
+   ],
+   "alternatives": [
+    {
+     "name": "InVideo AI",
+     "slug": "invideo",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "Pictory",
+     "slug": "pictory",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "Lumen5",
+     "slug": "lumen5",
+     "category": "Video & Audio"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://promo.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "akool",
+   "name": "Akool",
+   "category": "Video & Audio",
+   "vendor": "Akool",
+   "tagline": "AI video platform for avatars, face swap, video translation and generated video, priced per seat with monthly credits.",
+   "freeShort": "Free $0 with full screen watermark, 720p avatar video up to 10 minutes",
+   "paidLabel": "Starter $12/seat/mo billed yearly ($144/year)",
+   "paidNum": 12,
+   "commStatus": "paid",
+   "commLabel": "Paid only with limits: Starter, Pro and Pro Max list a personal licence, Business lists a business licence, free lists no licence",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Credits meter generation and unused credits are not stated to roll over on the pricing page. The cheaper licence is personal until Business at $174.30/seat/mo billed yearly, so client and commercial work needs care. Every added admin or editor is charged at the owner rate.",
+   "bestFor": "Face swap, talking avatars and video translation in one credit pool",
+   "officialUrl": "https://akool.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0: full screen watermark, slow processing, 5 GB storage, avatar video up to 720p and 10 minutes, 5 minutes of streaming or live face swap, 5 text to speech uses and 1 instant avatar.",
+   "freePros": [
+    "Real free tier across avatars, face swap and translation",
+    "155+ translation languages on every plan"
+   ],
+   "freeCons": [
+    "Full screen watermark and slow processing",
+    "No licence listed for free output"
+   ],
+   "paidPros": [
+    "Starter gives 200 credits a month, 1080p, no watermark and all face swap models",
+    "Pro gives 600 credits, 4K and 30 minute videos at $21/seat/mo billed yearly"
+   ],
+   "paidCons": [
+    "Personal licence until the Business tier",
+    "Per seat pricing, and each added editor costs the full seat rate"
+   ],
+   "useCases": [
+    "Talking avatar videos",
+    "Face swap clips",
+    "Translating a video with lip sync"
+   ],
+   "alternatives": [
+    {
+     "name": "HeyGen",
+     "slug": "heygen",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "D-ID",
+     "slug": "d-id",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "Synthesia",
+     "slug": "synthesia",
+     "category": "Video & Audio"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://akool.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "wispr-flow",
+   "name": "Wispr Flow",
+   "category": "Meetings & Transcription",
+   "vendor": "Wispr",
+   "tagline": "Voice dictation in any app plus a meeting Notetaker, on Mac, Windows, iPhone and Android.",
+   "freeShort": "Free $0, weekly dictation allowance, no card",
+   "paidLabel": "Pro $12/person/mo billed annually ($15 billed monthly)",
+   "paidNum": 12,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "Free dictation is capped by a weekly allowance and Notetaker history is 30 days with a weekly meeting limit. The exact weekly word count is not stated on the official pricing page text read. Meeting recording is subject to abuse limits.",
+   "bestFor": "Dictating emails, docs and messages instead of typing",
+   "officialUrl": "https://wisprflow.ai/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0 and never needs a credit card: dictation in any app, a weekly dictation allowance, Notetaker with 30 day history, speaker identification and a weekly meeting limit.",
+   "freePros": [
+    "No card required and dictation works in any app",
+    "Meeting Notetaker is included on free"
+   ],
+   "freeCons": [
+    "Weekly dictation allowance instead of unlimited use",
+    "Notetaker history is only 30 days"
+   ],
+   "paidPros": [
+    "Pro gives unlimited dictation and unlimited Notetaker history",
+    "Shared workspace, shared dictionary and centralized billing"
+   ],
+   "paidCons": [
+    "The $12 rate needs annual billing",
+    "Growth and Enterprise tiers add per seat costs for admin controls"
+   ],
+   "useCases": [
+    "Dictating emails and documents",
+    "Meeting notes with speaker identification",
+    "Voice notes across phone and desktop"
+   ],
+   "alternatives": [
+    {
+     "name": "Willow",
+     "slug": "willow",
+     "category": "Meetings & Transcription"
+    },
+    {
+     "name": "Krisp",
+     "slug": "krisp",
+     "category": "Meetings & Transcription"
+    },
+    {
+     "name": "Notta",
+     "slug": "notta",
+     "category": "Meetings & Transcription"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://wisprflow.ai",
+   "logoUrl": null
+  },
+  {
+   "slug": "superwhisper",
+   "name": "Superwhisper",
+   "category": "Meetings & Transcription",
+   "vendor": "SuperUltra, Inc.",
+   "tagline": "Dictation app with unlimited local Whisper models on free, plus cloud models, AI modes and Meetings on Pro.",
+   "freeShort": "Free $0, unlimited local Whisper dictation, up to 2 modes",
+   "paidLabel": "Pro $8.49/mo ($84.99/year, $249.99 lifetime)",
+   "paidNum": 8.49,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Free modes have no AI processing and Meetings on free use the 3,000 free Pro trial words, then require Pro. File transcription, cloud models and speaker separation are Pro only. Card requirement is not stated on the official pricing page.",
+   "bestFor": "Private on device dictation with an optional AI upgrade",
+   "officialUrl": "https://superwhisper.com/docs/billing/plans",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0: unlimited dictation with local Whisper models, custom vocabulary, text replacements and up to two modes without AI processing. New users get 3,000 words of free Pro access including Meetings.",
+   "freePros": [
+    "Unlimited local dictation with nothing leaving the device",
+    "3,000 free Pro words to test AI features"
+   ],
+   "freeCons": [
+    "No AI processing, cloud models or file transcription on free",
+    "Only up to two modes"
+   ],
+   "paidPros": [
+    "Pro adds cloud models, AI modes, file transcription and Meetings",
+    "One licence covers unlimited Macs and Windows PCs plus phone, with a $249.99 lifetime option"
+   ],
+   "paidCons": [
+    "Lifetime at $249.99 only pays off over several years",
+    "Meetings require Pro once trial words run out"
+   ],
+   "useCases": [
+    "Offline dictation into any app",
+    "Turning speech into formatted email",
+    "Transcribing audio and video files on Pro"
+   ],
+   "alternatives": [
+    {
+     "name": "Willow",
+     "slug": "willow",
+     "category": "Meetings & Transcription"
+    },
+    {
+     "name": "Notta",
+     "slug": "notta",
+     "category": "Meetings & Transcription"
+    },
+    {
+     "name": "tl;dv",
+     "slug": "tldv",
+     "category": "Meetings & Transcription"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://superwhisper.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "restream",
+   "name": "Restream",
+   "category": "Video & Audio",
+   "vendor": "Restream",
+   "tagline": "Multistreaming and live show studio to stream to multiple channels at once with combined chat and guests. Substitute for a rejected defunct candidate.",
+   "freeShort": "Free $0 forever, stream on 2 channels with Restream branding",
+   "paidLabel": "Standard $19/mo billed monthly",
+   "paidNum": 19,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Free carries Restream branding and only 2 channels. Standard at $19/mo billed monthly removes branding and streams to 3 channels; Professional at $49/mo billed monthly streams to 5 channels. Annual billing prices are shown differently across official pages, so monthly billing is quoted here.",
+   "bestFor": "Streaming one live show to several platforms at once",
+   "officialUrl": "https://restream.io/lp/get-started-v2",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0 forever: stream on 2 channels at once, read chat in one place, no quality limits with encoders, with Restream branding.",
+   "freePros": [
+    "Free multistreaming to 2 channels forever",
+    "Combined chat across platforms"
+   ],
+   "freeCons": [
+    "Restream branding on free streams",
+    "Only 2 channels on free"
+   ],
+   "paidPros": [
+    "Standard removes branding, adds a third channel, custom channels and cloud recordings",
+    "Professional adds 5 channels and co-producer mode"
+   ],
+   "paidCons": [
+    "Channel count is the main upgrade lever",
+    "Business at $239/mo billed monthly for teams"
+   ],
+   "useCases": [
+    "Multistreaming a podcast or show",
+    "Live Q and A with guests",
+    "Streaming a webinar to social channels"
+   ],
+   "alternatives": [
+    {
+     "name": "Riverside",
+     "slug": "riverside",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "Loom",
+     "slug": "loom",
+     "category": "Video & Audio"
+    },
+    {
+     "name": "Descript",
+     "slug": "descript",
+     "category": "Video & Audio"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://restream.io",
+   "logoUrl": null
+  },
+  {
+   "slug": "promptlayer",
+   "name": "PromptLayer",
+   "category": "Developer Tools",
+   "vendor": "PromptLayer",
+   "tagline": "Prompt management, evaluation and observability platform for LLM applications.",
+   "freeShort": "Free: 5 users, 2,500 requests/mo, 10 prompts",
+   "paidLabel": "Pro $49/mo plus $0.003 per transaction overage",
+   "paidNum": 49,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Pro keeps the same 2,500 request, 750 agent node and 250 eval cell monthly allowances as Free, then bills overage per transaction. Team jumps to $500/mo for 25 users and 100k+ requests. SSO and RBAC are Enterprise only.",
+   "bestFor": "Teams that need visual prompt versioning with production tracing and evals",
+   "officialUrl": "https://www.promptlayer.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0/mo for 5 users, 1 workspace, 10 prompts, 2,500 requests/mo, 750 agent node executions/mo, 250 eval cell executions/mo, 10 playground runs/day and 10MB max per dataset.",
+   "freePros": [
+    "5 users and 2,500 requests a month at no cost",
+    "Prompt registry, tracing and evals in one workspace"
+   ],
+   "freeCons": [
+    "Only 10 prompts, 1 workspace and 10MB datasets",
+    "No webhooks, RBAC or SSO on Free"
+   ],
+   "paidPros": [
+    "Pro adds unlimited prompts, workspaces and playground runs at $49/mo",
+    "Team adds 25 users, 100k+ requests and webhooks"
+   ],
+   "paidCons": [
+    "Pro does not raise the included request allowance, overage is metered",
+    "Team is a large jump to $500/mo and SSO stays Enterprise only"
+   ],
+   "useCases": [
+    "Versioning production prompts",
+    "Evaluating prompt changes on datasets",
+    "Tracing LLM requests by prompt version"
+   ],
+   "alternatives": [
+    {
+     "name": "LangSmith",
+     "slug": "langsmith",
+     "category": "Developer Tools"
+    },
+    {
+     "name": "Braintrust",
+     "slug": "braintrust",
+     "category": "Developer Tools"
+    },
+    {
+     "name": "Langfuse",
+     "slug": "langfuse",
+     "category": "Developer APIs"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.promptlayer.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "weights-and-biases",
+   "name": "Weights & Biases",
+   "category": "Developer Tools",
+   "vendor": "CoreWeave",
+   "tagline": "Experiment tracking, model registry and LLM tracing and evaluation, now sold through CoreWeave Forge.",
+   "freeShort": "Free: up to 5 model seats, 5 GB/mo storage, 1 GB/mo Weave ingestion",
+   "paidLabel": "Pro starts at $60/mo billed monthly, plus usage overages",
+   "paidNum": 60,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Pro is for early-stage teams under 50 employees, with up to 10 model seats, 100 GB/mo storage and 1.5 GB/mo Weave ingestion. Extra storage is $0.03/GB and extra Weave ingestion is $0.10/MB, so trace volume can dominate the bill. The $60 headline was not rendered in the fetched official page text, see caveats.",
+   "bestFor": "ML teams tracking training experiments and LLM app traces in one place",
+   "officialUrl": "https://www.coreweave.com/forge-pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free includes experiment tracking, evaluations, tracing, scorers and registry with lineage, up to 5 model seats, 5 GB/mo storage and 1 GB/mo Weave data ingestion. A free academic Pro licence is also listed for non-commercial research.",
+   "freePros": [
+    "Experiment tracking and Weave tracing on the free plan",
+    "Up to 5 model seats at no cost"
+   ],
+   "freeCons": [
+    "Only 5 GB/mo storage and 1 GB/mo Weave ingestion",
+    "Community support only on Free"
+   ],
+   "paidPros": [
+    "Pro raises storage to 100 GB/mo and seats to 10, with a 30-day trial",
+    "Team access controls, service accounts and CI/CD automations on Pro"
+   ],
+   "paidCons": [
+    "Pro is restricted to teams under 50 employees",
+    "Weave ingestion overage at $0.10/MB is steep for verbose traces"
+   ],
+   "useCases": [
+    "Tracking and comparing training runs",
+    "Tracing and evaluating LLM applications with Weave",
+    "Versioning models and datasets with lineage"
+   ],
+   "alternatives": [
+    {
+     "name": "LangSmith",
+     "slug": "langsmith",
+     "category": "Developer Tools"
+    },
+    {
+     "name": "Braintrust",
+     "slug": "braintrust",
+     "category": "Developer Tools"
+    },
+    {
+     "name": "Arize AX",
+     "slug": "arize-ax",
+     "category": "Developer Tools"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://wandb.ai",
+   "logoUrl": null
+  },
+  {
+   "slug": "roboflow",
+   "name": "Roboflow",
+   "category": "Developer Tools",
+   "vendor": "Roboflow",
+   "tagline": "Computer vision platform to label data, train models and deploy them to cloud or edge hardware.",
+   "freeShort": "Free Tier $0: 10 credits/mo, private projects, no card",
+   "paidLabel": "Core credit packs from $39/mo billed monthly",
+   "paidNum": 39,
+   "commStatus": "yes",
+   "commLabel": "All Roboflow-hosted models come with a commercial licence on every plan; some models need an Enterprise add-on for commercial self-hosting",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "Credits meter training, AI labeling and cloud inference. The $39 pack adds 10 credits a month at $3.90 per credit on top of the free 10. Self-hosted inference with Roboflow Inference is free on every plan, but some models need an extra licence for commercial self-hosting. New projects start public by default, so choose Private when creating one.",
+   "bestFor": "Teams building and deploying custom computer vision models",
+   "officialUrl": "https://roboflow.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free Tier is $0 with no credit card: 10 credits a month, enough to train about 30 models or run 80,000 inferences, private projects, model weights download, unlimited admin seats and up to 20 projects.",
+   "freePros": [
+    "10 free credits every month with private projects and no card",
+    "Self-hosted inference is free on every plan"
+   ],
+   "freeCons": [
+    "Only 10 credits a month for cloud training and inference",
+    "New projects start public unless set to private"
+   ],
+   "paidPros": [
+    "Core packs scale credits monthly from $39/mo",
+    "All Roboflow-hosted models come with a commercial licence"
+   ],
+   "paidCons": [
+    "Credit metering makes cloud inference cost depend on model choice",
+    "Enterprise add-ons are needed for some commercial self-hosting licences"
+   ],
+   "useCases": [
+    "Training a custom object detection model",
+    "Labeling image datasets with AI assistance",
+    "Deploying a vision model to a Jetson or Raspberry Pi"
+   ],
+   "alternatives": [
+    {
+     "name": "Clarifai",
+     "slug": "clarifai",
+     "category": "Developer APIs"
+    },
+    {
+     "name": "Hugging Face",
+     "slug": "hugging-face",
+     "category": "Developer APIs"
+    },
+    {
+     "name": "Replicate",
+     "slug": "replicate",
+     "category": "Developer APIs"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://roboflow.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "turbopuffer",
+   "name": "turbopuffer",
+   "category": "Developer APIs",
+   "vendor": "turbopuffer",
+   "tagline": "Serverless vector and full-text search database built on object storage.",
+   "freeShort": "No free plan; Launch has a $16/mo minimum usage commitment",
+   "paidLabel": "Launch $16/mo minimum, then usage: $0.33 per GB-month indexed storage, $2 per GB written, $1 per PB queried",
+   "paidNum": 16,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": false,
+   "catchText": "There is no free tier. The monthly minimum is a floor on metered usage and unused amounts do not roll over. Queries are billed on namespace size with a 1.28 GB minimum per query, and writes have a 10 KB minimum. Scale raises the minimum to $256/mo and Enterprise to $4,096/mo or more, with higher usage rates. Rate table was read from the official pricing text in search results, see caveats.",
+   "bestFor": "Large-scale vector and hybrid search where cost per query matters",
+   "officialUrl": "https://turbopuffer.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "No free plan is listed. Launch is usage based with a $16/mo minimum commitment, multi-tenant hosting, SOC 2 report and community support.",
+   "freePros": [
+    "No free plan, so evaluation starts at the $16/mo minimum",
+    "Database features are the same across plans unless noted"
+   ],
+   "freeCons": [
+    "No free tier or trial credits listed",
+    "Unused monthly minimum does not roll over"
+   ],
+   "paidPros": [
+    "Usage pricing scales with logical bytes you control",
+    "Scale and Enterprise add SSO, BAA, private networking and SLAs"
+   ],
+   "paidCons": [
+    "Per-query billing has a 1.28 GB floor, which hurts tiny namespaces",
+    "Enterprise usage rates carry a premium over Launch and Scale"
+   ],
+   "useCases": [
+    "Vector search for RAG at large scale",
+    "Hybrid full-text and vector search",
+    "Multi-tenant search with many namespaces"
+   ],
+   "alternatives": [
+    {
+     "name": "Pinecone",
+     "slug": "pinecone",
+     "category": "Developer APIs"
+    },
+    {
+     "name": "Qdrant",
+     "slug": "qdrant",
+     "category": "Developer APIs"
+    },
+    {
+     "name": "Weaviate",
+     "slug": "weaviate",
+     "category": "Developer APIs"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://turbopuffer.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "algolia",
+   "name": "Algolia",
+   "category": "Developer APIs",
+   "vendor": "Algolia",
+   "tagline": "Hosted search and discovery API with keyword search, recommendations and AI ranking.",
+   "freeShort": "Free: 10K search requests/mo, 50K records, no card",
+   "paidLabel": "Grow pay as you go: $0.50 per additional 1K search requests after 10K included",
+   "paidNum": 0.5,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "Grow and Grow Plus start at $0/mo but bill usage beyond included allowances: records are $0.40 per additional 1K after 100K included, recommendations $0.60 per additional 1K after 10K, and crawls $0.80 per additional 1K after 10K. Grow Plus raises search to $1.75 per additional 1K requests. NeuralSearch sits on the custom Elevate plan.",
+   "bestFor": "Product and content search that needs fast, typo-tolerant results via API",
+   "officialUrl": "https://www.algolia.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0 with no credit card: 10K search requests/mo, 50K records, 5K recommendation requests/mo and 5K crawls/mo, with 1 application, 20 indices, 1 GB index size and 7-day analytics retention.",
+   "freePros": [
+    "10K searches and 50K records a month with no card",
+    "Full core search and discovery features to build with"
+   ],
+   "freeCons": [
+    "1 application, 20 indices and 1 GB index size on Free",
+    "Only 7 days of analytics retention"
+   ],
+   "paidPros": [
+    "Grow is pay as you go with no monthly minimum beyond usage",
+    "Grow Plus adds AI synonyms, AI ranking and advanced personalization"
+   ],
+   "paidCons": [
+    "Per-request and per-record meters add up at high traffic",
+    "NeuralSearch requires the custom Elevate plan"
+   ],
+   "useCases": [
+    "Ecommerce product search",
+    "Site and documentation search",
+    "Recommendations and query suggestions"
+   ],
+   "alternatives": [
+    {
+     "name": "Exa",
+     "slug": "exa",
+     "category": "Developer APIs"
+    },
+    {
+     "name": "Tavily",
+     "slug": "tavily",
+     "category": "Developer APIs"
+    },
+    {
+     "name": "Firecrawl",
+     "slug": "firecrawl",
+     "category": "Developer APIs"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.algolia.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "ai21-labs",
+   "name": "AI21 Labs",
+   "category": "Developer APIs",
+   "vendor": "AI21 Labs",
+   "tagline": "Jamba foundation model API with pay-as-you-go per-token pricing and unlimited seats.",
+   "freeShort": "Free trial: $10 in credits for 7 days, no card",
+   "paidLabel": "Pay as you go: Jamba Mini $0.20 per 1M input tokens, $0.40 per 1M output tokens",
+   "paidNum": 0.2,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": false,
+   "hasFree": false,
+   "catchText": "Jamba Large costs $2 per 1M input tokens and $8 per 1M output tokens. The free trial is $10 in credits for 7 days with no card, not a recurring free plan. Token prices were not rendered in the fetched official page text, see caveats. Volume discounts, premium rate limits and private cloud are on the custom plan.",
+   "bestFor": "Long-context Jamba models via API without seat fees",
+   "officialUrl": "https://ai21.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free trial is $10 in credits for 7 days with no credit card required, covering the foundation model APIs and SDK. After the trial, pricing is usage based with unlimited seats.",
+   "freePros": [
+    "$10 trial credit with no card",
+    "Unlimited seats, you pay only for tokens"
+   ],
+   "freeCons": [
+    "Trial credit expires in 7 days",
+    "Only Jamba models on the self-serve API"
+   ],
+   "paidPros": [
+    "Jamba Mini is cheap per million tokens for lightweight tasks",
+    "Custom plan adds volume discounts and private cloud hosting"
+   ],
+   "paidCons": [
+    "Jamba Large output at $8 per 1M tokens adds up on long generations",
+    "Premium rate limits need the custom plan"
+   ],
+   "useCases": [
+    "Long-document question answering",
+    "Chat and instruct workloads",
+    "High-throughput text generation with Jamba Mini"
+   ],
+   "alternatives": [
+    {
+     "name": "Cohere",
+     "slug": "cohere",
+     "category": "Developer APIs"
+    },
+    {
+     "name": "Mistral AI API",
+     "slug": "mistral-ai-api",
+     "category": "Developer APIs"
+    },
+    {
+     "name": "DeepSeek API",
+     "slug": "deepseek-api",
+     "category": "Developer APIs"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.ai21.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "reka",
+   "name": "Reka",
+   "category": "Developer APIs",
+   "vendor": "Reka",
+   "tagline": "Model gateway API serving Reka Edge and Flash plus hosted open-weight models, per million tokens.",
+   "freeShort": "No free plan stated on the official pricing page",
+   "paidLabel": "Reka Edge 2603 and Reka Flash 3 from $0.10 per 1M input tokens",
+   "paidNum": 0.1,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": false,
+   "catchText": "Reka Edge 2603 is $0.10 input and $0.10 output per 1M tokens; Reka Flash 3 is $0.10 input and $0.20 output. Hosted third-party models on the gateway cost more, up to $1.40 input and $7.00 output per 1M tokens for Kimi K3.1 Pro. Reasoning traces bill as output tokens. No free plan is stated on the pricing page.",
+   "bestFor": "Cheap multimodal-capable model inference through one gateway API",
+   "officialUrl": "https://developer.reka.ai/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "No free plan is stated on the official pricing page. All rates are USD per million tokens, with cached input billed automatically when a prompt prefix repeats, and a beta Batch API at 50% of list for two models.",
+   "freePros": [
+    "No free plan stated",
+    "Cached input pricing on hosted models"
+   ],
+   "freeCons": [
+    "No free tier or trial credit listed",
+    "Reka own models have smaller context than hosted alternatives"
+   ],
+   "paidPros": [
+    "Reka Edge and Flash are among the cheapest per-token rates listed",
+    "One API for Reka and hosted open-weight models"
+   ],
+   "paidCons": [
+    "Best hosted models cost far more than Reka own models",
+    "Batch discount only covers two beta models"
+   ],
+   "useCases": [
+    "Image and text chat applications",
+    "Low-cost classification and extraction",
+    "Routing between models by price"
+   ],
+   "alternatives": [
+    {
+     "name": "OpenRouter",
+     "slug": "openrouter",
+     "category": "Developer APIs"
+    },
+    {
+     "name": "Together AI",
+     "slug": "together-ai",
+     "category": "Developer APIs"
+    },
+    {
+     "name": "Fireworks AI",
+     "slug": "fireworks-ai",
+     "category": "Developer APIs"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://reka.ai",
+   "logoUrl": null
+  },
+  {
+   "slug": "screaming-frog",
+   "name": "Screaming Frog SEO Spider",
+   "category": "Marketing & SEO",
+   "vendor": "Screaming Frog Ltd",
+   "tagline": "Desktop website crawler for technical SEO audits, finding broken links, redirects, duplicate content and metadata issues.",
+   "freeShort": "Free to download, crawl up to 500 URLs at a time",
+   "paidLabel": "Licence \u00a3199 per user per year (about $279 USD per year)",
+   "paidNum": 199,
+   "commStatus": "yes",
+   "commLabel": "Official EULA allows use for business and internal business purposes, including the free version",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "Free crawls stop at 500 URLs and cannot be saved, and configuration and advanced features such as JavaScript rendering and custom extraction need a licence. Licences are per user.",
+   "bestFor": "Technical SEO audits of small sites for free, larger sites with a licence",
+   "officialUrl": "https://www.screamingfrog.co.uk/seo-spider/licence/",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "The free version crawls up to 500 URLs at a time with no licence. Crawls cannot be saved and advanced features and configuration are restricted without a licence.",
+   "freePros": [
+    "500 URL crawls at no cost, enough for many small sites",
+    "No account or card needed to download and crawl"
+   ],
+   "freeCons": [
+    "500 URL cap per crawl and crawls cannot be saved",
+    "JavaScript rendering, custom extraction and integrations need a licence"
+   ],
+   "paidPros": [
+    "Licence removes the 500 URL limit and unlocks saving and opening crawls",
+    "Adds JavaScript rendering, custom search and extraction, GA, Search Console and PageSpeed integrations and scheduling"
+   ],
+   "paidCons": [
+    "Priced per user per year in GBP, so teams need a licence each",
+    "Desktop software, so crawl scale depends on your machine"
+   ],
+   "useCases": [
+    "Auditing a small site for broken links and metadata issues",
+    "Crawling a large site with a licence and saving the crawl",
+    "Checking redirects and duplicate content before a migration"
+   ],
+   "alternatives": [
+    {
+     "name": "Ahrefs",
+     "slug": "ahrefs",
+     "category": "Marketing & SEO"
+    },
+    {
+     "name": "Semrush",
+     "slug": "semrush",
+     "category": "Marketing & SEO"
+    },
+    {
+     "name": "SE Ranking",
+     "slug": "se-ranking",
+     "category": "Marketing & SEO"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.screamingfrog.co.uk",
+   "logoUrl": null
+  },
+  {
+   "slug": "social-champ",
+   "name": "Social Champ",
+   "category": "Marketing & SEO",
+   "vendor": "Social Champ",
+   "tagline": "Social media management platform with scheduling, inbox, analytics and AI assistance across 12+ networks.",
+   "freeShort": "Free plan: 15 scheduled posts, 3 social accounts, 1 user",
+   "paidLabel": "Starter from $4/profile/mo billed yearly ($5 billed monthly)",
+   "paidNum": 4,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "Free excludes X, Pinterest and WhatsApp Business and has no media storage. Paid pricing is per profile or bundled, and a holiday deal shown on the pricing page ends 15 December 2026, so recheck promo prices.",
+   "bestFor": "Agencies and teams managing many social profiles",
+   "officialUrl": "https://www.socialchamp.com/pricing/",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free includes 15 scheduled posts per account, 3 social accounts and 1 user. Paid plans include a 14-day free trial with no credit card required.",
+   "freePros": [
+    "Real free plan for 3 accounts and 15 scheduled posts",
+    "14-day trial on paid plans with no card required"
+   ],
+   "freeCons": [
+    "Free has no media storage and excludes X, Pinterest and WhatsApp Business",
+    "Only 1 user and 15 scheduled posts per account on Free"
+   ],
+   "paidPros": [
+    "Per-profile pricing drops as you add accounts, and bundled plans cover 6 to 30 accounts",
+    "Growth adds unlimited users, white-label reporting and approval workflows"
+   ],
+   "paidCons": [
+    "Costs scale with every connected profile",
+    "Best features such as white-label reports sit on higher plans"
+   ],
+   "useCases": [
+    "Scheduling posts across many client profiles",
+    "Running a unified social inbox and analytics",
+    "Client approvals and white-label reports for agencies"
+   ],
+   "alternatives": [
+    {
+     "name": "Buffer",
+     "slug": "buffer",
+     "category": "Marketing & SEO"
+    },
+    {
+     "name": "Hootsuite",
+     "slug": "hootsuite",
+     "category": "Marketing & SEO"
+    },
+    {
+     "name": "Agorapulse",
+     "slug": "agorapulse",
+     "category": "Marketing & SEO"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.socialchamp.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "planoly",
+   "name": "Planoly",
+   "category": "Marketing & SEO",
+   "vendor": "Planoly",
+   "tagline": "Visual social media planner with AI assistant, auto-posting, Instagram DM automations and a link-in-bio store.",
+   "freeShort": "Free plan in the mobile app: 10 uploads per month",
+   "paidLabel": "Starter $24/mo billed yearly ($29 billed monthly)",
+   "paidNum": 24,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "The free plan is in the mobile app with 10 uploads a month, and the AI caption writer, stock media and collaboration need a paid plan. Starter has 1 social set and 1 user, extra sets and users need Growth or Pro.",
+   "bestFor": "Creators and small teams planning visual social content",
+   "officialUrl": "https://www.planoly.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is available on the Planoly mobile app and includes 10 uploads per month. All paid plans include a 14-day free trial, and the pricing page does not state a card requirement.",
+   "freePros": [
+    "Free plan with 10 uploads a month in the mobile app",
+    "14-day trial on every paid plan"
+   ],
+   "freeCons": [
+    "Only 10 uploads a month on Free",
+    "AI caption writer, stock media and collaboration need a paid plan"
+   ],
+   "paidPros": [
+    "Starter adds unlimited uploads, AI assistant, DM automations and link-in-bio store",
+    "Growth and Pro add social sets, users and cheaper add-ons"
+   ],
+   "paidCons": [
+    "Starter is limited to 1 social set and 1 user",
+    "Extra social sets and users cost $10 and $5 a month on Growth"
+   ],
+   "useCases": [
+    "Planning an Instagram grid visually",
+    "Automating Instagram DMs",
+    "Selling through a link-in-bio store"
+   ],
+   "alternatives": [
+    {
+     "name": "Later",
+     "slug": "later",
+     "category": "Marketing & SEO"
+    },
+    {
+     "name": "Buffer",
+     "slug": "buffer",
+     "category": "Marketing & SEO"
+    },
+    {
+     "name": "Loomly",
+     "slug": "loomly",
+     "category": "Marketing & SEO"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.planoly.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "zoho-social",
+   "name": "Zoho Social",
+   "category": "Marketing & SEO",
+   "vendor": "Zoho",
+   "tagline": "Social media management tool for publishing, scheduling, monitoring and reporting, part of the Zoho suite.",
+   "freeShort": "Forever free: 1 brand, 6 channels, 1 team member, no card",
+   "paidLabel": "Standard $10/mo billed annually",
+   "paidNum": 10,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "The free plan does not support scheduling posts and is fixed at 1 brand, 6 channels and 1 user. Local taxes are added to the listed prices, and pricing varies by region.",
+   "bestFor": "Small businesses already using Zoho, or wanting a free start",
+   "officialUrl": "https://www.zoho.com/social/pricing.html",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is $0 with 1 brand covering 6 channels, 1 team member, 5 AI credits and the zShare extension. A 15-day free trial needs no credit card, then the account moves to the forever free plan.",
+   "freePros": [
+    "Forever free plan with 6 channels including X",
+    "15-day trial with no card, then drops to free instead of expiring"
+   ],
+   "freeCons": [
+    "Free plan does not support scheduling posts",
+    "Only 1 brand and 1 team member on Free"
+   ],
+   "paidPros": [
+    "Standard starts at $10/mo billed annually, Professional $30 and Premium $40",
+    "Paid plans add scheduling, collaboration and reporting"
+   ],
+   "paidCons": [
+    "Taxes are added on top of listed prices",
+    "Prices readjust by region and data centre"
+   ],
+   "useCases": [
+    "Publishing to 6 channels from one dashboard",
+    "Scheduling and reporting on paid plans",
+    "Managing social inside the wider Zoho suite"
+   ],
+   "alternatives": [
+    {
+     "name": "Buffer",
+     "slug": "buffer",
+     "category": "Marketing & SEO"
+    },
+    {
+     "name": "Metricool",
+     "slug": "metricool",
+     "category": "Marketing & SEO"
+    },
+    {
+     "name": "SocialPilot",
+     "slug": "socialpilot",
+     "category": "Marketing & SEO"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.zoho.com/social/",
+   "logoUrl": null
+  },
+  {
+   "slug": "getresponse",
+   "name": "GetResponse",
+   "category": "Marketing & SEO",
+   "vendor": "GetResponse",
+   "tagline": "Email marketing and automation platform with landing pages, webinars, courses and AI campaign tools.",
+   "freeShort": "Free forever: 500 contacts, 2,500 newsletters/mo, no card",
+   "paidLabel": "Starter $15.58/mo billed annually for 1,000 contacts ($19 billed monthly)",
+   "paidNum": 15.58,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "Free messages carry a GetResponse badge, landing page visits are capped at 1,000 unique visitors a month, and premium features from the first 14 days are lost unless you upgrade. Prices are net amounts before tax and scale by list size.",
+   "bestFor": "Small businesses wanting email, landing pages and automation together",
+   "officialUrl": "https://www.getresponse.com/pricing/trial",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free is forever free with no credit card required, up to 500 contacts and 2,500 newsletters a month, 1 landing page and forms. The first 14 days include trial access to premium features with limits.",
+   "freePros": [
+    "Forever free plan with no card required",
+    "500 contacts and 2,500 newsletters a month on Free"
+   ],
+   "freeCons": [
+    "Free messages carry a GetResponse badge",
+    "Landing page visits capped at 1,000 unique visitors a month on Free"
+   ],
+   "paidPros": [
+    "Starter gives unlimited sends to 1,000 contacts and removes free limits",
+    "Marketer adds unlimited automation workflows and advanced segmentation"
+   ],
+   "paidCons": [
+    "Price scales by list size and taxes are added",
+    "Full marketing automation needs the Marketer plan at $48.38/mo billed annually"
+   ],
+   "useCases": [
+    "Sending newsletters to a small list for free",
+    "Building landing pages and signup forms",
+    "Automating ecommerce and lifecycle campaigns on Marketer"
+   ],
+   "alternatives": [
+    {
+     "name": "Mailchimp",
+     "slug": "mailchimp",
+     "category": "Marketing & SEO"
+    },
+    {
+     "name": "MailerLite",
+     "slug": "mailerlite",
+     "category": "Marketing & SEO"
+    },
+    {
+     "name": "Brevo",
+     "slug": "brevo",
+     "category": "Marketing & SEO"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.getresponse.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "klaviyo",
+   "name": "Klaviyo",
+   "category": "Marketing & SEO",
+   "vendor": "Klaviyo",
+   "tagline": "Email and SMS marketing platform for ecommerce, priced by active profiles with flows, segmentation and reviews.",
+   "freeShort": "Free: 250 active profiles, 500 emails/mo",
+   "paidLabel": "Email $20/mo for 500 active profiles, 5,000 emails/mo",
+   "paidNum": 20,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": true,
+   "catchText": "Past 250 active profiles or 500 emails a month you must upgrade, and over the profile limit on Free you cannot send until you are back under it. SMS and WhatsApp are billed per message, and a $1 first month Marketing offer runs to 31 December 2026 for eligible plans.",
+   "bestFor": "Ecommerce stores doing email and SMS marketing",
+   "officialUrl": "https://www.klaviyo.com/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free covers up to 250 active profiles and 500 emails a month, plus $5 of mobile messages and $10 of Composer usage a month, Reviews for 50 orders and Social marketing for 250 profiles.",
+   "freePros": [
+    "Free plan with real flows and segmentation for 250 profiles",
+    "Only active profiles count toward pricing, not inactive contacts"
+   ],
+   "freeCons": [
+    "Hard caps at 250 profiles and 500 emails a month",
+    "Sending stops if you go over the free profile limit"
+   ],
+   "paidPros": [
+    "Email plan raises limits to 500 profiles and 5,000 emails a month",
+    "Marketing adds social, Customer Hub and unlimited Reviews orders at $25/mo for 500 profiles"
+   ],
+   "paidCons": [
+    "Price rises as your active profile count grows",
+    "SMS and WhatsApp are per-message costs on top"
+   ],
+   "useCases": [
+    "Running abandoned cart and welcome email flows",
+    "Segmenting customers by purchase behaviour",
+    "Adding SMS campaigns to email marketing"
+   ],
+   "alternatives": [
+    {
+     "name": "Mailchimp",
+     "slug": "mailchimp",
+     "category": "Marketing & SEO"
+    },
+    {
+     "name": "Brevo",
+     "slug": "brevo",
+     "category": "Marketing & SEO"
+    },
+    {
+     "name": "Kit",
+     "slug": "convertkit",
+     "category": "Marketing & SEO"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://www.klaviyo.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "microsoft-power-automate",
+   "name": "Microsoft Power Automate",
+   "category": "Automation & Agents",
+   "vendor": "Microsoft",
+   "tagline": "Workflow automation platform for cloud flows and robotic process automation across Microsoft 365 and other apps.",
+   "freeShort": "30-day free trial; free use rights with select Microsoft 365 plans",
+   "paidLabel": "Premium \u20ac13/user/mo paid yearly excluding VAT ($15/user/mo in Microsoft licensing guidance)",
+   "paidNum": 13,
+   "commStatus": "na",
+   "commLabel": "Not stated on the official pricing page",
+   "cardRequired": null,
+   "hasFree": false,
+   "catchText": "The public pricing page shows euros excluding VAT for this region, while Microsoft licensing guidance lists Premium at $15 per user per month billed annually. Process and Hosted Process bots cost far more, and premium connectors and RPA need Premium.",
+   "bestFor": "Microsoft 365 teams automating approvals and desktop tasks",
+   "officialUrl": "https://powerautomate.microsoft.com/en-ie/pricing/",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "The pricing page offers a free 30-day trial. Power Automate use rights are also included with select Microsoft 365 and Office 365 licences for standard connectors, without RPA.",
+   "freePros": [
+    "30-day free trial to start automating",
+    "Included use rights with select Microsoft 365 plans"
+   ],
+   "freeCons": [
+    "No standalone free plan on the pricing page",
+    "Included Microsoft 365 rights exclude RPA and premium connectors"
+   ],
+   "paidPros": [
+    "Premium adds cloud flows, attended desktop flows and premium connectors",
+    "Process licences cover unattended bots for critical processes"
+   ],
+   "paidCons": [
+    "Per-user licensing plus expensive bot licences for unattended RPA",
+    "Regional pricing and VAT make the exact price vary"
+   ],
+   "useCases": [
+    "Automating approval flows in Microsoft 365",
+    "Connecting SharePoint, Teams and Outlook with cloud flows",
+    "Automating legacy desktop apps with RPA on Premium"
+   ],
+   "alternatives": [
+    {
+     "name": "Make",
+     "slug": "make",
+     "category": "Automation & Agents"
+    },
+    {
+     "name": "n8n",
+     "slug": "n8n",
+     "category": "Automation & Agents"
+    },
+    {
+     "name": "Activepieces",
+     "slug": "activepieces",
+     "category": "Automation & Agents"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://powerautomate.microsoft.com",
+   "logoUrl": null
+  },
+  {
+   "slug": "tolgee",
+   "name": "Tolgee",
+   "category": "Translation",
+   "vendor": "Tolgee",
+   "tagline": "Open-source localization platform for product teams, with in-context editing, machine translation and SDK integrations.",
+   "freeShort": "Free cloud: 30,000 hosted words, 3 seats, no card",
+   "paidLabel": "Translate from \u20ac58/mo billed annually, unlimited seats",
+   "paidNum": 58,
+   "commStatus": "yes",
+   "commLabel": "Official pricing page states the free self-hosted version is free for production and commercial use with no licence key needed, up to 10 seats",
+   "cardRequired": false,
+   "hasFree": true,
+   "catchText": "Hosted words count source text plus every translation, so multilingual projects use the allowance fast, and exceeding a tier auto-upgrades you to the next tier. Advanced features and SSO need higher plans or a self-hosted licence.",
+   "bestFor": "Developer and product teams localizing an app",
+   "officialUrl": "https://tolgee.io/pricing",
+   "lastChecked": "2026-12-13",
+   "freeDetail": "Free cloud is \u20ac0 with 30,000 hosted words, 3 seats, standard localization features, machine translation, all integrations and community translation, with no credit card required. The self-hosted core is free for up to 10 seats.",
+   "freePros": [
+    "Permanent free cloud plan with no card required",
+    "Self-hosted core is free and open source for up to 10 seats"
+   ],
+   "freeCons": [
+    "Only 30,000 hosted words and 3 seats on Free",
+    "Every translation counts toward hosted words"
+   ],
+   "paidPros": [
+    "Translate adds unlimited seats, glossary and webhooks from \u20ac58/mo billed annually",
+    "Optimise and Manage add branching, QA checks, tasks and permissions"
+   ],
+   "paidCons": [
+    "Priced by hosted words with auto-upgrade when you exceed a tier",
+    "SSO and enterprise controls need higher plans"
+   ],
+   "useCases": [
+    "Localizing a web or mobile app with SDKs",
+    "In-context editing inside the running app",
+    "Self-hosting localization for data control"
+   ],
+   "alternatives": [
+    {
+     "name": "Lokalise",
+     "slug": "lokalise",
+     "category": "Translation"
+    },
+    {
+     "name": "Crowdin",
+     "slug": "crowdin",
+     "category": "Translation"
+    },
+    {
+     "name": "POEditor",
+     "slug": "poeditor",
+     "category": "Translation"
+    }
+   ],
+   "updates": [],
+   "addedAt": "2026-12-13",
+   "website": "https://tolgee.io",
+   "logoUrl": null
+  }
+ ]
+}
