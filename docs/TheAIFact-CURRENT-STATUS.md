@@ -1,12 +1,13 @@
 # The AI Fact Current Status
 
-Updated 13 December 2026 evening Asia/Dhaka. Live https://www.theaifact.com (Vercel Hobby, Supabase Free, Brevo Free).
-773 tools, 1,635 sitemap URLs. Phases 1 to 6 and 8 complete. Phase 7 monetization DEFERRED.
+Updated 14 December 2026 evening Asia/Dhaka. Live https://www.theaifact.com (Vercel Hobby, Supabase Free, Brevo Free).
+823 tools, 1,739 sitemap URLs. Phases 1 to 6 and 8 complete. Phase 7 monetization DEFERRED.
 Auto-publish and monetization disabled. No paid services without explicit permission.
 Email: newsletter@theaifact.com, double opt-in, 250/day cap, 2 confirmed subscribers at closure.
 Indexing: Google started collecting Search impressions for www.theaifact.com on 11 Dec 2026. Breadcrumb fix live 13 Dec, GSC Validate Fix started, Google re-check pending.
-Checkpoints: 72h 14 Dec, 7d 18 Dec, 14d 25 Dec 2026, 28d 8 Jan 2027 Asia/Dhaka.
-Next: 14 Dec Day 3 catalog batch preparation, scheduled 2+2 articles, 72h GSC checkpoint. Weekly articles scheduled 14 to 20 Dec 2026, 2+2 per day.
+Indexing 72h checkpoint 14 Dec: 1,032 indexed, 91 not indexed (90 Crawled, currently not indexed; 1 Excluded by noindex). GSC sitemap last read 12 Dec, 1,535 discovered; live sitemap 1,739, difference 204 from Day 2, Day 3 and 4 articles.
+Checkpoints: 7d 18 Dec, 14d 25 Dec 2026, 28d 8 Jan 2027 Asia/Dhaka.
+Next: Day 4 catalog batch preparation, scheduled 2+2 articles 15 to 20 Dec 2026, breadcrumb validation pending, GPT-6.3 Astra calculator row prepared for the next consolidated deployment.
 Automation: daily backup 04:00, backup check 05:00, daily article publish 09:00, new-tool watch about 09:06,
 catalog report Mon/Thu, weekly content batch Wed, weekly article batch Sunday, monthly growth report 2nd,
 weekly Drive upload Sunday with approval. All Asia/Dhaka. Monitor Vercel storage in backup health checks, report at 70%, prioritize safe cleanup at 85%.
@@ -18,4 +19,7 @@ Weekly article batch schedule Sundays, GSC sitemap resubmitted 12 Dec 2026 Succe
 13 Dec 2026: Day 2 published 773 tools, sitemap 1,635 live. Weekly articles scheduled 14-20 Dec 2+2/day. Vercel cleanup 78 deployments, storage 77.25% to 68.35% dashboard. Backup Drive uploaded checksum verified, restore-test pending PG binaries.
 13 Dec audit: restore test 10/10 pass, Drive-verified. Storage audit in docs/DEPLOYMENT-STORAGE-AUDIT.md, dashboard figure is GB-months lag.
 Optimization accepted 13 Dec 2026: output 143.2MB to 121.8MB (15% reduction), HTML 87.4MB to 77.4MB, breadcrumb fix live, GSC validation pending. Closed.
-14 Dec: Day 3 to 823 tools, 3 catalog fixes, 72h indexed 1032, sitemap GSC last read 12 Dec 1535 discovered.
+14 Dec: Day 3 published 823 tools, sitemap 1,739 live, 3 catalog fixes (SciChat, Earmark, OpenAI API GPT-6.3 Astra $8 input, $0.40 cached input, $40 output per 1M tokens Standard; recorded as a model release, not a price reduction), scheduled 2+2 articles live, 72h indexed 1,032, sitemap GSC last read 12 Dec 1,535 discovered. Backup runner catalog aligned at 823; post Day 3 backup and Vercel storage after 14 Dec deployments not yet verified in the closing check.
+14 Dec closure: storage 1.9GB/10GB 19%, backup bkp-20261214-162458-c8a6 verified 823. 15 Dec: Day 4 batch, 2+2 articles, Astra calculator, one deploy after approval. SEO monitoring now includes Bing indexing/sitemap/organic/AI citation metrics.
+Off-page promotion plan drafted 14 Dec 2026, awaiting approval, no external publication.
+15 Dec 2026: scheduled 2+2 articles published: best-for/sales-teams, best-for/startup-founders, free-ai-tools-for/upscaling-images, free-ai-tools-for/building-websites. Sitemap expected 1,739 to 1,743. Monetization and catalog auto-publish remain disabled.
