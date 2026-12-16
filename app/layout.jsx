@@ -16,22 +16,49 @@ export const metadata = {
   },
 };
 
+// Analytics isolation (Analytics Testing Protocol v1.0, Mode A):
+// GA4 and Vercel Analytics are ON by default in production so genuine
+// visitors stay measurable. They are off in local dev and in Vercel
+// preview/development builds so QA traffic does not contaminate
+// production analytics. Override explicitly when needed:
+// NEXT_PUBLIC_ANALYTICS_ENABLED=0 forces off (local QA builds),
+// NEXT_PUBLIC_ANALYTICS_ENABLED=1 forces on.
+const analyticsSetting = process.env.NEXT_PUBLIC_ANALYTICS_ENABLED;
+const analyticsEnabled =
+  analyticsSetting === "1" || analyticsSetting === "true"
+    ? true
+    : analyticsSetting === "0" || analyticsSetting === "false"
+      ? false
+      : process.env.VERCEL_ENV
+        ? process.env.VERCEL_ENV === "production"
+        : process.env.NODE_ENV === "production";
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        <script
-          async
-          src="https://www.googletagmanager.com/gtag/js?id=G-TSTM8FKTDH"
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `window.dataLayer = window.dataLayer || [];
+        {analyticsEnabled && (
+          <>
+            <script
+              async
+              src="https://www.googletagmanager.com/gtag/js?id=G-TSTM8FKTDH"
+            />
+            <script
+              dangerouslySetInnerHTML={{
+                // On email token pages (/confirm/, /unsubscribe/) the URL
+                // query carries a secret token. Send a sanitized
+                // page_location without the query string so the token
+                // never reaches GA4. All other pages keep the default
+                // page_location, so campaign parameters still work.
+                __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-TSTM8FKTDH');`,
-          }}
-        />
+var tokenPage = /^\\/(confirm|unsubscribe)\\/?$/.test(window.location.pathname);
+gtag('config', 'G-TSTM8FKTDH', tokenPage ? { page_location: window.location.origin + window.location.pathname } : {});`,
+              }}
+            />
+          </>
+        )}
       </head>
       <body>
         <header className="site-header">
@@ -153,7 +180,7 @@ gtag('config', 'G-TSTM8FKTDH');`,
           </div>
         </footer>
         <BackToTop />
-        <Analytics />
+        {analyticsEnabled && <Analytics />}
       </body>
     </html>
   );

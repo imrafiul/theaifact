@@ -14,11 +14,11 @@
     "Video & Audio"
   ],
   "stats": {
-    "total": 873,
-    "withFree": 618,
-    "noFreeAtAll": 255,
+    "total": 923,
+    "withFree": 646,
+    "noFreeAtAll": 277,
     "commercialBlocked": 53,
-    "lastChecked": "2026-12-15"
+    "lastChecked": "2026-12-16"
   },
   "newsletterSubscribers": 0,
   "updates": [
@@ -28,7 +28,7 @@
     },
     {
       "date": "2026-12-01",
-      "change": "Elicit: paidLabel changed from \"Plus $11/user/mo billed annually (Academic) \u00b7 Pro $49/user/mo (Industry)\" to \"Plus $11/user/mo billed annually \u00b7 Pro $39/user/mo billed annually ($49/mo monthly)\". Official page shows Pro at $39/user/mo billed annually ($468/yr), and $49/user/mo on monthly billing. Plus remains $11/user/mo billed annually."
+      "change": "Elicit: paidLabel changed from \"Plus $11/user/mo billed annually (Academic) · Pro $49/user/mo (Industry)\" to \"Plus $11/user/mo billed annually · Pro $39/user/mo billed annually ($49/mo monthly)\". Official page shows Pro at $39/user/mo billed annually ($468/yr), and $49/user/mo on monthly billing. Plus remains $11/user/mo billed annually."
     },
     {
       "date": "2026-12-01",
@@ -60,7 +60,7 @@
     },
     {
       "date": "2026-12-01",
-      "change": "Cline: paidLabel changed from \"ClinePass $9.99/mo (secondary-confirmed) \u00b7 Enterprise custom\" to \"Enterprise, custom pricing (no published price)\". Official page now lists only Free and Enterprise custom, with no ClinePass plan or price."
+      "change": "Cline: paidLabel changed from \"ClinePass $9.99/mo (secondary-confirmed) · Enterprise custom\" to \"Enterprise, custom pricing (no published price)\". Official page now lists only Free and Enterprise custom, with no ClinePass plan or price."
     },
     {
       "date": "2026-12-01",
