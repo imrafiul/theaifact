@@ -1,13 +1,13 @@
 // New AI tools by month. Groups tools by the month they were added to the
 // directory (addedAt). The month is the added month, not the launch month.
 // No em dash anywhere in this file.
-import { tools, stats, lastChecked } from "../../lib/data";
+import { tools, stats, lastChecked, trimMetaDescription } from "../../lib/data";
 import { toolsByMonth } from "../../lib/derived";
 import { ToolCard } from "../../components/ToolCard";
 
 export const metadata = {
   title: "New AI Tools by Month: Newest Verified Additions",
-  description: `New AI tools added to The AI Fact directory by month. ${stats.total} tools, newest first. The month shown is the month the tool was added to the directory after verification.`,
+  description: trimMetaDescription(`New AI tools added to The AI Fact directory by month. ${stats.total} tools, newest first. The month shown is the month the tool was added to the directory after verification.`),
 };
 
 const FAQS = [

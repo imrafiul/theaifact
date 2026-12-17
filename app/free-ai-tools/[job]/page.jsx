@@ -1,5 +1,5 @@
 import { breadcrumbJsonLd } from "../../../lib/breadcrumb";
-import { tools, lastChecked, siteUrl } from "../../../lib/data";
+import { tools, lastChecked, siteUrl, categoryPath, trimMetaDescription } from "../../../lib/data";
 import { JOBS, jobTools } from "../../../lib/derived";
 import { ToolCard } from "../../../components/ToolCard";
 
@@ -13,7 +13,7 @@ export function generateMetadata({ params }) {
   return {
     title: `${job.title} (Real Free Plans Only)`,
     alternates: { canonical: `${siteUrl}/free-ai-tools/${job.slug}/` },
-    description: `Free AI tools for ${job.label.toLowerCase()} with real free plans verified ${lastChecked}. Trials are named separately, never counted as free.`,
+    description: trimMetaDescription(`Free AI tools for ${job.label.toLowerCase()} with real free plans verified ${lastChecked}. Trials are named separately, never counted as free.`),
   };
 }
 
@@ -76,6 +76,19 @@ export default function FreeByJob({ params }) {
           </ul>
         </>
       )}
+
+      <h2>All tools in this category</h2>
+      <p>
+        This page lists free plans only. For every tool in the
+        category, including paid-only tools, see{" "}
+        {job.categories.map((category, i) => (
+          <span key={category}>
+            {i > 0 ? " and " : ""}
+            <a href={categoryPath(category)}>{category} AI tools</a>
+          </span>
+        ))}
+        .
+      </p>
 
       <h2>Other jobs</h2>
       <div className="chips">

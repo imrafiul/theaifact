@@ -2,7 +2,7 @@
 // catalog in data/tools.json. Every URL listed is a real page in the
 // static export. No em dash anywhere in this file.
 
-import { tools, siteUrl, stats } from "../lib/data";
+import { tools, siteUrl, stats, allCategories, categoryPath } from "../lib/data";
 import { COMPARE_PAIRS, COMPARE_TRIPLES, JOBS } from "../lib/derived";
 import articles from "../data/articles.json";
 
@@ -15,6 +15,7 @@ const SECTION_PAGES = [
   { path: "/price-changes/", priority: 0.7 },
   { path: "/compare/", priority: 0.7 },
   { path: "/free-ai-tools/", priority: 0.8 },
+  { path: "/category/", priority: 0.8 },
   { path: "/stack-builder/", priority: 0.7 },
   { path: "/tool-finder/", priority: 0.7 },
   { path: "/commercial-use-checker/", priority: 0.8 },
@@ -61,6 +62,15 @@ export default function sitemap() {
       lastModified: stats.lastChecked,
       changeFrequency: "monthly",
       priority: 0.6,
+    });
+  }
+
+  for (const category of allCategories) {
+    entries.push({
+      url: `${siteUrl}${categoryPath(category)}`,
+      lastModified: stats.lastChecked,
+      changeFrequency: "weekly",
+      priority: 0.7,
     });
   }
 

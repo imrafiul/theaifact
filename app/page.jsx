@@ -3,6 +3,8 @@ import {
   slimTools,
   slimTool,
   categories,
+  allCategories,
+  categoryPath,
   stats,
   getTool,
   lastChecked,
@@ -155,6 +157,24 @@ export default function Home() {
             </a>
           ))}
         </div>
+      </section>
+
+      <section id="categories">
+        <h2>Browse AI tools by category</h2>
+        <p>
+          Every category page lists all of its tools, free and paid,
+          with links to each review and its alternatives.
+        </p>
+        <div className="chips">
+          {allCategories.map((category) => (
+            <a key={category} href={categoryPath(category)}>
+              {category}
+            </a>
+          ))}
+        </div>
+        <p>
+          <a href="/category/">All AI tool categories</a>
+        </p>
       </section>
 
       <section id="finders">

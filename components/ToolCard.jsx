@@ -1,4 +1,5 @@
 import { initials } from "../lib/shared";
+import { categoryPath } from "../lib/meta";
 import ShortlistButton from "./ShortlistButton";
 
 // A card shows a "Watch out:" line only where a real catch applies: no free
@@ -50,7 +51,7 @@ export function ToolCard({ tool }) {
           <h3>
             <a href={`/${tool.slug}-review/`}>{tool.name}</a>
           </h3>
-          <span className="badge">{tool.category}</span>{" "}
+          <a className="badge" href={categoryPath(tool.category)}>{tool.category}</a>{" "}
           {tool.hasFree ? (
             <span className="badge free">Free plan</span>
           ) : (

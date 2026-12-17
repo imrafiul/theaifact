@@ -1,5 +1,5 @@
-import { homeBreadcrumb } from "../../../lib/breadcrumb";
-import { tools, getTool, siteUrl } from "../../../lib/data";
+import { breadcrumbJsonLd } from "../../../lib/breadcrumb";
+import { tools, getTool, siteUrl, categoryPath, trimMetaDescription } from "../../../lib/data";
 import { ToolCard } from "../../../components/ToolCard";
 
 export function generateStaticParams() {
@@ -12,7 +12,7 @@ export function generateMetadata({ params }) {
   return {
     title: `${tool.name} Alternatives: Free and Paid Options`,
     alternates: { canonical: `${siteUrl}/alternatives/${tool.slug}/` },
-    description: `Verified alternatives to ${tool.name} with free limits, first paid prices, and commercial-use facts.`,
+    description: trimMetaDescription(`Verified alternatives to ${tool.name} with free limits, first paid prices, and commercial-use facts.`),
   };
 }
 
@@ -35,9 +35,9 @@ export default function Alternatives({ params }) {
 
   return (
     <article>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeBreadcrumb(siteUrl, `${tool.name} Alternatives`, `/alternatives/${tool.slug}/`)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd([{ name: "Home", item: `${siteUrl}/` }, { name: tool.category, item: `${siteUrl}${categoryPath(tool.category)}` }, { name: `${tool.name} Alternatives`, item: `${siteUrl}/alternatives/${tool.slug}/` }])) }} />
       <p className="breadcrumb">
-        <a href="/">Home</a> / Alternatives / {tool.name}
+        <a href="/">Home</a> / <a href={categoryPath(tool.category)}>{tool.category}</a> / Alternatives / {tool.name}
       </p>
       <h1>{tool.name} Alternatives</h1>
       <p>

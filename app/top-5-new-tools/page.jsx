@@ -14,7 +14,7 @@ import ShareButtons from "../../components/ShareButtons";
 export const metadata = {
   title: "Top 5 New AI Tools of the Month: November 2026",
   description:
-    "The Top 5 AI tools of the month, ranked by a published scoring rule from verified facts: free plan, no card, commercial use on free, and a first paid plan of $10 or less.",
+    "The Top 5 AI tools of the month, ranked by a published scoring rule: free plan, no card, commercial use on free, first paid plan $10 or less.",
 };
 
 export default function Top5NewTools() {

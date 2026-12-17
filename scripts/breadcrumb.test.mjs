@@ -21,12 +21,17 @@ function assertValidTrail(bl, finalItem) {
   assert.equal(items[items.length - 1].item, finalItem);
 }
 
-test("review breadcrumb has no item-less category level", () => {
+test("review breadcrumb category level links to the category page", () => {
   const tools = JSON.parse(fs.readFileSync(new URL("../data/tools.json", import.meta.url)));
   for (const tool of [tools[0], tools[tools.length - 1]]) {
     const j = reviewJsonLd(tool, SITE);
     assertValidTrail(j.breadcrumb, `${SITE}/${tool.slug}-review/`);
-    assert.equal(j.breadcrumb.itemListElement.length, 2);
+    assert.equal(j.breadcrumb.itemListElement.length, 3);
+    assert.equal(j.breadcrumb.itemListElement[1].name, tool.category);
+    assert.match(
+      j.breadcrumb.itemListElement[1].item,
+      /^https:\/\/www\.theaifact\.com\/category\/[a-z0-9-]+\/$/
+    );
   }
 });
 

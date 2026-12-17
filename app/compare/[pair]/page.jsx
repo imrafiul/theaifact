@@ -1,5 +1,5 @@
 import { breadcrumbJsonLd } from "../../../lib/breadcrumb";
-import { getTool } from "../../../lib/data";
+import { getTool, trimMetaDescription } from "../../../lib/data";
 import {
   COMPARE_PAIRS,
   COMPARE_TRIPLES,
@@ -25,7 +25,7 @@ export function generateMetadata({ params }) {
   const title = `${names.join(" vs ")}: Free Plans, Prices, and the Catch`;
   return {
     title,
-    description: compareVerdict(list),
+    description: trimMetaDescription(compareVerdict(list)),
     alternates: {
       canonical: `https://www.theaifact.com/compare/${params.pair}/`,
     },

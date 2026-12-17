@@ -131,6 +131,9 @@ gtag('config', 'G-TSTM8FKTDH', tokenPage ? { page_location: window.location.orig
                 <li>
                   <a href="/free-ai-tools/">Free by job</a>
                 </li>
+                <li>
+                  <a href="/category/">Categories</a>
+                </li>
               </ul>
             </div>
             <div className="footer-col">

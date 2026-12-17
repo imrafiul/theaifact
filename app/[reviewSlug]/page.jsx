@@ -1,4 +1,4 @@
-import { tools, getTool, readingMinutes, reviewUrl, siteUrl } from "../../lib/data";
+import { tools, getTool, readingMinutes, reviewUrl, siteUrl, categoryPath, trimMetaDescription } from "../../lib/data";
 import { reviewJsonLd } from "../../lib/growth";
 import { attractiveTitle, toolFaqs, quickAnswer } from "../../lib/derived";
 import { LogoTile } from "../../components/ToolCard";
@@ -15,9 +15,9 @@ export function generateMetadata({ params }) {
   const title = `${tool.name} Review: ${attractiveTitle(tool)}`;
   return {
     title,
-    description: quickAnswer(tool),
+    description: trimMetaDescription(quickAnswer(tool)),
     alternates: { canonical: reviewUrl(tool) },
-    openGraph: { title, description: quickAnswer(tool), url: reviewUrl(tool) },
+    openGraph: { title, description: trimMetaDescription(quickAnswer(tool)), url: reviewUrl(tool) },
   };
 }
 
@@ -46,7 +46,8 @@ export default function ToolReview({ params }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewJsonLd(tool, siteUrl)) }} />
       <p className="breadcrumb">
         <a href="/">Home</a> / <a href="/#directory">Directory</a> /{" "}
-        {tool.category} / {tool.name} Review
+        <a href={categoryPath(tool.category)}>{tool.category}</a> /{" "}
+        {tool.name} Review
       </p>
       <div className="logo-row">
         <LogoTile tool={tool} />
