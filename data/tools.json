@@ -56928,5 +56928,3055 @@
   "addedAt": "2026-12-16",
   "website": "https://ollama.com",
   "logoUrl": null
+ },
+ {
+  "slug": "discord",
+  "name": "Discord",
+  "category": "Chat & Writing",
+  "vendor": "Discord Inc.",
+  "tagline": "Voice, video and text chat app built around servers and communities.",
+  "freeShort": "Free account with servers, voice and text chat",
+  "paidLabel": "Nitro Basic $2.99/mo; Nitro $9.99/mo (US)",
+  "paidNum": 2.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Prices shown are US prices. Discord says pricing outside the US can differ and is shown in User Settings under Nitro.",
+  "bestFor": "Community and team chat with voice channels",
+  "officialUrl": "https://Discord.com/blog/beginners-guide-to-nitro",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Discord is free to use. Nitro Basic and Nitro are optional paid memberships that add expression and upload perks.",
+  "freePros": [
+   "Core chat, voice and servers are free",
+   "Works across desktop, web and mobile"
+  ],
+  "freeCons": [
+   "Custom emoji anywhere and bigger uploads need a paid membership",
+   "HD streaming is a Nitro perk, not a free feature"
+  ],
+  "paidPros": [
+   "Nitro Basic adds custom emoji anywhere and bigger file uploads from $2.99/mo",
+   "Nitro adds HD video streaming and profile customisation at $9.99/mo"
+  ],
+  "paidCons": [
+   "Perks are mostly cosmetic and upload related, not core chat",
+   "Yearly billing is $29.99 for Basic and $99.99 for Nitro in the US"
+  ],
+  "useCases": [
+   "Running a community server",
+   "Voice chat with a gaming or study group",
+   "Sharing files and announcements in channels"
+  ],
+  "alternatives": [
+   {
+    "slug": "slack",
+    "name": "Slack",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zoom",
+    "name": "Zoom",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "google-meet",
+    "name": "Google Meet",
+    "category": "Meetings & Transcription"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://discord.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "google-drive",
+  "name": "Google Drive",
+  "category": "Productivity",
+  "vendor": "Google",
+  "tagline": "Cloud storage for files, shared across Gmail, Drive and Google Photos.",
+  "freeShort": "15 GB free shared across Drive, Gmail and Photos",
+  "paidLabel": "Google One Lite $0.89/mo for 30 GB; Basic $1.99/mo for 100 GB",
+  "paidNum": 0.89,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free storage is shared across Gmail, Google Drive and Google Photos, so mail and photos eat into the same 15 GB.",
+  "bestFor": "Storing and sharing files in a Google account",
+  "officialUrl": "https://one.google.com/intl/en_kg/about/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Every Google Account includes 15 GB free. Google One plans raise total storage to 30 GB on Lite, 100 GB on Basic and 200 GB on Standard at $2.99/mo.",
+  "freePros": [
+   "15 GB free with no time limit",
+   "Storage can be shared with up to 5 other people on a paid plan"
+  ],
+  "freeCons": [
+   "The 15 GB is shared with Gmail and Photos",
+   "Larger storage needs a Google One subscription"
+  ],
+  "paidPros": [
+   "Lite doubles storage to 30 GB for $0.89/mo",
+   "Basic gives 100 GB for $1.99/mo, shareable with up to 5 others"
+  ],
+  "paidCons": [
+   "Storage is still capped by plan tier",
+   "The cheapest tiers add storage only, not the AI plan features"
+  ],
+  "useCases": [
+   "Backing up documents and photos",
+   "Sharing files with family or a small team",
+   "Freeing space when Gmail and Photos fill up"
+  ],
+  "alternatives": [
+   {
+    "slug": "dropbox",
+    "name": "Dropbox",
+    "category": "Productivity"
+   },
+   {
+    "slug": "microsoft-onedrive",
+    "name": "Microsoft OneDrive",
+    "category": "Productivity"
+   },
+   {
+    "slug": "box",
+    "name": "Box",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://one.google.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "microsoft-onedrive",
+  "name": "Microsoft OneDrive",
+  "category": "Productivity",
+  "vendor": "Microsoft",
+  "tagline": "Microsoft cloud storage for photos and files, sold through Microsoft 365 plans.",
+  "freeShort": "5 GB free cloud storage",
+  "paidLabel": "Microsoft 365 Basic $1.99/mo or $19.99/yr for 100 GB",
+  "paidNum": 1.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Paid OneDrive storage is bundled into Microsoft 365 plans. Basic is for 1 person and subscriptions renew automatically unless cancelled.",
+  "bestFor": "File storage inside the Microsoft ecosystem",
+  "officialUrl": "https://www.microsoft.com/en-us/microsoft-365/onedrive/compare-onedrive-plans?activetab=tab%3aprimaryr1",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "OneDrive includes 5 GB free. Microsoft 365 Basic raises that to 100 GB for 1 person, and Personal gives 1 TB.",
+  "freePros": [
+   "5 GB free to start",
+   "Paid tiers also add mailbox storage"
+  ],
+  "freeCons": [
+   "5 GB fills quickly with photos",
+   "Extra storage means a Microsoft 365 subscription"
+  ],
+  "paidPros": [
+   "Basic gives 100 GB cloud and 100 GB mailbox storage for $1.99/mo",
+   "Personal gives 1 TB of cloud storage"
+  ],
+  "paidCons": [
+   "Basic covers only 1 person",
+   "Subscriptions renew automatically unless cancelled in the Microsoft account"
+  ],
+  "useCases": [
+   "Backing up Windows files and photos",
+   "Sharing documents with Microsoft 365 apps",
+   "Keeping email attachments and files in one account"
+  ],
+  "alternatives": [
+   {
+    "slug": "google-drive",
+    "name": "Google Drive",
+    "category": "Productivity"
+   },
+   {
+    "slug": "dropbox",
+    "name": "Dropbox",
+    "category": "Productivity"
+   },
+   {
+    "slug": "box",
+    "name": "Box",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage",
+  "logoUrl": null
+ },
+ {
+  "slug": "icloud-plus",
+  "name": "iCloud+",
+  "category": "Productivity",
+  "vendor": "Apple",
+  "tagline": "Apple premium cloud subscription for storage, backups and privacy features.",
+  "freeShort": "5 GB free iCloud storage",
+  "paidLabel": "50 GB $0.99/mo; 200 GB $2.99/mo; 2 TB $9.99/mo (US)",
+  "paidNum": 0.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "iCloud+ is billed monthly and prices vary by country. US pricing is 50 GB at $0.99, 200 GB at $2.99 and 2 TB at $9.99 per month.",
+  "bestFor": "Backups and storage for Apple devices",
+  "officialUrl": "https://support.apple.com/en-us/108047",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "The first sign in to an iPhone, iPad or Mac includes 5 GB of free iCloud storage. iCloud+ adds 50 GB to 12 TB plans plus privacy features.",
+  "freePros": [
+   "5 GB free with an Apple Account",
+   "Plans can be shared with up to five family members"
+  ],
+  "freeCons": [
+   "5 GB is small for photo libraries and device backups",
+   "Privacy features such as Hide My Email need iCloud+"
+  ],
+  "paidPros": [
+   "50 GB starts at $0.99/mo in the US",
+   "Every plan includes Hide My Email, Custom Email Domain and HomeKit Secure Video"
+  ],
+  "paidCons": [
+   "Storage tiers jump in price up to $59.99/mo for 12 TB in the US",
+   "It is tied to an Apple Account and Apple devices"
+  ],
+  "useCases": [
+   "Backing up an iPhone or iPad",
+   "Storing photos and files across Apple devices",
+   "Sharing storage with family members"
+  ],
+  "alternatives": [
+   {
+    "slug": "google-drive",
+    "name": "Google Drive",
+    "category": "Productivity"
+   },
+   {
+    "slug": "microsoft-onedrive",
+    "name": "Microsoft OneDrive",
+    "category": "Productivity"
+   },
+   {
+    "slug": "dropbox",
+    "name": "Dropbox",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.apple.com/icloud/",
+  "logoUrl": null
+ },
+ {
+  "slug": "things-3",
+  "name": "Things 3",
+  "category": "Productivity",
+  "vendor": "Cultured Code",
+  "tagline": "Task manager for Mac, iPhone, iPad, Apple Watch and Vision Pro.",
+  "freeShort": "No free plan; free trial on Mac",
+  "paidLabel": "One-time purchase per platform: iPad $19.99, Vision $29.99, Mac $49.99",
+  "paidNum": 19.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Each platform is sold separately through the App Store and there is no subscription. Sync uses the free Things Cloud service.",
+  "bestFor": "Personal task management on Apple devices",
+  "officialUrl": "https://culturedcode.com/things/support/articles/2803552/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Things is a one-time purchase for each platform with no subscriptions. A free trial is available for Mac.",
+  "freePros": [
+   "No subscription to keep using the app",
+   "Sync is free via Things Cloud"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Mac, iPad, iPhone and Vision apps are bought separately"
+  ],
+  "paidPros": [
+   "One-time pricing starts at $19.99 for iPad",
+   "The Mac app is $49.99 with a free trial first"
+  ],
+  "paidCons": [
+   "Using several Apple devices means several purchases",
+   "Apple platforms only"
+  ],
+  "useCases": [
+   "Planning projects and to-dos on a Mac",
+   "Capturing tasks on iPhone or iPad",
+   "Syncing tasks across Apple devices"
+  ],
+  "alternatives": [
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "any-do",
+    "name": "Any.do",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://culturedcode.com/things/",
+  "logoUrl": null
+ },
+ {
+  "slug": "omnifocus",
+  "name": "OmniFocus",
+  "category": "Productivity",
+  "vendor": "The Omni Group",
+  "tagline": "Task manager for Mac, iPhone, iPad, Apple Watch, Vision Pro and the web.",
+  "freeShort": "No free plan; trial available",
+  "paidLabel": "Subscription $9.99/mo or $99.99/yr; or one-time $74.99 Standard, $149.99 Pro",
+  "paidNum": 9.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The $4.99/mo web add-on is only for people who already bought OmniFocus for Mac or iOS. The full subscription is $9.99/mo.",
+  "bestFor": "Detailed personal task and project planning",
+  "officialUrl": "https://www.omnigroup.com/omnifocus/buy",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "OmniFocus is paid software. A subscription unlocks Pro on Apple devices plus the web app, or a one-time universal purchase covers Mac, iPhone, iPad, Watch and Vision Pro.",
+  "freePros": [
+   "A trial lets you test it before paying",
+   "Omni Sync Server is free for customers"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Web access needs a subscription or add-on"
+  ],
+  "paidPros": [
+   "Subscription includes Pro on all supported Apple devices plus web access",
+   "One-time purchase includes all 4.x updates"
+  ],
+  "paidCons": [
+   "Pro one-time purchase is $149.99",
+   "Subscription cost continues for as long as you use it"
+  ],
+  "useCases": [
+   "Managing complex projects with perspectives",
+   "Planning tasks across Mac and iPhone",
+   "Checking tasks in a web browser"
+  ],
+  "alternatives": [
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "things-3",
+    "name": "Things 3",
+    "category": "Productivity"
+   },
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.omnigroup.com/omnifocus",
+  "logoUrl": null
+ },
+ {
+  "slug": "zoom",
+  "name": "Zoom",
+  "category": "Meetings & Transcription",
+  "vendor": "Zoom Communications",
+  "tagline": "Video meetings and team collaboration with chat, whiteboards and docs.",
+  "freeShort": "Basic free: meetings up to 40 minutes, 100 participants",
+  "paidLabel": "Workplace Pro $13.32/user/mo billed annually or $15.99 billed monthly",
+  "paidNum": 13.32,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free Basic meetings cap at 40 minutes per meeting. Pro pricing shown is per user for 1 to 9 users.",
+  "bestFor": "Video meetings for individuals and small teams",
+  "officialUrl": "https://www.zoom.com/en/lp/meetings/free-user-sign-up",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Zoom Workplace Basic is free for 1 user with meetings up to 40 minutes and 100 participants per meeting, plus 3 editable whiteboards.",
+  "freePros": [
+   "Free plan with 100 participants per meeting",
+   "Includes chat, whiteboards and docs basics"
+  ],
+  "freeCons": [
+   "Group meetings stop at 40 minutes on free",
+   "Advanced features need a paid Workplace plan"
+  ],
+  "paidPros": [
+   "Pro removes the short meeting limit for small teams",
+   "Annual billing lowers Pro to $13.32/user/mo"
+  ],
+  "paidCons": [
+   "Monthly billing is higher at $15.99/user/mo",
+   "Price is per user, so team cost scales with seats"
+  ],
+  "useCases": [
+   "Hosting team video meetings",
+   "Running online classes or webinars",
+   "Brainstorming on whiteboards"
+  ],
+  "alternatives": [
+   {
+    "slug": "google-meet",
+    "name": "Google Meet",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "microsoft-teams",
+    "name": "Microsoft Teams",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "cisco-webex",
+    "name": "Cisco Webex",
+    "category": "Meetings & Transcription"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.zoom.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "ringcentral",
+  "name": "RingCentral",
+  "category": "Meetings & Transcription",
+  "vendor": "RingCentral",
+  "tagline": "Business phone system with calls, SMS, video meetings and AI transcription.",
+  "freeShort": "No free plan found on the official pricing pages checked",
+  "paidLabel": "RingEX Core $20/user/mo billed annually or $30 billed monthly",
+  "paidNum": 20,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Taxes, regulatory fees and mandatory SMS carrier registration fees are not included. Annual billing is much cheaper than monthly.",
+  "bestFor": "Business phone and video for teams",
+  "officialUrl": "https://www.ringcentral.com/faqs/how-much-does-ringcentral-cost",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "RingEX is a paid per user service. Core starts at $20/user/mo billed annually, Advanced at $25 and Ultra at $35.",
+  "freePros": [
+   "Core includes unlimited domestic calling",
+   "HD video meetings for up to 300 participants are included"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Monthly billing raises Core to $30/user/mo"
+  ],
+  "paidPros": [
+   "AI call and meeting transcription and summaries start on Core",
+   "600+ integrations are included"
+  ],
+  "paidCons": [
+   "Fees and taxes sit on top of the seat price",
+   "Cost scales per user"
+  ],
+  "useCases": [
+   "Replacing a desk phone system",
+   "Team calling, texting and video in one app",
+   "Transcribing sales and support calls"
+  ],
+  "alternatives": [
+   {
+    "slug": "zoom",
+    "name": "Zoom",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "dialpad",
+    "name": "Dialpad",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "microsoft-teams",
+    "name": "Microsoft Teams",
+    "category": "Meetings & Transcription"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.ringcentral.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "dialpad",
+  "name": "Dialpad",
+  "category": "Meetings & Transcription",
+  "vendor": "Dialpad",
+  "tagline": "AI business phone system with calling, messaging and meetings.",
+  "freeShort": "No free plan found on the official pages checked",
+  "paidLabel": "Standard $15/user/mo; Pro $25/user/mo",
+  "paidNum": 15,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Plans are priced per user per month. Enterprise pricing is custom through sales.",
+  "bestFor": "Business calling with AI transcription",
+  "officialUrl": "https://www.dialpad.com/features/virtual-phone-number/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Dialpad Connect starts at $15 per user per month on Standard and $25 on Pro, with a virtual phone number included in every plan.",
+  "freePros": [
+   "A local virtual number is included per user",
+   "Unlimited calling in the US and Canada is included, excluding toll-free"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Enterprise needs a sales quote"
+  ],
+  "paidPros": [
+   "Standard starts at $15/user/mo",
+   "Native AI transcribes and summarises calls"
+  ],
+  "paidCons": [
+   "Price is per user, so seats add up",
+   "Toll-free calling is excluded from unlimited calling"
+  ],
+  "useCases": [
+   "Giving a team business phone numbers",
+   "Transcribing and summarising calls",
+   "Messaging and conferencing from one app"
+  ],
+  "alternatives": [
+   {
+    "slug": "ringcentral",
+    "name": "RingCentral",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "zoom",
+    "name": "Zoom",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "microsoft-teams",
+    "name": "Microsoft Teams",
+    "category": "Meetings & Transcription"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.dialpad.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "gather",
+  "name": "Gather",
+  "category": "Meetings & Transcription",
+  "vendor": "Gather",
+  "tagline": "Virtual office for remote teams with presence, calls, chat and AI notes.",
+  "freeShort": "No free plan; 30-day free trial, no credit card required",
+  "paidLabel": "$12/member/mo billed annually or $15/member/mo billed monthly",
+  "paidNum": 12,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Gather has no free tier. New offices get a 30-day trial for up to 50 users, then pricing is per member.",
+  "bestFor": "Remote team virtual office and casual calls",
+  "officialUrl": "https://www.gather.town/blog/cosmos-alternative",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Gather offers a full 30-day free trial of every feature with no credit card required, and no permanent free plan.",
+  "freePros": [
+   "30-day trial covers every feature",
+   "No credit card required for the trial"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial ends after 30 days unless you subscribe"
+  ],
+  "paidPros": [
+   "One plan includes every feature, including AI notes and transcriptions",
+   "Annual billing is $12/member/mo"
+  ],
+  "paidCons": [
+   "Monthly billing is $15/member/mo",
+   "You pay per member whether they are online or not"
+  ],
+  "useCases": [
+   "Daily standups and casual team calls",
+   "A shared virtual office for a remote team",
+   "Onboarding and social time for distributed staff"
+  ],
+  "alternatives": [
+   {
+    "slug": "zoom",
+    "name": "Zoom",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "whereby",
+    "name": "Whereby",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "google-meet",
+    "name": "Google Meet",
+    "category": "Meetings & Transcription"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.gather.town",
+  "logoUrl": null
+ },
+ {
+  "slug": "kahoot",
+  "name": "Kahoot",
+  "category": "Presentations",
+  "vendor": "Kahoot!",
+  "tagline": "Interactive quizzes and presentations for classes, training and events.",
+  "freeShort": "Kahoot! Go free: host for up to 10 participants, no card needed",
+  "paidLabel": "Kahoot!+ Bronze $3/mo billed annually ($36) or $9 billed monthly",
+  "paidNum": 3,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Personal plan prices include VAT on the page checked. Free Go is for teachers, students and personal use, with work use pointed to Kahoot! 360.",
+  "bestFor": "Live quizzes for teaching, training and events",
+  "officialUrl": "https://kahoot.com/home/plans-get-started/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Kahoot! Go is free with basic question types and up to 10 participants, with no trial period and no credit card needed.",
+  "freePros": [
+   "Free hosting for up to 10 players",
+   "No credit card needed for the free version"
+  ],
+  "freeCons": [
+   "Free participant limit is 10",
+   "Premium question types and higher limits need Kahoot!+"
+  ],
+  "paidPros": [
+   "Bronze raises the participant limit to 50",
+   "Paid plans unlock extra question types and AI creation tools"
+  ],
+  "paidCons": [
+   "The low $3 rate needs annual billing",
+   "Monthly billing for Bronze is $9"
+  ],
+  "useCases": [
+   "Classroom quizzes and revision games",
+   "Team training and icebreakers",
+   "Live polls at events"
+  ],
+  "alternatives": [
+   {
+    "slug": "mentimeter",
+    "name": "Mentimeter",
+    "category": "Presentations"
+   },
+   {
+    "slug": "slido",
+    "name": "Slido",
+    "category": "Presentations"
+   },
+   {
+    "slug": "nearpod",
+    "name": "Nearpod",
+    "category": "Presentations"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://kahoot.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "drip",
+  "name": "Drip",
+  "category": "Marketing & SEO",
+  "vendor": "Drip",
+  "tagline": "Email marketing automation built for ecommerce brands.",
+  "freeShort": "No free plan; 14-day free trial",
+  "paidLabel": "From $39/mo for up to 2,500 active people · SMS separate from $39/mo",
+  "paidNum": 39,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "No permanent free plan. Price scales with active people, and SMS is billed separately for US stores.",
+  "bestFor": "Ecommerce brands that want email automation and popups with every feature on every plan",
+  "officialUrl": "https://www.drip.com/pricing",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "No permanent free plan. Drip offers a 14-day free trial with no credit card required.",
+  "freePros": [
+   "14-day free trial with no credit card required",
+   "Trial gives access before paying"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Paid plans start at $39 per month"
+  ],
+  "paidPros": [
+   "Every feature included from $39 per month for up to 2,500 active people",
+   "Unlimited email sends on paid plans, with onsite popups included"
+  ],
+  "paidCons": [
+   "Price rises as active people grow, for example $369 per month at 25,000",
+   "SMS is a separate plan starting at $39 per month"
+  ],
+  "useCases": [
+   "Automate abandoned cart and post-purchase email flows",
+   "Segment shoppers by behaviour and lifetime value",
+   "Capture emails with onsite popups and quizzes"
+  ],
+  "alternatives": [
+   {
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "klaviyo",
+    "name": "Klaviyo",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "mailerlite",
+    "name": "MailerLite",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.drip.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "crazy-egg",
+  "name": "Crazy Egg",
+  "category": "Marketing & SEO",
+  "vendor": "Crazy Egg",
+  "tagline": "Heatmaps, recordings, surveys and A/B testing for website optimisation.",
+  "freeShort": "Free plan: web analytics, Instant Heatmaps, surveys",
+  "paidLabel": "Starter $29/mo billed annually · Plus $99/mo · Pro $249/mo · Enterprise $599/mo, all billed annually",
+  "paidNum": 29,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "All paid plans are billed annually, with no monthly option stated. A/B testing starts on Plus at $99 per month, not Starter.",
+  "bestFor": "Marketers who want heatmaps and recordings with published pricing and no overages",
+  "officialUrl": "https://www.crazyegg.com/pricing",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Free plan with no credit card required, including Web Analytics, Instant Heatmaps, Conversion Analytics and website surveys.",
+  "freePros": [
+   "Free plan needs no credit card",
+   "Includes web analytics, Instant Heatmaps, conversion analytics and surveys"
+  ],
+  "freeCons": [
+   "No A/B testing or session recordings on the free plan",
+   "Heatmap reports and recordings require a paid plan"
+  ],
+  "paidPros": [
+   "Starter at $29 per month billed annually includes 5,000 tracked pageviews and 50 recordings per month",
+   "Unlimited domains and team members, with no overages ever"
+  ],
+  "paidCons": [
+   "Annual billing only on paid plans",
+   "A/B testing, CTAs and error tracking start at Plus, $99 per month"
+  ],
+  "useCases": [
+   "See where visitors click and scroll with heatmaps",
+   "Watch session recordings to find friction",
+   "A/B test page changes on Plus and above"
+  ],
+  "alternatives": [
+   {
+    "slug": "agencyanalytics",
+    "name": "AgencyAnalytics",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "supermetrics",
+    "name": "Supermetrics",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "buzzsumo",
+    "name": "BuzzSumo",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.crazyegg.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "leadpages",
+  "name": "Leadpages",
+  "category": "Marketing & SEO",
+  "vendor": "Leadpages",
+  "tagline": "AI landing page builder with publishing, A/B testing and optimisation plans.",
+  "freeShort": "No free plan; 7-day free trial, card required",
+  "paidLabel": "Pro $29/mo · Business $49/mo · Grow $99/mo · Optimize $199/mo · Enterprise from $399/mo; annual billing saves 20%",
+  "paidNum": 29,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": true,
+  "hasFree": false,
+  "catchText": "Every plan starts with a 7-day free trial that requires a card. Publishing-only Pro and Business plans do not include A/B testing, which starts on Grow.",
+  "bestFor": "Marketers who need landing pages fast, with testing and optimisation on higher plans",
+  "officialUrl": "https://leadpages.com/pricing?cadence=monthly",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "No permanent free plan. Every plan includes a 7-day free trial, and a card is required at checkout.",
+  "freePros": [
+   "7-day free trial on every plan",
+   "Cancel any time before day 7 to avoid being charged"
+  ],
+  "freeCons": [
+   "Card required for the trial",
+   "No permanent free plan"
+  ],
+  "paidPros": [
+   "Publishing starts at Pro $29 per month, with Business at $49 per month",
+   "Grow at $99 per month adds A/B testing, with no traffic caps stated"
+  ],
+  "paidCons": [
+   "A/B testing requires Grow at $99 per month or above",
+   "Heatmaps and Smart Traffic require Optimize at $199 per month"
+  ],
+  "useCases": [
+   "Publish campaign landing pages on a custom domain",
+   "A/B test page variants on Grow and above",
+   "Optimise pages with heatmaps and Smart Traffic on Optimize"
+  ],
+  "alternatives": [
+   {
+    "slug": "unbounce",
+    "name": "Unbounce",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "instapage",
+    "name": "Instapage",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "hubspot",
+    "name": "HubSpot",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://leadpages.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "github",
+  "name": "GitHub",
+  "category": "Developer Tools",
+  "vendor": "GitHub",
+  "tagline": "Code hosting and collaboration with repositories, pull requests, Actions and Packages.",
+  "freeShort": "Free: unlimited public and private repositories, 2,000 Actions minutes/month",
+  "paidLabel": "Team $4 per user/mo",
+  "paidNum": 4,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Repository rules, code owners and draft pull requests in private repositories need Team or Enterprise. Actions and Packages allowances are metered beyond the included amounts.",
+  "bestFor": "Teams hosting code and running CI next to their repositories",
+  "officialUrl": "https://github.com/pricing",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Free includes unlimited public and private repositories and collaborators, 2,000 Actions minutes a month and 500 MB of Packages storage.",
+  "freePros": [
+   "Unlimited repositories and collaborators on Free",
+   "Actions minutes are free for public repositories"
+  ],
+  "freeCons": [
+   "Private repository controls are limited on Free",
+   "Only 500 MB of Packages storage on Free"
+  ],
+  "paidPros": [
+   "Team raises Actions to 3,000 minutes and Packages to 2 GB",
+   "Enterprise is $21 per user/mo with 50,000 Actions minutes"
+  ],
+  "paidCons": [
+   "Paid plans are charged per user",
+   "Usage beyond included Actions and Packages allowances costs extra"
+  ],
+  "useCases": [
+   "Hosting open source and private code",
+   "Reviewing changes with pull requests",
+   "Automating builds with Actions"
+  ],
+  "alternatives": [
+   {
+    "slug": "bitbucket",
+    "name": "Bitbucket",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "gitlab-duo",
+    "name": "GitLab Duo",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "github-copilot",
+    "name": "GitHub Copilot",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://github.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "heroku",
+  "name": "Heroku",
+  "category": "Developer Tools",
+  "vendor": "Salesforce",
+  "tagline": "Cloud platform for deploying and running applications in dyno containers.",
+  "freeShort": "No permanent free plan; Eco starts at $5/mo",
+  "paidLabel": "Eco $5/mo flat",
+  "paidNum": 5,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Eco dynos sleep after inactivity and share a 1,000 hour monthly pool. Databases and add-ons are charged separately.",
+  "bestFor": "Small apps that want simple deployment without managing servers",
+  "officialUrl": "https://devcenter.heroku.com/articles/dyno-sizes",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "There is no permanent free dyno plan. The lowest cost option is Eco at $5 a month for a shared pool of 1,000 dyno hours.",
+  "freePros": [
+   "Low flat Eco price for several small apps",
+   "Simple dyno model with prorated paid tiers"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Eco dynos sleep and cannot buy extra hours"
+  ],
+  "paidPros": [
+   "Basic dynos are $7/mo and do not sleep like Eco",
+   "Standard-1X is $25/mo for more robust apps"
+  ],
+  "paidCons": [
+   "Each dyno, database and add-on adds to the bill",
+   "Eco is not available on Heroku Teams or Enterprise"
+  ],
+  "useCases": [
+   "Deploying a small web app",
+   "Running prototypes on Eco dynos",
+   "Scaling an app to Standard dynos"
+  ],
+  "alternatives": [
+   {
+    "slug": "render",
+    "name": "Render",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "railway",
+    "name": "Railway",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "vercel",
+    "name": "Vercel",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.heroku.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "firebase",
+  "name": "Firebase",
+  "category": "Developer Tools",
+  "vendor": "Google",
+  "tagline": "App development platform with authentication, databases, hosting and analytics.",
+  "freeShort": "Spark: no-cost plan, no payment information needed",
+  "paidLabel": "Blaze pay as you go per product usage",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Blaze needs a linked billing account and charges by product usage beyond no-cost quotas. Some products are not available on Spark.",
+  "bestFor": "Mobile and web apps needing auth, database and hosting in one place",
+  "officialUrl": "https://firebase.google.com/pricing",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Spark is the no-cost plan with no payment information needed. It includes no-cost quotas such as 50,000 Firestore reads and 20,000 writes a day.",
+  "freePros": [
+   "No payment information needed on Spark",
+   "Generous daily Firestore no-cost quotas"
+  ],
+  "freeCons": [
+   "Hard quotas on Spark with no overage option",
+   "Some services require the Blaze plan"
+  ],
+  "paidPros": [
+   "Blaze unlocks more services and higher usage levels",
+   "You only pay for usage beyond no-cost quotas"
+  ],
+  "paidCons": [
+   "Bills vary by product and usage",
+   "A billing account is required for Blaze"
+  ],
+  "useCases": [
+   "Adding sign-in to an app",
+   "Storing app data in Firestore",
+   "Hosting a web app"
+  ],
+  "alternatives": [
+   {
+    "slug": "supabase",
+    "name": "Supabase",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "mongodb-atlas",
+    "name": "MongoDB Atlas",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "google-cloud",
+    "name": "Google Cloud",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://firebase.google.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "cloudflare-platform",
+  "name": "Cloudflare",
+  "category": "Developer Tools",
+  "vendor": "Cloudflare",
+  "tagline": "Website performance and security platform with CDN, DNS and WAF plans per domain.",
+  "freeShort": "Free $0/mo per domain",
+  "paidLabel": "Pro $20/mo billed annually or $25/mo monthly",
+  "paidNum": 20,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Plans are billed per domain, so several domains multiply the cost. Add-ons are billed monthly on top of the plan.",
+  "bestFor": "Websites needing CDN, DNS and basic security in one plan",
+  "officialUrl": "https://www.cloudflare.com/plans/pro/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Free is $0 a month for personal or hobby projects that are not business-critical, with add-ons billed monthly if added.",
+  "freePros": [
+   "Free plan at $0 a month",
+   "CDN and DNS included in the platform"
+  ],
+  "freeCons": [
+   "Free is aimed at non business-critical projects",
+   "Advanced WAF rules need paid plans"
+  ],
+  "paidPros": [
+   "Pro adds 20 WAF custom rules and managed rulesets",
+   "Business is $200/mo billed annually or $250/mo monthly"
+  ],
+  "paidCons": [
+   "Pricing is per domain",
+   "Add-ons cost extra each month"
+  ],
+  "useCases": [
+   "Speeding up a website with a CDN",
+   "Managing DNS for a domain",
+   "Adding WAF rules to a site"
+  ],
+  "alternatives": [
+   {
+    "slug": "vercel",
+    "name": "Vercel",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "netlify",
+    "name": "Netlify",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "amazon-web-services",
+    "name": "Amazon Web Services",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.cloudflare.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "amazon-web-services",
+  "name": "Amazon Web Services",
+  "category": "Developer Tools",
+  "vendor": "Amazon",
+  "tagline": "Cloud platform with compute, storage, database and many other services billed by usage.",
+  "freeShort": "Free plan for new customers: up to $200 credits for 6 months",
+  "paidLabel": "Paid plan pay as you go per service usage",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The Free plan closes after 6 months or when credits run out. Paid plan charges vary by service, region and usage, so bills need monitoring.",
+  "bestFor": "Workloads needing a very wide range of cloud services",
+  "officialUrl": "https://aws.amazon.com/free/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "New customers get $100 in credits at sign-up and up to $100 more, for up to $200 over 6 months on the Free plan. Over 30 services are always free within monthly limits.",
+  "freePros": [
+   "Up to $200 in credits for new customers",
+   "30+ services always free within monthly limits"
+  ],
+  "freeCons": [
+   "Free plan is time limited to 6 months",
+   "Credits run out with use"
+  ],
+  "paidPros": [
+   "Paid plan gives access to over 150 services",
+   "Pay only for services you use"
+  ],
+  "paidCons": [
+   "Usage pricing is complex across services",
+   "Costs can grow without budgets and alerts"
+  ],
+  "useCases": [
+   "Running virtual servers",
+   "Storing files and backups",
+   "Building serverless APIs"
+  ],
+  "alternatives": [
+   {
+    "slug": "google-cloud",
+    "name": "Google Cloud",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "microsoft-azure",
+    "name": "Microsoft Azure",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "digitalocean",
+    "name": "DigitalOcean",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://aws.amazon.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "google-cloud",
+  "name": "Google Cloud",
+  "category": "Developer Tools",
+  "vendor": "Google",
+  "tagline": "Cloud platform with compute, storage, data and AI services billed by usage.",
+  "freeShort": "$300 free credits for 90 days plus 20+ free products",
+  "paidLabel": "Pay as you go per product usage",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The $300 credit expires after 90 days. Pay-as-you-go pricing varies by product and usage, with no up-front or termination charges.",
+  "bestFor": "Teams building on Google infrastructure and data services",
+  "officialUrl": "https://cloud.google.com/pricing",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "New customers get $300 in free credits and access to 20+ free products with monthly limits, such as one e2-micro VM instance a month.",
+  "freePros": [
+   "$300 in free credits for new customers",
+   "20+ always-free products within limits"
+  ],
+  "freeCons": [
+   "Trial credit expires after 90 days",
+   "Free limits are per product and can be small"
+  ],
+  "paidPros": [
+   "Only pay for services you use",
+   "No up-front fees or termination charges"
+  ],
+  "paidCons": [
+   "Pricing varies widely by product and region",
+   "Usage bills need cost controls"
+  ],
+  "useCases": [
+   "Running VMs and containers",
+   "Analysing data in a warehouse",
+   "Storing application files"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazon-web-services",
+    "name": "Amazon Web Services",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "microsoft-azure",
+    "name": "Microsoft Azure",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "firebase",
+    "name": "Firebase",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://cloud.google.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "microsoft-azure",
+  "name": "Microsoft Azure",
+  "category": "Developer Tools",
+  "vendor": "Microsoft",
+  "tagline": "Cloud platform with compute, storage, database and AI services billed by usage.",
+  "freeShort": "Free account: $200 credit for 30 days plus always-free services",
+  "paidLabel": "Pay as you go per service usage",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": true,
+  "hasFree": false,
+  "catchText": "The $200 credit must be used within 30 days and a card is required at sign-up, with a temporary $1 authorisation. After 12 months, 12-month free amounts end but always-free services remain.",
+  "bestFor": "Organisations already using Microsoft tools and identity",
+  "officialUrl": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "The free account gives $200 credit for 30 days, free monthly amounts of popular services for 12 months, and 65+ always-free services.",
+  "freePros": [
+   "$200 credit to explore services",
+   "65+ always-free services"
+  ],
+  "freeCons": [
+   "Credit expires after 30 days",
+   "Card required at sign-up"
+  ],
+  "paidPros": [
+   "Pay only for use beyond free monthly amounts",
+   "No upfront commitment, cancel anytime"
+  ],
+  "paidCons": [
+   "Per-service pricing takes work to estimate",
+   "12-month free amounts expire"
+  ],
+  "useCases": [
+   "Hosting business applications",
+   "Running Windows and Linux VMs",
+   "Storing and backing up data"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazon-web-services",
+    "name": "Amazon Web Services",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "google-cloud",
+    "name": "Google Cloud",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "digitalocean",
+    "name": "DigitalOcean",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://azure.microsoft.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "circleci",
+  "name": "CircleCI",
+  "category": "Developer Tools",
+  "vendor": "CircleCI",
+  "tagline": "Continuous integration and delivery platform that runs builds on credits.",
+  "freeShort": "Free $0/mo, 30,000 credits/month, no credit card required",
+  "paidLabel": "Performance starting at $15/mo",
+  "paidNum": 15,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Credits expire monthly and do not roll over. Extra credits are $15 per 25,000, and active users beyond 5 cost credits each month.",
+  "bestFor": "Teams that want hosted CI across Docker, Linux, Windows and macOS",
+  "officialUrl": "https://circleci.com/pricing/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Free is $0 a month with no credit card required, 30,000 credits a month, up to 5 active users and 30x concurrency.",
+  "freePros": [
+   "No credit card required on Free",
+   "30,000 free credits every month"
+  ],
+  "freeCons": [
+   "Credits expire and do not roll over",
+   "Only 5 active users included"
+  ],
+  "paidPros": [
+   "Performance adds larger resources and 80x concurrency",
+   "Extra credits are $15 per 25,000"
+  ],
+  "paidCons": [
+   "Credit costs vary by machine type",
+   "Extra active users cost credits"
+  ],
+  "useCases": [
+   "Running tests on every commit",
+   "Building Docker images",
+   "Releasing mobile apps"
+  ],
+  "alternatives": [
+   {
+    "slug": "github",
+    "name": "GitHub",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "buildkite",
+    "name": "Buildkite",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "teamcity",
+    "name": "TeamCity",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://circleci.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "buildkite",
+  "name": "Buildkite",
+  "category": "Developer Tools",
+  "vendor": "Buildkite",
+  "tagline": "CI platform that orchestrates pipelines on your own agents or hosted agents.",
+  "freeShort": "Free $0, up to 5 users, no credit card",
+  "paidLabel": "Pro $30 per active user/mo",
+  "paidNum": 30,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Pro is per active user and hosted compute is metered on top. Self-hosted agents beyond the 10 included on Pro are $3.50 per agent/mo.",
+  "bestFor": "Teams that want CI control with their own build infrastructure",
+  "officialUrl": "https://buildkite.com/pricing/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Free is $0 for up to 5 users with 30 days build retention and 50 GB artifact storage a month. No credit card is needed to start.",
+  "freePros": [
+   "Free plan for up to 5 users",
+   "No credit card or commitment to start"
+  ],
+  "freeCons": [
+   "Free is capped at 5 users",
+   "Build retention is 30 days on Free"
+  ],
+  "paidPros": [
+   "Pro supports up to 50 users and 90 days build retention",
+   "Your own compute is not metered"
+  ],
+  "paidCons": [
+   "$30 per active user adds up for large teams",
+   "Hosted agents and storage overages cost extra"
+  ],
+  "useCases": [
+   "Running CI on private infrastructure",
+   "Scaling parallel build agents",
+   "Testing across operating systems"
+  ],
+  "alternatives": [
+   {
+    "slug": "circleci",
+    "name": "CircleCI",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "teamcity",
+    "name": "TeamCity",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "github",
+    "name": "GitHub",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://buildkite.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "teamcity",
+  "name": "TeamCity",
+  "category": "Developer Tools",
+  "vendor": "JetBrains",
+  "tagline": "CI/CD server available on-premises or as TeamCity Cloud.",
+  "freeShort": "On-Premises Professional free: 3 build agents, 100 build configurations",
+  "paidLabel": "Cloud from $15 per committer/mo, minimum 3",
+  "paidNum": 15,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Cloud needs a minimum of 3 committers, so the starting Cloud total is $45/mo before extra credits. Prices shown are approximate until checkout.",
+  "bestFor": "Teams with complex build chains or self-hosted agents",
+  "officialUrl": "https://www.jetbrains.com/teamcity/buy/?license=ENTERPRISE",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "The free On-Premises Professional edition includes unlimited users, 3 build agents and 100 build configurations.",
+  "freePros": [
+   "Free server with 3 build agents",
+   "Unlimited users on the free edition"
+  ],
+  "freeCons": [
+   "Free edition caps build configurations at 100",
+   "You run and maintain the server yourself"
+  ],
+  "paidPros": [
+   "Cloud includes 24,000 build credits a month at the entry size",
+   "Extra on-premises agents are $359 per agent per year"
+  ],
+  "paidCons": [
+   "Cloud minimum is 3 committers",
+   "Build credits are consumed by usage"
+  ],
+  "useCases": [
+   "Building many projects in chains",
+   "Running builds on special hardware",
+   "Self-hosting CI for compliance"
+  ],
+  "alternatives": [
+   {
+    "slug": "circleci",
+    "name": "CircleCI",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "buildkite",
+    "name": "Buildkite",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "github",
+    "name": "GitHub",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.jetbrains.com/teamcity/",
+  "logoUrl": null
+ },
+ {
+  "slug": "flagsmith",
+  "name": "Flagsmith",
+  "category": "Developer Tools",
+  "vendor": "Flagsmith",
+  "tagline": "Open source feature flag and remote configuration platform, hosted or self-hosted.",
+  "freeShort": "Free: 50,000 requests/month, 1 team member, unlimited flags",
+  "paidLabel": "Start-Up $45/mo",
+  "paidNum": 45,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Overage charges apply beyond request limits, at $7 per 100,000 requests on Start-Up after the grace rules. Annual billing lowers Start-Up to $40/mo.",
+  "bestFor": "Teams wanting feature flags with a self-host option",
+  "officialUrl": "https://www.flagsmith.com/pricing",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Free includes 50,000 requests a month, 1 team member, 1 project, and unlimited feature flags, environments, identities and segments.",
+  "freePros": [
+   "Unlimited flags and environments on Free",
+   "Open source with self-hosting options"
+  ],
+  "freeCons": [
+   "Only 1 team member and 1 project on Free",
+   "50,000 requests a month cap"
+  ],
+  "paidPros": [
+   "Start-Up raises requests to 1,000,000 a month and 3 team members",
+   "Scale-Up is $300/mo with SSO and governance"
+  ],
+  "paidCons": [
+   "Team member caps are tight on lower plans",
+   "Overages are billed per 100,000 requests"
+  ],
+  "useCases": [
+   "Rolling out features gradually",
+   "Remote configuration for apps",
+   "A/B and multivariate testing"
+  ],
+  "alternatives": [
+   {
+    "slug": "sentry",
+    "name": "Sentry",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "linear",
+    "name": "Linear",
+    "category": "Productivity"
+   },
+   {
+    "slug": "github",
+    "name": "GitHub",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.flagsmith.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "adobe-illustrator",
+  "name": "Adobe Illustrator",
+  "category": "Image & Design",
+  "vendor": "Adobe",
+  "tagline": "Vector graphics software for precise designs, illustrations and logos on desktop and iPad.",
+  "freeShort": "No free plan; 7-day free trial",
+  "paidLabel": "Illustrator single app $22.99/mo, annual billed monthly",
+  "paidNum": 22.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The $22.99 rate is an annual plan billed monthly. Adobe also promotes Creative Cloud Pro at a discounted first-period rate that rises after the offer.",
+  "bestFor": "Professional vector illustration, logos and brand graphics",
+  "officialUrl": "https://www.adobe.com/creativecloud/plans.html?filter=design&plan=individual&single_app=illustrator",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "No permanent free plan. Adobe states Illustrator is a paid subscription with a free seven-day trial.",
+  "freePros": [
+   "Trial gives access to the full version before paying",
+   "Single-app plan also includes the Adobe Express Premium plan"
+  ],
+  "freeCons": [
+   "Trial lasts only seven days",
+   "No permanent free tier after the trial"
+  ],
+  "paidPros": [
+   "Full Illustrator on desktop and iPad",
+   "Includes Adobe Express Premium plan"
+  ],
+  "paidCons": [
+   "Annual commitment for the $22.99 monthly rate",
+   "Other Creative Cloud apps need a higher bundle"
+  ],
+  "useCases": [
+   "Designing logos and brand marks",
+   "Creating vector illustrations",
+   "Preparing print and digital graphics"
+  ],
+  "alternatives": [
+   {
+    "slug": "figma",
+    "name": "Figma",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "canva",
+    "name": "Canva AI",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "adobe-photoshop",
+    "name": "Adobe Photoshop",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.adobe.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "adobe-indesign",
+  "name": "Adobe InDesign",
+  "category": "Image & Design",
+  "vendor": "Adobe",
+  "tagline": "Page design and layout software for print and digital media.",
+  "freeShort": "No free plan; 7-day free trial",
+  "paidLabel": "InDesign single app $22.99/mo, annual billed monthly",
+  "paidNum": 22.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Adobe states the trial automatically converts to a paid Creative Cloud Single App membership after 7 days unless cancelled before then. The $22.99 rate is annual, billed monthly.",
+  "bestFor": "Magazine, book, brochure and multi-page layout design",
+  "officialUrl": "https://www.adobe.com/products/indesign.html",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "No permanent free plan. InDesign is available only as part of a Creative Cloud membership, with a 7-day trial that auto-converts unless cancelled.",
+  "freePros": [
+   "Trial includes the full version of InDesign",
+   "Membership includes Adobe Express Premium"
+  ],
+  "freeCons": [
+   "Trial auto-converts to paid after 7 days unless cancelled",
+   "No permanent free tier"
+  ],
+  "paidPros": [
+   "Full InDesign plus Adobe Express Premium plan",
+   "Page design for print and digital media"
+  ],
+  "paidCons": [
+   "Annual commitment for the $22.99 monthly rate",
+   "Other Creative Cloud apps need a higher bundle"
+  ],
+  "useCases": [
+   "Laying out magazines and books",
+   "Designing brochures and reports",
+   "Preparing print-ready documents"
+  ],
+  "alternatives": [
+   {
+    "slug": "canva",
+    "name": "Canva AI",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "figma",
+    "name": "Figma",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "adobe-photoshop",
+    "name": "Adobe Photoshop",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.adobe.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "adobe-after-effects",
+  "name": "Adobe After Effects",
+  "category": "Video & Audio",
+  "vendor": "Adobe",
+  "tagline": "Motion graphics and visual effects software for film, TV, video and web.",
+  "freeShort": "No permanent free plan stated",
+  "paidLabel": "After Effects single app $22.99/mo, annual billed monthly",
+  "paidNum": 22.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "After Effects is available only through a Creative Cloud subscription paid monthly or annually. The $22.99 rate is the annual billed monthly plan; Adobe also lists monthly billing at a higher rate.",
+  "bestFor": "Motion graphics, compositing and visual effects",
+  "officialUrl": "https://www.adobe.com/products/aftereffects/plans.html",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "No permanent free plan stated on the official plans page checked. Access is by Creative Cloud subscription.",
+  "freePros": [
+   "Single-app entry is cheaper than the full Creative Cloud bundle",
+   "Annual billed monthly rate is stated up front"
+  ],
+  "freeCons": [
+   "No permanent free tier stated",
+   "Monthly billing costs more than the annual rate"
+  ],
+  "paidPros": [
+   "Full After Effects for motion graphics and visual effects",
+   "Can be bundled with 20+ apps in Creative Cloud Pro"
+  ],
+  "paidCons": [
+   "Annual commitment for the $22.99 monthly rate",
+   "Companion apps such as Premiere need a bundle"
+  ],
+  "useCases": [
+   "Animated titles and motion graphics",
+   "Visual effects compositing",
+   "Social and web video animation"
+  ],
+  "alternatives": [
+   {
+    "slug": "adobe-premiere-pro",
+    "name": "Adobe Premiere Pro",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "davinci-resolve",
+    "name": "DaVinci Resolve",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "capcut",
+    "name": "CapCut",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.adobe.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "vimeo",
+  "name": "Vimeo",
+  "category": "Video & Audio",
+  "vendor": "Vimeo",
+  "tagline": "Video hosting platform with unlimited public storage, privacy controls and viewer analytics.",
+  "freeShort": "Free forever: unlimited public storage, 3 GB managed storage",
+  "paidLabel": "Creator $9/mo billed annually ($16/mo billed monthly)",
+  "paidNum": 9,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "New individual plans replace legacy plans. Managed storage for non-public or embeddable videos is capped by plan, and prices are plus applicable tax.",
+  "bestFor": "Creators hosting public videos with privacy and player controls",
+  "officialUrl": "https://vimeo.com/new-individual-plans",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Free is $0 forever with unlimited public storage and bandwidth, 3 GB managed storage, 1 TB/mo managed bandwidth, AI transcription and translation, auto captions and viewer analytics for 1 user.",
+  "freePros": [
+   "Unlimited public storage and bandwidth on free",
+   "Auto captions, transcripts and analytics included"
+  ],
+  "freeCons": [
+   "Only 3 GB managed storage for non-public videos",
+   "Player customization and password protection are paid features"
+  ],
+  "paidPros": [
+   "Creator raises managed storage to 50 GB",
+   "Adds player customization and password protection"
+  ],
+  "paidCons": [
+   "Monthly billing is $16 versus $9 billed annually",
+   "Higher storage and team features need Core or Professional"
+  ],
+  "useCases": [
+   "Hosting a public video portfolio",
+   "Sharing password-protected client videos",
+   "Embedding videos on a website"
+  ],
+  "alternatives": [
+   {
+    "slug": "loom",
+    "name": "Loom",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "descript",
+    "name": "Descript",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "capcut",
+    "name": "CapCut",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://vimeo.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "spotify",
+  "name": "Spotify",
+  "category": "Video & Audio",
+  "vendor": "Spotify",
+  "tagline": "Music streaming service with a free ad-supported plan and Premium Individual.",
+  "freeShort": "Free plan with ads and shuffle listening",
+  "paidLabel": "Premium Individual $12.99/mo after trial offer",
+  "paidNum": 12.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "US offer shown was 3 months of Premium Individual for $0, then $12.99/month, only if you have not tried Premium before. Offer terms and end date apply.",
+  "bestFor": "Everyday music and audiobook listening",
+  "officialUrl": "https://www.spotify.com/us/premium/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Free plan lets you listen in shuffle mode with ads. Cancelling Premium switches the account back to the free service.",
+  "freePros": [
+   "Permanent free listening with ads",
+   "No subscription needed to start"
+  ],
+  "freeCons": [
+   "Ads interrupt listening",
+   "Free listening is shuffle based"
+  ],
+  "paidPros": [
+   "One Premium account with 15 hours a month of audiobooks catalog listening",
+   "Ad-free, on-demand listening"
+  ],
+  "paidCons": [
+   "Trial offer is only for people who have not tried Premium before",
+   "Price rises to $12.99/month after the offer period"
+  ],
+  "useCases": [
+   "Streaming music playlists",
+   "Listening to audiobooks within the monthly allowance",
+   "Discovering new releases"
+  ],
+  "alternatives": [
+   {
+    "slug": "apple-music",
+    "name": "Apple Music",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "suno",
+    "name": "Suno",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "udio",
+    "name": "Udio",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.spotify.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "apple-music",
+  "name": "Apple Music",
+  "category": "Video & Audio",
+  "vendor": "Apple",
+  "tagline": "Subscription music streaming service from Apple for individual and family plans.",
+  "freeShort": "No free plan; free trial offers for new subscribers",
+  "paidLabel": "Individual $11.99/mo",
+  "paidNum": 11.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "US promo terms state the individual subscription is $11.99/month after the free offer period and automatically renews until cancelled. Prices vary by country.",
+  "bestFor": "Apple device users who want subscription music streaming",
+  "officialUrl": "https://www.apple.com/promo/pdf/US_T_Apple_Music_Promo_Terms.pdf",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "No permanent free plan in the US terms checked. New subscribers may get a free offer period with an eligible device, then the paid subscription starts.",
+  "freePros": [
+   "Free offer period for eligible new subscribers",
+   "Cancel in Settings at least one day before renewal"
+  ],
+  "freeCons": [
+   "Cancelling during the free period ends access immediately",
+   "No permanent free tier"
+  ],
+  "paidPros": [
+   "Individual plan at a stated $11.99/month in US terms",
+   "Family plan lets up to five other people share with personal accounts"
+  ],
+  "paidCons": [
+   "Auto-renews until cancelled",
+   "Price varies by country"
+  ],
+  "useCases": [
+   "Streaming music on Apple devices",
+   "Sharing a family music subscription",
+   "Listening across iPhone, iPad, Mac and Apple TV"
+  ],
+  "alternatives": [
+   {
+    "slug": "spotify",
+    "name": "Spotify",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "suno",
+    "name": "Suno",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "udio",
+    "name": "Udio",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.apple.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "ableton-live",
+  "name": "Ableton Live",
+  "category": "Video & Audio",
+  "vendor": "Ableton",
+  "tagline": "Music production software with Intro, Standard and Suite editions for recording, composing and performing.",
+  "freeShort": "30-day free trial of Live Suite",
+  "paidLabel": "Live Intro USD 99 one-time (Standard USD 349, Suite USD 749)",
+  "paidNum": 8.25,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "One-time licence prices shown before a 20 percent campaign discount. Intro is limited to 16 audio and MIDI tracks. The trial is not charged automatically when it expires, but saving and exporting stop.",
+  "bestFor": "Electronic music production and live performance",
+  "officialUrl": "https://www.ableton.com/en/upgrade-live/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "The Ableton Live Trial lets you try Live Suite free for 30 days with no automatic charge at expiry. After expiry you can open sets but cannot save or export.",
+  "freePros": [
+   "Full Live Suite features during the 30-day trial",
+   "No automatic charge when the trial expires"
+  ],
+  "freeCons": [
+   "Saving and exporting stop after the trial",
+   "No permanent free edition stated for everyone"
+  ],
+  "paidPros": [
+   "Intro is a one-time licence, not a subscription",
+   "Standard and Suite remove the Intro track limit"
+  ],
+  "paidCons": [
+   "Intro caps audio and MIDI tracks at 16",
+   "Suite costs USD 749 at regular price"
+  ],
+  "useCases": [
+   "Producing electronic music",
+   "Recording and arranging songs",
+   "Performing live with clips and instruments"
+  ],
+  "alternatives": [
+   {
+    "slug": "fl-studio",
+    "name": "FL Studio",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "logic-pro",
+    "name": "Logic Pro",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "reaper",
+    "name": "REAPER",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.ableton.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "pro-tools",
+  "name": "Pro Tools",
+  "category": "Video & Audio",
+  "vendor": "Avid",
+  "tagline": "Digital audio workstation for recording, editing and mixing music and audio post.",
+  "freeShort": "Pro Tools Intro free forever",
+  "paidLabel": "Pro Tools Artist $9.99/mo ($99 annual)",
+  "paidNum": 9.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Intro is a reduced free tier with 8 audio, 8 instrument and 8 MIDI tracks. Paid tiers rise to Studio and Ultimate, and subscriptions default back to Intro when they expire.",
+  "bestFor": "Studio recording, mixing and audio post-production",
+  "officialUrl": "https://kb.avid.com/pkb/articles/FAQ/Pro-Tools-Price-Adjustment",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Pro Tools Intro is free forever with essential audio and MIDI tools, 36 plugins and virtual instruments, 8 audio tracks, 8 instrument tracks and 8 MIDI tracks.",
+  "freePros": [
+   "Free forever with no hidden costs stated",
+   "Includes 36 effects and instrument plugins"
+  ],
+  "freeCons": [
+   "Limited to 8 tracks of each type",
+   "Community support only"
+  ],
+  "paidPros": [
+   "Artist starts at $9.99/month or $99 annual",
+   "Studio and Ultimate scale to large sessions"
+  ],
+  "paidCons": [
+   "Higher tiers cost substantially more",
+   "Paid access is by subscription"
+  ],
+  "useCases": [
+   "Recording and mixing songs",
+   "Audio post for film and TV",
+   "Editing dialogue and sound design"
+  ],
+  "alternatives": [
+   {
+    "slug": "logic-pro",
+    "name": "Logic Pro",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "reaper",
+    "name": "REAPER",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "ableton-live",
+    "name": "Ableton Live",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.avid.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "reaper",
+  "name": "REAPER",
+  "category": "Video & Audio",
+  "vendor": "Cockos",
+  "tagline": "Digital audio workstation with one full version for home and professional studios.",
+  "freeShort": "60-day free evaluation, full version",
+  "paidLabel": "Discounted licence $60 one-time (commercial $225)",
+  "paidNum": 5,
+  "commStatus": "yes-caveat",
+  "commLabel": "Discounted licence covers commercial use up to USD 20,000 yearly gross revenue; above that the $225 commercial licence applies",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "One version only; licence price depends on use. After the 60-day evaluation a licence must be purchased to keep using REAPER.",
+  "bestFor": "Recording, editing and mixing without track limits",
+  "officialUrl": "https://www.reaper.fm/about.php",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Evaluate the full version free for up to 60 days with no obligation. Continued use after the trial requires a licence.",
+  "freePros": [
+   "Full version during the 60-day evaluation",
+   "Same single version used by professional studios"
+  ],
+  "freeCons": [
+   "Licence purchase required after 60 days",
+   "No permanent free tier"
+  ],
+  "paidPros": [
+   "Discounted licence is $60 one-time for eligible users",
+   "Commercial licence is $225 one-time"
+  ],
+  "paidCons": [
+   "Discounted licence eligibility is limited by use and revenue",
+   "Prices exclude any applicable taxes"
+  ],
+  "useCases": [
+   "Home studio recording",
+   "Podcast editing and mixing",
+   "Professional multitrack production"
+  ],
+  "alternatives": [
+   {
+    "slug": "pro-tools",
+    "name": "Pro Tools",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "logic-pro",
+    "name": "Logic Pro",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "fl-studio",
+    "name": "FL Studio",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.reaper.fm",
+  "logoUrl": null
+ },
+ {
+  "slug": "bandlab",
+  "name": "BandLab",
+  "category": "Video & Audio",
+  "vendor": "BandLab",
+  "tagline": "Online music studio with free creation tools and Pro and Max memberships.",
+  "freeShort": "Free creation tools, 20 Sounds claims a week",
+  "paidLabel": "Pro $8.25/mo billed annually ($14.99 monthly)",
+  "paidNum": 8.25,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Distribution is part of Pro or Max, not the free plan. Sale prices shown on BandLab pages are temporary and lower than the regular Pro price.",
+  "bestFor": "Making and releasing music in the browser and on mobile",
+  "officialUrl": "https://blog.bandlab.com/bandlab-distribution-faq/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Free includes all free creation tools including Sampler and 4-stem Splitter, 2 Beats claims per week and 20 Sounds claims per week.",
+  "freePros": [
+   "Free creation tools including Sampler and Splitter",
+   "Weekly free Beats and Sounds claims"
+  ],
+  "freeCons": [
+   "Only 20 Sounds claims a week on free",
+   "Distribution needs Pro or Max"
+  ],
+  "paidPros": [
+   "Pro adds 50+ pro tools including AI tools",
+   "Pro includes distribution and 100 Sounds claims a week"
+  ],
+  "paidCons": [
+   "Monthly billing is $14.99 versus $8.25 billed annually",
+   "Max-only features such as Mastering EQ need the higher tier"
+  ],
+  "useCases": [
+   "Recording and mixing songs online",
+   "Using AI mixing and voice tools",
+   "Distributing finished tracks"
+  ],
+  "alternatives": [
+   {
+    "slug": "splice",
+    "name": "Splice",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "soundraw",
+    "name": "Soundraw",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "suno",
+    "name": "Suno",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.bandlab.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "twilio",
+  "name": "Twilio",
+  "category": "Developer APIs",
+  "vendor": "Twilio",
+  "tagline": "Communications APIs for SMS, voice, WhatsApp and verification.",
+  "freeShort": "30-day free trial with product units such as 100 SMS messages",
+  "paidLabel": "US SMS from $0.0083 per 160-character segment plus carrier fees",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Trial expires after 30 days and carrier fees add to the base SMS rate.",
+  "bestFor": "Adding SMS, voice or verification to an app",
+  "officialUrl": "https://www.twilio.com/en-us/sms/pricing/us",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Free 30-day trial with units including 100 SMS messages, 75 voice minutes and 10,000 Video participant minutes. No credit card required for the trial.",
+  "freePros": [
+   "No credit card required for the trial",
+   "Trial units cover several products"
+  ],
+  "freeCons": [
+   "Trial lasts only 30 days",
+   "US SMS also carries per-message carrier fees"
+  ],
+  "paidPros": [
+   "Pay as you go per message or minute",
+   "Published US SMS base rate"
+  ],
+  "paidCons": [
+   "Costs rise with message segments and carrier fees",
+   "Each product is priced separately"
+  ],
+  "useCases": [
+   "SMS alerts and notifications",
+   "Phone verification codes",
+   "Voice calls in an app"
+  ],
+  "alternatives": [
+   {
+    "slug": "mailgun",
+    "name": "Mailgun",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "sendgrid",
+    "name": "SendGrid",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "livekit",
+    "name": "LiveKit",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.twilio.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "stripe",
+  "name": "Stripe",
+  "category": "Developer APIs",
+  "vendor": "Stripe",
+  "tagline": "Payments API for accepting cards and wallets online.",
+  "freeShort": "No free plan; pay per successful transaction",
+  "paidLabel": "2.9% + $0.30 per successful domestic card transaction",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Extra fees apply for manually entered, international and currency-converted transactions.",
+  "bestFor": "Accepting card payments in a product or store",
+  "officialUrl": "https://stripe.com/payments/pricing",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "No permanent free plan was stated on the official pricing page. Standard pricing charges per successful transaction.",
+  "freePros": [
+   "No monthly plan fee in standard pricing",
+   "Cards and wallets share the standard rate"
+  ],
+  "freeCons": [
+   "Every successful transaction carries a fee",
+   "International and manual entry cost extra"
+  ],
+  "paidPros": [
+   "Simple published per-transaction rate",
+   "Scales with transaction volume"
+  ],
+  "paidCons": [
+   "Percentage fee grows with revenue",
+   "Disputes and add-on products cost extra"
+  ],
+  "useCases": [
+   "Online checkout",
+   "Subscription billing",
+   "Marketplace payments"
+  ],
+  "alternatives": [
+   {
+    "slug": "shopify",
+    "name": "Shopify",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "gumroad",
+    "name": "Gumroad",
+    "category": "Productivity"
+   },
+   {
+    "slug": "hubspot",
+    "name": "HubSpot",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://stripe.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "mapbox",
+  "name": "Mapbox",
+  "category": "Developer APIs",
+  "vendor": "Mapbox",
+  "tagline": "Maps, navigation, search and location APIs and SDKs.",
+  "freeShort": "Monthly free tiers, for example 50,000 web map loads and 100,000 Directions requests",
+  "paidLabel": "Pay as you go, for example Directions $2.00 per 1,000 requests after the free tier",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free tiers and rates differ by product, and standard production access needs a payment method.",
+  "bestFor": "Apps that need maps, routing or geocoding",
+  "officialUrl": "https://www.mapbox.com/pricing",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Pay-as-you-go accounts get monthly free tiers per product, including 50,000 Mapbox GL JS map loads, 25,000 mobile Maps SDK users and 100,000 Directions API requests.",
+  "freePros": [
+   "Generous monthly free tiers per product",
+   "Demo signup needs no credit card"
+  ],
+  "freeCons": [
+   "Each product has its own free limit",
+   "Production access needs a payment method"
+  ],
+  "paidPros": [
+   "Only pay for usage above free tiers",
+   "Automatic volume discounts"
+  ],
+  "paidCons": [
+   "Many separate meters to track",
+   "High usage needs sales pricing for some products"
+  ],
+  "useCases": [
+   "Interactive web and mobile maps",
+   "Directions and routing",
+   "Geocoding and place search"
+  ],
+  "alternatives": [
+   {
+    "slug": "algolia",
+    "name": "Algolia",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "google-cloud",
+    "name": "Google Cloud",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "amazon-web-services",
+    "name": "Amazon Web Services",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.mapbox.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "mailgun",
+  "name": "Mailgun",
+  "category": "Developer APIs",
+  "vendor": "Mailgun",
+  "tagline": "Transactional email API with SMTP relay and deliverability tools.",
+  "freeShort": "Free plan with 3,000 emails/mo included",
+  "paidLabel": "Basic from $15/mo for 10,000 emails/mo",
+  "paidNum": 15,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free plan is limited to 1 user and a daily sending cap.",
+  "bestFor": "Sending transactional email from an app",
+  "officialUrl": "https://www.mailgun.com/pricing/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Free plan at $0/mo includes 3,000 emails per month, with a daily sending cap and 1 user per account.",
+  "freePros": [
+   "Permanent free plan with 3,000 emails/mo",
+   "Includes SMTP relay and email API"
+  ],
+  "freeCons": [
+   "Only 1 user on the free plan",
+   "Daily sending cap applies"
+  ],
+  "paidPros": [
+   "Basic starts at $15/mo for 10,000 emails",
+   "Higher tiers add volume and features"
+  ],
+  "paidCons": [
+   "Overages are charged per 1,000 emails",
+   "Deliverability add-ons cost extra"
+  ],
+  "useCases": [
+   "Password reset and receipt emails",
+   "App notifications by email",
+   "Email validation and deliverability checks"
+  ],
+  "alternatives": [
+   {
+    "slug": "sendgrid",
+    "name": "SendGrid",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "resend",
+    "name": "Resend",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "postmark",
+    "name": "Postmark",
+    "category": "Developer APIs"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.mailgun.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "pusher",
+  "name": "Pusher",
+  "category": "Developer APIs",
+  "vendor": "Pusher",
+  "tagline": "Hosted WebSocket Channels API for realtime app features.",
+  "freeShort": "Sandbox free plan: 200k messages per day and 100 concurrent connections",
+  "paidLabel": "Startup $49/mo for 1 million messages per day and 500 concurrent connections",
+  "paidNum": 49,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free Sandbox caps daily messages and concurrent connections.",
+  "bestFor": "Realtime chat, feeds and live updates without running WebSocket servers",
+  "officialUrl": "https://pusher.com/channels/realtime-api/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Sandbox plan is free with 200,000 messages per day, 100 concurrent connections and standard support.",
+  "freePros": [
+   "Free Sandbox for prototypes and small apps",
+   "Unlimited channels on plans"
+  ],
+  "freeCons": [
+   "100 concurrent connections on free plan",
+   "200k messages per day cap"
+  ],
+  "paidPros": [
+   "Startup raises limits to 500 connections",
+   "Self-serve tiers scale by messages and connections"
+  ],
+  "paidCons": [
+   "Entry paid tier is $49/mo",
+   "Higher tiers jump in price quickly"
+  ],
+  "useCases": [
+   "Live chat",
+   "Realtime activity feeds",
+   "Live location and presence features"
+  ],
+  "alternatives": [
+   {
+    "slug": "ably",
+    "name": "Ably",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "livekit",
+    "name": "LiveKit",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "twilio",
+    "name": "Twilio",
+    "category": "Developer APIs"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://pusher.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "ably",
+  "name": "Ably",
+  "category": "Developer APIs",
+  "vendor": "Ably",
+  "tagline": "Realtime infrastructure platform with pub/sub messaging APIs and SDKs.",
+  "freeShort": "Free plan up to 500 monthly active users, no credit card required",
+  "paidLabel": "Pro from $29/mo billed annually for 1,000 monthly active users",
+  "paidNum": 29,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Pro entry price is billed annually and priced by monthly active user bundles.",
+  "bestFor": "Realtime features that need global scale and reliability",
+  "officialUrl": "https://ably.com/compare/ably-vs-pubnub/pricing",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Free package covers up to 500 monthly active users with full access to Ably products and protocols. No credit card required.",
+  "freePros": [
+   "No credit card required",
+   "Full product access on free plan"
+  ],
+  "freeCons": [
+   "Capped at 500 monthly active users",
+   "Account is restricted above the free cap"
+  ],
+  "paidPros": [
+   "Pro starts at $29/mo for 1,000 users",
+   "Every package includes every Ably product"
+  ],
+  "paidCons": [
+   "Annual billing for the entry price",
+   "Business tier starts at $349/mo"
+  ],
+  "useCases": [
+   "Realtime chat and collaboration",
+   "Live dashboards and data streaming",
+   "Multiplayer and presence features"
+  ],
+  "alternatives": [
+   {
+    "slug": "pusher",
+    "name": "Pusher",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "livekit",
+    "name": "LiveKit",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "twilio",
+    "name": "Twilio",
+    "category": "Developer APIs"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://ably.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "livekit",
+  "name": "LiveKit",
+  "category": "Video & Audio",
+  "vendor": "LiveKit",
+  "tagline": "Realtime voice, video and AI agent platform with cloud hosting.",
+  "freeShort": "Build free plan with 1,000 agent session minutes and $2.50 of inference credits monthly",
+  "paidLabel": "Ship from $50/mo plus usage beyond included allowances",
+  "paidNum": 50,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free Build allowances are hard caps and model inference is billed on top of plan fees.",
+  "bestFor": "Voice AI agents and realtime audio or video apps",
+  "officialUrl": "https://livekit.com/pricing",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Build plan is free with monthly allowances including 1,000 agent session minutes, $2.50 of LiveKit Inference credits and 100 concurrent participants.",
+  "freePros": [
+   "Free Build plan for development",
+   "Includes monthly inference credits"
+  ],
+  "freeCons": [
+   "Allowances act as hard caps on free plan",
+   "Limited concurrency on free plan"
+  ],
+  "paidPros": [
+   "Ship starts at $50/mo for production",
+   "Higher allowances and concurrency than Build"
+  ],
+  "paidCons": [
+   "Usage beyond allowances is billed per unit",
+   "Model inference costs add to the plan fee"
+  ],
+  "useCases": [
+   "Voice AI agents",
+   "Realtime video rooms",
+   "Phone-based AI calling"
+  ],
+  "alternatives": [
+   {
+    "slug": "zoom",
+    "name": "Zoom",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "google-meet",
+    "name": "Google Meet",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "twilio",
+    "name": "Twilio",
+    "category": "Developer APIs"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://livekit.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "microsoft-word",
+  "name": "Microsoft Word",
+  "category": "Productivity",
+  "vendor": "Microsoft",
+  "tagline": "Word processor for documents on the web, desktop and mobile.",
+  "freeShort": "Word for the web is free for anyone to use online",
+  "paidLabel": "Word standalone $179.99 one-time purchase (PC or Mac)",
+  "paidNum": 15.0,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free use is Word for the web. The standalone desktop app is a $179.99 one-time purchase, separate from a Microsoft 365 subscription.",
+  "bestFor": "Standard document writing and editing",
+  "officialUrl": "https://www.microsoft.com/en-us/microsoft-365/p/word/cfq7ttc0pbmb",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Microsoft states Word for the web is free for anyone to use online.",
+  "freePros": [
+   "Free web version for creating and editing documents",
+   "No install needed for the web version"
+  ],
+  "freeCons": [
+   "Desktop app is not included in the free web version",
+   "Standalone desktop price is a large one-time cost"
+  ],
+  "paidPros": [
+   "One-time purchase instead of a Word subscription",
+   "Desktop app for PC or Mac"
+  ],
+  "paidCons": [
+   "Word only, without the other Microsoft 365 apps",
+   "One-time price does not include a subscription bundle"
+  ],
+  "useCases": [
+   "Writing reports and letters",
+   "Editing shared documents in the browser",
+   "Preparing documents for print"
+  ],
+  "alternatives": [
+   {
+    "slug": "google-docs",
+    "name": "Google Docs",
+    "category": "Productivity"
+   },
+   {
+    "slug": "apple-pages",
+    "name": "Apple Pages",
+    "category": "Productivity"
+   },
+   {
+    "slug": "notion-ai",
+    "name": "Notion AI",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.microsoft.com/en-ww/microsoft-365/word",
+  "logoUrl": null
+ },
+ {
+  "slug": "google-docs",
+  "name": "Google Docs",
+  "category": "Productivity",
+  "vendor": "Google",
+  "tagline": "Online document editor for creating and collaborating in real time.",
+  "freeShort": "Free for personal use with a Google Account",
+  "paidLabel": "Google Workspace Starter $7 USD per user/month on annual plan (bundle, includes Docs)",
+  "paidNum": 7,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Docs has no standalone paid price. Paid access is through Google Workspace, a bundle that also includes Gmail, Drive, Meet and other apps.",
+  "bestFor": "Real-time collaborative document writing",
+  "officialUrl": "https://workspace.google.com/pricing",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Google states anyone with a Google Account can create in Docs, and lists a free personal option.",
+  "freePros": [
+   "Free personal use with a Google Account",
+   "Real-time collaboration from any device"
+  ],
+  "freeCons": [
+   "Some features are only on Google Workspace plans",
+   "Paid price is a per-user bundle, not Docs only"
+  ],
+  "paidPros": [
+   "Workspace Starter adds business apps and 30 GB pooled storage per user",
+   "Annual plan price is $7 USD per user/month"
+  ],
+  "paidCons": [
+   "Per-user pricing adds up across a team",
+   "Starter, Standard and Plus plans cap at 300 users"
+  ],
+  "useCases": [
+   "Co-writing documents with a team",
+   "Editing Word documents in the browser",
+   "Sharing drafts for comments"
+  ],
+  "alternatives": [
+   {
+    "slug": "microsoft-word",
+    "name": "Microsoft Word",
+    "category": "Productivity"
+   },
+   {
+    "slug": "apple-pages",
+    "name": "Apple Pages",
+    "category": "Productivity"
+   },
+   {
+    "slug": "notion-ai",
+    "name": "Notion AI",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://workspace.google.com/lp/docs/",
+  "logoUrl": null
+ },
+ {
+  "slug": "apple-pages",
+  "name": "Apple Pages",
+  "category": "Productivity",
+  "vendor": "Apple",
+  "tagline": "Document app for iPhone, iPad, Mac and iCloud.com.",
+  "freeShort": "Free to create, view, edit and collaborate, no subscription required",
+  "paidLabel": "Apple Creator Studio $12.99/month or $129/year (bundle, unlocks premium Pages features)",
+  "paidNum": 12.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Pages itself is free. The paid price is Apple Creator Studio, a bundle that unlocks premium content and intelligent features in Pages plus other Apple creative apps.",
+  "bestFor": "Documents on Apple devices",
+  "officialUrl": "https://creatorstudio.apple.com/info/try",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Apple states you can continue using Pages for free, and creating, viewing, editing and collaborating does not require a subscription.",
+  "freePros": [
+   "Core document creation and editing is free",
+   "Works across iPhone, iPad, Mac and iCloud.com"
+  ],
+  "freeCons": [
+   "Premium templates and intelligent features need a subscription",
+   "Paid price is a bundle, not Pages only"
+  ],
+  "paidPros": [
+   "Creator Studio adds premium content and AI features in Pages",
+   "One subscription also covers other Apple creative apps"
+  ],
+  "paidCons": [
+   "Subscription renews until cancelled",
+   "Some premium features need newer Apple operating systems"
+  ],
+  "useCases": [
+   "Writing documents on a Mac",
+   "Collaborating through iCloud",
+   "Designing simple reports and letters"
+  ],
+  "alternatives": [
+   {
+    "slug": "google-docs",
+    "name": "Google Docs",
+    "category": "Productivity"
+   },
+   {
+    "slug": "microsoft-word",
+    "name": "Microsoft Word",
+    "category": "Productivity"
+   },
+   {
+    "slug": "ia-writer",
+    "name": "iA Writer",
+    "category": "Chat & Writing"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://creatorstudio.apple.com/info/try",
+  "logoUrl": null
+ },
+ {
+  "slug": "nearpod",
+  "name": "Nearpod",
+  "category": "Presentations",
+  "vendor": "Nearpod",
+  "tagline": "Interactive lesson platform for teachers to engage students in class.",
+  "freeShort": "Silver free forever, 40 student joins per lesson",
+  "paidLabel": "Gold $159/year",
+  "paidNum": 13.25,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free Silver allows 40 student joins per lesson. Gold raises this to 75 joins with 1 GB storage.",
+  "bestFor": "Interactive classroom lessons",
+  "officialUrl": "https://nearpod.com:443/frequently-asked-questions",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Nearpod lists Silver as free forever with 40 students per session.",
+  "freePros": [
+   "Free forever Silver plan",
+   "Interactive lessons and videos for students"
+  ],
+  "freeCons": [
+   "Free plan caps at 40 student joins per lesson",
+   "Free storage is limited compared with paid plans"
+  ],
+  "paidPros": [
+   "Gold allows 75 student joins per lesson and 1 GB storage",
+   "Platinum allows 90 joins and 5 GB storage at $397/year"
+  ],
+  "paidCons": [
+   "Individual paid plans are billed yearly",
+   "School and District pricing is custom"
+  ],
+  "useCases": [
+   "Running interactive class lessons",
+   "Checking student understanding live",
+   "Assigning video-based activities"
+  ],
+  "alternatives": [
+   {
+    "slug": "kahoot",
+    "name": "Kahoot",
+    "category": "Presentations"
+   },
+   {
+    "slug": "pear-deck",
+    "name": "Pear Deck",
+    "category": "Presentations"
+   },
+   {
+    "slug": "mentimeter",
+    "name": "Mentimeter",
+    "category": "Presentations"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://nearpod.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "pear-deck",
+  "name": "Pear Deck",
+  "category": "Presentations",
+  "vendor": "Pear Deck Learning",
+  "tagline": "Interactive presentation tool for classroom engagement and feedback.",
+  "freeShort": "Teacher Free $0",
+  "paidLabel": "Teacher Premium $149/year with educator discount",
+  "paidNum": 12.42,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Teacher Premium price shown is with educator discount. Schools and Districts pricing is custom.",
+  "bestFor": "Interactive lessons with student responses",
+  "officialUrl": "https://www.peardeck.com/pricing",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Pear Deck lists Teacher Free at $0 with unlimited presentations, sessions and participants.",
+  "freePros": [
+   "Free teacher plan with unlimited presentations",
+   "Interactive questions, polls and quizzes included"
+  ],
+  "freeCons": [
+   "Student names and Teacher Dashboard need Premium",
+   "Draggable and Drawing responses need Premium"
+  ],
+  "paidPros": [
+   "Premium adds Teacher Dashboard with named student responses",
+   "Premium adds Reflect and Review and Teacher Feedback"
+  ],
+  "paidCons": [
+   "Premium is billed yearly",
+   "School and District pricing is custom"
+  ],
+  "useCases": [
+   "Live classroom polls and quizzes",
+   "Student-paced lesson activities",
+   "Collecting student feedback during a lesson"
+  ],
+  "alternatives": [
+   {
+    "slug": "nearpod",
+    "name": "Nearpod",
+    "category": "Presentations"
+   },
+   {
+    "slug": "kahoot",
+    "name": "Kahoot",
+    "category": "Presentations"
+   },
+   {
+    "slug": "mentimeter",
+    "name": "Mentimeter",
+    "category": "Presentations"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.peardeck.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "wooclap",
+  "name": "Wooclap",
+  "category": "Presentations",
+  "vendor": "Wooclap",
+  "tagline": "Interactive polling and question platform for classes and training.",
+  "freeShort": "Starter free, no credit card required, 5 questions per month",
+  "paidLabel": "Business Basic $13/user/month billed annually (Education Basic $8/user/month)",
+  "paidNum": 13,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free Starter is limited to 5 questions per month. Paid plans are billed annually and prices exclude VAT.",
+  "bestFor": "Live polls and questions for large audiences",
+  "officialUrl": "https://www.wooclap.com/en/pricing/pricing-business/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Wooclap lists a free Starter plan with no credit card required and 20+ question types.",
+  "freePros": [
+   "Free plan with no credit card required",
+   "Up to 1,000 participants per event on Starter, Basic and Pro"
+  ],
+  "freeCons": [
+   "Free plan allows only 5 questions per month",
+   "Paid plans are billed annually"
+  ],
+  "paidPros": [
+   "Basic adds unlimited questions",
+   "Pro adds AI powered sessions and collaboration at $25/user/month for business"
+  ],
+  "paidCons": [
+   "Prices exclude VAT",
+   "Education and business prices differ"
+  ],
+  "useCases": [
+   "Live lecture polling",
+   "Training session questions",
+   "Collecting audience feedback"
+  ],
+  "alternatives": [
+   {
+    "slug": "mentimeter",
+    "name": "Mentimeter",
+    "category": "Presentations"
+   },
+   {
+    "slug": "slido",
+    "name": "Slido",
+    "category": "Presentations"
+   },
+   {
+    "slug": "kahoot",
+    "name": "Kahoot",
+    "category": "Presentations"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.wooclap.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "memoq",
+  "name": "memoQ",
+  "category": "Translation",
+  "vendor": "memoQ",
+  "tagline": "Computer-assisted translation environment for freelance translators.",
+  "freeShort": "Trial available; no permanent free plan listed",
+  "paidLabel": "memoQ translator pro $436/year ($36.33/month billed annually) or $54/month",
+  "paidNum": 36.33,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Entry price is for memoQ translator pro individual use. Team TMS plans start higher and are priced separately.",
+  "bestFor": "Professional freelance translation work",
+  "officialUrl": "https://www.memoq.com/pricing/individual-use/",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "memoQ offers a trial of translator pro; no permanent free plan is listed on the individual pricing page.",
+  "freePros": [
+   "Trial lets translators test translator pro before subscribing",
+   "Monthly subscription option is available"
+  ],
+  "freeCons": [
+   "No permanent free plan listed",
+   "Annual plan is billed for the year"
+  ],
+  "paidPros": [
+   "Annual subscription includes latest features and support",
+   "Monthly plan at $54/month is more flexible"
+  ],
+  "paidCons": [
+   "Annual price is a significant cost for occasional use",
+   "Team plans cost far more than individual use"
+  ],
+  "useCases": [
+   "Translating documents with translation memory",
+   "Managing terminology across projects",
+   "Improving consistency in repeated content"
+  ],
+  "alternatives": [
+   {
+    "slug": "phrase",
+    "name": "Phrase",
+    "category": "Translation"
+   },
+   {
+    "slug": "lokalise",
+    "name": "Lokalise",
+    "category": "Translation"
+   },
+   {
+    "slug": "wordfast",
+    "name": "Wordfast",
+    "category": "Translation"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://www.memoq.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "instapage",
+  "name": "Instapage",
+  "category": "Marketing & SEO",
+  "vendor": "Instapage",
+  "tagline": "Landing page builder and marketing platform for campaigns.",
+  "freeShort": "14-day free trial; no permanent free plan",
+  "paidLabel": "Create $79/month billed annually ($99/month monthly billing)",
+  "paidNum": 79,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Create plan includes 15,000 unique monthly visitors. The free trial has a traffic limit of 2,500 unique monthly visitors.",
+  "bestFor": "Building campaign landing pages without a developer",
+  "officialUrl": "https://instapage.com/plans",
+  "lastChecked": "2026-12-17",
+  "freeDetail": "Instapage offers a 14-day free trial; no permanent free plan is listed.",
+  "freePros": [
+   "14-day trial of the Create plan",
+   "Unlimited pages, conversions and contacts on paid plans"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial traffic is capped at 2,500 unique monthly visitors"
+  ],
+  "paidPros": [
+   "Create includes drag-and-drop builder and AI Builder",
+   "Annual billing lowers the monthly price to $79"
+  ],
+  "paidCons": [
+   "Entry price is high for small campaigns",
+   "Visitor limits apply by plan"
+  ],
+  "useCases": [
+   "Building ad campaign landing pages",
+   "A/B testing page variations",
+   "Capturing leads with forms and popups"
+  ],
+  "alternatives": [
+   {
+    "slug": "leadpages",
+    "name": "Leadpages",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "unbounce",
+    "name": "Unbounce",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "hubspot",
+    "name": "HubSpot",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-17",
+  "website": "https://instapage.com/",
+  "logoUrl": null
  }
 ]
