@@ -2,6 +2,7 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { stats } from "../lib/data";
 import BackToTop from "../components/BackToTop";
+import NavDropdown from "../components/NavDropdown";
 import NewsletterBox from "../components/NewsletterBox";
 import ShareButtons from "../components/ShareButtons";
 
@@ -68,31 +69,33 @@ gtag('config', 'G-TSTM8FKTDH', tokenPage ? { page_location: window.location.orig
           </a>
           <nav className="site-nav" aria-label="Main navigation">
             <a href="/">Directory</a>
-            <div className="nav-drop">
-              <button type="button" aria-haspopup="true">
-                Discover
-              </button>
-              <div className="nav-menu">
-                <a href="/top-5-new-tools/">Top 5 of the Month</a>
-                <a href="/new-tools/">New by month</a>
-                <a href="/#best-for">Best for</a>
-                <a href="/free-ai-tools/">Free by job</a>
-              </div>
-            </div>
-            <div className="nav-drop">
-              <button type="button" aria-haspopup="true">
-                Decide
-              </button>
-              <div className="nav-menu">
-                <a href="/compare/">Compare</a>
-                <a href="/stack-builder/">Stack Builder</a>
-                <a href="/tool-finder/">Tool Finder Quiz</a>
-                <a href="/commercial-use-checker/">Commercial Use Checker</a>
-                <a href="/subscription-cost-calculator/">Subscription Calculator</a>
-                <a href="/api-cost-calculator/">API Cost Calculator</a>
-                <a href="/alternative-finder/">Alternative Finder</a>
-              </div>
-            </div>
+            <NavDropdown
+              label="Discover"
+              items={[
+                { href: "/top-5-new-tools/", label: "Top 5 of the Month" },
+                { href: "/new-tools/", label: "New by month" },
+                { href: "/#best-for", label: "Best for" },
+                { href: "/free-ai-tools/", label: "Free by job" },
+              ]}
+            />
+            <NavDropdown
+              label="Decide"
+              items={[
+                { href: "/compare/", label: "Compare" },
+                { href: "/stack-builder/", label: "Stack Builder" },
+                { href: "/tool-finder/", label: "Tool Finder Quiz" },
+                {
+                  href: "/commercial-use-checker/",
+                  label: "Commercial Use Checker",
+                },
+                {
+                  href: "/subscription-cost-calculator/",
+                  label: "Subscription Calculator",
+                },
+                { href: "/api-cost-calculator/", label: "API Cost Calculator" },
+                { href: "/alternative-finder/", label: "Alternative Finder" },
+              ]}
+            />
             <a href="/price-changes/">Price changes</a>
             <a href="/saved/">Saved</a>
             <a className="nav-submit" href="/submit-a-tool/">
