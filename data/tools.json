@@ -63028,5 +63028,3055 @@
   "addedAt": "2026-12-18",
   "website": "https://www.babbel.com",
   "logoUrl": null
+ },
+ {
+  "slug": "amazing-marvin",
+  "name": "Amazing Marvin",
+  "category": "Productivity",
+  "vendor": "Amazing Marvin",
+  "tagline": "Customizable task manager with workflows and strategies for getting tasks done.",
+  "freeShort": "No free plan; 14-day free trial, no card required",
+  "paidLabel": "$8/mo billed annually ($96/year) or $12/mo billed monthly",
+  "paidNum": 8,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "There is no free plan. The $8 monthly figure requires annual billing at $96 per year; monthly billing is $12 per month on the official help page.",
+  "bestFor": "People who want a highly customizable personal task system",
+  "officialUrl": "https://amazingmarvin.com/pricing/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "No free plan is offered. New accounts get a 14-day free trial with full access and no credit card required.",
+  "freePros": [
+   "14-day trial gives full access",
+   "No credit card required to start the trial"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Access to add or complete tasks stops after the trial without subscribing"
+  ],
+  "paidPros": [
+   "One plan includes all features with no feature gates",
+   "Unlimited tasks and projects across web and mobile apps"
+  ],
+  "paidCons": [
+   "Annual billing is needed for the $8 monthly rate",
+   "Refunds are not offered as standard, though trial extensions may be possible"
+  ],
+  "useCases": [
+   "Planning personal tasks and projects",
+   "Building a custom daily workflow",
+   "Reviewing productivity with built-in analytics"
+  ],
+  "alternatives": [
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   },
+   {
+    "slug": "focusmate",
+    "name": "Focusmate",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://amazingmarvin.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "remember-the-milk",
+  "name": "Remember The Milk",
+  "category": "Productivity",
+  "vendor": "Remember The Milk Pty Ltd",
+  "tagline": "To-do list app for tasks, reminders and lists across devices.",
+  "freeShort": "Free accounts available",
+  "paidLabel": "$49.99/year for Pro",
+  "paidNum": 4.17,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Pro is sold as a yearly subscription at $49.99 per year on the official help page; no monthly price is stated there.",
+  "bestFor": "Simple task lists with reminders",
+  "officialUrl": "https://www.rememberTheMilk.com/help/answer/about-cost",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Free accounts are always available, according to the official help page. Pro is an optional yearly upgrade.",
+  "freePros": [
+   "Free account has no stated expiry",
+   "Core to-do list use is available without paying"
+  ],
+  "freeCons": [
+   "Pro features require the yearly upgrade",
+   "No monthly Pro price is stated on the official page checked"
+  ],
+  "paidPros": [
+   "One yearly price covers the Pro upgrade",
+   "Pro adds extra features beyond the free account"
+  ],
+  "paidCons": [
+   "Yearly billing only on the official page checked",
+   "Card requirement for any trial is not stated on the official page checked"
+  ],
+  "useCases": [
+   "Managing personal to-do lists",
+   "Setting task reminders",
+   "Organizing errands and household tasks"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   },
+   {
+    "slug": "focusmate",
+    "name": "Focusmate",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.rememberTheMilk.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "habitica",
+  "name": "Habitica",
+  "category": "Productivity",
+  "vendor": "HabitRPG, Inc.",
+  "tagline": "Gamified habit and task manager that turns goals into a role-playing game.",
+  "freeShort": "Free to use; optional subscriptions",
+  "paidLabel": "$47.99/year or $4.99/month for an individual subscription",
+  "paidNum": 4.0,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "The core app can be fully enjoyed for free. The individual subscription mainly adds in-game benefits; the official plans page also lists a Group Plan at $9 per month plus $3 per additional member.",
+  "bestFor": "Habit building with game rewards and social accountability",
+  "officialUrl": "https://habitica.com/static/plans",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Habitica can be fully enjoyed for free, with optional in-app purchases and subscriptions for supporters.",
+  "freePros": [
+   "Full habit and task system is free",
+   "Parties, quests and challenges add social motivation"
+  ],
+  "freeCons": [
+   "Some in-game items and benefits are tied to subscriptions or purchases",
+   "Group Plan shared boards require a paid group subscription"
+  ],
+  "paidPros": [
+   "Subscription adds monthly equipment sets and gem benefits",
+   "Group Plan adds a shared task board and dedicated chat"
+  ],
+  "paidCons": [
+   "Paid benefits are largely in-game perks rather than core productivity features",
+   "Group Plan cost rises by $3 per additional member"
+  ],
+  "useCases": [
+   "Building daily habits",
+   "Tracking to-dos with game rewards",
+   "Running a household or class task group"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "focusmate",
+    "name": "Focusmate",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://habitica.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "focusmate",
+  "name": "Focusmate",
+  "category": "Productivity",
+  "vendor": "Focusmate",
+  "tagline": "Virtual coworking sessions that pair you with a partner to focus on your work.",
+  "freeShort": "Free plan: 3 sessions per week, no card required",
+  "paidLabel": "$8/mo billed annually or $12/mo billed monthly for Plus",
+  "paidNum": 8,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free use is capped at 3 sessions per week. The $8 monthly Plus rate requires annual billing, and taxes may be added at checkout.",
+  "bestFor": "Body doubling and accountability for focused work sessions",
+  "officialUrl": "https://www.focusmate.com/pricing/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "The free plan includes 3 sessions per week with no credit card required.",
+  "freePros": [
+   "3 free sessions every week",
+   "No credit card required for the free plan"
+  ],
+  "freeCons": [
+   "Weekly session cap on the free plan",
+   "Unlimited sessions require Plus"
+  ],
+  "paidPros": [
+   "Plus gives unlimited sessions",
+   "Annual billing lowers the monthly rate to $8"
+  ],
+  "paidCons": [
+   "Monthly billing costs $12 per month",
+   "Taxes may be added at checkout"
+  ],
+  "useCases": [
+   "Starting difficult or avoided tasks",
+   "Focused study or writing sessions",
+   "Daily accountability for remote work"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.focusmate.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "zoho-projects",
+  "name": "Zoho Projects",
+  "category": "Productivity",
+  "vendor": "Zoho",
+  "tagline": "Project management software for tasks, Gantt charts, time tracking and team collaboration.",
+  "freeShort": "Free for up to 5 users, 3 projects and 5 GB storage",
+  "paidLabel": "$4/user/mo billed annually or $5/user/mo billed monthly for Premium",
+  "paidNum": 4,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Prices are per user and local taxes are charged in addition. The free plan is limited to 3 projects, and features such as timesheets and unlimited projects need a paid plan.",
+  "bestFor": "Small teams that need affordable project and task management",
+  "officialUrl": "https://www.zoho.com/projects/zohoprojects-pricing.html",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "The free plan covers up to 5 users with 3 projects, subtasks, a whiteboard, 5 GB of storage and 50 workflow executions per month. No credit card is asked for at sign-up, and paid editions have a 15-day trial.",
+  "freePros": [
+   "Free for up to 5 users with no card at sign-up",
+   "Includes subtasks, Gantt charts and mobile apps"
+  ],
+  "freeCons": [
+   "Limited to 3 projects and 5 GB of storage",
+   "Time tracking and unlimited projects need a paid plan"
+  ],
+  "paidPros": [
+   "Premium adds unlimited projects and 100 GB of storage",
+   "Paid plans add timesheets, budgets and more workflow executions"
+  ],
+  "paidCons": [
+   "Per-user pricing adds up as the team grows",
+   "Local taxes are charged on top of listed prices"
+  ],
+  "useCases": [
+   "Planning team projects with Gantt charts",
+   "Tracking tasks, time and budgets",
+   "Managing client or internal project work"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.zoho.com/projects",
+  "logoUrl": null
+ },
+ {
+  "slug": "insightly",
+  "name": "Insightly",
+  "category": "Productivity",
+  "vendor": "Insightly",
+  "tagline": "CRM with built-in project delivery for small and mid-sized teams.",
+  "freeShort": "No free plan; 14-day free trial, no credit card required",
+  "paidLabel": "From $29/user/mo billed annually (Plus)",
+  "paidNum": 29,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Published CRM prices are per user billed annually. Older official comparison pages still mention a free plan for up to 2 users, which current pricing material does not list.",
+  "bestFor": "Teams that want CRM and project handoff in one place",
+  "officialUrl": "https://www.insightly.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "A 14-day free trial is offered with no credit card required. No current free plan was listed in the official pricing material checked.",
+  "freePros": [
+   "Trial needs no credit card",
+   "14 days to test CRM workflows"
+  ],
+  "freeCons": [
+   "No permanent free plan listed",
+   "Trial is time limited"
+  ],
+  "paidPros": [
+   "Project management built into the CRM",
+   "Professional and Enterprise tiers add automation and scale"
+  ],
+  "paidCons": [
+   "Annual billing for the published rate",
+   "Per-user pricing adds up with team size"
+  ],
+  "useCases": [
+   "Tracking deals through to delivery projects",
+   "Managing contacts and pipelines",
+   "Reporting on sales activity"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.insightly.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "nutshell",
+  "name": "Nutshell",
+  "category": "Productivity",
+  "vendor": "Nutshell",
+  "tagline": "Simple CRM for small sales teams, with marketing and engagement add-ons.",
+  "freeShort": "No free plan; 14-day free trial, no credit card required",
+  "paidLabel": "From $13/user/mo billed annually ($19 monthly)",
+  "paidNum": 13,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Entry price is per user. Marketing, engagement and other add-ons are billed separately, and switcher promotions were not used for the regular price.",
+  "bestFor": "Small teams that want an easy CRM without seat minimums",
+  "officialUrl": "https://www.nutshell.com/m/pricing/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "A 14-day free trial is offered with no credit card required. No free plan was listed on the official pricing page checked.",
+  "freePros": [
+   "Trial needs no credit card",
+   "No seat minimums stated"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial lasts 14 days"
+  ],
+  "paidPros": [
+   "Low entry price per user",
+   "Monthly or annual billing"
+  ],
+  "paidCons": [
+   "Add-ons cost extra",
+   "Forecasting and custom reports need a higher tier"
+  ],
+  "useCases": [
+   "Managing a small sales pipeline",
+   "Tracking contacts and deals",
+   "Sending email campaigns with add-ons"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.nutshell.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "streak",
+  "name": "Streak",
+  "category": "Productivity",
+  "vendor": "Streak",
+  "tagline": "CRM that runs inside Gmail, with pipelines, email tracking and mail merge.",
+  "freeShort": "Free plan for Gmail email tools; 14-day Pro+ trial",
+  "paidLabel": "From $49/user/mo billed annually ($59 monthly, Pro)",
+  "paidNum": 49,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "The free plan covers email tools only. Shared pipelines and CRM features need a paid plan, priced per user.",
+  "bestFor": "Gmail-based teams that want pipelines in the inbox",
+  "officialUrl": "https://www.streak.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "The free plan includes email and link tracking, snippets, 50 mail merge sends per day and thread splitter. A free 14-day trial of Pro+ is also offered.",
+  "freePros": [
+   "Free email tracking and snippets",
+   "50 mail merge sends per day"
+  ],
+  "freeCons": [
+   "No shared CRM pipelines on free",
+   "AI credits are limited on entry paid tier"
+  ],
+  "paidPros": [
+   "Unlimited contacts, pipelines and records on paid plans",
+   "Works inside Gmail"
+  ],
+  "paidCons": [
+   "Per-user pricing",
+   "Pro+ costs more for automation and integrations"
+  ],
+  "useCases": [
+   "Managing deals from Gmail",
+   "Tracking email opens and links",
+   "Running mail merge outreach"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.streak.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "attio",
+  "name": "Attio",
+  "category": "Productivity",
+  "vendor": "Attio",
+  "tagline": "AI-native CRM with automatic enrichment, workflows and a flexible data model.",
+  "freeShort": "Free plan for up to 3 users; 14-day Pro trial, no credit card required",
+  "paidLabel": "From $40/mo per workspace billed annually (Plus, includes 1 seat)",
+  "paidNum": 40,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Plus pricing is per workspace including 1 seat, with extra seats charged per seat. Annual billing is about 20 percent less than monthly on Plus and Pro.",
+  "bestFor": "Startups and revenue teams that want an AI-native CRM",
+  "officialUrl": "https://attio.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "The Free plan costs nothing for up to three users, with 50,000 records and three objects. Every new workspace starts with a 14-day Pro trial.",
+  "freePros": [
+   "Free for up to 3 users",
+   "50,000 records on Free"
+  ],
+  "freeCons": [
+   "Only three objects on Free",
+   "Custom objects need Pro"
+  ],
+  "paidPros": [
+   "Automatic enrichment and workflows",
+   "Email and calendar sync included"
+  ],
+  "paidCons": [
+   "Extra seats cost extra",
+   "Workspace credits can add cost"
+  ],
+  "useCases": [
+   "Building a startup sales pipeline",
+   "Enriching contact and company records",
+   "Automating CRM updates with workflows"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://attio.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "lemlist",
+  "name": "Lemlist",
+  "category": "Marketing & SEO",
+  "vendor": "Lemlist",
+  "tagline": "Outbound platform for cold email and multichannel sequences with lead data.",
+  "freeShort": "No free plan; 14-day free trial, no credit card required",
+  "paidLabel": "From $55/mo billed annually (Email plan, whole team)",
+  "paidNum": 55,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "The Email plan is flat for the whole team at the entry volume. Multichannel is priced per user, and data credits and dialers cost extra.",
+  "bestFor": "Sales teams running cold email or multichannel outbound",
+  "officialUrl": "https://www.lemlist.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "A 14-day free trial gives access to Multichannel features except in-app calls, plus 200 free credits. No credit card is required.",
+  "freePros": [
+   "Trial needs no credit card",
+   "200 free credits in the trial"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "In-app calls excluded from the trial"
+  ],
+  "paidPros": [
+   "Unlimited users and senders on Email plan",
+   "Lead database and warm-up included"
+  ],
+  "paidCons": [
+   "Multichannel is per user",
+   "Credits and dialers are add-ons"
+  ],
+  "useCases": [
+   "Cold email campaigns",
+   "LinkedIn and email sequences",
+   "Finding and verifying prospect emails"
+  ],
+  "alternatives": [
+   {
+    "slug": "smartlead",
+    "name": "Smartlead",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "woodpecker",
+    "name": "Woodpecker",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "mailshake",
+    "name": "Mailshake",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.lemlist.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "smartlead",
+  "name": "Smartlead",
+  "category": "Marketing & SEO",
+  "vendor": "Smartlead",
+  "tagline": "Cold email platform with unlimited mailboxes, warmup and deliverability tools.",
+  "freeShort": "No free plan; 14-day free trial, no credit card required",
+  "paidLabel": "From $32/mo billed annually ($39 monthly, Base)",
+  "paidNum": 32,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Base limits contacts and monthly sends. Verified prospect emails are a paid add-on on Base and Pro.",
+  "bestFor": "Agencies and teams sending cold email at scale",
+  "officialUrl": "https://www.smartlead.ai/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "There is no free-forever plan. A 14-day free trial needs no credit card.",
+  "freePros": [
+   "Trial needs no credit card",
+   "Unlimited mailboxes on paid plans"
+  ],
+  "freeCons": [
+   "No free-forever plan",
+   "Base send volume is limited"
+  ],
+  "paidPros": [
+   "No per-seat pricing",
+   "Unlimited warmup included"
+  ],
+  "paidCons": [
+   "Lead data add-on on lower tiers",
+   "Higher volume needs pricier plans"
+  ],
+  "useCases": [
+   "Cold email outreach",
+   "Warming up sending domains",
+   "Running client campaigns as an agency"
+  ],
+  "alternatives": [
+   {
+    "slug": "lemlist",
+    "name": "Lemlist",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "woodpecker",
+    "name": "Woodpecker",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "mailshake",
+    "name": "Mailshake",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.smartlead.ai",
+  "logoUrl": null
+ },
+ {
+  "slug": "woodpecker",
+  "name": "Woodpecker",
+  "category": "Marketing & SEO",
+  "vendor": "Woodpecker",
+  "tagline": "Cold email and LinkedIn outreach priced by contacted prospects.",
+  "freeShort": "No free plan; 14-day free trial",
+  "paidLabel": "From $23.33/mo billed annually ($280/year, 500 contacted prospects; $35 monthly)",
+  "paidNum": 23.33,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Pricing is usage based on contacted prospects and excludes VAT. LinkedIn outreach, extra warm-ups and mailboxes are add-ons, and a year-end promotion was not used.",
+  "bestFor": "Outbound teams that want prospect-based pricing",
+  "officialUrl": "https://woodpecker.co/pricing/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Every plan includes a 14-day free trial. The trial can end after a message cap on some official pages, so check limits before sending.",
+  "freePros": [
+   "14-day trial on every plan",
+   "Unlimited email accounts and team members"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial may cap messages sent"
+  ],
+  "paidPros": [
+   "Free warm-up and catch-all verification",
+   "Scales by contacted prospects"
+  ],
+  "paidCons": [
+   "Add-ons raise the bill",
+   "Prices exclude VAT"
+  ],
+  "useCases": [
+   "Cold email sequences",
+   "LinkedIn outreach with the add-on",
+   "Improving inbox placement with warm-up"
+  ],
+  "alternatives": [
+   {
+    "slug": "lemlist",
+    "name": "Lemlist",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "smartlead",
+    "name": "Smartlead",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "mailshake",
+    "name": "Mailshake",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://woodpecker.co",
+  "logoUrl": null
+ },
+ {
+  "slug": "mailshake",
+  "name": "Mailshake",
+  "category": "Marketing & SEO",
+  "vendor": "Mailshake",
+  "tagline": "Sales engagement and cold email outreach with sequences and deliverability help.",
+  "freeShort": "No free plan or free trial; payment collected up front",
+  "paidLabel": "From $29/mo (Starter)",
+  "paidNum": 29,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Mailshake states there is no free trial and payment is collected up front. Starter includes 1 user and 1 connected email address; higher plans include unlimited users.",
+  "bestFor": "Sales teams that want simple cold email sequences",
+  "officialUrl": "https://mailshake.com/pricing/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "No free trial is offered. The official pricing page says payment is collected up front, with concierge onboarding and training resources.",
+  "freePros": [
+   "Onboarding and training resources included",
+   "Starter price is published"
+  ],
+  "freeCons": [
+   "No free trial",
+   "Starter is limited to 1 user and 1 mailbox"
+  ],
+  "paidPros": [
+   "Unlimited users on Email Outreach and above",
+   "Works with Gmail, Outlook and SMTP accounts"
+  ],
+  "paidCons": [
+   "Pay before you can test it",
+   "Extra mailboxes cost extra"
+  ],
+  "useCases": [
+   "Cold email outreach",
+   "Sales sequences and follow-ups",
+   "Agency outreach campaigns"
+  ],
+  "alternatives": [
+   {
+    "slug": "lemlist",
+    "name": "Lemlist",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "smartlead",
+    "name": "Smartlead",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "woodpecker",
+    "name": "Woodpecker",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://mailshake.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "reply-io",
+  "name": "Reply.io",
+  "category": "Marketing & SEO",
+  "vendor": "Reply.io",
+  "tagline": "Sales outreach platform for email and multichannel sequences with an AI SDR option.",
+  "freeShort": "No free plan; 14-day free trial",
+  "paidLabel": "From $49/user/mo billed annually (Email Volume, 1,000 active contacts)",
+  "paidNum": 49,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Entry pricing is per user and tied to active contacts per month. Multichannel, LinkedIn, calls and AI SDR cost more.",
+  "bestFor": "SDR teams running multichannel outbound",
+  "officialUrl": "https://reply.io/pricing/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "A 14-day free trial account is offered. No free plan was listed on the official pricing page checked.",
+  "freePros": [
+   "14-day trial available",
+   "Database and deliverability included on paid plans"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Contact volume caps the entry tier"
+  ],
+  "paidPros": [
+   "Email, LinkedIn, calls and SMS options",
+   "Unlimited mailboxes stated"
+  ],
+  "paidCons": [
+   "Per-user pricing",
+   "Add-ons for channels and mailboxes"
+  ],
+  "useCases": [
+   "Cold email sequences",
+   "Multichannel prospecting",
+   "AI SDR outreach at higher tiers"
+  ],
+  "alternatives": [
+   {
+    "slug": "lemlist",
+    "name": "Lemlist",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "smartlead",
+    "name": "Smartlead",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "woodpecker",
+    "name": "Woodpecker",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://reply.io",
+  "logoUrl": null
+ },
+ {
+  "slug": "acuity-scheduling",
+  "name": "Acuity Scheduling",
+  "category": "Productivity",
+  "vendor": "Squarespace",
+  "tagline": "Appointment scheduling with payments, reminders and custom intake forms.",
+  "freeShort": "No free plan; 7-day free trial, no credit card required",
+  "paidLabel": "From $16/mo billed annually (Starter)",
+  "paidNum": 16,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Starter includes 1 calendar. SMS reminders, packages and memberships need Standard or above, and taxes are not included.",
+  "bestFor": "Service businesses that take bookings and payments online",
+  "officialUrl": "https://www.acuityscheduling.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Any plan can be tried free for 7 days with no credit card required. There is no free plan.",
+  "freePros": [
+   "Trial needs no credit card",
+   "Payments via Stripe, Square, PayPal or Venmo"
+  ],
+  "freeCons": [
+   "No free plan",
+   "Only 1 calendar on Starter"
+  ],
+  "paidPros": [
+   "Unlimited services and appointments",
+   "Email reminders and intake forms"
+  ],
+  "paidCons": [
+   "SMS reminders need a higher tier",
+   "HIPAA and API need Premium"
+  ],
+  "useCases": [
+   "Client appointment booking",
+   "Taking deposits and payments",
+   "Sending booking reminders"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.acuityscheduling.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "setmore",
+  "name": "Setmore",
+  "category": "Productivity",
+  "vendor": "Setmore",
+  "tagline": "Free appointment scheduling with a branded booking page and payments.",
+  "freeShort": "Free plan for up to 4 users with unlimited appointments",
+  "paidLabel": "From $5/user/mo billed annually ($12 monthly, Pro)",
+  "paidNum": 5,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Pro is priced per user. Mobile app subscription prices differ from web pricing, and SMS credits and add-ons can cost extra.",
+  "bestFor": "Small service teams that want free scheduling to start",
+  "officialUrl": "https://www.setmore.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "The free plan covers up to 4 users with unlimited appointments, payments, a branded booking page and email reminders.",
+  "freePros": [
+   "Free for up to 4 users",
+   "Unlimited appointments on Free"
+  ],
+  "freeCons": [
+   "SMS reminders need Pro",
+   "Setmore branding on Free"
+  ],
+  "paidPros": [
+   "Unlimited users on Pro",
+   "SMS reminders and calendar sync"
+  ],
+  "paidCons": [
+   "Per-user Pro pricing",
+   "Add-ons such as Live Receptionist cost extra"
+  ],
+  "useCases": [
+   "Appointment booking for small teams",
+   "Accepting payments for services",
+   "Sending email and SMS reminders"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.setmore.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "bruno",
+  "name": "Bruno",
+  "category": "Developer Tools",
+  "vendor": "Bruno",
+  "tagline": "Offline API client that stores collections as files in Git, with paid tiers for deeper Git and team controls.",
+  "freeShort": "Open Source $0; 14-day Ultimate trial, no credit card",
+  "paidLabel": "Pro $6/user/mo billed annually",
+  "paidNum": 6,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Paid prices are billed annually only on the pricing page checked. Free Open Source is limited to 2 workspaces, public Git providers and 5 OpenAPI syncs per month.",
+  "bestFor": "Git-native API testing without cloud sync",
+  "officialUrl": "https://www.usebruno.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Open Source is $0 with HTTP, REST, GraphQL and gRPC, testing, scripting, secret management, code generation, history, native Git integration and an AI assistant. Limits include 2 workspaces and 5 OpenAPI syncs per month. A free 14-day Ultimate trial needs no credit card.",
+  "freePros": [
+   "Full core API client is free",
+   "Offline with no cloud sync or account"
+  ],
+  "freeCons": [
+   "Only 2 workspaces on free",
+   "Private Git providers and full Git UI need paid tiers"
+  ],
+  "paidPros": [
+   "Pro adds unlimited workspaces and private Git providers",
+   "Ultimate and Enterprise add admin, audit and SSO options"
+  ],
+  "paidCons": [
+   "Annual billing only for paid tiers",
+   "SSO and SCIM need the Enterprise tier"
+  ],
+  "useCases": [
+   "Testing REST and GraphQL APIs",
+   "Keeping API collections in a Git repo",
+   "Running collection tests in development workflows"
+  ],
+  "alternatives": [
+   {
+    "slug": "datadog",
+    "name": "Datadog",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "launchdarkly",
+    "name": "LaunchDarkly",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "sanity",
+    "name": "Sanity",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.usebruno.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "datadog",
+  "name": "Datadog",
+  "category": "Developer Tools",
+  "vendor": "Datadog",
+  "tagline": "Observability platform for infrastructure, APM, logs and security, priced per product and billing unit.",
+  "freeShort": "Free tier up to 5 Basic hosts, 1-day metric retention; 14-day trial",
+  "paidLabel": "Infrastructure Pro $15/host/mo billed annually ($18 month-to-month)",
+  "paidNum": 15,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Datadog has no single plan price. Each product has its own billing unit, so APM, logs, containers and custom metrics add separate charges on top of infrastructure hosts.",
+  "bestFor": "Broad infrastructure and application observability",
+  "officialUrl": "https://www.datadoghq.com/pricing/list/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "After a free trial, the Free tier gives up to five Basic hosts with 1-day metric retention at no cost. More hosts or longer retention need a paid plan.",
+  "freePros": [
+   "Free tier covers up to 5 Basic hosts",
+   "14-day trial to evaluate paid products"
+  ],
+  "freeCons": [
+   "Only 1-day metric retention on free",
+   "Basic hosts are lightweight monitoring"
+  ],
+  "paidPros": [
+   "Infrastructure Pro is $15 per host per month billed annually",
+   "Many products can be added as needed"
+  ],
+  "paidCons": [
+   "Costs stack across products and meters",
+   "Month-to-month and on-demand rates are higher"
+  ],
+  "useCases": [
+   "Monitoring servers and containers",
+   "Tracing application performance with APM",
+   "Collecting and indexing logs"
+  ],
+  "alternatives": [
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "launchdarkly",
+    "name": "LaunchDarkly",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "sanity",
+    "name": "Sanity",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.datadoghq.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "mixpanel",
+  "name": "Mixpanel",
+  "category": "Marketing & SEO",
+  "vendor": "Mixpanel",
+  "tagline": "Product analytics priced by monthly events, with unlimited seats on Free, Growth and Enterprise.",
+  "freeShort": "Free 1M events/mo, no credit card required",
+  "paidLabel": "Growth from $50/mo at 2.5M events/mo, monthly billing",
+  "paidNum": 50,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Growth includes the first 2M events per month at $0 on the pricing page checked, then prices by event volume. The 2.5M rung is monthly billing only; annual billing starts at 3M events for $75 per month. Enterprise is custom.",
+  "bestFor": "Product analytics by event volume",
+  "officialUrl": "https://mixpanel.com/pricing/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Free is $0 per month with no credit card required, unlimited seats, 1M events per month, 10K session replays per month, 1K experiment MEU per month and 10 active feature flags.",
+  "freePros": [
+   "1M free events per month",
+   "Unlimited seats and no credit card for Free"
+  ],
+  "freeCons": [
+   "Saved cohorts, metrics and custom properties are limited on Free",
+   "Group Analytics and Data Pipelines are paid add-ons"
+  ],
+  "paidPros": [
+   "Growth raises event volume up to 70M per month self-serve",
+   "Growth adds saved cohorts, SAML SSO and more replays"
+  ],
+  "paidCons": [
+   "Costs scale with event volume",
+   "Some add-ons are priced separately"
+  ],
+  "useCases": [
+   "Measuring funnels and retention",
+   "Running experiments and feature flags",
+   "Watching session replays for product insight"
+  ],
+  "alternatives": [
+   {
+    "slug": "lemlist",
+    "name": "Lemlist",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "smartlead",
+    "name": "Smartlead",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "woodpecker",
+    "name": "Woodpecker",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://mixpanel.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "launchdarkly",
+  "name": "LaunchDarkly",
+  "category": "Developer Tools",
+  "vendor": "LaunchDarkly",
+  "tagline": "Feature flagging, experimentation and release management priced by usage, with unlimited seats.",
+  "freeShort": "Developer free every month with 5 service connections and 1,000 client-side MAU",
+  "paidLabel": "Foundation usage based: $10/service connection and $8.33 per 1,000 MAU/mo billed yearly",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Foundation has no flat fee. It charges for usage above the free amounts, including service connections, client-side MAU, AI runs and observability data. Enterprise is custom.",
+  "bestFor": "Feature flags and guarded releases",
+  "officialUrl": "http://launchdarkly.com/pricing/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Developer is free every month and never billed, with unlimited seats and flags, 5 service connections, 1,000 client-side MAU, 5,000 AI runs, 5,000 session replays, 5,000 errors, 10M trace spans and 10M log lines, in 1 project with 3 environments.",
+  "freePros": [
+   "Free Developer plan with unlimited seats and flags",
+   "Includes experimentation and observability allowances"
+  ],
+  "freeCons": [
+   "Only 1 project and 3 environments on free",
+   "Usage limits stop at the free amounts"
+  ],
+  "paidPros": [
+   "Foundation removes project and environment limits",
+   "Pay only for usage above free amounts"
+  ],
+  "paidCons": [
+   "Usage pricing needs forecasting as traffic grows",
+   "Enterprise governance features are custom priced"
+  ],
+  "useCases": [
+   "Rolling out features gradually",
+   "Kill switches for risky releases",
+   "Running A/B experiments on flags"
+  ],
+  "alternatives": [
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "datadog",
+    "name": "Datadog",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "sanity",
+    "name": "Sanity",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://launchdarkly.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "sanity",
+  "name": "Sanity",
+  "category": "Developer Tools",
+  "vendor": "Sanity",
+  "tagline": "Hosted content platform with a real-time content database, visual editing and per-seat Growth pricing.",
+  "freeShort": "Free up to 20 seats, 2 public datasets, 10k documents",
+  "paidLabel": "Growth $15/seat/mo",
+  "paidNum": 15,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Growth usage above included quotas is pay as you go, and add-ons are steep: extra datasets are $999 each and increased documents are a $299 add-on. Enterprise is custom.",
+  "bestFor": "Developer-configured headless content",
+  "officialUrl": "https://www.sanity.io/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Free includes up to 20 user seats, 2 permission roles, 2 public datasets, unlimited content types and locales, 10k documents, 1M API CDN requests and 250k API requests per month, 100 GB assets and 100 GB bandwidth.",
+  "freePros": [
+   "Up to 20 free seats",
+   "Unlimited content types and locales"
+  ],
+  "freeCons": [
+   "Free datasets are public only",
+   "Only Administrator and Viewer roles on free"
+  ],
+  "paidPros": [
+   "Growth adds private datasets and 5 roles",
+   "Growth allows pay-as-you-go usage above quotas"
+  ],
+  "paidCons": [
+   "Per-seat cost adds up for larger teams",
+   "Extra datasets and quota add-ons are expensive"
+  ],
+  "useCases": [
+   "Building a headless CMS for a website",
+   "Live preview and visual editing workflows",
+   "Delivering content through APIs and GROQ"
+  ],
+  "alternatives": [
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "datadog",
+    "name": "Datadog",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "launchdarkly",
+    "name": "LaunchDarkly",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.sanity.io",
+  "logoUrl": null
+ },
+ {
+  "slug": "strapi",
+  "name": "Strapi",
+  "category": "Developer Tools",
+  "vendor": "Strapi",
+  "tagline": "Open-source headless CMS you can self-host free, with separate paid CMS licences and Cloud hosting.",
+  "freeShort": "Community self-hosted free with unlimited entries and users",
+  "paidLabel": "Strapi Cloud Starter $35/project/mo",
+  "paidNum": 35,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "CMS features and hosting are separate bills. Cloud Starter sleeps when idle and has no backups. The self-hosted Growth CMS licence is $45 per month for 3 users, separate from Cloud hosting. Usage overages apply on Cloud.",
+  "bestFor": "Self-hosted headless CMS with REST and GraphQL APIs",
+  "officialUrl": "https://strapi.io/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "The Community edition is free and self-hosted with unlimited content entries and users, REST and GraphQL APIs, content builder and plugin support. You run and maintain the infrastructure yourself.",
+  "freePros": [
+   "Free self-hosted Community edition",
+   "Unlimited entries and users on Community"
+  ],
+  "freeCons": [
+   "You host, patch and back up it yourself",
+   "Premium CMS features need a paid licence"
+  ],
+  "paidPros": [
+   "Cloud Starter removes hosting operations",
+   "Growth adds Live Preview, Releases and Content History"
+  ],
+  "paidCons": [
+   "Cloud and CMS licence can both need paying",
+   "Starter sleeps when idle and lacks backups"
+  ],
+  "useCases": [
+   "Building content APIs for websites and apps",
+   "Self-hosting a CMS on your own server",
+   "Managed hosting with Strapi Cloud"
+  ],
+  "alternatives": [
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "datadog",
+    "name": "Datadog",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "launchdarkly",
+    "name": "LaunchDarkly",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://strapi.io",
+  "logoUrl": null
+ },
+ {
+  "slug": "tooljet",
+  "name": "ToolJet",
+  "category": "Developer Tools",
+  "vendor": "ToolJet",
+  "tagline": "Low-code builder for internal apps over databases and APIs, priced per builder on Cloud.",
+  "freeShort": "Free $0, 1 builder, 10 end users, 3 apps",
+  "paidLabel": "Basic $23/builder/mo billed yearly",
+  "paidNum": 23,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Annual billing saves 20 percent on the pricing page checked. End users are capped by plan, and SSO, audit logs and Git sync start on Team at $199 per builder per month billed yearly. Enterprise is custom.",
+  "bestFor": "Internal apps built per builder seat",
+  "officialUrl": "https://tooljet.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Cloud Free is $0 per builder per month with up to 1 builder, 10 end users, 3 apps, 100 AI credits per month, predefined user roles and community support via Slack.",
+  "freePros": [
+   "Free Cloud plan to start building",
+   "Connects to databases and APIs"
+  ],
+  "freeCons": [
+   "Only 1 builder, 10 end users and 3 apps on free",
+   "Add-on AI credits are not included on free"
+  ],
+  "paidPros": [
+   "Basic raises end users and apps and adds AI credits",
+   "Pro and Team add styling, SSO and governance"
+  ],
+  "paidCons": [
+   "Per-builder pricing grows with the team",
+   "Governance features need the Team tier"
+  ],
+  "useCases": [
+   "Building CRUD admin panels",
+   "Dashboards over internal databases",
+   "Approval tools for operations teams"
+  ],
+  "alternatives": [
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "datadog",
+    "name": "Datadog",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "launchdarkly",
+    "name": "LaunchDarkly",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://tooljet.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "pixelmator-pro",
+  "name": "Pixelmator Pro",
+  "category": "Image & Design",
+  "vendor": "Apple",
+  "tagline": "Professional image editor for Mac and iPad with layer editing and machine learning tools.",
+  "freeShort": "No free plan; 30-day Apple Creator Studio trial",
+  "paidLabel": "$49.99 one-time for Mac",
+  "paidNum": 4.17,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The one-time licence covers the Mac version. The iPad version and the Warp tool come through the Apple Creator Studio subscription at $12.99 a month or $129 a year.",
+  "bestFor": "Mac users who want a capable photo and design editor without a subscription.",
+  "officialUrl": "https://www.apple.com/pixelmator-pro/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "There is no free plan. Apple Creator Studio, which includes Pixelmator Pro on Mac and iPad, offers a 30-day free trial for new subscribers.",
+  "freePros": [
+   "30-day Creator Studio trial covers Mac and iPad versions",
+   "Trial includes other Apple pro apps such as Final Cut Pro and Logic Pro"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial converts to a paid subscription if not cancelled"
+  ],
+  "paidPros": [
+   "One-time Mac purchase avoids a subscription",
+   "Creator Studio adds the iPad version and the Warp tool"
+  ],
+  "paidCons": [
+   "Mac only for the one-time purchase",
+   "Newest features may be tied to the subscription version"
+  ],
+  "useCases": [
+   "Retouching and editing photos on a Mac",
+   "Creating social graphics and templates",
+   "Drawing vector shapes and illustrations"
+  ],
+  "alternatives": [
+   {
+    "slug": "adobe-express",
+    "name": "Adobe Express",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "ai-kitchen-design",
+    "name": "AI Kitchen Design",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.apple.com/pixelmator-pro/",
+  "logoUrl": null
+ },
+ {
+  "slug": "mural",
+  "name": "Mural",
+  "category": "Productivity",
+  "vendor": "Mural",
+  "tagline": "Visual collaboration whiteboard for team workshops, planning and facilitation.",
+  "freeShort": "Free plan, unlimited members, 3 editable murals",
+  "paidLabel": "Team+ $9.99/member/mo billed annually",
+  "paidNum": 9.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free keeps only 3 murals editable at a time and rooms are open only. Team+ is $12 per member a month billed monthly.",
+  "bestFor": "Teams running workshops, brainstorms and planning sessions on a shared canvas.",
+  "officialUrl": "https://www.mural.co/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Free is $0 for unlimited members with unlimited murals but only 3 editable at a time, unlimited view-only visitors, open rooms and core visual collaboration tools.",
+  "freePros": [
+   "Unlimited members on the free plan",
+   "Core collaboration and facilitation tools included"
+  ],
+  "freeCons": [
+   "Only 3 editable murals at a time",
+   "Visitors are view only and rooms are open only"
+  ],
+  "paidPros": [
+   "Team+ removes the editable mural limit and adds private rooms",
+   "Business adds SSO and unlimited external guests at $17.99 per member a month billed annually"
+  ],
+  "paidCons": [
+   "Pricing is per member, so large teams add up",
+   "Enterprise pricing is by quote only"
+  ],
+  "useCases": [
+   "Running a remote workshop or retrospective",
+   "Mapping a product roadmap with a team",
+   "Brainstorming and voting on ideas"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.mural.co",
+  "logoUrl": null
+ },
+ {
+  "slug": "whimsical",
+  "name": "Whimsical",
+  "category": "Productivity",
+  "vendor": "Whimsical",
+  "tagline": "Boards and docs for flowcharts, wireframes, mind maps and team thinking.",
+  "freeShort": "Free plan, 50 board objects and 50 doc blocks a month",
+  "paidLabel": "Pro $10/editor/mo billed annually",
+  "paidNum": 10,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free caps new content at 50 board objects and 50 doc blocks a month and exports carry a watermark. Pro is $12 per editor a month billed monthly.",
+  "bestFor": "Small teams sketching flows, wireframes and docs together.",
+  "officialUrl": "https://whimsical.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Free is $0 per editor with up to 50 board objects and 50 doc blocks a month, watermarked exports, 7-day version history and viewers always free.",
+  "freePros": [
+   "Viewers are free on every plan",
+   "Boards and docs live in one workspace"
+  ],
+  "freeCons": [
+   "Monthly caps on new board objects and doc blocks",
+   "Watermark on free exports"
+  ],
+  "paidPros": [
+   "Pro removes content caps and the export watermark",
+   "Business adds private teams, SAML SSO and SCIM at $20 per editor a month billed annually"
+  ],
+  "paidCons": [
+   "Editors are billed per seat",
+   "SSO requires the Business plan"
+  ],
+  "useCases": [
+   "Drawing flowcharts and system diagrams",
+   "Wireframing a product idea",
+   "Writing linked team docs and mind maps"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://whimsical.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "excalidraw",
+  "name": "Excalidraw",
+  "category": "Productivity",
+  "vendor": "Excalidraw",
+  "tagline": "Hand-drawn style virtual whiteboard for diagrams and sketches, with a paid cloud workspace.",
+  "freeShort": "Free forever editor, 1 scene",
+  "paidLabel": "Plus $6/user/mo billed annually",
+  "paidNum": 6,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "The free editor keeps one scene locally. Cloud saving, folders, comments and presentations need Excalidraw Plus, and the official page lists credit card as the only payment method.",
+  "bestFor": "Quick diagrams and sketches that need to look informal and be shared fast.",
+  "officialUrl": "https://plus.excalidraw.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Free is free forever with the full editor, one infinite scene, unlimited live collaborators by link and PNG, SVG and file export.",
+  "freePros": [
+   "Full editor with no account needed for the free scene",
+   "Unlimited live collaborators by link"
+  ],
+  "freeCons": [
+   "Only one scene and no cloud workspace on free",
+   "Comments and presentations need Plus"
+  ],
+  "paidPros": [
+   "Plus adds unlimited cloud scenes, folders, comments and PDF or PPTX export",
+   "One flat per user price with no feature tiers"
+  ],
+  "paidCons": [
+   "Every workspace seat is billed",
+   "Credit card is the only payment method listed"
+  ],
+  "useCases": [
+   "Sketching architecture and flow diagrams",
+   "Whiteboarding in a meeting",
+   "Turning diagrams into simple presentations"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://excalidraw.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "screenflow",
+  "name": "ScreenFlow",
+  "category": "Video & Audio",
+  "vendor": "Telestream",
+  "tagline": "Mac screen recording and video editing software for tutorials and demos.",
+  "freeShort": "Free trial, exports watermarked",
+  "paidLabel": "$199 one-time licence",
+  "paidNum": 16.58,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Mac only. The trial has all features but exports are watermarked, and major new versions are paid upgrades. Optional stock media and premium support renew yearly.",
+  "bestFor": "Mac creators making software tutorials, demos and training videos.",
+  "officialUrl": "http://primary.telestream.net/ScreenFlow/store.asp",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "ScreenFlow runs in trial mode until a licence is activated. All features are available in the trial, but exported movies are watermarked.",
+  "freePros": [
+   "Full feature trial before buying",
+   "No subscription needed for the core app"
+  ],
+  "freeCons": [
+   "Trial exports carry a watermark",
+   "Mac only, with no Windows version"
+  ],
+  "paidPros": [
+   "One-time licence instead of a subscription",
+   "Bundles add a stock media library and premium support"
+  ],
+  "paidCons": [
+   "Major version upgrades cost extra",
+   "Stock media and support are yearly add-ons"
+  ],
+  "useCases": [
+   "Recording and editing software tutorials",
+   "Making product demo videos",
+   "Capturing iPhone or iPad screens for training"
+  ],
+  "alternatives": [
+   {
+    "slug": "vidyard",
+    "name": "Vidyard",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "reason-studios",
+    "name": "Reason Studios",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "adobe-podcast",
+    "name": "Adobe Podcast",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.telestream.net/screenflow/",
+  "logoUrl": null
+ },
+ {
+  "slug": "vidyard",
+  "name": "Vidyard",
+  "category": "Video & Audio",
+  "vendor": "Vidyard",
+  "tagline": "Video messaging and hosting platform for sales and marketing teams, with viewer tracking.",
+  "freeShort": "Free plan, 5 recordings a month, no card",
+  "paidLabel": "Starter $59/seat/mo billed annually",
+  "paidNum": 59,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free allows 5 recorded videos a month up to 30 minutes each and video hosting needs a paid plan. Starter is $89 per seat a month billed monthly, and Teams and Enterprise are quote based.",
+  "bestFor": "Sales teams sending personalised video messages and tracking who watched.",
+  "officialUrl": "https://www.vidyard.com/pricing/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Free is $0 with no credit card: 5 recorded videos a month up to 30 minutes each, 15 AI videos and 3 custom AI avatars.",
+  "freePros": [
+   "No credit card needed for the free plan",
+   "AI videos and custom avatars included on free"
+  ],
+  "freeCons": [
+   "Only 5 recordings a month on free",
+   "Hosting, captions and calls to action need Starter"
+  ],
+  "paidPros": [
+   "Starter adds unlimited recording, hosting, analytics and branded sharing pages",
+   "Video Agent add-on unlocks unlimited AI videos"
+  ],
+  "paidCons": [
+   "Per seat pricing is steep for occasional use",
+   "Teams and Enterprise prices are not published"
+  ],
+  "useCases": [
+   "Sending personalised sales outreach videos",
+   "Tracking prospect views for follow-up",
+   "Hosting customer facing video hubs"
+  ],
+  "alternatives": [
+   {
+    "slug": "screenflow",
+    "name": "ScreenFlow",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "reason-studios",
+    "name": "Reason Studios",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "adobe-podcast",
+    "name": "Adobe Podcast",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.vidyard.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "mux",
+  "name": "Mux",
+  "category": "Developer APIs",
+  "vendor": "Mux",
+  "tagline": "Video infrastructure API for uploading, storing, streaming and analysing video in apps.",
+  "freeShort": "Free plan, 100K delivery minutes a month",
+  "paidLabel": "Pay as you go, usage based",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Billing is by usage: storage starts at $0.0024 per minute a month and delivery at $0.0008 per minute after 100K free monthly minutes, so costs scale with your library and audience.",
+  "bestFor": "Developers adding on-demand or live video streaming to a product.",
+  "officialUrl": "https://www.mux.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Free includes 100K delivery minutes and 100K Mux Robots units a month. Pay as you go adds a $20 monthly usage credit and all API features.",
+  "freePros": [
+   "100K free delivery minutes every month",
+   "All API features on pay as you go with a monthly usage credit"
+  ],
+  "freeCons": [
+   "Usage billing makes monthly cost hard to predict",
+   "Add-ons such as DRM and custom domains cost $100 a month each"
+  ],
+  "paidPros": [
+   "Launch prepay is $20 a month for $100 in usage credit",
+   "Scale prepay is $500 a month for $1,000 in usage credit"
+  ],
+  "paidCons": [
+   "Storage, delivery and AI workflow meters all bill separately",
+   "Enterprise pricing is custom"
+  ],
+  "useCases": [
+   "Streaming on-demand video in an app",
+   "Live streaming with an API",
+   "Adding captions and thumbnails with AI workflows"
+  ],
+  "alternatives": [
+   {
+    "slug": "agent-api-gate",
+    "name": "AgentAPIGate",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "ai-music-detection-api",
+    "name": "AI Music Detection API",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "anchor-browser",
+    "name": "Anchor Browser",
+    "category": "Developer APIs"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.mux.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "reason-studios",
+  "name": "Reason Studios",
+  "category": "Video & Audio",
+  "vendor": "Reason Studios",
+  "tagline": "Reason digital audio workstation and Rack plugin for music production.",
+  "freeShort": "Reason Free rack plugin, 15 devices; 7-day Reason+ trial",
+  "paidLabel": "Reason+ $169/year",
+  "paidNum": 14.08,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Reason Free is the rack plugin only, not the full DAW. Reason+ renews after the 7-day trial unless cancelled, and a perpetual Reason licence is $299.",
+  "bestFor": "Producers who like rack style instruments, effects and modular routing.",
+  "officialUrl": "https://www.reasonstudios.com/get-reason",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Reason Free is a permanent free rack plugin with 15 devices, no trial, expiration or watermark. Reason+ subscriptions start with a free 7-day trial.",
+  "freePros": [
+   "Free rack plugin to keep forever with no watermark",
+   "7-day trial of the full Reason+ subscription"
+  ],
+  "freeCons": [
+   "Free version has only 15 devices and no full DAW",
+   "Trial converts to a paid subscription unless cancelled"
+  ],
+  "paidPros": [
+   "Reason+ includes the full DAW, rack plugin and over 90 devices",
+   "Perpetual licence option at $299 for those who prefer to own"
+  ],
+  "paidCons": [
+   "Subscription is needed for the full device library and services",
+   "Prices can vary by country"
+  ],
+  "useCases": [
+   "Producing electronic music with rack instruments",
+   "Using Reason devices as a plugin in another DAW",
+   "Sound design with modular routing"
+  ],
+  "alternatives": [
+   {
+    "slug": "screenflow",
+    "name": "ScreenFlow",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "vidyard",
+    "name": "Vidyard",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "adobe-podcast",
+    "name": "Adobe Podcast",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.reasonstudios.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "freshbooks",
+  "name": "FreshBooks",
+  "category": "Productivity",
+  "vendor": "FreshBooks",
+  "tagline": "Accounting and invoicing for small businesses",
+  "freeShort": "30-day free trial, no credit card required",
+  "paidLabel": "Lite $23/mo billed monthly (regular price)",
+  "paidNum": 23,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Lite is limited to 5 billable clients; payment processing fees and add-ons cost extra",
+  "bestFor": "Freelancers and small businesses that invoice clients",
+  "officialUrl": "https://www.freshbooks.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "30-day free trial with no credit card required and no contracts, per the official pricing page. No permanent free plan was stated.",
+  "freePros": [
+   "Free or trial access lets you evaluate the core workflow before paying",
+   "Published official pricing makes the entry cost clear"
+  ],
+  "freeCons": [
+   "Free or trial access is limited in features, seats, clients or time",
+   "Some advanced features require a paid plan or add-on"
+  ],
+  "paidPros": [
+   "Paid plans unlock higher limits and more complete business workflows",
+   "Official pricing is published in USD for the entry paid option"
+  ],
+  "paidCons": [
+   "Total cost can rise with seats, add-ons, transactions or headcount",
+   "Higher tiers or add-ons may be needed for advanced needs"
+  ],
+  "useCases": [
+   "Freelancers and small businesses that invoice clients",
+   "Small business operations",
+   "Reducing manual admin work"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.freshbooks.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "wave-accounting",
+  "name": "Wave",
+  "category": "Productivity",
+  "vendor": "Wave Financial",
+  "tagline": "Accounting, invoicing and payments for small businesses",
+  "freeShort": "Free Starter plan",
+  "paidLabel": "Pro $19/mo billed monthly, or $190/year",
+  "paidNum": 19,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Pro price is per business profile; card payments cost 2.9% + $0.60 on Starter, with discounted first transactions on Pro",
+  "bestFor": "Solo owners and very small businesses wanting free bookkeeping basics",
+  "officialUrl": "https://www.waveapps.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Starter plan is free with unlimited invoices and bookkeeping records on the official pricing page; online payments carry transaction fees.",
+  "freePros": [
+   "Free or trial access lets you evaluate the core workflow before paying",
+   "Published official pricing makes the entry cost clear"
+  ],
+  "freeCons": [
+   "Free or trial access is limited in features, seats, clients or time",
+   "Some advanced features require a paid plan or add-on"
+  ],
+  "paidPros": [
+   "Paid plans unlock higher limits and more complete business workflows",
+   "Official pricing is published in USD for the entry paid option"
+  ],
+  "paidCons": [
+   "Total cost can rise with seats, add-ons, transactions or headcount",
+   "Higher tiers or add-ons may be needed for advanced needs"
+  ],
+  "useCases": [
+   "Solo owners and very small businesses wanting free bookkeeping basics",
+   "Small business operations",
+   "Reducing manual admin work"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.waveapps.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "zoho-books",
+  "name": "Zoho Books",
+  "category": "Productivity",
+  "vendor": "Zoho",
+  "tagline": "Accounting software for small and growing businesses",
+  "freeShort": "Free plan for businesses under $50K USD revenue per year",
+  "paidLabel": "Standard $15/org/mo billed annually (US pricing)",
+  "paidNum": 15,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free plan is capped by revenue and 1,000 invoices per year; prices exclude local taxes and add-ons cost extra",
+  "bestFor": "Micro businesses and solopreneurs starting with free accounting",
+  "officialUrl": "https://www.zoho.com/us/books/pricing/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Free plan for solopreneurs and micro businesses with revenue under 50K USD per year, 1 user plus 1 accountant and up to 1,000 invoices a year. Paid plans offer a 14-day free trial.",
+  "freePros": [
+   "Free or trial access lets you evaluate the core workflow before paying",
+   "Published official pricing makes the entry cost clear"
+  ],
+  "freeCons": [
+   "Free or trial access is limited in features, seats, clients or time",
+   "Some advanced features require a paid plan or add-on"
+  ],
+  "paidPros": [
+   "Paid plans unlock higher limits and more complete business workflows",
+   "Official pricing is published in USD for the entry paid option"
+  ],
+  "paidCons": [
+   "Total cost can rise with seats, add-ons, transactions or headcount",
+   "Higher tiers or add-ons may be needed for advanced needs"
+  ],
+  "useCases": [
+   "Micro businesses and solopreneurs starting with free accounting",
+   "Small business operations",
+   "Reducing manual admin work"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.zoho.com/books/",
+  "logoUrl": null
+ },
+ {
+  "slug": "paypal",
+  "name": "PayPal",
+  "category": "Productivity",
+  "vendor": "PayPal",
+  "tagline": "Online payments and checkout for businesses",
+  "freeShort": "Free business account, pay per transaction",
+  "paidLabel": "PayPal Checkout 3.49% + $0.49 per transaction (US)",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Fees vary by payment type; international commercial transactions add 1.50% and other fees can apply",
+  "bestFor": "Businesses wanting a widely recognised checkout and invoicing option",
+  "officialUrl": "https://www.paypal.com/business/paypal-business-fees",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "No monthly fee for a standard business account on the official fees page; you pay transaction fees when you receive commercial payments.",
+  "freePros": [
+   "Free or trial access lets you evaluate the core workflow before paying",
+   "Published official pricing makes the entry cost clear"
+  ],
+  "freeCons": [
+   "Free or trial access is limited in features, seats, clients or time",
+   "Some advanced features require a paid plan or add-on"
+  ],
+  "paidPros": [
+   "Paid plans unlock higher limits and more complete business workflows",
+   "Official pricing is published in USD for the entry paid option"
+  ],
+  "paidCons": [
+   "Total cost can rise with seats, add-ons, transactions or headcount",
+   "Higher tiers or add-ons may be needed for advanced needs"
+  ],
+  "useCases": [
+   "Businesses wanting a widely recognised checkout and invoicing option",
+   "Small business operations",
+   "Reducing manual admin work"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.paypal.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "square",
+  "name": "Square",
+  "category": "Productivity",
+  "vendor": "Block",
+  "tagline": "Payments and point of sale for in-person and online sellers",
+  "freeShort": "Free plan at $0/mo per location, plus processing fees",
+  "paidLabel": "Plus $49/mo per location; Free processing 2.6% + 15c in person, 3.3% + 30c online",
+  "paidNum": 49,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Processing fees apply on every plan and vary by payment type; international cards add 1.5%",
+  "bestFor": "Retail, food and service businesses taking card payments",
+  "officialUrl": "https://squareup.com/us/en/pricing?filter=beauty",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Square Free is $0/mo per location with no monthly subscription cost; you only pay processing fees when you take a payment. Plus and Premium offer a free 30-day trial.",
+  "freePros": [
+   "Free or trial access lets you evaluate the core workflow before paying",
+   "Published official pricing makes the entry cost clear"
+  ],
+  "freeCons": [
+   "Free or trial access is limited in features, seats, clients or time",
+   "Some advanced features require a paid plan or add-on"
+  ],
+  "paidPros": [
+   "Paid plans unlock higher limits and more complete business workflows",
+   "Official pricing is published in USD for the entry paid option"
+  ],
+  "paidCons": [
+   "Total cost can rise with seats, add-ons, transactions or headcount",
+   "Higher tiers or add-ons may be needed for advanced needs"
+  ],
+  "useCases": [
+   "Retail, food and service businesses taking card payments",
+   "Small business operations",
+   "Reducing manual admin work"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://squareup.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "paddle",
+  "name": "Paddle",
+  "category": "Productivity",
+  "vendor": "Paddle",
+  "tagline": "Merchant of Record billing, payments and tax for software sellers",
+  "freeShort": "No monthly fee, pay as you go",
+  "paidLabel": "5% + $0.50 per checkout transaction",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Transactions under $10 are priced at 10% on the official site; invoicing has separate fees and high volume pricing is custom",
+  "bestFor": "SaaS and digital product sellers who want tax and compliance handled for them",
+  "officialUrl": "https://www.paddle.com/get-billing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "No monthly, migration or hidden fees on the official pricing section; pricing is a per transaction fee, so there is no free plan to use without sales.",
+  "freePros": [
+   "Free or trial access lets you evaluate the core workflow before paying",
+   "Published official pricing makes the entry cost clear"
+  ],
+  "freeCons": [
+   "Free or trial access is limited in features, seats, clients or time",
+   "Some advanced features require a paid plan or add-on"
+  ],
+  "paidPros": [
+   "Paid plans unlock higher limits and more complete business workflows",
+   "Official pricing is published in USD for the entry paid option"
+  ],
+  "paidCons": [
+   "Total cost can rise with seats, add-ons, transactions or headcount",
+   "Higher tiers or add-ons may be needed for advanced needs"
+  ],
+  "useCases": [
+   "SaaS and digital product sellers who want tax and compliance handled for them",
+   "Small business operations",
+   "Reducing manual admin work"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.paddle.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "expensify",
+  "name": "Expensify",
+  "category": "Productivity",
+  "vendor": "Expensify",
+  "tagline": "Expense management, receipts and reimbursements for teams",
+  "freeShort": "Free Submit workspace for individuals",
+  "paidLabel": "Collect $5 per member/mo pay-per-use",
+  "paidNum": 5,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Collect bills every unique member; Control is $18 per member/mo annual or $36 pay-per-use before any Expensify Card discount",
+  "bestFor": "Teams that need receipt scanning, approvals and reimbursements",
+  "officialUrl": "https://help.expensify.com/articles/new-expensify/billing-and-subscriptions/explore-plans-subscriptions-and-pricing/Understand-Expensify-Pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Free Submit workspace for individual employees covers receipt scanning, mileage and expense reports, without approvals, payments, company cards or accounting integrations.",
+  "freePros": [
+   "Free or trial access lets you evaluate the core workflow before paying",
+   "Published official pricing makes the entry cost clear"
+  ],
+  "freeCons": [
+   "Free or trial access is limited in features, seats, clients or time",
+   "Some advanced features require a paid plan or add-on"
+  ],
+  "paidPros": [
+   "Paid plans unlock higher limits and more complete business workflows",
+   "Official pricing is published in USD for the entry paid option"
+  ],
+  "paidCons": [
+   "Total cost can rise with seats, add-ons, transactions or headcount",
+   "Higher tiers or add-ons may be needed for advanced needs"
+  ],
+  "useCases": [
+   "Teams that need receipt scanning, approvals and reimbursements",
+   "Small business operations",
+   "Reducing manual admin work"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.expensify.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "gusto",
+  "name": "Gusto",
+  "category": "Productivity",
+  "vendor": "Gusto",
+  "tagline": "Payroll, benefits and HR for small businesses",
+  "freeShort": "No free plan; free account setup",
+  "paidLabel": "Simple $49/mo + $6 per person/mo",
+  "paidNum": 49,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Base fee plus per person fee; multi-state payroll and time tracking need Plus or add-ons, and benefits cost extra",
+  "bestFor": "US small businesses running payroll and basic HR",
+  "officialUrl": "https://gusto.com/resources/guides/best-payroll-apps",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "No free plan on official Gusto pages; account setup is free and pricing starts on the Simple plan.",
+  "freePros": [
+   "Free or trial access lets you evaluate the core workflow before paying",
+   "Published official pricing makes the entry cost clear"
+  ],
+  "freeCons": [
+   "Free or trial access is limited in features, seats, clients or time",
+   "Some advanced features require a paid plan or add-on"
+  ],
+  "paidPros": [
+   "Paid plans unlock higher limits and more complete business workflows",
+   "Official pricing is published in USD for the entry paid option"
+  ],
+  "paidCons": [
+   "Total cost can rise with seats, add-ons, transactions or headcount",
+   "Higher tiers or add-ons may be needed for advanced needs"
+  ],
+  "useCases": [
+   "US small businesses running payroll and basic HR",
+   "Small business operations",
+   "Reducing manual admin work"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://gusto.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "deel",
+  "name": "Deel",
+  "category": "Productivity",
+  "vendor": "Deel",
+  "tagline": "Global contractor management, EOR and payroll",
+  "freeShort": "No free plan stated on the official pricing page",
+  "paidLabel": "Contractor from $49 per contractor/mo; EOR from $599 per employee/mo",
+  "paidNum": 49,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Pricing is per worker and rises sharply for Contractor of Record ($325) and EOR ($599); final quotes depend on hiring needs",
+  "bestFor": "Companies hiring contractors or employees across countries",
+  "officialUrl": "https://www.deel.com/pricing/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "No free plan was stated on the official pricing page; entry pricing is per contractor or per employee per month.",
+  "freePros": [
+   "Free or trial access lets you evaluate the core workflow before paying",
+   "Published official pricing makes the entry cost clear"
+  ],
+  "freeCons": [
+   "Free or trial access is limited in features, seats, clients or time",
+   "Some advanced features require a paid plan or add-on"
+  ],
+  "paidPros": [
+   "Paid plans unlock higher limits and more complete business workflows",
+   "Official pricing is published in USD for the entry paid option"
+  ],
+  "paidCons": [
+   "Total cost can rise with seats, add-ons, transactions or headcount",
+   "Higher tiers or add-ons may be needed for advanced needs"
+  ],
+  "useCases": [
+   "Companies hiring contractors or employees across countries",
+   "Small business operations",
+   "Reducing manual admin work"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.deel.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "bamboohr",
+  "name": "BambooHR",
+  "category": "Productivity",
+  "vendor": "BambooHR",
+  "tagline": "HR software for hiring, onboarding and employee records",
+  "freeShort": "No free plan stated on the official pricing page",
+  "paidLabel": "Core $10 per employee/mo (teams over 25)",
+  "paidNum": 10,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Companies with 25 or fewer employees pay a flat $250/mo for Core instead of the per employee rate; payroll and benefits are add-ons",
+  "bestFor": "Small and mid-sized businesses centralising HR records and hiring",
+  "officialUrl": "https://www.bamboohr.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "No free plan was stated on the official pricing page; plans are quote based with published per employee starting prices.",
+  "freePros": [
+   "Free or trial access lets you evaluate the core workflow before paying",
+   "Published official pricing makes the entry cost clear"
+  ],
+  "freeCons": [
+   "Free or trial access is limited in features, seats, clients or time",
+   "Some advanced features require a paid plan or add-on"
+  ],
+  "paidPros": [
+   "Paid plans unlock higher limits and more complete business workflows",
+   "Official pricing is published in USD for the entry paid option"
+  ],
+  "paidCons": [
+   "Total cost can rise with seats, add-ons, transactions or headcount",
+   "Higher tiers or add-ons may be needed for advanced needs"
+  ],
+  "useCases": [
+   "Small and mid-sized businesses centralising HR records and hiring",
+   "Small business operations",
+   "Reducing manual admin work"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.bamboohr.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "edx",
+  "name": "edX",
+  "category": "Productivity",
+  "vendor": "edX",
+  "tagline": "Online courses and programs from universities and companies, with an edX Plus subscription for broad catalog access.",
+  "freeShort": "7-day free trial on the monthly Plus plan",
+  "paidLabel": "Plus Annual $33/mo billed annually ($396/yr; monthly $59/mo)",
+  "paidNum": 33,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The $25/mo annual figure is a limited time introductory offer ($299 first year); the standard annual rate is $396/yr. Monthly is $59/mo. Certificate earners are not eligible for a refund, and taxes may apply.",
+  "bestFor": "University and company courses with certificates",
+  "officialUrl": "https://www.edx.org/edxplus",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Monthly Plus starts with a 7-day free trial and no charge during the trial, per the official edX Plus page. No permanent free plan is stated there.",
+  "freePros": [
+   "7 days to test the full Plus catalog before paying",
+   "Trial covers 2,000+ courses and 200+ programs"
+  ],
+  "freeCons": [
+   "Trial is only on the monthly plan and lasts 7 days",
+   "No permanent free plan stated on the Plus page"
+  ],
+  "paidPros": [
+   "Annual billing lowers the equivalent to $33/mo at the standard rate",
+   "One subscription covers courses across AI, data, computer science and leadership"
+  ],
+  "paidCons": [
+   "Monthly billing is $59/mo, far above the annual equivalent",
+   "Introductory annual pricing renews at the standard $396/yr"
+  ],
+  "useCases": [
+   "Taking a university AI or data course for a certificate",
+   "Comparing programs before committing to a degree",
+   "Upskilling across several subjects in one subscription"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.edx.org",
+  "logoUrl": null
+ },
+ {
+  "slug": "pluralsight",
+  "name": "Pluralsight",
+  "category": "Developer Tools",
+  "vendor": "Pluralsight",
+  "tagline": "Expert-led tech courses, hands-on labs, learning paths and Skill IQ assessments for software, cloud, data and security skills.",
+  "freeShort": "10-day free trial",
+  "paidLabel": "Core Tech $30/mo",
+  "paidNum": 30,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": true,
+  "hasFree": false,
+  "catchText": "Specialty plans (AI+, Cloud+, Data+, Security+) were listed at $35/mo and Complete at $55/mo on the official plan guide; the pricing page says yearly billing saves 30% but its numbers were not extractable. Trial excludes some lab and sandbox features and converts to paid if not canceled; a $1 USD hold is placed at signup.",
+  "bestFor": "Structured tech upskilling with labs and assessments",
+  "officialUrl": "https://www.pluralsight.com/individuals/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "A 10-day free trial gives access to the chosen package course library, Skill IQ assessments, certification prep, learning paths and a selection of labs. Offline downloads and full labs need a paid plan.",
+  "freePros": [
+   "10 days across a full package library, not a teaser",
+   "Skill IQ and certification prep are included in the trial"
+  ],
+  "freeCons": [
+   "A payment card is needed, with a $1 USD hold at signup",
+   "Trial converts to a paid subscription on day 11 if not canceled"
+  ],
+  "paidPros": [
+   "Core Tech covers 3,900+ courses with labs and paths",
+   "Yearly billing is stated to save 30%"
+  ],
+  "paidCons": [
+   "Specialty domains cost extra unless you buy Complete",
+   "Complete at $55/mo is a big step up from Core Tech"
+  ],
+  "useCases": [
+   "Preparing for a cloud or security certification",
+   "Measuring team skills with Skill IQ",
+   "Following a guided path into a new tech domain"
+  ],
+  "alternatives": [
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "datadog",
+    "name": "Datadog",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "launchdarkly",
+    "name": "LaunchDarkly",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.pluralsight.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "linkedin-learning",
+  "name": "LinkedIn Learning",
+  "category": "Productivity",
+  "vendor": "LinkedIn",
+  "tagline": "Expert-led professional courses with personalized recommendations, custom learning paths and skills insights for teams.",
+  "freeShort": "Free trial offered for Teams (length not stated)",
+  "paidLabel": "Teams $379.88/seat/year",
+  "paidNum": 31.66,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The verifiable official price is the Teams plan for 20 or fewer licenses at $379.88 USD per seat per year; an individual USD price was not extractable from official pages checked. Larger organizations are priced separately.",
+  "bestFor": "Team learning paths across business and tech skills",
+  "officialUrl": "https://learning.linkedin.com/products/linkedin-learning-for-teams",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "A free trial is offered on the official Teams page, but its length and card terms are not stated there. No permanent free plan is stated.",
+  "freePros": [
+   "Trial lets a team test the 18,000+ course library",
+   "Custom learning paths and skills insights are included"
+  ],
+  "freeCons": [
+   "Trial length and card terms are not stated on the page",
+   "Pricing is per seat per year, so cost scales with headcount"
+  ],
+  "paidPros": [
+   "Unlimited access to 18,000+ expert-led courses",
+   "Personalized recommendations and custom paths"
+  ],
+  "paidCons": [
+   "Per seat annual pricing adds up for larger teams",
+   "Individual pricing was not verifiable on official pages"
+  ],
+  "useCases": [
+   "Assigning learning paths to a small team",
+   "Tracking employee skills progress",
+   "Offering broad professional development courses"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://learning.linkedin.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "codecademy",
+  "name": "Codecademy",
+  "category": "Developer Tools",
+  "vendor": "Codecademy",
+  "tagline": "Interactive coding courses and career paths with projects, interview prep and AI powered learning tools.",
+  "freeShort": "Free Basic plan; 7-day Pro or Plus trial for new accounts",
+  "paidLabel": "Plus $14.99/mo billed annually ($29.99 billed monthly)",
+  "paidNum": 14.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Pro is $19.99/mo billed annually or $39.99 billed monthly; Plus is the entry paid tier. A 50% off first year Pro sale was running to 25 Dec 2026, so regular prices are used here.",
+  "bestFor": "Learning to code interactively, from basics to career paths",
+  "officialUrl": "https://www.codecademy.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Basic accounts are free with the basic core catalog of courses. New accounts can take a free 7-day trial of Pro or Plus within the first 7 days of account ownership.",
+  "freePros": [
+   "Free Basic catalog costs nothing and has no stated time limit",
+   "New accounts also get a 7-day paid tier trial"
+  ],
+  "freeCons": [
+   "Basic is limited to the core catalog",
+   "Projects, certifications and career paths sit in paid tiers"
+  ],
+  "paidPros": [
+   "Plus unlocks members-only content and real-world projects",
+   "Annual billing halves the monthly price"
+  ],
+  "paidCons": [
+   "Pro features like career paths cost more",
+   "Monthly billing is double the annual equivalent"
+  ],
+  "useCases": [
+   "Learning Python or JavaScript from zero",
+   "Building portfolio projects for a first tech job",
+   "Practising technical interview questions"
+  ],
+  "alternatives": [
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "datadog",
+    "name": "Datadog",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "launchdarkly",
+    "name": "LaunchDarkly",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.codecademy.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "datacamp",
+  "name": "DataCamp",
+  "category": "Developer Tools",
+  "vendor": "DataCamp",
+  "tagline": "Interactive data, AI and programming courses with projects, tracks and certifications in the browser.",
+  "freeShort": "Free Basic plan, first chapter of courses",
+  "paidLabel": "Premium $28/mo billed annually",
+  "paidNum": 28,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "The official pricing page showed a special price of $14/mo billed annually, was $28, so the regular $28 is used. Official DataCamp articles also list $30.84/mo ($370/yr) and $31/mo list prices, so check the current rate before subscribing.",
+  "bestFor": "Hands-on data and AI skills with in-browser exercises",
+  "officialUrl": "https://www.datacamp.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Basic is free with limited access: every first chapter free, and the FAQ confirms free accounts can only access the first chapter of courses.",
+  "freePros": [
+   "First chapter of courses is free, enough to judge the format",
+   "No stated time limit on the free Basic plan"
+  ],
+  "freeCons": [
+   "Only the first chapter of each course is free",
+   "Full tracks, projects and certifications need Premium"
+  ],
+  "paidPros": [
+   "Premium unlocks full courses, projects and certifications",
+   "One subscription covers data, AI and programming tracks"
+  ],
+  "paidCons": [
+   "Regular price reporting conflicts across official pages",
+   "Special prices may not apply at renewal"
+  ],
+  "useCases": [
+   "Learning SQL and Python for data analysis",
+   "Preparing for a data certification",
+   "Practising statistics in the browser"
+  ],
+  "alternatives": [
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "datadog",
+    "name": "Datadog",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "launchdarkly",
+    "name": "LaunchDarkly",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.datacamp.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "leetcode",
+  "name": "LeetCode",
+  "category": "Developer Tools",
+  "vendor": "LeetCode",
+  "tagline": "Coding interview practice with company specific questions, mock assessments, a debugger and solution analysis.",
+  "freeShort": "Free questions and articles",
+  "paidLabel": "Premium Yearly $299/yr billed annually (monthly $39/mo)",
+  "paidNum": 24.92,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "The official subscribe page shows crossed out regular prices of $39 billed monthly and $299 billed annually, with the current promotional price not extractable; an official November 2026 post called $159 the regular annual price, so prices appear to have changed. Taxes apply on top.",
+  "bestFor": "Coding interview preparation with company question lists",
+  "officialUrl": "https://leetcode.com/subscribe/",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Free questions and articles with detailed solutions are available without Premium, per the official subscribe page FAQ. No free trial is stated there.",
+  "freePros": [
+   "A large free question set costs nothing",
+   "Free articles include detailed solutions"
+  ],
+  "freeCons": [
+   "Company specific lists and premium questions need Premium",
+   "Mock assessments and the debugger are paid features"
+  ],
+  "paidPros": [
+   "Company specific questions and mock interviews included",
+   "Priority judging, debugger and autocomplete included"
+  ],
+  "paidCons": [
+   "Annual price reporting conflicts across official pages",
+   "Taxes are added on top of the listed price"
+  ],
+  "useCases": [
+   "Preparing for software engineering interviews",
+   "Practising company specific question sets",
+   "Running timed mock assessments"
+  ],
+  "alternatives": [
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "datadog",
+    "name": "Datadog",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "launchdarkly",
+    "name": "LaunchDarkly",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://leetcode.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "lastpass",
+  "name": "LastPass",
+  "category": "Productivity",
+  "vendor": "LastPass",
+  "tagline": "Password manager with encrypted vault, autofill, secure sharing and dark web monitoring across devices.",
+  "freeShort": "Free plan; 30-day Premium trial, no credit card required",
+  "paidLabel": "Premium $3/mo billed annually",
+  "paidNum": 3,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Promotional first year prices below $3/mo were shown on official pages; the regular Premium price is $3/mo billed annually. Families is $4/mo and Plus with VPN is $7/mo, both billed annually, and taxes apply at checkout.",
+  "bestFor": "Everyday password management across all devices",
+  "officialUrl": "https://www.lastpass.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Free is $0 and includes a 30-day trial of Premium for first-time trialers, with no credit card required. Personal trials run 30 days and business trials 14 days.",
+  "freePros": [
+   "Free plan plus a 30-day Premium trial with no card",
+   "Dark web monitoring is included on Free"
+  ],
+  "freeCons": [
+   "Free is limited compared with Premium device access",
+   "Paid plans are billed annually, not monthly"
+  ],
+  "paidPros": [
+   "Premium covers all devices with security dashboard",
+   "Families covers 6 accounts for $4/mo billed annually"
+  ],
+  "paidCons": [
+   "Annual billing only for the headline price",
+   "VPN needs the $7/mo Plus plan"
+  ],
+  "useCases": [
+   "Storing and autofilling passwords on every device",
+   "Sharing logins securely with family",
+   "Monitoring for breached credentials"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.lastpass.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "dashlane",
+  "name": "Dashlane",
+  "category": "Productivity",
+  "vendor": "Dashlane",
+  "tagline": "Credential security platform with password and passkey management, phishing alerts, SSO and admin policies for businesses.",
+  "freeShort": "14-day free trial, no credit card required (business)",
+  "paidLabel": "Omnix Password Management $8/user/mo billed annually",
+  "paidNum": 8,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Credential Protection is a separate $4/user/mo billed annually and Enterprise is custom priced. Dashlane no longer sells a free plan or monthly subscriptions, and personal plan prices were not extractable from official pages checked, so the business password management price is used.",
+  "bestFor": "Business credential management with SSO and policies",
+  "officialUrl": "https://www.dashlane.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "A free 14-day trial of the Omnix platform is offered with no credit card required. Official support pages state Dashlane no longer offers or sells a free plan.",
+  "freePros": [
+   "14-day trial needs no credit card",
+   "Trial covers password management and credential protection"
+  ],
+  "freeCons": [
+   "No permanent free plan is sold anymore",
+   "No monthly billing; plans are billed annually per user"
+  ],
+  "paidPros": [
+   "SSO, SCIM and admin policies included",
+   "Real-time phishing alerts for employees"
+  ],
+  "paidCons": [
+   "Credential Protection is priced separately",
+   "Enterprise pricing is custom only"
+  ],
+  "useCases": [
+   "Rolling out a password manager to employees",
+   "Enforcing credential policies with SSO",
+   "Detecting phishing and credential risk"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.dashlane.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "fillout",
+  "name": "Fillout",
+  "category": "Productivity",
+  "vendor": "Fillout",
+  "tagline": "Form builder with unlimited seats and forms, logic, integrations, scheduling and payment collection.",
+  "freeShort": "Free forever: unlimited forms and seats, 1,000 responses/mo",
+  "paidLabel": "Starter $15/mo billed annually ($180/yr)",
+  "paidNum": 15,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Monthly billing is higher (official articles list Starter at $19/mo monthly); annual billing saves 20%. Pro is $40/mo and Business $75/mo billed annually, and response caps rise by tier.",
+  "bestFor": "Forms and scheduling without per-seat pricing",
+  "officialUrl": "https://www.fillout.com/pricing",
+  "lastChecked": "2026-12-19",
+  "freeDetail": "Free is $0 forever with unlimited seats, unlimited forms, 1,000 responses per month and all the basics, per the official pricing page.",
+  "freePros": [
+   "Unlimited forms and seats even on Free",
+   "1,000 responses a month is generous for a free tier"
+  ],
+  "freeCons": [
+   "Responses cap at 1,000 a month on Free",
+   "Branding removal and custom domains need higher tiers"
+  ],
+  "paidPros": [
+   "Starter doubles responses to 2,000 a month",
+   "Unlimited seats on every paid tier"
+  ],
+  "paidCons": [
+   "Branding removal needs Pro at $40/mo billed annually",
+   "Custom domain needs Business at $75/mo billed annually"
+  ],
+  "useCases": [
+   "Building contact and lead capture forms",
+   "Collecting payments through a form",
+   "Scheduling bookings with form logic"
+  ],
+  "alternatives": [
+   {
+    "slug": "amazing-marvin",
+    "name": "Amazing Marvin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "remember-the-milk",
+    "name": "Remember The Milk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "habitica",
+    "name": "Habitica",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-19",
+  "website": "https://www.fillout.com",
+  "logoUrl": null
  }
 ]
