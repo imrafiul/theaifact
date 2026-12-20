@@ -647,5 +647,671 @@
     "conflictCheck": "no existing job page with this slug",
     "status": "prepared",
     "publishOffsetDays": 6
+  },
+  {
+    "slug": "accountants",
+    "section": "best-for",
+    "keyword": "best free ai tools for accountants",
+    "intent": "commercial investigation",
+    "audience": "Accountants",
+    "title": "Best Free AI Tools for Accountants",
+    "categories": [
+      "Productivity",
+      "Automation & Agents"
+    ],
+    "keywords": [
+      "accounting",
+      "bookkeeping",
+      "invoice",
+      "expense",
+      "tax"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 7
+  },
+  {
+    "slug": "ux-designers",
+    "section": "best-for",
+    "keyword": "best free ai tools for ux designers",
+    "intent": "commercial investigation",
+    "audience": "UX Designers",
+    "title": "Best Free AI Tools for UX Designers",
+    "categories": [
+      "Image & Design",
+      "Developer Tools"
+    ],
+    "keywords": [
+      "ui design",
+      "wireframe",
+      "prototype",
+      "prototyping",
+      "user interface"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 7
+  },
+  {
+    "slug": "journalists",
+    "section": "best-for",
+    "keyword": "best free ai tools for journalists",
+    "intent": "commercial investigation",
+    "audience": "Journalists",
+    "title": "Best Free AI Tools for Journalists",
+    "categories": [
+      "Chat & Writing",
+      "Research",
+      "Meetings & Transcription"
+    ],
+    "keywords": [
+      "journalist",
+      "news",
+      "interview transcription",
+      "fact-check",
+      "deepfake",
+      "transcription"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 8
+  },
+  {
+    "slug": "youtubers",
+    "section": "best-for",
+    "keyword": "best free ai tools for youtubers",
+    "intent": "commercial investigation",
+    "audience": "YouTubers",
+    "title": "Best Free AI Tools for YouTubers",
+    "categories": [
+      "Video & Audio"
+    ],
+    "keywords": [
+      "youtube",
+      "thumbnail",
+      "shorts",
+      "video creator"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 8
+  },
+  {
+    "slug": "translators",
+    "section": "best-for",
+    "keyword": "best free ai tools for translators",
+    "intent": "commercial investigation",
+    "audience": "Translators",
+    "title": "Best Free AI Tools for Translators",
+    "categories": [
+      "Translation"
+    ],
+    "keywords": [
+      "translat",
+      "locali"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 9
+  },
+  {
+    "slug": "software-testers",
+    "section": "best-for",
+    "keyword": "best free ai tools for software testers",
+    "intent": "commercial investigation",
+    "audience": "Software Testers",
+    "title": "Best Free AI Tools for Software Testers",
+    "categories": [
+      "Developer Tools"
+    ],
+    "keywords": [
+      "testing",
+      "test automation",
+      "bug",
+      "qa"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 9
+  },
+  {
+    "slug": "devops-engineers",
+    "section": "best-for",
+    "keyword": "best free ai tools for devops engineers",
+    "intent": "commercial investigation",
+    "audience": "DevOps Engineers",
+    "title": "Best Free AI Tools for DevOps Engineers",
+    "categories": [
+      "Developer Tools",
+      "Automation & Agents"
+    ],
+    "keywords": [
+      "devops",
+      "deployment",
+      "monitoring",
+      "infrastructure",
+      "ci/cd"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 10
+  },
+  {
+    "slug": "cybersecurity-teams",
+    "section": "best-for",
+    "keyword": "best free ai tools for cybersecurity teams",
+    "intent": "commercial investigation",
+    "audience": "Cybersecurity Teams",
+    "title": "Best Free AI Tools for Cybersecurity Teams",
+    "categories": [
+      "Developer Tools",
+      "Productivity"
+    ],
+    "keywords": [
+      "security",
+      "phishing",
+      "vulnerability",
+      "threat"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 10
+  },
+  {
+    "slug": "copywriters",
+    "section": "best-for",
+    "keyword": "best free ai tools for copywriters",
+    "intent": "commercial investigation",
+    "audience": "Copywriters",
+    "title": "Best Free AI Tools for Copywriters",
+    "categories": [
+      "Chat & Writing",
+      "Marketing & SEO"
+    ],
+    "keywords": [
+      "copy",
+      "writing assistant",
+      "content writing",
+      "blog post"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 11
+  },
+  {
+    "slug": "music-producers",
+    "section": "best-for",
+    "keyword": "best free ai tools for music producers",
+    "intent": "commercial investigation",
+    "audience": "Music Producers",
+    "title": "Best Free AI Tools for Music Producers",
+    "categories": [
+      "Video & Audio"
+    ],
+    "keywords": [
+      "music production",
+      "beat",
+      "daw",
+      "mixing",
+      "mastering",
+      "song"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 11
+  },
+  {
+    "slug": "mobile-app-developers",
+    "section": "best-for",
+    "keyword": "best free ai tools for mobile app developers",
+    "intent": "commercial investigation",
+    "audience": "Mobile App Developers",
+    "title": "Best Free AI Tools for Mobile App Developers",
+    "categories": [
+      "Developer Tools"
+    ],
+    "keywords": [
+      "mobile app",
+      "ios",
+      "android",
+      "react native",
+      "flutter"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 12
+  },
+  {
+    "slug": "machine-learning-engineers",
+    "section": "best-for",
+    "keyword": "best free ai tools for machine learning engineers",
+    "intent": "commercial investigation",
+    "audience": "Machine Learning Engineers",
+    "title": "Best Free AI Tools for Machine Learning Engineers",
+    "categories": [
+      "Developer Tools",
+      "Developer APIs",
+      "Research"
+    ],
+    "keywords": [
+      "machine learning",
+      "model training",
+      "llm",
+      "evaluation",
+      "experiment tracking",
+      "computer vision"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 12
+  },
+  {
+    "slug": "lawyers",
+    "section": "best-for",
+    "keyword": "best free ai tools for lawyers",
+    "intent": "commercial investigation",
+    "audience": "Lawyers",
+    "title": "Best Free AI Tools for Lawyers",
+    "categories": [
+      "Productivity",
+      "Research",
+      "Chat & Writing",
+      "Automation & Agents"
+    ],
+    "keywords": [
+      "legal",
+      "contract",
+      "document review",
+      "e-signature",
+      "signature"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 13
+  },
+  {
+    "slug": "streamers",
+    "section": "best-for",
+    "keyword": "best free ai tools for streamers",
+    "intent": "commercial investigation",
+    "audience": "Streamers",
+    "title": "Best Free AI Tools for Streamers",
+    "categories": [
+      "Video & Audio"
+    ],
+    "keywords": [
+      "stream",
+      "twitch",
+      "live video",
+      "multistream"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing audience page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 13
+  },
+  {
+    "slug": "taking-meeting-notes",
+    "section": "free-by-job",
+    "keyword": "free ai tools for taking meeting notes",
+    "intent": "task completion",
+    "audience": "Taking Meeting Notes",
+    "title": "Free AI Tools for Taking Meeting Notes",
+    "categories": [
+      "Meetings & Transcription"
+    ],
+    "keywords": [
+      "meeting notes",
+      "meeting summar",
+      "action items"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 7
+  },
+  {
+    "slug": "dubbing-videos",
+    "section": "free-by-job",
+    "keyword": "free ai tools for dubbing videos",
+    "intent": "task completion",
+    "audience": "Dubbing Videos",
+    "title": "Free AI Tools for Dubbing Videos",
+    "categories": [
+      "Video & Audio",
+      "Translation"
+    ],
+    "keywords": [
+      "dubbing",
+      "voice translat",
+      "video translat"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 7
+  },
+  {
+    "slug": "creating-animations",
+    "section": "free-by-job",
+    "keyword": "free ai tools for creating animations",
+    "intent": "task completion",
+    "audience": "Creating Animations",
+    "title": "Free AI Tools for Creating Animations",
+    "categories": [
+      "Video & Audio",
+      "Image & Design"
+    ],
+    "keywords": [
+      "animation",
+      "animated",
+      "animate",
+      "motion design"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 8
+  },
+  {
+    "slug": "building-customer-support-chatbots",
+    "section": "free-by-job",
+    "keyword": "free ai tools for building customer support chatbots",
+    "intent": "task completion",
+    "audience": "Building Customer Support Chatbots",
+    "title": "Free AI Tools for Building Customer Support Chatbots",
+    "categories": [
+      "Automation & Agents",
+      "Productivity",
+      "Marketing & SEO"
+    ],
+    "keywords": [
+      "chatbot",
+      "customer support",
+      "help desk",
+      "live chat"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 8
+  },
+  {
+    "slug": "tracking-time",
+    "section": "free-by-job",
+    "keyword": "free ai tools for tracking time",
+    "intent": "task completion",
+    "audience": "Tracking Time",
+    "title": "Free AI Tools for Tracking Time",
+    "categories": [
+      "Productivity"
+    ],
+    "keywords": [
+      "time tracking",
+      "timesheet",
+      "pomodoro"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 9
+  },
+  {
+    "slug": "building-ai-agents",
+    "section": "free-by-job",
+    "keyword": "free ai tools for building ai agents",
+    "intent": "task completion",
+    "audience": "Building AI Agents",
+    "title": "Free AI Tools for Building AI Agents",
+    "categories": [
+      "Automation & Agents"
+    ],
+    "keywords": [
+      "ai agent",
+      "agent"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 9
+  },
+  {
+    "slug": "creating-diagrams",
+    "section": "free-by-job",
+    "keyword": "free ai tools for creating diagrams",
+    "intent": "task completion",
+    "audience": "Creating Diagrams",
+    "title": "Free AI Tools for Creating Diagrams",
+    "categories": [
+      "Image & Design",
+      "Presentations",
+      "Productivity"
+    ],
+    "keywords": [
+      "diagram",
+      "flowchart",
+      "mind map"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 10
+  },
+  {
+    "slug": "cloning-voices",
+    "section": "free-by-job",
+    "keyword": "free ai tools for cloning voices",
+    "intent": "task completion",
+    "audience": "Cloning Voices",
+    "title": "Free AI Tools for Cloning Voices",
+    "categories": [
+      "Video & Audio"
+    ],
+    "keywords": [
+      "voice clon",
+      "clone voice",
+      "voice replica"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 10
+  },
+  {
+    "slug": "editing-photos",
+    "section": "free-by-job",
+    "keyword": "free ai tools for editing photos",
+    "intent": "task completion",
+    "audience": "Editing Photos",
+    "title": "Free AI Tools for Editing Photos",
+    "categories": [
+      "Image & Design"
+    ],
+    "keywords": [
+      "photo edit",
+      "image edit",
+      "edit photos",
+      "retouch"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 11
+  },
+  {
+    "slug": "building-landing-pages",
+    "section": "free-by-job",
+    "keyword": "free ai tools for building landing pages",
+    "intent": "task completion",
+    "audience": "Building Landing Pages",
+    "title": "Free AI Tools for Building Landing Pages",
+    "categories": [
+      "Marketing & SEO",
+      "Developer Tools",
+      "Image & Design"
+    ],
+    "keywords": [
+      "landing page"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 11
+  },
+  {
+    "slug": "creating-forms-and-surveys",
+    "section": "free-by-job",
+    "keyword": "free ai tools for creating forms and surveys",
+    "intent": "task completion",
+    "audience": "Creating Forms and Surveys",
+    "title": "Free AI Tools for Creating Forms and Surveys",
+    "categories": [
+      "Productivity",
+      "Marketing & SEO"
+    ],
+    "keywords": [
+      "form builder",
+      "survey",
+      "quiz builder",
+      "forms"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 12
+  },
+  {
+    "slug": "analyzing-spreadsheets",
+    "section": "free-by-job",
+    "keyword": "free ai tools for analyzing spreadsheets",
+    "intent": "task completion",
+    "audience": "Analyzing Spreadsheets",
+    "title": "Free AI Tools for Analyzing Spreadsheets",
+    "categories": [
+      "Productivity",
+      "Developer Tools",
+      "Research"
+    ],
+    "keywords": [
+      "spreadsheet",
+      "data analyst",
+      "data workspace",
+      "notebooks",
+      "csv"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 12
+  },
+  {
+    "slug": "debugging-code",
+    "section": "free-by-job",
+    "keyword": "free ai tools for debugging code",
+    "intent": "task completion",
+    "audience": "Debugging Code",
+    "title": "Free AI Tools for Debugging Code",
+    "categories": [
+      "Developer Tools"
+    ],
+    "keywords": [
+      "debug",
+      "error tracking",
+      "bug"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 13
+  },
+  {
+    "slug": "scheduling-social-media-posts",
+    "section": "free-by-job",
+    "keyword": "free ai tools for scheduling social media posts",
+    "intent": "task completion",
+    "audience": "Scheduling Social Media Posts",
+    "title": "Free AI Tools for Scheduling Social Media Posts",
+    "categories": [
+      "Marketing & SEO"
+    ],
+    "keywords": [
+      "social media schedul",
+      "schedule posts",
+      "social media management",
+      "scheduling"
+    ],
+    "count": 8,
+    "volume": null,
+    "evidence": "catalog categories and verified tool capabilities; search volume unknown, not measured",
+    "conflictCheck": "no existing job page with this slug",
+    "status": "prepared",
+    "publishOffsetDays": 13
   }
 ]
