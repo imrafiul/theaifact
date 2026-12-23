@@ -671,37 +671,37 @@
     "category": "Automation & Agents",
     "vendor": "Aera",
     "tagline": "A team of agents, built for you, that gets real work done in your own accounts.",
-    "freeShort": "Free plan with your own connected model (local or remote); hosted models and scheduled work need Pro",
-    "paidLabel": "Pro $20/mo",
-    "paidNum": 20,
+    "freeShort": "7-day free trial, no card; no free plan shown",
+    "paidLabel": "Bring your own AI $10/mo · Pro $20/mo",
+    "paidNum": 10,
     "commStatus": "na",
-    "commLabel": "The pricing page does not state commercial-use terms for the free plan.",
+    "commLabel": "The pricing page does not state commercial-use terms.",
     "cardRequired": false,
-    "hasFree": true,
-    "catchText": "The free plan only works with a model you connect yourself, so you need your own OpenAI-compatible endpoint or a local model, and hosted frontier models with vision sit behind Pro. Aera runs on your own computer, so scheduled work only runs while the computer is on and signed in. Workspaces, scheduled work and the Manager are Pro features, so the free plan is a tryout, not the full product.",
+    "hasFree": false,
+    "catchText": "There is no free plan shown, only a 7-day trial with no card. The $10 plan runs on an AI subscription you already pay for, and Pro at $20/mo adds hosted models, workspaces, scheduled work and the Manager. Aera runs on your own computer, so scheduled work only runs while the computer is on and signed in.",
     "bestFor": "Solo operators who want recurring jobs (email, reports, social posts, bookkeeping) handled on a schedule in their own accounts.",
     "officialUrl": "https://www.getaera.app/pricing",
-    "lastChecked": "2026-12-09",
-    "freeDetail": "The Aera free plan works with a model you connect yourself, local or remote, so you need your own OpenAI-compatible endpoint or a local model. It includes chat and browser work with your own model at no cost, running in your own signed-in browser, and your data stays on your computer with requests never passing through Aera servers. Hosted models and scheduled work need Pro. Aera runs on your own computer, so scheduled work only runs while the computer is on and signed in; when it comes back on, work that came due in the last 24 hours runs in one catch-up run.",
+    "lastChecked": "2026-12-23",
+    "freeDetail": "Aera offers a 7-day free trial with no card; the trial starts when you connect your AI subscription, and each account and computer gets one trial. No free plan is shown. The $10/mo plan lets you use an AI subscription you already pay for, or connect an OpenAI-compatible endpoint, local or remote, for chat and web page work. Manager, workspaces and scheduled work come with the paid plans, and Pro at $20/mo adds hosted models with a monthly allowance. Aera runs on your own computer, so scheduled work only runs while the computer is on and signed in.",
     "freePros": [
-      "Runs in your own signed-in browser, so no signing in site by site.",
-      "Your data stays on your computer and requests never pass through Aera servers.",
-      "Free plan includes chat and browser work with your own model at no cost."
+      "7-day trial with no card",
+      "Runs on your own computer in your own signed-in accounts",
+      "Works with an AI subscription you already pay for"
     ],
     "freeCons": [
-      "Free plan needs your own model endpoint, with no hosted models included.",
-      "Only works while your computer is on and signed in.",
-      "Scheduled work, workspaces and the Manager need Pro."
+      "No free plan shown, trial only",
+      "The $10 plan needs your own AI subscription or model endpoint",
+      "Only works while your computer is on and signed in"
     ],
     "paidPros": [
-      "Pro is $20/mo and adds hosted frontier models with vision.",
-      "Workspaces, scheduled work and the Manager are Pro features.",
-      "Scheduled work runs in your own accounts on a schedule."
+      "$10/mo plan uses your existing AI subscription, so you do not pay for AI twice.",
+      "Pro is $20/mo and adds hosted models, workspaces, scheduled work and the Manager.",
+      "Ultra is $200/mo with 11 times the usage included with Pro."
     ],
     "paidCons": [
-      "Free plan needs your own model endpoint, with no hosted models included.",
-      "Only works while your computer is on and signed in.",
-      "Scheduled work, workspaces and the Manager need Pro."
+      "No free plan shown, only a 7-day trial.",
+      "The $10 plan needs your own AI subscription or model endpoint.",
+      "Only works while your computer is on and signed in."
     ],
     "useCases": [
       "Handle recurring jobs such as email, reports, social posts and bookkeeping on a schedule.",
@@ -727,7 +727,7 @@
     ],
     "updates": [],
     "addedAt": "2026-12-04",
-    "website": null,
+    "website": "https://www.getaera.app",
     "logoUrl": null
   },
   {
@@ -2794,7 +2794,7 @@
     "catchText": "The free plan is genuinely usable, but AI features run on a shared credit balance (1 credit is 1 US cent) and the free allowance is only 300 credits a month on the first workspace, so heavy AI use means buying credit packs. Branding removal, lead capture, custom domains and longer videos are all paid, and Pro is priced per editor.",
     "bestFor": "SaaS marketing and sales teams that want prospects to try a guided, clickable version of their product on the website, in emails or in sales follow-ups without booking a call.",
     "officialUrl": "https://arcdemo.io/pricing",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-23",
     "freeDetail": "The ArcDemo free plan includes 5 demos, 5-minute videos, 2 chapters per demo, 7 days of analytics and one editor, with no credit card required. The first free workspace also gets 300 AI credits a month, and the first workspace starts with 14 days of Team, free, with no card. AI features run on a shared credit balance (1 credit is 1 US cent), and monthly credits lapse at month end. Readers (view-only members) are unlimited and free on every plan. ArcDemo branding stays on free demos, and lead capture, custom domains and exports need a paid plan; Pro is $29 per editor per month.",
     "freePros": [
       "Free plan includes 5 interactive demos with no card required.",
@@ -2840,7 +2840,7 @@
     ],
     "updates": [],
     "addedAt": "2026-12-04",
-    "website": null,
+    "website": "https://arcdemo.io",
     "logoUrl": null
   },
   {
@@ -3581,7 +3581,7 @@
     "catchText": "The free check asks only one model and gives no grade, and the full report is a one-off snapshot, not monitoring, with answers that vary run to run.",
     "bestFor": "Local businesses, cafes, salons, gyms and shops checking whether AI assistants recommend them.",
     "officialUrl": "https://autx.ai",
-    "lastChecked": "2026-12-03",
+    "lastChecked": "2026-12-23",
     "freeDetail": "The AUTX free check takes about a minute with no signup and no email. It asks 1 AI model 3 customer questions and shows whether each answer names your business, names it for your strengths, and which sites the answers cite. The free check gives no grade.",
     "freePros": [
       "Free check takes about a minute with no signup and no email.",
@@ -3622,7 +3622,7 @@
     ],
     "updates": [],
     "addedAt": "2026-12-03",
-    "website": null,
+    "website": "https://autx.ai",
     "logoUrl": null
   },
   {
@@ -4429,7 +4429,7 @@
     "catchText": "There is no free plan and the 3-day trial needs a card, so the first real cost is $97 a month per website. The cheaper $59 Starter plan exists but you can only reach it by starting on Ambition and downgrading from Settings. Each subscription covers one website, so multi-site owners pay per site, and AI visibility tracking and premium backlinks are extra add-ons.",
     "bestFor": "Shopify store owners and small teams who want SEO blog articles written and published daily without writing them by hand.",
     "officialUrl": "https://apps.shopify.com/blogseo",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-23",
     "freeDetail": "No free plan. A 3-day free trial needs a card, then Ambition is $97 a month per website. BlogSEO writes, publishes and builds backlinks on a schedule, and includes keyword research, images and an MCP server. The cheaper $59 Starter plan exists but you can only reach it by starting on Ambition and downgrading from Settings. AI visibility tracking and premium backlinks are extra add-ons. Pricing is stated on the vendor's official Shopify listing, with the vendor's own pricing page linked from it at blogseo.io.",
     "freePros": [
       "3-day free trial before paying",
@@ -4459,7 +4459,7 @@
     "alternatives": [],
     "updates": [],
     "addedAt": "2026-12-05",
-    "website": null,
+    "website": "https://blogseo.io",
     "logoUrl": null
   },
   {
@@ -7133,10 +7133,10 @@
     "commLabel": "Not stated",
     "cardRequired": false,
     "hasFree": false,
-    "catchText": "Free trial is one phone for 30 minutes and 100 MB traffic on Android 14 only; Android 12 to 17 needs a paid plan, with Android 17 at a higher per-minute rate; network traffic is billed per GB from $1.80 on top of minutes; a physical phone costs $69 for 30 days plus data at $2.50 per GB.",
+    "catchText": "Free trial is one phone for 30 minutes and 100 MB traffic on Android 14 only; Android 12 to 17 needs a paid plan, with Android 17 at a higher per-minute rate; network traffic is billed per GB from $1.80 on top of minutes; a physical phone costs $79 for 30 days plus data at $2.50 per GB.",
     "bestFor": "Developers and AI agent builders who need real Android phones in the browser for testing, automation and QA.",
     "officialUrl": "https://clousd.com/pricing/",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-23",
     "freeDetail": "Clousd gives 30 free minutes and 100 MB traffic on one cloud phone with no card needed, on Android 14 only. A real Android phone is ready in about a minute, controlled by touch and keyboard in the browser. A stopped phone costs nothing and nothing on it is lost when minutes run out. Paid use is pay as you go at $0.004 per minute for Android 12-16 and $0.006 per minute for Android 17: a phone running one hour a day at the standard rate costs about $7.20 for 30 days, and one that never stops costs $0.80 a day, $24.00 for 30 days.",
     "freePros": [
       "30 free trial minutes and 100 MB traffic with no card needed.",
@@ -7166,7 +7166,7 @@
     "alternatives": [],
     "updates": [],
     "addedAt": "2026-12-03",
-    "website": null,
+    "website": "https://clousd.com",
     "logoUrl": null
   },
   {
@@ -11688,7 +11688,7 @@
     "catchText": "Editing AI-tailored resumes and letters is a paid extra, free covers one resume, 10 tailored vacancies and 15 AI cover letters a month, and no paid prices are published on the page.",
     "bestFor": "Job seekers tailoring a resume and cover letter to each vacancy.",
     "officialUrl": "https://fayna.ai/pricing",
-    "lastChecked": "2026-12-03",
+    "lastChecked": "2026-12-23",
     "freeDetail": "Fayna free covers one resume with unlimited editing, 10 tailored vacancies and 15 AI cover letters a month (3 high quality plus 12 drafts), plus the application tracker. All 115 resume designs and 121 letter designs are free, with PDF download of both resume versions, ATS and Human, with no watermark and no time limit. There is no card, no trial and no auto-upgrade. Fayna keeps your facts and changes only the wording for that job, not your jobs, dates or schools. Editing AI-tailored resumes and letters is a paid extra, and no paid prices are published on the page.",
     "freePros": [
       "All 115 resume designs and 121 letter designs are free.",
@@ -11729,7 +11729,7 @@
     ],
     "updates": [],
     "addedAt": "2026-12-03",
-    "website": null,
+    "website": "https://fayna.ai",
     "logoUrl": null
   },
   {
@@ -13954,7 +13954,7 @@
     "catchText": "Your AI subscription is separate, so you still pay your model provider; credits and fact capacity are separate limits, and credit packs do not raise the fact limit; the free plan allows only 1 active AI connection per user and 2 owned collections.",
     "bestFor": "Developers building AI agents that need shared, governed memory across tools and teammates.",
     "officialUrl": "https://gominddb.ai/en/pricing",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-23",
     "freeDetail": "Developer plan, free, with 1,000 monthly credits and 1,000 stored facts. The free Developer plan includes MCP, SDKs and REST API access, shared context lets any AI assistant and teammate use the same governed memory, and credit packs can be bought on any plan, including free, without changing subscription. The free plan allows only 1 active AI connection per user and 2 owned collections, and credits and fact capacity are separate limits, so credit packs do not raise the fact limit. Starter is $29 a month. Your AI subscription is separate, so you still pay your model provider.",
     "freePros": [
       "Free Developer plan includes MCP, SDKs and REST API access",
@@ -13990,7 +13990,7 @@
     ],
     "updates": [],
     "addedAt": "2026-12-05",
-    "website": null,
+    "website": "https://gominddb.ai",
     "logoUrl": null
   },
   {
@@ -15313,7 +15313,7 @@
     "catchText": "The free allowance is 7 holrs one time, not a recurring free plan. Starter is $9.99 a month for 30 holrs. Every holr is AI written and spoken, so it may be wrong, incomplete or out of date, and holr does not provide professional advice.",
     "bestFor": "A person in the US who wants short, personal, spoken daily nudges, reminders or learning moments delivered by text or email on a schedule they choose, or who wants to gift such messages to one person.",
     "officialUrl": "https://holr.ai/plans",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-23",
     "freeDetail": "holr offers 7 free holrs one time, with no card needed, and they never expire. Starter is $9.99 a month for 30 holrs, stated as 33 cents per holr, and Plus is $23.99 a month for 100 holrs. One-time holrs can also be bought at 40 cents each and never expire.",
     "freePros": [
       "Simple pricing idea, one holr equals one message, and every plan includes every track.",
@@ -15354,7 +15354,7 @@
     ],
     "updates": [],
     "addedAt": "2026-12-04",
-    "website": null,
+    "website": "https://holr.ai",
     "logoUrl": null
   },
   {
@@ -19330,7 +19330,7 @@
     "catchText": "One credit covers one key translated to one language, so costs scale fast with each added language. Extra credits cost $19 per 500-credit pack, and the free tier is limited to 1 project and 250 credits a month.",
     "bestFor": "Development teams localizing apps through GitHub pull requests.",
     "officialUrl": "https://localhero.ai/pricing",
-    "lastChecked": "2026-12-03",
+    "lastChecked": "2026-12-23",
     "freeDetail": "Localhero.ai offers a 30-day free trial with full access and no credit card required, plus a free tier of 250 credits a month on 1 project for open-source and side projects. Translations run inside pull requests through GitHub Actions or the CLI.",
     "freePros": [
       "30-day free trial with full access and no credit card required.",
@@ -19376,7 +19376,7 @@
     ],
     "updates": [],
     "addedAt": "2026-12-03",
-    "website": null,
+    "website": "https://localhero.ai",
     "logoUrl": null
   },
   {
@@ -19495,7 +19495,7 @@
     "vendor": "Lokalise, Inc.",
     "tagline": "Translation management platform for localising apps, websites, and games.",
     "freeShort": "No free plan, 14 day trial only, no card",
-    "paidLabel": "Explorer $169/mo",
+    "paidLabel": "Explorer $169/mo billed monthly ($149/mo billed yearly)",
     "paidNum": 169,
     "commStatus": "na",
     "commLabel": "No free plan, so free commercial use does not apply",
@@ -19504,7 +19504,7 @@
     "catchText": "Explorer is $149 per month on the yearly toggle shown live, and $169 per month on monthly billing per secondary sources, so confirm the billing toggle at checkout. Entry price is high for small teams, and multi product workflows need Advanced at $1,049 per month billed yearly. Verified on the official pricing page in part on 29 Nov 2026.",
     "bestFor": "Product teams shipping apps in many languages",
     "officialUrl": "https://lokalise.com/pricing/",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-17",
     "freeDetail": "There is no free plan. All plans come with a free 14 day trial, no credit card required. Older Free, Essential, and Pro plans were removed on Oct 31, 2026, per secondary sources. The current entry plan is Explorer.",
     "freePros": [
       "14 day trial with no card required",
@@ -20691,7 +20691,7 @@
     "catchText": "The 20 free credits are a one-time grant, not monthly. Paid credits expire at the end of each monthly period, annual plans are paid upfront with credits released monthly, and purchases and renewals are non-refundable except where required by law.",
     "bestFor": "First campaigns and occasional creative work using multiple AI video and image models in one place.",
     "officialUrl": "https://mareel.ai/pricing",
-    "lastChecked": "2026-12-03",
+    "lastChecked": "2026-12-23",
     "freeDetail": "Mareel AI gives 20 free credits once on account creation to try the platform. The 20 free credits are a one-time grant, not monthly, and they are valid for 10 years. Failed generations return their reserved credits. Paid plans start at Starter with 300 credits per month for $15/mo.",
     "freePros": [
       "20 free credits on account creation to try the platform.",
@@ -20737,7 +20737,7 @@
     ],
     "updates": [],
     "addedAt": "2026-12-03",
-    "website": null,
+    "website": "https://mareel.ai",
     "logoUrl": null
   },
   {
@@ -21812,7 +21812,7 @@
     "catchText": "There is no free plan and no free preview, so the first full video costs $6.99 before you can judge the quality. Each credit buys one 6-second 720p clip. Templates include staged scenes such as a prop-gun Car Shootout trend, so check whether a trend fits your brand before using it.",
     "bestFor": "Creators who want to jump on viral TikTok video trends quickly.",
     "officialUrl": "https://mimiczip.com/car-shootout",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-23",
     "freeDetail": "There is no free plan and no free preview, so the first full video costs $6.99 before you can judge the quality. Each credit buys one 6-second 720p clip. Credits are sold as one-time packs from $6.99, credits never expire, and generated videos carry no watermark.",
     "freePros": [
       "No subscription, credits never expire.",
@@ -21858,7 +21858,7 @@
     ],
     "updates": [],
     "addedAt": "2026-12-04",
-    "website": null,
+    "website": "https://mimiczip.com",
     "logoUrl": null
   },
   {
@@ -22246,7 +22246,7 @@
     "vendor": "Butterfly Effect Pte. Ltd.",
     "tagline": "All in one AI assistant in the browser sidebar, using GPT, Claude and Gemini models for chat, summaries, writing and translation.",
     "freeShort": "Free, 40 basic queries a day",
-    "paidLabel": "Pro $9.90/mo",
+    "paidLabel": "Pro $9.90/mo ($8.30/mo billed yearly)",
     "paidNum": 9.9,
     "commStatus": "no",
     "commLabel": "No, the official FAQ says Monica accounts are for personal use only",
@@ -22255,7 +22255,7 @@
     "catchText": "The official pricing page text did not show plan prices in the 29 Nov 2026 check, so the Pro price is secondary-confirmed from dated reads of monica.im/pricing in Oct and Nov 2026. Other secondary reads say paid plans are annual only, so verify at checkout whether $9.90 monthly billing is actually offered. Pro is capped at 200 advanced model queries a month, with separate Advanced Credits for heavier features.",
     "bestFor": "Browser sidebar chat and summaries across several models",
     "officialUrl": "https://monica.im/pricing",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-17",
     "freeDetail": "The Free plan costs $0 and gives 40 basic model queries per day, resetting at 00:00 UTC, with basic writing, translation and summaries, plus limited trials of image and video generation, ChatPDF and the AI Agent, on up to 3 login devices. Advanced models are trial only, with no published trial count.",
     "freePros": [
       "Free daily allowance is enough to test the sidebar on real pages",
@@ -30725,7 +30725,7 @@
     "catchText": "Free Starter is capped at 25 files a month, 750 MB storage and 500 API requests a month. Agents stay read-only until an organisation admin allows full access, and restricted vaults need a fresh second factor. Prices are in EUR excluding VAT.",
     "bestFor": "Regulated teams that want AI assistants to work with sealed, auditable data without giving agents more access than the user has.",
     "officialUrl": "https://rootkey.ai/platform/pricing",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-23",
     "freeDetail": "Starter free: 25 files a month, 750 MB storage, 500 API requests a month, 1 vault, with no card needed. Agents act as the user and never exceed the user's access, and every change keeps a cryptographic proof and audit trail. Agents stay read-only until an organisation admin allows full access, and restricted vaults need a fresh second factor. Prices are in EUR excluding VAT. Pro is EUR 199 a month excluding VAT.",
     "freePros": [
       "Free Starter plan with no card and no commitment",
@@ -30765,7 +30765,7 @@
     ],
     "updates": [],
     "addedAt": "2026-12-06",
-    "website": null,
+    "website": "https://rootkey.ai",
     "logoUrl": null
   },
   {
@@ -34594,11 +34594,11 @@
     "commLabel": "Commercial use is not stated on the official page.",
     "cardRequired": false,
     "hasFree": true,
-    "catchText": "AI Credits are a starting balance that never expires, with more bought as needed. Scheduling from AI agents and API access are Business plan only, and Business pricing is custom. An Instagram Business or Creator account with a connected Facebook Page is required.",
+    "catchText": "AI Credits are a starting balance that never expires, with more bought as needed. Scheduling from AI agents and API access are on Pro and Business, and Business pricing is custom. An Instagram Business or Creator account with a connected Facebook Page is required.",
     "bestFor": "Brands and social teams that want Instagram Stories auto-published on schedule without phone reminders.",
     "officialUrl": "https://storylink.pro",
-    "lastChecked": "2026-12-09",
-    "freeDetail": "Free $0/mo: 3 IG accounts, 10 scheduled per day, 10 AI Credits to start, 1 GB media storage, no card. AI Credits are a starting balance that never expires, with more bought as needed. Scheduling from AI agents and API access are Business plan only, and Business pricing is custom. An Instagram Business or Creator account with a connected Facebook Page is required. Pro is $190 a year and covers 15 IG accounts and 100 scheduled per day.",
+    "lastChecked": "2026-12-23",
+    "freeDetail": "Free $0/mo: 3 IG accounts, 10 scheduled per day, 10 AI Credits to start, 1 GB media storage, no card. AI Credits are a starting balance that never expires, with more bought as needed. Scheduling from AI agents and API access are on Pro and Business, and Business pricing is custom. An Instagram Business or Creator account with a connected Facebook Page is required. Pro is $190 a year and covers 15 IG accounts and 100 scheduled per day.",
     "freePros": [
       "Free forever plan with 3 IG accounts and no card",
       "True auto-publish via the official IG Business API",
@@ -34607,7 +34607,7 @@
     "freeCons": [
       "Only 10 scheduled posts per day free",
       "Ad creation and reports need Pro",
-      "Agent scheduling is Business only"
+      "Agent scheduling and API access need Pro or Business"
     ],
     "paidPros": [
       "Pro covers 15 IG accounts and 100 scheduled per day",
@@ -34642,7 +34642,7 @@
     ],
     "updates": [],
     "addedAt": "2026-12-07",
-    "website": null,
+    "website": "https://storylink.pro",
     "logoUrl": null
   },
   {
@@ -38054,35 +38054,35 @@
     "category": "Marketing & SEO",
     "vendor": "uscale",
     "tagline": "AI employee named Gia that handles calls, messages, reviews and marketing for local service businesses.",
-    "freeShort": "Free scan of your business with no account, then 3 days free on any plan; no free plan",
+    "freeShort": "Free scan of your business with no account, then start free with 50 credits, no card; no free plan",
     "paidLabel": "$29.99/mo",
     "paidNum": 29.99,
     "commStatus": "na",
     "commLabel": "Commercial use is not stated on the pages read; this is a business tool for local businesses.",
     "cardRequired": false,
     "hasFree": false,
-    "catchText": "There is no free plan, only a free business scan and 3 days free on a paid plan. Plans are monthly credit allowances, and the credit cost of each job is shown before it runs, so real monthly spend is hard to predict in advance. It is built for local service businesses, not for online or enterprise teams.",
+    "catchText": "There is no free plan, only a free business scan and a free start with 50 credits, no card needed. Plans are monthly credit allowances, and the credit cost of each job is shown before it runs, so real monthly spend is hard to predict in advance. It is built for local service businesses, not for online or enterprise teams.",
     "bestFor": "Local service businesses such as plumbers, HVAC firms, cleaners and auto repair shops that miss calls and reviews after hours.",
     "officialUrl": "https://app.uscale.ai/auto-repair-marketing",
-    "lastChecked": "2026-12-09",
-    "freeDetail": "No free plan. A free scan of your business needs no account, and every plan starts with 3 days free. Gia, the AI employee, handles calls, messages, reviews and marketing for local service businesses, and the owner reviews and approves work before anything goes out. Plans are $29.99, $99.99 and $299.99 a month, each a monthly allowance of credits, and the credit cost of each job is shown before it runs.",
+    "lastChecked": "2026-12-23",
+    "freeDetail": "No free plan. A free scan of your business needs no account, and you can start free with 50 credits, no card needed. Gia, the AI employee, handles calls, messages, reviews and marketing for local service businesses, and the owner reviews and approves work before anything goes out. Plans are $29.99, $99.99 and $299.99 a month, each a monthly allowance of credits, and the credit cost of each job is shown before it runs.",
     "freePros": [
       "Free business scan with no account needed",
-      "3 days free on any plan",
+      "Start free with 50 credits, no card needed",
       "Owner reviews and approves work before anything goes out"
     ],
     "freeCons": [
-      "No free plan beyond the scan and 3-day trial",
+      "No free plan beyond the scan and 50 free credits",
       "Credit-based pricing makes monthly costs unpredictable",
       "Built for local service businesses only"
     ],
     "paidPros": [
       "Plans start at $29.99/mo, each a monthly allowance of credits.",
-      "3 days free on any plan, plus a free business scan with no account.",
+      "Start free with 50 credits, plus a free business scan with no account.",
       "Owner reviews and approves work before anything goes out."
     ],
     "paidCons": [
-      "No free plan beyond the scan and 3-day trial.",
+      "No free plan beyond the scan and 50 free credits.",
       "Credit-based pricing makes monthly costs unpredictable.",
       "Built for local service businesses only."
     ],
@@ -38094,7 +38094,7 @@
     "alternatives": [],
     "updates": [],
     "addedAt": "2026-12-05",
-    "website": null,
+    "website": "https://app.uscale.ai",
     "logoUrl": null
   },
   {
@@ -39836,7 +39836,7 @@
     "catchText": "Only the first chart is free, so everything after that needs Wick Pro. Weekly billing at $8.99 is the most expensive way to pay over time; longer plans are listed at $19.99 a month, $29.99 every 6 months and $44.99 a year.",
     "bestFor": "Traders who want a quick AI read on a chart before making a decision.",
     "officialUrl": "https://apps.apple.com/us/app/wick-ai-trading-chart-analysis/id6794272531",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-23",
     "freeDetail": "The first chart is free; after that Wick Pro is required, starting at $8.99 a week. The App Store listing also shows Wick Pro at $19.99 a month, $29.99 every 6 months and $44.99 a year in in-app purchases. Weekly billing is the most expensive way to pay over time.",
     "freePros": [
       "First chart is free.",
@@ -39882,7 +39882,7 @@
     ],
     "updates": [],
     "addedAt": "2026-12-04",
-    "website": null,
+    "website": "https://wickapp.io",
     "logoUrl": null
   },
   {
@@ -41317,7 +41317,7 @@
     "catchText": "Zeniscan is in early access, and the 20 percent off first payment offer ends 10 Jan 2027. Starter is yearly billing only at $313 a year, while Growth ($853 a year) and Pro ($1,199 a year) also offer monthly billing. The free plan shows only the top 5 accessibility issues and top 3 AI readiness fixes, with a teaser PDF, while the full report, live inspector and signed scan records need a paid plan. Zeniscan is an automated scan, not legal advice or a compliance guarantee.",
     "bestFor": "Site owners and ecommerce teams who want a plain-English accessibility risk report and to know whether ChatGPT and shopping agents can use their site.",
     "officialUrl": "https://www.zeniscan.net/pricing",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-16",
     "freeDetail": "Free: 30 pages per scan, up to 3 free scans per site, no card and no sign-up. The free result shows only the top 5 accessibility issues and top 3 AI readiness fixes, with a teaser PDF. The full report, live inspector and signed scan records need a paid plan. Starter is $313 a year, billed yearly only, while Growth ($853 a year) and Pro ($1,199 a year) also offer monthly billing.",
     "freePros": [
       "Free scan needs no card and no sign-up, and covers 30 pages",
@@ -41363,7 +41363,7 @@
     ],
     "updates": [],
     "addedAt": "2026-12-05",
-    "website": null,
+    "website": "https://www.zeniscan.net",
     "logoUrl": null
   },
   {
