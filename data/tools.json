@@ -78278,5 +78278,3055 @@
   "addedAt": "2026-12-23",
   "website": "https://www.oneupapp.io",
   "logoUrl": null
+ },
+ {
+  "slug": "wakelet",
+  "name": "Wakelet",
+  "category": "Research",
+  "vendor": "Wakelet",
+  "tagline": "Content curation platform for saving, organising and sharing links, files, videos and notes in visual collections.",
+  "freeShort": "Starter free: 3 collections, 250 items",
+  "paidLabel": "Pro $11.99/mo or $89.99/yr",
+  "paidNum": 7.5,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free Starter caps you at 3 created and 3 published collections and 250 items. Unlimited collections and items, video upload and Wakelet AI need Pro. Group is $119.99 per seat per year with a 2 seat minimum, and Enterprise is quote based.",
+  "bestFor": "Curating research, reading lists and portfolios into shareable visual collections",
+  "officialUrl": "https://landing.wakelet.com/pricing",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "Starter is free with up to 3 created collections, 3 published collections, unlimited joined collections and up to 250 items. Wakelet states no trial clock and no credit card to start free.",
+  "freePros": [
+   "Join unlimited collections even on the free Starter plan",
+   "250 items is enough to test curation for one topic or class"
+  ],
+  "freeCons": [
+   "Only 3 created and published collections on free",
+   "Video recording and upload and Wakelet AI are Pro features"
+  ],
+  "paidPros": [
+   "Pro removes collection and item limits and adds video, carousels and AI",
+   "Yearly Pro at $89.99 is about $7.50 a month"
+  ],
+  "paidCons": [
+   "Group and Enterprise pricing jumps to per seat or quote based",
+   "Education Group is priced per teacher and student bundle, not per individual"
+  ],
+  "useCases": [
+   "Building a research reading list to share",
+   "Student portfolios and classroom resource collections",
+   "Team knowledge collections with shared workspaces"
+  ],
+  "alternatives": [
+   {
+    "slug": "raindrop-io",
+    "name": "Raindrop.io",
+    "category": "Productivity"
+   },
+   {
+    "slug": "instapaper",
+    "name": "Instapaper",
+    "category": "Research"
+   },
+   {
+    "slug": "readwise",
+    "name": "Readwise",
+    "category": "Research"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://wakelet.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "padlet",
+  "name": "Padlet",
+  "category": "Productivity",
+  "vendor": "Padlet",
+  "tagline": "Visual collaboration boards where people post text, images, video, audio and links on shared walls and canvases.",
+  "freeShort": "Free: 3 padlets, 20MB uploads, no card",
+  "paidLabel": "Platinum $15/mo or $120/yr",
+  "paidNum": 10,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free stops at 3 padlets with 20MB uploads and short recordings. Platinum removes the padlet limit at $15 a month or $120 a year. Classroom is $160 a year for 2 teachers, and School and District is custom pricing.",
+  "bestFor": "Classroom boards, brainstorms and shared visual walls that anyone can post to",
+  "officialUrl": "https://padlet.com/site/education",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "Free is $0 with no credit card required: 3 padlets, 20MB file uploads, 2 minute video recordings and 5 minute audio recordings.",
+  "freePros": [
+   "No credit card required and real time collaboration included",
+   "All board formats work on the free plan"
+  ],
+  "freeCons": [
+   "Hard cap of 3 padlets on free",
+   "20MB upload limit and short video and audio recordings"
+  ],
+  "paidPros": [
+   "Platinum gives unlimited padlets and 500MB uploads with API access",
+   "Classroom adds student accounts, roles, analytics and safety tools"
+  ],
+  "paidCons": [
+   "Platinum at $15 a month is steep for a single board tool",
+   "School and District pricing is custom, not published"
+  ],
+  "useCases": [
+   "Classroom exit tickets and gallery walks",
+   "Team brainstorm walls and mood boards",
+   "Collecting student work in one shared board"
+  ],
+  "alternatives": [
+   {
+    "slug": "miro",
+    "name": "Miro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "mural",
+    "name": "Mural",
+    "category": "Productivity"
+   },
+   {
+    "slug": "whimsical",
+    "name": "Whimsical",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://padlet.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "lucidspark",
+  "name": "Lucidspark",
+  "category": "Productivity",
+  "vendor": "Lucid",
+  "tagline": "Virtual whiteboard in the Lucid suite for brainstorming, workshops and planning, with facilitator tools on paid plans.",
+  "freeShort": "Free: 3 editable boards, no card",
+  "paidLabel": "Individual $9/mo billed yearly; Team $10/user/mo billed yearly",
+  "paidNum": 9,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free allows only 3 editable boards. Individual and Team prices shown are per month when billed yearly. Voting, timer, guest collaborators and facilitator tools need Team, and Enterprise is contact sales. The 7 day trial needs payment information at sign up.",
+  "bestFor": "Facilitated workshops and brainstorming that later connect to Lucidchart diagrams",
+  "officialUrl": "https://lucid.app/pricing/lucidspark",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "Free is $0 with no credit card required: 3 editable Lucidspark boards, unlimited shapes per board, freehand drawing, emoji reactions, commenting, basic Visual Activities, Lucid AI and presentation mode.",
+  "freePros": [
+   "No credit card required and unlimited shapes per board",
+   "Lucid AI and basic Visual Activities are included free"
+  ],
+  "freeCons": [
+   "Only 3 editable boards on free",
+   "Voting, timer and guest collaborators need the Team plan"
+  ],
+  "paidPros": [
+   "Individual unlocks unlimited editable boards and premium Visual Activities",
+   "Team adds facilitator tools, voting, timer and guest collaborators"
+  ],
+  "paidCons": [
+   "Headline prices require yearly billing",
+   "Enterprise features such as SAML and breakout boards are quote based"
+  ],
+  "useCases": [
+   "Remote brainstorming and retrospective boards",
+   "Workshop facilitation with voting and timers",
+   "Planning sessions that feed into formal diagrams"
+  ],
+  "alternatives": [
+   {
+    "slug": "miro",
+    "name": "Miro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "mural",
+    "name": "Mural",
+    "category": "Productivity"
+   },
+   {
+    "slug": "excalidraw",
+    "name": "Excalidraw",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://lucid.co",
+  "logoUrl": null
+ },
+ {
+  "slug": "figjam",
+  "name": "FigJam",
+  "category": "Image & Design",
+  "vendor": "Figma",
+  "tagline": "Online whiteboard from Figma for brainstorming, diagramming and workshops, sold through Figma seat plans rather than standalone.",
+  "freeShort": "Starter free: 3 FigJam files in a team",
+  "paidLabel": "Professional Collab seat $3/mo billed annually",
+  "paidNum": 3,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "FigJam has no standalone price. It is included in Figma plans: Starter is free with 3 FigJam files in a team, and the cheapest paid seat with FigJam editing is the Professional Collab seat at $3 a month on annual billing. Full seats are $16 a month on the same billing.",
+  "bestFor": "Design teams already in Figma who want whiteboards beside their design files",
+  "officialUrl": "https://www.figma.com/professional?billing=annual",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "The free Starter plan includes FigJam access, with a team limited to 3 FigJam files. Figma describes FigJam as free forever with unlimited collaborators in three editable files on its whiteboard page.",
+  "freePros": [
+   "Free Starter includes FigJam with unlimited collaborators in 3 files",
+   "Sits beside Figma Design files for design teams"
+  ],
+  "freeCons": [
+   "Only 3 FigJam files in a Starter team",
+   "Paid access is bundled into Figma seat pricing, not sold alone"
+  ],
+  "paidPros": [
+   "Collab seat at $3 a month annually is a cheap way to get unlimited FigJam files",
+   "Professional adds FigJam voting and advanced diagramming"
+  ],
+  "paidCons": [
+   "Seat pricing confuses buyers who only want a whiteboard",
+   "Organisation and Enterprise Collab seats cost $5 a month billed annually"
+  ],
+  "useCases": [
+   "Design critiques and brainstorms next to Figma files",
+   "Team workshops, retros and planning boards",
+   "Diagramming and flow mapping in a shared canvas"
+  ],
+  "alternatives": [
+   {
+    "slug": "miro",
+    "name": "Miro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "excalidraw",
+    "name": "Excalidraw",
+    "category": "Productivity"
+   },
+   {
+    "slug": "whimsical",
+    "name": "Whimsical",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.figma.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "diagrams-net",
+  "name": "diagrams.net",
+  "category": "Developer Tools",
+  "vendor": "draw.io Ltd",
+  "tagline": "Free diagram editor, also called draw.io, for flowcharts, UML, network and architecture diagrams in the browser or on desktop.",
+  "freeShort": "Free, no account needed",
+  "paidLabel": "Free only for the editor; no paid editor tier stated",
+  "paidNum": 0,
+  "commStatus": "yes",
+  "commLabel": "Official terms grant a free licence to use the applications for personal or business purposes; editor source is Apache 2.0",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "The editor is free with no account, and diagrams are stored where you choose rather than on draw.io servers. Paid Atlassian integrations exist separately, so Confluence and Jira use is a different purchase from the free editor.",
+  "bestFor": "Technical diagrams and flowcharts without an account, subscription or file lock in",
+  "officialUrl": "https://www.drawio.com/trust/terms-of-use/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "draw.io states the editor is free diagramming software in the browser at app.diagrams.net and as a desktop app, with no sign up needed and diagrams stored on your device or chosen storage. The editor source code is Apache 2.0 licensed.",
+  "freePros": [
+   "No account, no card and no diagram count limit stated",
+   "Files stay in storage you choose, and source is Apache 2.0"
+  ],
+  "freeCons": [
+   "No built in account based collaboration like paid whiteboards",
+   "Atlassian Confluence and Jira integrations are separate paid apps"
+  ],
+  "paidPros": [
+   "No paid tier is needed to unlock editor features",
+   "Self hosting is possible from the open source code"
+  ],
+  "paidCons": [
+   "Support is not guaranteed for the free applications under the terms",
+   "Enterprise integration needs are sold separately"
+  ],
+  "useCases": [
+   "Flowcharts, UML and network diagrams",
+   "Cloud architecture diagrams for documentation",
+   "Org charts and process maps saved as editable files"
+  ],
+  "alternatives": [
+   {
+    "slug": "lucidchart",
+    "name": "Lucidchart",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "excalidraw",
+    "name": "Excalidraw",
+    "category": "Productivity"
+   },
+   {
+    "slug": "whimsical",
+    "name": "Whimsical",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.drawio.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "mindnode",
+  "name": "MindNode",
+  "category": "Productivity",
+  "vendor": "MindNode",
+  "tagline": "Native mind mapping and outlining app for Apple platforms, with a free editor, a Plus subscription and a one time purchase option.",
+  "freeShort": "Free editor with basic editing tools",
+  "paidLabel": "Plus $2.99/mo or $24.99/yr; One $70 one time",
+  "paidNum": 2.08,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "MindNode is Apple platforms only. The free editor covers basic editing, while premium features need Plus at $2.99 a month or $24.99 a year, or MindNode One at $70 one time. Publish on Web and Family Sharing are Plus only, not in One.",
+  "bestFor": "Apple users who want a clean native mind mapper across Mac, iPhone, iPad and Vision Pro",
+  "officialUrl": "https://www.mindnode.com/download",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "The free version can create and edit documents, use basic editing tools, join shared documents and import or export supported formats. No subscription is needed to get started.",
+  "freePros": [
+   "Free editor allows creating and editing, not just viewing",
+   "Import, export and joining shared documents work free"
+  ],
+  "freeCons": [
+   "Premium features and online services need Plus or One",
+   "No Windows, Android or web editor"
+  ],
+  "paidPros": [
+   "Plus at $24.99 a year is cheap and covers every Apple device",
+   "One at $70 avoids a subscription for premium features"
+  ],
+  "paidCons": [
+   "Publish on Web and Family Sharing stay Plus only",
+   "Plus trial converts to a paid subscription if not cancelled"
+  ],
+  "useCases": [
+   "Brainstorming and outlining on Mac and iPad",
+   "Study notes and project planning maps",
+   "Presenting ideas from a mind map"
+  ],
+  "alternatives": [
+   {
+    "slug": "whimsical",
+    "name": "Whimsical",
+    "category": "Productivity"
+   },
+   {
+    "slug": "miro",
+    "name": "Miro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.mindnode.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "coggle",
+  "name": "Coggle",
+  "category": "Productivity",
+  "vendor": "CoggleIt Limited",
+  "tagline": "Simple collaborative mind mapping in the browser, with unlimited public diagrams free and private diagrams on the Awesome plan.",
+  "freeShort": "Free forever: 3 private diagrams, unlimited public",
+  "paidLabel": "Awesome $5/mo; Organisation $8/member/mo",
+  "paidNum": 5,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free is generous but private diagrams stop at 3, while public diagrams are unlimited. Unlimited private diagrams, flowchart shapes and link based collaboration need Awesome at $5 a month. Organisation adds SAML and admin controls at $8 per member per month.",
+  "bestFor": "Fast shared mind maps and notes where public or link sharing is acceptable",
+  "officialUrl": "https://coggle.it/home#pricing",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "Free Forever is $0 with 3 private diagrams, unlimited public diagrams, real time collaboration, unlimited image uploads, full change history and PDF, image, .mm, text, Visio and PowerPoint export. Coggle states no time limit and no card required for free.",
+  "freePros": [
+   "Unlimited public diagrams and real time collaboration free",
+   "Exports including PDF, Visio and PowerPoint are free"
+  ],
+  "freeCons": [
+   "Only 3 private diagrams on free",
+   "Flowchart shapes and link collaboration need Awesome"
+  ],
+  "paidPros": [
+   "Awesome at $5 a month unlocks unlimited private diagrams",
+   "Organisation adds SAML single sign on and consolidated billing"
+  ],
+  "paidCons": [
+   "No annual discount is stated on the pricing section checked",
+   "Site licences and custom pricing require contacting enterprise sales"
+  ],
+  "useCases": [
+   "Collaborative brainstorming and study maps",
+   "Flowcharts and process notes",
+   "Sharing diagrams by link or QR code"
+  ],
+  "alternatives": [
+   {
+    "slug": "whimsical",
+    "name": "Whimsical",
+    "category": "Productivity"
+   },
+   {
+    "slug": "miro",
+    "name": "Miro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "excalidraw",
+    "name": "Excalidraw",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://coggle.it",
+  "logoUrl": null
+ },
+ {
+  "slug": "scrintal",
+  "name": "Scrintal",
+  "category": "Research",
+  "vendor": "Scrintal Labs AB",
+  "tagline": "Visual note taking and personal knowledge tool combining docs, boards, bidirectional links and a knowledge graph.",
+  "freeShort": "No free plan stated on official pages checked",
+  "paidLabel": "Pro $9/mo billed annually ($108/yr)",
+  "paidNum": 9,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "There is no free plan. The single Pro plan is $9 a month billed annually, $108 a year, so you commit to a year to use it. Official terms mention a free trial process, but no permanent free tier is offered.",
+  "bestFor": "Researchers and visual thinkers who want notes and boards in one archive",
+  "officialUrl": "https://scrintal.com/pricing",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "Scrintal states plainly that there is no free plan. Pro includes unlimited docs and boards, unlimited file uploads, real time collaboration, priority support and community calls.",
+  "freePros": [
+   "One simple plan with every feature included",
+   "Unlimited docs, boards and file uploads on Pro"
+  ],
+  "freeCons": [
+   "No permanent free plan to evaluate long term",
+   "Annual billing is the stated way to pay"
+  ],
+  "paidPros": [
+   "Visual boards plus networked notes in a single archive",
+   "Real time collaboration is included in the one plan"
+  ],
+  "paidCons": [
+   "$108 a year is a real commitment with no free tier",
+   "No cheaper personal tier is listed"
+  ],
+  "useCases": [
+   "Literature reviews and research synthesis",
+   "Visual planning on boards linked to notes",
+   "Building a personal knowledge graph"
+  ],
+  "alternatives": [
+   {
+    "slug": "heptabase",
+    "name": "Heptabase",
+    "category": "Productivity"
+   },
+   {
+    "slug": "capacities",
+    "name": "Capacities",
+    "category": "Productivity"
+   },
+   {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://scrintal.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "anytype",
+  "name": "Anytype",
+  "category": "Productivity",
+  "vendor": "Any Association",
+  "tagline": "Local first workspace for notes, projects and collaboration, with private and shared channels and paid remote storage tiers.",
+  "freeShort": "Free: 100MB remote storage, 10 shared channels",
+  "paidLabel": "Plus $4/mo shown; yearly billing 20% less stated",
+  "paidNum": 3.2,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free remote storage is only 100MB and shared channels stop at 10, though private channels are unlimited. Plus, Pro and Ultra mainly raise remote storage to 1GB, 10GB and 100GB. The pricing page shows Monthly and Yearly minus 20 percent options, so check the toggle at checkout.",
+  "bestFor": "Privacy minded users who want a local first Notion style workspace with peer to peer sync",
+  "officialUrl": "https://anytype.io/pricing",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "Free includes 100MB of remote storage, 10 shared channels and unlimited private channels. Anytype has stated local only use remains free with no local storage restriction.",
+  "freePros": [
+   "Unlimited private channels and free local use",
+   "10 shared channels are included free"
+  ],
+  "freeCons": [
+   "Only 100MB of remote storage on free",
+   "Shorter ANY ID names are reserved for paid tiers"
+  ],
+  "paidPros": [
+   "Plus raises remote storage to 1GB and unlimited shared channels",
+   "Ultra reaches 100GB for heavy file use"
+  ],
+  "paidCons": [
+   "Paid tiers are mostly storage, so value depends on sync needs",
+   "Business pricing is separate and quoted in euros on its own page"
+  ],
+  "useCases": [
+   "Personal knowledge base with objects and relations",
+   "Small team channels and shared workspaces",
+   "Offline first notes that sync peer to peer"
+  ],
+  "alternatives": [
+   {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "category": "Productivity"
+   },
+   {
+    "slug": "notion-ai",
+    "name": "Notion AI",
+    "category": "Productivity"
+   },
+   {
+    "slug": "capacities",
+    "name": "Capacities",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://anytype.io",
+  "logoUrl": null
+ },
+ {
+  "slug": "marktext",
+  "name": "MarkText",
+  "category": "Chat & Writing",
+  "vendor": "MarkText",
+  "tagline": "Simple open source Markdown editor for Linux, macOS and Windows with real time preview and a distraction free interface.",
+  "freeShort": "Free and open source, MIT licensed",
+  "paidLabel": "Free only; no paid tier stated",
+  "paidNum": 0,
+  "commStatus": "yes",
+  "commLabel": "MIT licensed open source project; latest version downloadable for free from the official GitHub releases",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "MarkText is a desktop editor, not a hosted service, so there is no sync, collaboration or support plan to buy. Development is community driven and the project itself says it is still in development.",
+  "bestFor": "Writers and developers who want a free WYSIWYG style Markdown editor on desktop",
+  "officialUrl": "https://github.com/marktext/marktext",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "The official repository describes MarkText as a simple and elegant open source Markdown editor for Linux, macOS and Windows, MIT licensed, with binaries downloadable from the release page.",
+  "freePros": [
+   "Completely free under the MIT licence with no paid tier",
+   "Real time preview in a clean desktop editor"
+  ],
+  "freeCons": [
+   "No hosted sync or real time collaboration",
+   "Community development pace can vary"
+  ],
+  "paidPros": [
+   "No subscription is needed for any feature",
+   "Source code is available to inspect and modify"
+  ],
+  "paidCons": [
+   "No vendor support plan is offered",
+   "You manage your own files, backups and sync"
+  ],
+  "useCases": [
+   "Writing Markdown notes and documentation",
+   "Drafting blog posts and READMEs",
+   "Editing local Markdown files offline"
+  ],
+  "alternatives": [
+   {
+    "slug": "typora",
+    "name": "Typora",
+    "category": "Chat & Writing"
+   },
+   {
+    "slug": "ia-writer",
+    "name": "iA Writer",
+    "category": "Chat & Writing"
+   },
+   {
+    "slug": "ulysses",
+    "name": "Ulysses",
+    "category": "Chat & Writing"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://github.com/marktext/marktext",
+  "logoUrl": null
+ },
+ {
+  "slug": "google-translate",
+  "name": "Google Translate",
+  "category": "Translation",
+  "vendor": "Google",
+  "tagline": "Free text, document, website, photo and speech translation in over 200 languages on web and mobile.",
+  "freeShort": "Free to use; up to 5,000 characters at a time for pasted text",
+  "paidLabel": "No paid consumer plan stated on official help pages checked",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Pasted text is capped at 5,000 characters at a time. Some features vary by language and device, and live translation in other apps is limited to certain Pixel phones.",
+  "bestFor": "Quick everyday translation of text, documents, photos and speech",
+  "officialUrl": "https://support.google.com/translate/answer/6142478",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "Official help pages describe translating text, handwriting, photos and speech in over 200 languages on web and in the app, with no paid consumer plan stated.",
+  "freePros": [
+   "Over 200 languages on web and mobile",
+   "Text, document, website, photo and speech input"
+  ],
+  "freeCons": [
+   "Pasted text capped at 5,000 characters at a time",
+   "Some features limited by language or device"
+  ],
+  "paidPros": [
+   "No paid tier needed for the consumer service checked",
+   "Document and website translation included in the free service"
+  ],
+  "paidCons": [
+   "No paid consumer upgrade stated for higher limits",
+   "Business API use is a separate Google product, not priced here"
+  ],
+  "useCases": [
+   "Translating messages and web pages",
+   "Reading signs and menus from photos",
+   "Checking a phrase before sending it"
+  ],
+  "alternatives": [
+   {
+    "slug": "deepl",
+    "name": "DeepL",
+    "category": "Translation"
+   },
+   {
+    "slug": "reverso",
+    "name": "Reverso",
+    "category": "Translation"
+   },
+   {
+    "slug": "papago",
+    "name": "Papago",
+    "category": "Translation"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://support.google.com/translate/answer/6350850",
+  "logoUrl": null
+ },
+ {
+  "slug": "microsoft-translator",
+  "name": "Microsoft Translator",
+  "category": "Translation",
+  "vendor": "Microsoft",
+  "tagline": "Azure Translator text, document and custom translation with a free F0 tier and pay as you go pricing.",
+  "freeShort": "F0 free: 2 million characters per month",
+  "paidLabel": "S1 pay as you go: $10 per million characters for standard text translation",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free F0 covers 2 million characters a month across standard translation and custom training. Standard text then costs $10 per million characters, documents $15 per million, and custom text $40 per million.",
+  "bestFor": "Apps and workflows that need metered translation through Azure",
+  "officialUrl": "https://azure.microsoft.com/en-us/pricing/details/translator/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "The F0 free tier includes 2 million characters per month of any combination of standard translation and custom translation training.",
+  "freePros": [
+   "2 million free characters every month",
+   "Covers standard and custom training within the allowance"
+  ],
+  "freeCons": [
+   "Hard monthly character cap on the free tier",
+   "Requires an Azure resource setup"
+  ],
+  "paidPros": [
+   "Simple per-character pricing at $10 per million for standard text",
+   "Document and custom translation priced on the same page"
+  ],
+  "paidCons": [
+   "Custom translation costs four times the standard text rate",
+   "Commitment tiers start at very large volumes"
+  ],
+  "useCases": [
+   "Translating app and website strings",
+   "Batch document translation",
+   "Training a custom model on domain terms"
+  ],
+  "alternatives": [
+   {
+    "slug": "deepl",
+    "name": "DeepL",
+    "category": "Translation"
+   },
+   {
+    "slug": "reverso",
+    "name": "Reverso",
+    "category": "Translation"
+   },
+   {
+    "slug": "papago",
+    "name": "Papago",
+    "category": "Translation"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://azure.microsoft.com/en-us/pricing/details/translator/",
+  "logoUrl": null
+ },
+ {
+  "slug": "yandex-translate",
+  "name": "Yandex Translate",
+  "category": "Translation",
+  "vendor": "Yandex",
+  "tagline": "Online translator and dictionary for over 100 languages, with usage examples and file translation.",
+  "freeShort": "Free web translator; 10,000 character input shown on official pages",
+  "paidLabel": "No paid plan stated on official pages checked",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Official pages show a 10,000 character input limit and file translation for files up to 5MB. Language counts shown varied between 118 and 121 across crawled pages.",
+  "bestFor": "Quick translation with dictionary entries and real usage examples",
+  "officialUrl": "https://translate.yandex.com/en/dictionary/German-English/frischk%C3%A4se",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "The official site offers translation between over 100 languages with pronunciation, usage examples and file support, with no paid plan stated on pages checked.",
+  "freePros": [
+   "Dictionary entries with pronunciation and examples",
+   "File translation up to 5MB in common formats"
+  ],
+  "freeCons": [
+   "10,000 character input limit shown",
+   "Language count differed across official pages checked"
+  ],
+  "paidPros": [
+   "No paid tier needed for the web service checked",
+   "Examples help judge which translation fits the context"
+  ],
+  "paidCons": [
+   "No paid upgrade stated for higher limits",
+   "Availability of enhanced models may vary"
+  ],
+  "useCases": [
+   "Checking word meanings in context",
+   "Translating short documents",
+   "Comparing example sentences before writing"
+  ],
+  "alternatives": [
+   {
+    "slug": "deepl",
+    "name": "DeepL",
+    "category": "Translation"
+   },
+   {
+    "slug": "reverso",
+    "name": "Reverso",
+    "category": "Translation"
+   },
+   {
+    "slug": "papago",
+    "name": "Papago",
+    "category": "Translation"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://translate.yandex.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "linguee",
+  "name": "Linguee",
+  "category": "Translation",
+  "vendor": "DeepL",
+  "tagline": "Bilingual dictionary with translations shown inside real example sentences from published sources.",
+  "freeShort": "Free online dictionary; no paid plan stated on official pages checked",
+  "paidLabel": "No paid plan stated on official pages checked",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Linguee is a dictionary and example search, not a full sentence translator. Results come from published bilingual sources, so coverage depends on the language pair.",
+  "bestFor": "Finding how a word or phrase is actually used in context",
+  "officialUrl": "https://www.linguee.com/english-french/translation/free.html",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "Official Linguee dictionary pages are openly accessible with translation results and example sentences, and no paid plan was stated on pages checked.",
+  "freePros": [
+   "Translations shown in real published sentences",
+   "Many language pairs with frequency lists"
+  ],
+  "freeCons": [
+   "Not a full document or sentence translator",
+   "Example quality depends on source texts"
+  ],
+  "paidPros": [
+   "No paid tier needed for the dictionary checked",
+   "Useful alongside a machine translator for wording checks"
+  ],
+  "paidCons": [
+   "No paid upgrade stated",
+   "No offline or API offer stated on pages checked"
+  ],
+  "useCases": [
+   "Checking terminology in contracts and manuals",
+   "Choosing between near-synonym translations",
+   "Finding collocations for writing"
+  ],
+  "alternatives": [
+   {
+    "slug": "deepl",
+    "name": "DeepL",
+    "category": "Translation"
+   },
+   {
+    "slug": "reverso",
+    "name": "Reverso",
+    "category": "Translation"
+   },
+   {
+    "slug": "papago",
+    "name": "Papago",
+    "category": "Translation"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.linguee.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "busuu",
+  "name": "Busuu",
+  "category": "Translation",
+  "vendor": "Busuu",
+  "tagline": "CEFR structured language courses A1 to B2 with community corrections and AI conversation practice on higher tiers.",
+  "freeShort": "Free tier covers the A1 course",
+  "paidLabel": "Premium from $5.74/mo on a 24-month plan; Premium Plus $5.74 to $13.99/mo depending on plan length, per official Busuu guide",
+  "paidNum": 5.74,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free covers the A1 course. Premium adds offline downloads and the full course through B2, and Premium Plus adds AI Conversations, pronunciation scoring and certificates. Help pages say pricing varies by platform, promotions and currency, and subscriptions auto-renew.",
+  "bestFor": "Structured CEFR learning with corrections from fluent speakers",
+  "officialUrl": "https://www.busuu.com/en/spanish/best-apps-to-learn-spanish",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "The official Busuu guide says the free tier covers the A1 course, and help pages confirm you can sign up and study for free.",
+  "freePros": [
+   "Free A1 course to start",
+   "Community corrections from fluent speakers"
+  ],
+  "freeCons": [
+   "Full course through B2 needs Premium",
+   "AI conversation tools need Premium Plus"
+  ],
+  "paidPros": [
+   "Premium adds offline downloads and the full B2 course",
+   "Premium Plus adds AI Conversations and McGraw Hill certificates"
+  ],
+  "paidCons": [
+   "Lowest price needs a long 24-month plan",
+   "Pricing varies by platform and promotions"
+  ],
+  "useCases": [
+   "Working through a CEFR course level by level",
+   "Getting writing corrected by the community",
+   "Practising speaking with AI conversations"
+  ],
+  "alternatives": [
+   {
+    "slug": "babbel",
+    "name": "Babbel",
+    "category": "Translation"
+   },
+   {
+    "slug": "pimsleur",
+    "name": "Pimsleur",
+    "category": "Translation"
+   },
+   {
+    "slug": "lingq",
+    "name": "LingQ",
+    "category": "Translation"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.busuu.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "preply",
+  "name": "Preply",
+  "category": "Translation",
+  "vendor": "Preply",
+  "tagline": "Marketplace for one to one online language lessons with tutors who set their own hourly rates.",
+  "freeShort": "No free plan; trial lessons are booked with a tutor",
+  "paidLabel": "Tutor rates typically $4 to $40+ per hour; subscription renews every 28 days",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Tutors set their own rates, typically $4 to $40 or more per hour depending on experience, language and specialisation. You choose 1 to 5 hours a week and the plan renews every 28 days.",
+  "bestFor": "Live one to one lessons matched to your level and goals",
+  "officialUrl": "https://preply.com/en/reviews",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated. Trial lessons of 25 or 50 minutes let you meet a tutor, and Preply offers a free replacement if the trial does not meet expectations.",
+  "freePros": [
+   "Trial lesson before committing to a tutor",
+   "Free replacement tutor if the trial disappoints"
+  ],
+  "freeCons": [
+   "No free lessons or free plan stated",
+   "Cheapest tutors may not suit specialised goals"
+  ],
+  "paidPros": [
+   "Wide tutor choice across languages and specialisations",
+   "Flexible 1 to 5 hours per week subscriptions"
+  ],
+  "paidCons": [
+   "Rates vary widely by tutor",
+   "Plan renews every 28 days, not monthly"
+  ],
+  "useCases": [
+   "Conversation practice with a native tutor",
+   "Exam or job interview preparation",
+   "Structured lessons for a specific goal"
+  ],
+  "alternatives": [
+   {
+    "slug": "italki",
+    "name": "italki",
+    "category": "Translation"
+   },
+   {
+    "slug": "cambly",
+    "name": "Cambly",
+    "category": "Translation"
+   },
+   {
+    "slug": "babbel",
+    "name": "Babbel",
+    "category": "Translation"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://preply.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "fluentu",
+  "name": "FluentU",
+  "category": "Translation",
+  "vendor": "FluentU",
+  "tagline": "Language learning from authentic videos with interactive subtitles, quizzes, flashcards and spaced repetition across nine languages in one account.",
+  "freeShort": "14-day free trial only; no permanent free plan stated",
+  "paidLabel": "Yearly $11.99/mo holiday sale ($143.99 charged yearly, was $359.99); Monthly $29.99/mo",
+  "paidNum": 11.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The $11.99 monthly figure is a holiday sale yearly plan charged as $143.99 once a year after the 14-day trial. Monthly billing is $29.99. A 20-day money-back guarantee is stated.",
+  "bestFor": "Learners who want real video content with built-in study tools",
+  "officialUrl": "https://www.fluentu.com/pricing/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated on the official pricing page. A 14-day free trial is offered before the chosen plan is charged.",
+  "freePros": [
+   "14-day trial covers the full service before charging",
+   "20-day money-back guarantee is stated on the pricing page"
+  ],
+  "freeCons": [
+   "No permanent free plan was stated",
+   "The trial converts to a paid charge after 14 days"
+  ],
+  "paidPros": [
+   "All nine listed languages are included in one account",
+   "Video dictionary, quizzes and spaced repetition are included"
+  ],
+  "paidCons": [
+   "Monthly billing at $29.99 is far above the sale yearly rate",
+   "The lowest price depends on a holiday sale and annual billing"
+  ],
+  "useCases": [
+   "Learning from native video clips",
+   "Building vocabulary with flashcards",
+   "Studying more than one language in one account"
+  ],
+  "alternatives": [
+   {
+    "slug": "babbel",
+    "name": "Babbel",
+    "category": "Translation"
+   },
+   {
+    "slug": "pimsleur",
+    "name": "Pimsleur",
+    "category": "Translation"
+   },
+   {
+    "slug": "lingq",
+    "name": "LingQ",
+    "category": "Translation"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.fluentu.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "rocket-languages",
+  "name": "Rocket Languages",
+  "category": "Translation",
+  "vendor": "Rocket Languages",
+  "tagline": "Self-paced language courses with audio lessons, grammar and culture lessons, role playing and pronunciation scoring, sold as one-time lifetime access.",
+  "freeShort": "Free trial lessons (about 10% of a course) that never expire; no card required",
+  "paidLabel": "One-time lifetime access: Sign Language $99.95; Level 1 courses $149.95; Levels 1 to 3 bundles $449.85 (USD, tax excluded)",
+  "paidNum": 99.95,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Pricing is per language course, not one subscription for all languages. Level 1 is $149.95 for most languages and three-level bundles are $449.85. Prices exclude tax. A 60-day money-back guarantee is stated.",
+  "bestFor": "Learners who prefer one-time payment and lifetime access over a subscription",
+  "officialUrl": "https://www.rocketlanguages.com/pricing?language=spanish",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "Official pages offer free trial lessons covering roughly 10% of a course, with no credit card required and no expiration date. It is a trial portion of a paid course, not a full free plan.",
+  "freePros": [
+   "Trial lessons never expire and need no credit card",
+   "Audio, culture lessons, role playing and voice recognition are included in the trial"
+  ],
+  "freeCons": [
+   "Only about 10% of a course is free",
+   "Each language course is bought separately"
+  ],
+  "paidPros": [
+   "One-time payment gives lifetime access with no monthly subscription",
+   "60-day no-questions-asked money-back guarantee is stated"
+  ],
+  "paidCons": [
+   "Three-level bundles cost $449.85 per language",
+   "Listed prices exclude tax"
+  ],
+  "useCases": [
+   "Starting a language with structured audio lessons",
+   "Practising pronunciation with voice recognition",
+   "Buying lifetime access instead of subscribing"
+  ],
+  "alternatives": [
+   {
+    "slug": "babbel",
+    "name": "Babbel",
+    "category": "Translation"
+   },
+   {
+    "slug": "pimsleur",
+    "name": "Pimsleur",
+    "category": "Translation"
+   },
+   {
+    "slug": "lingq",
+    "name": "LingQ",
+    "category": "Translation"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.rocketlanguages.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "glossika",
+  "name": "Glossika",
+  "category": "Translation",
+  "vendor": "Glossika",
+  "tagline": "Sentence-based language training with Explore and Training modes, spaced scheduling and personal sentence collections.",
+  "freeShort": "Free forever: 20 Explore sentences/day and 1 Training session/day",
+  "paidLabel": "Plus $10.83/mo billed annually ($129.99/yr, 1 language); Pro $24.99/mo billed annually ($299.99/yr, all languages)",
+  "paidNum": 10.83,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Official pricing shown is the annual billing equivalent. Plus is locked to one language for one month before switching. Subscriptions renew automatically until cancelled.",
+  "bestFor": "Learners who want daily sentence drills and listening repetition",
+  "officialUrl": "https://app.glossika.com/en/pricing",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "The Free plan is $0 forever with 20 Explore sentences a day, one Training session a day, Glossika-scheduled task types and one general saved list.",
+  "freePros": [
+   "Permanent free plan with daily sentence practice",
+   "Training mode is included on the free plan"
+  ],
+  "freeCons": [
+   "Free use is capped at 20 sentences and one session a day",
+   "Only one general saved list is included free"
+  ],
+  "paidPros": [
+   "Plus removes sentence and session limits for one language",
+   "Pro covers all languages with switching at any time"
+  ],
+  "paidCons": [
+   "Plus locks the chosen language for one month",
+   "Lowest prices require annual billing and auto-renewal"
+  ],
+  "useCases": [
+   "Daily sentence repetition practice",
+   "Training listening and speaking in short sessions",
+   "Studying several languages on Pro"
+  ],
+  "alternatives": [
+   {
+    "slug": "babbel",
+    "name": "Babbel",
+    "category": "Translation"
+   },
+   {
+    "slug": "pimsleur",
+    "name": "Pimsleur",
+    "category": "Translation"
+   },
+   {
+    "slug": "lingq",
+    "name": "LingQ",
+    "category": "Translation"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://app.glossika.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "speechling",
+  "name": "Speechling",
+  "category": "Translation",
+  "vendor": "Speechling",
+  "tagline": "Nonprofit speaking platform with thousands of sentence exercises, spaced repetition and human pronunciation coaching.",
+  "freeShort": "Free platform with free coaching; unlimited tutoring is paid",
+  "paidLabel": "Unlimited tutoring $19.99/mo",
+  "paidNum": 19.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "The platform and some coaching are free, with about 15 to 30 minutes of free coaching a month stated on the mission page. Unlimited tutoring costs $19.99 a month. Scholarships are stated for people who cannot afford it.",
+  "bestFor": "Learners who want human feedback on pronunciation",
+  "officialUrl": "https://speechling.com/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "Speechling states its platform is entirely free and provides around 15 to 30 minutes of free coaching per month to all users, with coach feedback on pronunciation, intonation, rhythm and grammar.",
+  "freePros": [
+   "Free platform with thousands of speaking exercises",
+   "Free human coaching is included every month"
+  ],
+  "freeCons": [
+   "Free coaching time is limited each month",
+   "Unlimited tutoring requires the paid plan"
+  ],
+  "paidPros": [
+   "Unlimited tutoring for a flat $19.99 a month",
+   "Certified coaches give feedback within about 24 hours"
+  ],
+  "paidCons": [
+   "Paid value depends on submitting recordings regularly",
+   "Scholarship terms are not detailed on the homepage checked"
+  ],
+  "useCases": [
+   "Improving pronunciation with coach feedback",
+   "Daily speaking practice with sentence drills",
+   "Preparing spoken fluency for a target language"
+  ],
+  "alternatives": [
+   {
+    "slug": "babbel",
+    "name": "Babbel",
+    "category": "Translation"
+   },
+   {
+    "slug": "pimsleur",
+    "name": "Pimsleur",
+    "category": "Translation"
+   },
+   {
+    "slug": "lingq",
+    "name": "LingQ",
+    "category": "Translation"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://speechling.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "taia",
+  "name": "Taia",
+  "category": "Translation",
+  "vendor": "Taia",
+  "tagline": "AI translation platform with a CAT editor, translation memory and glossaries, plus optional professional linguist review priced per word.",
+  "freeShort": "Free forever: 5,000 credits/mo (5,000 Standard AI words), no card required",
+  "paidLabel": "Basic $8.25/mo launch deal billed annually ($99/yr, 20,000 credits/mo); Pro $37.50/mo billed annually ($450/yr); human review from $0.07/word",
+  "paidNum": 8.25,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Basic and Pro prices shown are launch deals billed once a year and exclude VAT. Advanced AI uses 2 credits per word and Premium uses 4, so word volume falls on higher tiers. Human linguist work is priced separately per word.",
+  "bestFor": "Teams translating files who may add human review per project",
+  "officialUrl": "https://taia.io/pricing/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "The Free plan gives 5,000 credits a month, equal to 5,000 words with Standard AI, forever free with no credit card required. It covers 15 file formats, 50 languages, one user and one editor project a month.",
+  "freePros": [
+   "5,000 free credits renew every month",
+   "No credit card is required for the free plan"
+  ],
+  "freeCons": [
+   "Free plan is limited to Standard AI, 50 languages and 15 file formats",
+   "Only one editor project a month is included free"
+  ],
+  "paidPros": [
+   "Basic adds Advanced AI and 20,000 credits a month",
+   "Pro adds Premium AI, 212 languages, 65+ formats and unlimited users"
+  ],
+  "paidCons": [
+   "Lowest prices are launch deals billed annually and exclude VAT",
+   "Human review is an extra per-word cost, not included in plans"
+  ],
+  "useCases": [
+   "Translating documents with AI and a CAT editor",
+   "Keeping glossaries and translation memory consistent",
+   "Adding professional linguist review to client-facing content"
+  ],
+  "alternatives": [
+   {
+    "slug": "deepl",
+    "name": "DeepL",
+    "category": "Translation"
+   },
+   {
+    "slug": "smartcat",
+    "name": "Smartcat",
+    "category": "Translation"
+   },
+   {
+    "slug": "lokalise",
+    "name": "Lokalise",
+    "category": "Translation"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://taia.io",
+  "logoUrl": null
+ },
+ {
+  "slug": "aircall",
+  "name": "Aircall",
+  "category": "Meetings & Transcription",
+  "vendor": "Aircall",
+  "tagline": "Cloud phone and customer communications platform for sales and support teams, with AI Voice Agents, IVR, recording and CRM integrations.",
+  "freeShort": "Free access trial stated; no permanent free plan",
+  "paidLabel": "Essentials $30 per licence/mo billed annually; Professional $50",
+  "paidNum": 30,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Headline prices are billed annually and both paid plans require a minimum of 3 licences. Extra AI Voice Agent minutes cost $0.29 per minute pay as you go.",
+  "bestFor": "Sales and support teams that want cloud calling with AI voice agents and CRM integrations",
+  "officialUrl": "https://aircall.io/pricing/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated. Aircall offers free access to test the platform, with 100 AI Voice Agent minutes at sign-up for new accounts.",
+  "freePros": [
+   "Free access lets teams test calling before committing",
+   "New accounts get 100 AI Voice Agent minutes at sign-up"
+  ],
+  "freeCons": [
+   "Free access is a trial, not a permanent free plan",
+   "Paid plans require at least 3 licences"
+  ],
+  "paidPros": [
+   "Essentials includes unlimited US and Canada calls, SMS, IVR, recording and 250+ integrations",
+   "Every plan includes 50 AI Voice Agent minutes per month"
+  ],
+  "paidCons": [
+   "Annual billing is needed for the $30 headline price",
+   "AI Assist Pro and extra AI minutes cost extra"
+  ],
+  "useCases": [
+   "Sales and support team calling",
+   "AI voice agents for routine calls",
+   "CRM-linked call recording and routing"
+  ],
+  "alternatives": [
+   {
+    "slug": "dialpad",
+    "name": "Dialpad",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "ringcentral",
+    "name": "RingCentral",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "zoom",
+    "name": "Zoom",
+    "category": "Meetings & Transcription"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://aircall.io",
+  "logoUrl": null
+ },
+ {
+  "slug": "plivo",
+  "name": "Plivo",
+  "category": "Developer APIs",
+  "vendor": "Plivo",
+  "tagline": "Voice, SMS and WhatsApp APIs on a carrier network, priced pay as you go by message, minute and phone number.",
+  "freeShort": "No permanent free plan stated on official US SMS pricing page",
+  "paidLabel": "US SMS $0.0077 per message on long codes and short codes; toll-free $0.0079",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Carrier surcharge fees apply on top of the base US SMS rates, and numbers are rented monthly, for example long codes at $0.50 per month. Short codes carry a $1,500 one-time fee.",
+  "bestFor": "Developers who want pay-as-you-go SMS and voice APIs with published US rates",
+  "officialUrl": "https://www.plivo.com/sms/pricing/us/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated on the official US SMS pricing page checked.",
+  "freePros": [
+   "Published per-message US rates make usage easy to model",
+   "Long code and short code SMS share the same base rate"
+  ],
+  "freeCons": [
+   "No permanent free plan was stated",
+   "Carrier surcharges sit on top of the base rate"
+  ],
+  "paidPros": [
+   "Pay as you go with add-on features included in SMS pricing",
+   "Number rental starts at $0.50 per month for long codes"
+  ],
+  "paidCons": [
+   "Total cost depends on carrier surcharges and sender type",
+   "Short codes have a large one-time fee"
+  ],
+  "useCases": [
+   "Transactional SMS alerts",
+   "Two-way customer messaging",
+   "Voice and WhatsApp alongside SMS"
+  ],
+  "alternatives": [
+   {
+    "slug": "twilio",
+    "name": "Twilio",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "pusher",
+    "name": "Pusher",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "ably",
+    "name": "Ably",
+    "category": "Developer APIs"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.plivo.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "bandwidth",
+  "name": "Bandwidth",
+  "category": "Developer APIs",
+  "vendor": "Bandwidth",
+  "tagline": "Communications APIs for messaging, voice and emergency calling on Bandwidth's own US network, priced per message and per minute.",
+  "freeShort": "Free trial via Bandwidth Build stated; no permanent free plan",
+  "paidLabel": "US 10DLC SMS $0.004 per message outbound; voice from $0.0055 per minute inbound",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Rates exclude applicable taxes and fees, and full product pricing is available on request. US toll-free SMS is $0.007 and short code SMS is $0.008 per message outbound.",
+  "bestFor": "Product teams building US messaging and voice features on a carrier network",
+  "officialUrl": "https://www.bandwidth.com/pricing/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated. Bandwidth offers free trial access through Bandwidth Build for voice and SIP, and a free trial for messaging and emergency APIs.",
+  "freePros": [
+   "Free trial access is offered before paying for usage",
+   "Published US per-message and per-minute rates"
+  ],
+  "freeCons": [
+   "Trial access is not a permanent free plan",
+   "Full product pricing is partly on request"
+  ],
+  "paidPros": [
+   "Low published 10DLC SMS rate of $0.004 per message",
+   "Voice billed in 6-second increments on Bandwidth's network"
+  ],
+  "paidCons": [
+   "Taxes, fees and carrier costs can add to headline rates",
+   "Some pricing requires a quote"
+  ],
+  "useCases": [
+   "Application SMS notifications",
+   "Programmable voice calling",
+   "Emergency calling features in apps"
+  ],
+  "alternatives": [
+   {
+    "slug": "twilio",
+    "name": "Twilio",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "pusher",
+    "name": "Pusher",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "ably",
+    "name": "Ably",
+    "category": "Developer APIs"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.bandwidth.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "telnyx",
+  "name": "Telnyx",
+  "category": "Developer APIs",
+  "vendor": "Telnyx",
+  "tagline": "Carrier-owned communications platform with SMS, voice, SIP and WhatsApp APIs, priced pay as you go per message part and minute.",
+  "freeShort": "No permanent free plan stated on official pricing pages checked",
+  "paidLabel": "US SMS from $0.004 per message part plus carrier fee; toll-free $0.0055",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Carrier fees are billed separately at cost on top of the per-part rate, and long messages use multiple parts. Volume discounts start only above 100 million messages per month.",
+  "bestFor": "Developers who want low per-message SMS rates on a carrier-owned network",
+  "officialUrl": "https://telnyx.com/pricing/messaging",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated on the official pricing pages checked.",
+  "freePros": [
+   "Published pay-as-you-go rates with carrier fees at cost",
+   "No platform or support fees stated for the SMS API"
+  ],
+  "freeCons": [
+   "No permanent free plan was stated",
+   "Carrier fees add to every message part"
+  ],
+  "paidPros": [
+   "US SMS starts at $0.004 per outbound message part",
+   "Automatic volume discounts at very high volumes"
+  ],
+  "paidCons": [
+   "Per-part billing raises the cost of long messages",
+   "Best discounts need over 100 million messages a month"
+  ],
+  "useCases": [
+   "High-volume transactional SMS",
+   "Voice and SIP trunking",
+   "WhatsApp messaging on the same number"
+  ],
+  "alternatives": [
+   {
+    "slug": "twilio",
+    "name": "Twilio",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "pusher",
+    "name": "Pusher",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "ably",
+    "name": "Ably",
+    "category": "Developer APIs"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://telnyx.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "amazon-ses",
+  "name": "Amazon SES",
+  "category": "Developer APIs",
+  "vendor": "Amazon Web Services",
+  "tagline": "Amazon Simple Email Service, a pay-as-you-go email sending and receiving service for applications, with plan and a la carte pricing.",
+  "freeShort": "No permanent free plan; new AWS customers get up to $200 Free Tier credits",
+  "paidLabel": "Essentials $0.16 per 1,000 emails for the first 10M per month; a la carte also available",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "New SES accounts start on the Essentials plan and can switch to a la carte pricing. Pro adds $105 and Enterprise $500 per account per region per month, and data and add-on charges can apply.",
+  "bestFor": "Developers sending transactional or bulk email from AWS-based applications",
+  "officialUrl": "https://aws.amazon.com/ses/pricing/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free SES plan was stated. New AWS customers receive up to $200 in Free Tier credits, with a free plan available for 6 months after account creation.",
+  "freePros": [
+   "Up to $200 in Free Tier credits for new AWS customers",
+   "Pay as you go with no upfront commitments"
+  ],
+  "freeCons": [
+   "Credits and the 6-month free plan are not a permanent free tier",
+   "Plan choice affects the per-email rate"
+  ],
+  "paidPros": [
+   "Low per-thousand email pricing at volume",
+   "Essentials has no per-account monthly plan fee in the pricing table"
+  ],
+  "paidCons": [
+   "Pro and Enterprise add fixed monthly fees per region",
+   "Attachments, data and add-ons cost extra"
+  ],
+  "useCases": [
+   "Transactional email from applications",
+   "Bulk email sending",
+   "Inbound email processing"
+  ],
+  "alternatives": [
+   {
+    "slug": "sendgrid",
+    "name": "SendGrid",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "mailgun",
+    "name": "Mailgun",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "postmark",
+    "name": "Postmark",
+    "category": "Developer APIs"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://aws.amazon.com/ses/",
+  "logoUrl": null
+ },
+ {
+  "slug": "campaign-monitor",
+  "name": "Campaign Monitor",
+  "category": "Marketing & SEO",
+  "vendor": "Campaign Monitor",
+  "tagline": "Email marketing platform with drag-and-drop campaigns, automations and reporting, priced by subscriber tier.",
+  "freeShort": "30-day free trial with 500 contacts and 500 emails; no permanent free plan",
+  "paidLabel": "Lite from $12/mo; Essentials from $29/mo; Premier from $159/mo",
+  "paidNum": 12,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Prices scale with subscriber count and vary by region, so the starting prices cover the lowest tier. Lite caps monthly sends, for example 2,500 at 0 to 500 subscribers, while Essentials and Premier allow unlimited campaign sends.",
+  "bestFor": "Marketing teams and agencies that want polished email campaigns and automations",
+  "officialUrl": "https://www.campaignmonitor.com/pricing/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated. The official pricing page lists a 30-day free trial with 500 contacts and a 500 email limit.",
+  "freePros": [
+   "30-day trial with 500 contacts to test campaigns",
+   "Templates, builder and basic reporting in the trial"
+  ],
+  "freeCons": [
+   "Trial limits are small and time-boxed",
+   "No permanent free plan was stated"
+  ],
+  "paidPros": [
+   "Essentials adds unlimited campaign and journey sends",
+   "Agency features include sub-accounts and client billing tools"
+  ],
+  "paidCons": [
+   "Cost rises with subscriber tier",
+   "Lite send caps can force an upgrade"
+  ],
+  "useCases": [
+   "Newsletter campaigns",
+   "Automated customer journeys",
+   "Agency-managed client email"
+  ],
+  "alternatives": [
+   {
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "mailerlite",
+    "name": "MailerLite",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "brevo",
+    "name": "Brevo",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.campaignmonitor.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "moosend",
+  "name": "Moosend",
+  "category": "Marketing & SEO",
+  "vendor": "Moosend",
+  "tagline": "Email marketing and automation platform with unlimited sends on Pro, priced by subscriber count, plus landing pages and forms.",
+  "freeShort": "30-day free trial, no credit card required; no permanent free plan",
+  "paidLabel": "Pro from $9/mo for 500 subscribers with unlimited email sends",
+  "paidNum": 9,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Price rises with subscriber count. Bi-annual billing saves 15 percent and annual billing saves 20 percent, and enterprise add-ons such as SSO, dedicated IP and extra team members cost extra or need a custom plan.",
+  "bestFor": "Small businesses that want email automation with unlimited sends at a low entry price",
+  "officialUrl": "https://moosend.com/pricing/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated. Moosend offers a 30-day free trial with no credit card required, including unlimited sends for up to 1,000 contacts.",
+  "freePros": [
+   "30-day trial needs no credit card",
+   "Trial includes unlimited sends for up to 1,000 contacts"
+  ],
+  "freeCons": [
+   "Trial ends after 30 days with no permanent free plan",
+   "Some trial features are limited to one published workflow or form"
+  ],
+  "paidPros": [
+   "Pro includes unlimited email campaigns and sends",
+   "Automation, landing pages, forms and SMTP are included"
+  ],
+  "paidCons": [
+   "Price climbs as the subscriber list grows",
+   "Enterprise features are add-ons or custom priced"
+  ],
+  "useCases": [
+   "Email newsletters for small lists",
+   "Marketing automation workflows",
+   "Landing pages and subscription forms"
+  ],
+  "alternatives": [
+   {
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "mailerlite",
+    "name": "MailerLite",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "brevo",
+    "name": "Brevo",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://moosend.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "pubnub",
+  "name": "PubNub",
+  "category": "Developer APIs",
+  "vendor": "PubNub",
+  "tagline": "Real-time messaging and data streaming APIs for chat, live updates and connected devices.",
+  "freeShort": "Free forever: 200 MAU or 1M transactions a month, no card",
+  "paidLabel": "Intro $25/mo (500 MAU); Growth $98/mo (1,000 MAU); Pro custom",
+  "paidNum": 25,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free stops at 200 monthly active users or 1 million transactions, whichever comes first. Paid plans charge $0.15 per extra MAU, and storage and file transfer are billed separately.",
+  "bestFor": "Apps that need real-time messaging without running their own socket infrastructure",
+  "officialUrl": "https://www.pubnub.com/pricing/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "The Free plan is $0 forever with 200 monthly active users or 1 million transactions a month, 1 GB of storage kept for 7 days and up to 10 keysets. No credit card is needed, and production keysets are allowed.",
+  "freePros": [
+   "Production use is allowed on the free plan",
+   "No credit card needed to start"
+  ],
+  "freeCons": [
+   "Only 200 MAU or 1M transactions, whichever limit hits first",
+   "Message history on Free is capped at 7 days"
+  ],
+  "paidPros": [
+   "Intro and Growth publish clear MAU allowances and overage rates",
+   "Unlimited channels, devices and concurrent users on every plan"
+  ],
+  "paidCons": [
+   "Extra MAUs cost $0.15 each above the plan allowance",
+   "Storage, file transfer and some features bill separately"
+  ],
+  "useCases": [
+   "In-app chat and presence",
+   "Live scores, tracking and dashboards",
+   "IoT device messaging"
+  ],
+  "alternatives": [
+   {
+    "slug": "pusher",
+    "name": "Pusher",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "ably",
+    "name": "Ably",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "firebase",
+    "name": "Firebase",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.pubnub.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "stream",
+  "name": "Stream",
+  "category": "Developer APIs",
+  "vendor": "Stream",
+  "tagline": "Chat, video, activity feed and moderation APIs and SDKs for building in-app communication.",
+  "freeShort": "Free: 1,000 MAU and 100 concurrent connections, no card",
+  "paidLabel": "Chat Start $399/mo billed annually ($499 monthly) for 10,000 MAU; Elevate $599/mo billed annually",
+  "paidNum": 399,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "The free Chat tier stops at 1,000 monthly active users and 100 concurrent connections. The first paid Chat plan is $399 a month billed annually, with $0.09 per extra MAU and $0.99 per extra concurrent connection.",
+  "bestFor": "Product teams adding chat, video or feeds with ready-made UI kits",
+  "officialUrl": "https://getstream.io/chat/pricing/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "Stream Chat Build is free for 1,000 monthly active users with 100 concurrent connections and no credit card required. A Maker account offers $100 a month in free credit for small teams under the stated limits.",
+  "freePros": [
+   "1,000 MAU free is generous for a chat API",
+   "No credit card required for the free tier"
+  ],
+  "freeCons": [
+   "Only 100 concurrent connections on Free",
+   "Community support only on the free tier"
+  ],
+  "paidPros": [
+   "Start includes 10,000 MAU, advanced moderation and data export",
+   "Published overage rates for MAU and concurrency"
+  ],
+  "paidCons": [
+   "Paid Chat starts at $399 a month billed annually",
+   "Chat, video, feeds and moderation are priced separately"
+  ],
+  "useCases": [
+   "In-app chat for marketplaces and communities",
+   "Livestream chat and reactions",
+   "Activity feeds and notifications"
+  ],
+  "alternatives": [
+   {
+    "slug": "pusher",
+    "name": "Pusher",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "ably",
+    "name": "Ably",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "firebase",
+    "name": "Firebase",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://getstream.io",
+  "logoUrl": null
+ },
+ {
+  "slug": "sendbird",
+  "name": "Sendbird",
+  "category": "Developer APIs",
+  "vendor": "Sendbird",
+  "tagline": "In-app chat, calls and AI agent platform with SDKs for web and mobile apps.",
+  "freeShort": "Free Developer plan: 100 MAU and 10 peak concurrent connections, no card",
+  "paidLabel": "Starter 5K $349/mo billed annually ($399 monthly); Pro 5K $499/mo billed annually",
+  "paidNum": 349,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "The permanent free Developer plan caps at 100 monthly active users and 10 peak concurrent connections, and messaging pauses if either cap is passed. Paid Chat starts at $349 a month billed annually for 5,000 MAU, and overages may apply.",
+  "bestFor": "Apps that need managed in-app chat with moderation and support options",
+  "officialUrl": "https://sendbird.com/pricing/chat",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "After a 30-day free trial, the permanent free Developer plan includes 100 monthly active users and 10 peak concurrent connections with no credit card required. It stays active while the account owner signs in at least once a year.",
+  "freePros": [
+   "Permanent free plan, not only a trial",
+   "No credit card required"
+  ],
+  "freeCons": [
+   "Only 100 MAU and 10 peak concurrent connections",
+   "Messaging pauses until quotas reset if caps are passed"
+  ],
+  "paidPros": [
+   "Starter covers 5,000 MAU with ticketed support",
+   "Pro adds translation, data export and supergroup channels"
+  ],
+  "paidCons": [
+   "Paid Chat starts at $349 a month billed annually",
+   "Overages may apply on Starter and Pro"
+  ],
+  "useCases": [
+   "In-app messaging for marketplaces",
+   "Community and group chat",
+   "Customer support chat inside an app"
+  ],
+  "alternatives": [
+   {
+    "slug": "pusher",
+    "name": "Pusher",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "ably",
+    "name": "Ably",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "firebase",
+    "name": "Firebase",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://sendbird.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "talkjs",
+  "name": "TalkJS",
+  "category": "Developer APIs",
+  "vendor": "TalkJS",
+  "tagline": "Drop-in in-app chat with prebuilt UI, notifications and unlimited messages, priced by monthly active users.",
+  "freeShort": "No permanent free production plan; all features free in development mode",
+  "paidLabel": "Basic $239/mo billed annually ($279 monthly) incl. 10,000 MAU; Growth $499/mo billed annually incl. 25,000 MAU",
+  "paidNum": 239,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "There is no free production tier. Basic is $239 a month billed annually including 10,000 monthly active users, then $0.04 per extra MAU. SMS notifications and live translation are charged separately.",
+  "bestFor": "Marketplaces and platforms that want a finished chat UI fast",
+  "officialUrl": "https://talkjs.com/pricing/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "All features are free to use in development mode, so you can build and test before paying. No permanent free production plan was stated on the official pricing page checked.",
+  "freePros": [
+   "Full feature set available in development mode",
+   "Unlimited conversations, messages and message history on paid plans"
+  ],
+  "freeCons": [
+   "No free production tier for a live app",
+   "Small apps still pay for the 10,000 MAU Basic plan"
+  ],
+  "paidPros": [
+   "Basic includes 10,000 MAU with a published $0.04 extra MAU rate",
+   "Email and push notifications are included on every plan"
+  ],
+  "paidCons": [
+   "Entry price is $239 a month billed annually",
+   "SMS and live translation cost extra"
+  ],
+  "useCases": [
+   "Buyer and seller chat in a marketplace",
+   "In-app support conversations",
+   "Team or community messaging"
+  ],
+  "alternatives": [
+   {
+    "slug": "pusher",
+    "name": "Pusher",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "ably",
+    "name": "Ably",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "firebase",
+    "name": "Firebase",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://talkjs.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "tuple",
+  "name": "Tuple",
+  "category": "Developer Tools",
+  "vendor": "Tuple",
+  "tagline": "Remote pair programming app for macOS and Windows with shared screen, audio and video.",
+  "freeShort": "No free plan; 14-day free trial, guests join free with a paid host",
+  "paidLabel": "Standard $30 per user/mo; Enterprise custom",
+  "paidNum": 30,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Standard is $30 per user per month after a 14-day free trial. Only one person in a session must be paid, and external guests can join free, but hosting your own sessions needs a paid account.",
+  "bestFor": "Developer pairs and teams that pair program remotely every week",
+  "officialUrl": "https://tuple.app/pricing",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated. Tuple offers a 14-day free trial, and free guest accounts can pair with someone who has a paid account, with no credit card or trial required for the guest.",
+  "freePros": [
+   "Guests and external collaborators join for free",
+   "14-day trial before paying"
+  ],
+  "freeCons": [
+   "No free plan for hosting your own sessions",
+   "Linux version is in alpha, per the pricing page"
+  ],
+  "paidPros": [
+   "Unlimited pairing sessions on Standard",
+   "Only one paid user is needed per session"
+  ],
+  "paidCons": [
+   "$30 per user per month adds up across a team",
+   "Enterprise features such as SSO are on custom pricing"
+  ],
+  "useCases": [
+   "Remote pair programming",
+   "Code reviews and debugging together",
+   "Interviews and client pairing sessions"
+  ],
+  "alternatives": [
+   {
+    "slug": "zoom",
+    "name": "Zoom",
+    "category": "Meetings & Transcription"
+   },
+   {
+    "slug": "slack",
+    "name": "Slack",
+    "category": "Productivity"
+   },
+   {
+    "slug": "discord",
+    "name": "Discord",
+    "category": "Chat & Writing"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://tuple.app",
+  "logoUrl": null
+ },
+ {
+  "slug": "codepen",
+  "name": "CodePen",
+  "category": "Developer Tools",
+  "vendor": "CodePen",
+  "tagline": "Front-end code playground and community for building and sharing Pens, with PRO privacy and asset hosting.",
+  "freeShort": "Free: unlimited public Pens, 3 files per Pen",
+  "paidLabel": "Starter $8/mo billed annually ($12 monthly); Developer $12/mo billed annually; Super $26/mo billed annually",
+  "paidNum": 8,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free Pens are public and limited to 3 files per Pen. Private Pens, asset hosting and deployed Pens need a PRO plan, starting at $8 a month billed annually.",
+  "bestFor": "Front-end developers sharing demos, prototypes and UI experiments",
+  "officialUrl": "https://codepen.io/pricing?interval=Month&utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "The Free plan is $0 per month with unlimited public Pens and unlimited collections, limited to 3 files per Pen. Cancelling PRO downgrades the account back to free.",
+  "freePros": [
+   "Unlimited public Pens and collections free",
+   "Large community for feedback and examples"
+  ],
+  "freeCons": [
+   "Free Pens are public, with only 3 files each",
+   "No asset hosting or deployed Pens on Free"
+  ],
+  "paidPros": [
+   "PRO adds private Pens, asset hosting and deployed Pens",
+   "Starter is $8 a month billed annually"
+  ],
+  "paidCons": [
+   "Annual billing is needed for the lowest monthly rate",
+   "Storage and file limits rise only on higher PRO tiers"
+  ],
+  "useCases": [
+   "Front-end prototypes and demos",
+   "CSS and JavaScript experiments",
+   "Portfolio pieces and teaching examples"
+  ],
+  "alternatives": [
+   {
+    "slug": "codesandbox",
+    "name": "CodeSandbox",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "stackblitz",
+    "name": "StackBlitz",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "replit",
+    "name": "Replit",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://codepen.io",
+  "logoUrl": null
+ },
+ {
+  "slug": "cloudflare-pages",
+  "name": "Cloudflare Pages",
+  "category": "Developer Tools",
+  "vendor": "Cloudflare",
+  "tagline": "Static site and full-stack app hosting on the Cloudflare network, with Pages Functions billed as Workers requests.",
+  "freeShort": "Free plan: 500 builds/mo, unlimited static asset requests",
+  "paidLabel": "Workers Paid from $5/mo minimum for Pages Functions usage beyond free quotas",
+  "paidNum": 5,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Static asset requests are free and unlimited on free and paid plans, but Pages Functions requests count toward Workers quotas. The free plan allows 500 builds a month and 100,000 Functions and Workers requests a day combined, and Workers Paid starts at a $5 monthly minimum.",
+  "bestFor": "Teams hosting static sites and Jamstack apps with optional serverless Functions",
+  "officialUrl": "https://developers.cloudflare.com/pages/functions/pricing",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "The Free plan includes 500 builds a month, 1 build at a time, up to 100 custom domains and 20,000 files per site. Static asset requests are free and unlimited, and Functions requests use the Workers Free quota of 100,000 requests a day.",
+  "freePros": [
+   "Unlimited static asset requests and bandwidth on Free",
+   "500 builds a month and custom domains included"
+  ],
+  "freeCons": [
+   "Functions requests share the 100,000 a day Workers Free quota",
+   "Only 1 concurrent build and 20,000 files per site on Free"
+  ],
+  "paidPros": [
+   "Workers Paid raises request and CPU limits from a $5 monthly minimum",
+   "No egress or bandwidth charges on Workers usage"
+  ],
+  "paidCons": [
+   "Functions and related products bill by usage beyond included amounts",
+   "Higher Pages build limits sit on zone Pro and Business plans"
+  ],
+  "useCases": [
+   "Static marketing and docs sites",
+   "Jamstack apps with serverless Functions",
+   "Preview deployments for every branch"
+  ],
+  "alternatives": [
+   {
+    "slug": "vercel",
+    "name": "Vercel",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "netlify",
+    "name": "Netlify",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "render",
+    "name": "Render",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://pages.cloudflare.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "surge",
+  "name": "Surge",
+  "category": "Developer Tools",
+  "vendor": "Chloi Inc.",
+  "tagline": "Command-line static web publishing to a global network, with custom domains and certificates on every plan.",
+  "freeShort": "Free: unlimited projects and domains, custom domains with certificates",
+  "paidLabel": "Pro price not stated on official pricing page checked",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free includes unlimited projects and custom domains with certificates, but each project is capped at 450 MB and 10,100 files and publishing is rate limited. The official pricing page checked did not state a Pro price, so confirm it in the terminal checkout before upgrading.",
+  "bestFor": "Publishing a static site folder with one terminal command",
+  "officialUrl": "https://surge.sh/pricing",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "Free is $0 with unlimited projects and domains, custom domains with automatically issued and renewed certificates, previews and the last 100 revisions with rollback. There is no trial period, no project cap, no bandwidth billing and no overage charge.",
+  "freePros": [
+   "Unlimited projects and custom domains free",
+   "No bandwidth billing or overage charges"
+  ],
+  "freeCons": [
+   "Projects capped at 450 MB and 10,100 files",
+   "Publishing rate limits pause new publishes, though live sites keep serving"
+  ],
+  "paidPros": [
+   "Plans are per account, not per project",
+   "Scoped tokens support CI and agent deploys"
+  ],
+  "paidCons": [
+   "Pro price was not stated on the official pricing page checked",
+   "Static files only, with no server-side code or build step"
+  ],
+  "useCases": [
+   "Deploying a static site from the terminal",
+   "CI publishing of a built front end",
+   "Preview and rollback for static projects"
+  ],
+  "alternatives": [
+   {
+    "slug": "netlify",
+    "name": "Netlify",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "vercel",
+    "name": "Vercel",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "cloudflare-platform",
+    "name": "Cloudflare",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://surge.sh",
+  "logoUrl": null
+ },
+ {
+  "slug": "upcloud",
+  "name": "UpCloud",
+  "category": "Developer Tools",
+  "vendor": "UpCloud",
+  "tagline": "Cloud servers with fixed monthly plans, hourly billing and zero-cost data transfer positioning.",
+  "freeShort": "No free plan stated on official pricing page checked",
+  "paidLabel": "Starter from $3.50/mo (1 GB, 1 core, 10 GB); Premium from $6/mo",
+  "paidNum": 3.5,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The $3.50 Starter plan is limited to 2 per customer and has 10 GB storage. Extra storage, IP addresses, Windows licences and taxes cost extra, and Helsinki prices can differ.",
+  "bestFor": "Developers who want a small cloud server with a clear monthly cap",
+  "officialUrl": "https://upcloud.com/global/pricing/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated on the official pricing page checked.",
+  "freePros": [
+   "Published USD prices on the official page make costs easy to compare",
+   "No permanent free plan is needed to see the entry price before buying"
+  ],
+  "freeCons": [
+   "No permanent free plan was stated on the official page checked",
+   "Entry prices often require a longer term, a savings plan or a first-term promotion"
+  ],
+  "paidPros": [
+   "Official USD pricing is published for the entry tier",
+   "Higher tiers or add-ons are listed on the same official pricing pages"
+  ],
+  "paidCons": [
+   "Renewal, usage, taxes or add-ons can raise the total above the headline price",
+   "The cheapest rate may need prepayment or a multi-year commitment"
+  ],
+  "useCases": [
+   "Hosting a website or web application",
+   "Running a small production or staging server",
+   "Comparing entry hosting costs before committing"
+  ],
+  "alternatives": [
+   {
+    "slug": "digitalocean",
+    "name": "DigitalOcean",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "linode",
+    "name": "Linode",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "vultr",
+    "name": "Vultr",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://upcloud.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "hostinger",
+  "name": "Hostinger",
+  "category": "Developer Tools",
+  "vendor": "Hostinger",
+  "tagline": "Web, WordPress, cloud and VPS hosting with AI site tools and long introductory terms.",
+  "freeShort": "No free plan stated on official pricing page checked",
+  "paidLabel": "Single $1.49/mo on 48-month term, renews $8.99/mo; Premium $2.59/mo, renews $10.99/mo",
+  "paidNum": 1.49,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Introductory prices require paying 48 months upfront. Single renews at $8.99 a month and Premium at $10.99 a month, and unlimited features are subject to a fair usage policy.",
+  "bestFor": "Beginners and small sites that accept a long prepaid term for a low entry rate",
+  "officialUrl": "https://www.hostinger.com/ae/pricing",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated on the official pricing page checked.",
+  "freePros": [
+   "Published USD prices on the official page make costs easy to compare",
+   "No permanent free plan is needed to see the entry price before buying"
+  ],
+  "freeCons": [
+   "No permanent free plan was stated on the official page checked",
+   "Entry prices often require a longer term, a savings plan or a first-term promotion"
+  ],
+  "paidPros": [
+   "Official USD pricing is published for the entry tier",
+   "Higher tiers or add-ons are listed on the same official pricing pages"
+  ],
+  "paidCons": [
+   "Renewal, usage, taxes or add-ons can raise the total above the headline price",
+   "The cheapest rate may need prepayment or a multi-year commitment"
+  ],
+  "useCases": [
+   "Hosting a website or web application",
+   "Running a small production or staging server",
+   "Comparing entry hosting costs before committing"
+  ],
+  "alternatives": [
+   {
+    "slug": "cloudways",
+    "name": "Cloudways",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "wordpress-com",
+    "name": "WordPress.com",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "netlify",
+    "name": "Netlify",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.hostinger.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "bluehost",
+  "name": "Bluehost",
+  "category": "Developer Tools",
+  "vendor": "Bluehost",
+  "tagline": "Shared and WordPress hosting with free domain for the first year, SSL and staging on listed plans.",
+  "freeShort": "No free plan stated on official pricing page checked",
+  "paidLabel": "Starter $4.99/mo for 12-month term, renews $13.79/mo; Business $7.99/mo, renews $18.29/mo",
+  "paidNum": 4.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Prices are for a 12-month term and exclude VAT or GST. Starter renews at $13.79 a month on the pricing page checked, domain fees are non-refundable, and add-ons cost extra.",
+  "bestFor": "First WordPress sites and small businesses that want bundled hosting features",
+  "officialUrl": "https://www.bluehost.com/pricing/web-hosting#cq=i1",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated on the official pricing page checked.",
+  "freePros": [
+   "Published USD prices on the official page make costs easy to compare",
+   "No permanent free plan is needed to see the entry price before buying"
+  ],
+  "freeCons": [
+   "No permanent free plan was stated on the official page checked",
+   "Entry prices often require a longer term, a savings plan or a first-term promotion"
+  ],
+  "paidPros": [
+   "Official USD pricing is published for the entry tier",
+   "Higher tiers or add-ons are listed on the same official pricing pages"
+  ],
+  "paidCons": [
+   "Renewal, usage, taxes or add-ons can raise the total above the headline price",
+   "The cheapest rate may need prepayment or a multi-year commitment"
+  ],
+  "useCases": [
+   "Hosting a website or web application",
+   "Running a small production or staging server",
+   "Comparing entry hosting costs before committing"
+  ],
+  "alternatives": [
+   {
+    "slug": "cloudways",
+    "name": "Cloudways",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "wordpress-com",
+    "name": "WordPress.com",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "netlify",
+    "name": "Netlify",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.bluehost.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "siteground",
+  "name": "SiteGround",
+  "category": "Developer Tools",
+  "vendor": "SiteGround",
+  "tagline": "Shared, WordPress and Node.js hosting with prepaid introductory terms and higher renewals.",
+  "freeShort": "No free plan stated on official pricing page checked",
+  "paidLabel": "StartUp $2.99/mo prepaid 12 months, renews $17.99/mo; GrowBig $4.99/mo, renews $29.99/mo",
+  "paidNum": 2.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Introductory prices apply to the first prepaid 12-month term only and exclude VAT. StartUp renews at $17.99 a month and GrowBig at $29.99 a month.",
+  "bestFor": "Small sites and WordPress users who value managed hosting features",
+  "officialUrl": "https://www.siteground.com/web-hosting.htm",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated on the official pricing page checked.",
+  "freePros": [
+   "Published USD prices on the official page make costs easy to compare",
+   "No permanent free plan is needed to see the entry price before buying"
+  ],
+  "freeCons": [
+   "No permanent free plan was stated on the official page checked",
+   "Entry prices often require a longer term, a savings plan or a first-term promotion"
+  ],
+  "paidPros": [
+   "Official USD pricing is published for the entry tier",
+   "Higher tiers or add-ons are listed on the same official pricing pages"
+  ],
+  "paidCons": [
+   "Renewal, usage, taxes or add-ons can raise the total above the headline price",
+   "The cheapest rate may need prepayment or a multi-year commitment"
+  ],
+  "useCases": [
+   "Hosting a website or web application",
+   "Running a small production or staging server",
+   "Comparing entry hosting costs before committing"
+  ],
+  "alternatives": [
+   {
+    "slug": "cloudways",
+    "name": "Cloudways",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "wordpress-com",
+    "name": "WordPress.com",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "netlify",
+    "name": "Netlify",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.siteground.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "dreamhost",
+  "name": "DreamHost",
+  "category": "Developer Tools",
+  "vendor": "DreamHost",
+  "tagline": "Web hosting, managed WordPress and VPS hosting with term-based introductory pricing.",
+  "freeShort": "No free plan stated on official pricing page checked",
+  "paidLabel": "Web Hosting from $1.99/mo on 4-year term, renews $7.99/mo; $2.89/mo for first year, renews $10.99/mo",
+  "paidNum": 1.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The $1.99 rate needs a 4-year term and renews at $7.99 a month. The 1-year rate is $2.89 a month and renews at $10.99 a month, with taxes charged at checkout.",
+  "bestFor": "Site owners who want shared hosting or VPS options from one provider",
+  "officialUrl": "https://www.dreamhost.com/hosting/web-hosting/?",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated on the official pricing page checked.",
+  "freePros": [
+   "Published USD prices on the official page make costs easy to compare",
+   "No permanent free plan is needed to see the entry price before buying"
+  ],
+  "freeCons": [
+   "No permanent free plan was stated on the official page checked",
+   "Entry prices often require a longer term, a savings plan or a first-term promotion"
+  ],
+  "paidPros": [
+   "Official USD pricing is published for the entry tier",
+   "Higher tiers or add-ons are listed on the same official pricing pages"
+  ],
+  "paidCons": [
+   "Renewal, usage, taxes or add-ons can raise the total above the headline price",
+   "The cheapest rate may need prepayment or a multi-year commitment"
+  ],
+  "useCases": [
+   "Hosting a website or web application",
+   "Running a small production or staging server",
+   "Comparing entry hosting costs before committing"
+  ],
+  "alternatives": [
+   {
+    "slug": "cloudways",
+    "name": "Cloudways",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "wordpress-com",
+    "name": "WordPress.com",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "netlify",
+    "name": "Netlify",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.dreamhost.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "namecheap",
+  "name": "Namecheap",
+  "category": "Developer Tools",
+  "vendor": "Namecheap",
+  "tagline": "Domain registrar and Stellar shared hosting with a 30-day trial on listed hosting plans.",
+  "freeShort": "30-day hosting trial stated; no permanent free plan stated",
+  "paidLabel": "Stellar $26.88 first year after 30-day trial, renews $55.88/yr or $5.88/mo; Stellar Plus $34.88 first year",
+  "paidNum": 2.24,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Stellar is $26.88 for the first year after a 30-day trial, then renews at $55.88 a year or $5.88 a month. Domain prices, ICANN fees and add-ons are separate.",
+  "bestFor": "Users who want domains and low-cost shared hosting in one account",
+  "officialUrl": "https://www.namecheap.com/hosting/shared/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "A 30-day free trial was stated for Stellar hosting. A trial is not a permanent free plan, so hasFree is false.",
+  "freePros": [
+   "Published USD prices on the official page make costs easy to compare",
+   "No permanent free plan is needed to see the entry price before buying"
+  ],
+  "freeCons": [
+   "No permanent free plan was stated on the official page checked",
+   "Entry prices often require a longer term, a savings plan or a first-term promotion"
+  ],
+  "paidPros": [
+   "Official USD pricing is published for the entry tier",
+   "Higher tiers or add-ons are listed on the same official pricing pages"
+  ],
+  "paidCons": [
+   "Renewal, usage, taxes or add-ons can raise the total above the headline price",
+   "The cheapest rate may need prepayment or a multi-year commitment"
+  ],
+  "useCases": [
+   "Hosting a website or web application",
+   "Running a small production or staging server",
+   "Comparing entry hosting costs before committing"
+  ],
+  "alternatives": [
+   {
+    "slug": "cloudflare-platform",
+    "name": "Cloudflare",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "netlify",
+    "name": "Netlify",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "vercel",
+    "name": "Vercel",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.namecheap.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "porkbun",
+  "name": "Porkbun",
+  "category": "Developer Tools",
+  "vendor": "Porkbun",
+  "tagline": "Domain registrar selling .com and other extensions close to wholesale with renewal pricing shown.",
+  "freeShort": "No free plan stated on official pricing page checked",
+  "paidLabel": ".com $11.81/yr",
+  "paidNum": 0.98,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The .com price is $11.81 a year on the official .com page checked. Other extensions, premium domains and registry increases can change renewal costs.",
+  "bestFor": "Domain buyers who want near-wholesale .com pricing without inflated renewals",
+  "officialUrl": "https://porkbun.com/tld/com",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was stated on the official pricing page checked.",
+  "freePros": [
+   "Published USD prices on the official page make costs easy to compare",
+   "No permanent free plan is needed to see the entry price before buying"
+  ],
+  "freeCons": [
+   "No permanent free plan was stated on the official page checked",
+   "Entry prices often require a longer term, a savings plan or a first-term promotion"
+  ],
+  "paidPros": [
+   "Official USD pricing is published for the entry tier",
+   "Higher tiers or add-ons are listed on the same official pricing pages"
+  ],
+  "paidCons": [
+   "Renewal, usage, taxes or add-ons can raise the total above the headline price",
+   "The cheapest rate may need prepayment or a multi-year commitment"
+  ],
+  "useCases": [
+   "Hosting a website or web application",
+   "Running a small production or staging server",
+   "Comparing entry hosting costs before committing"
+  ],
+  "alternatives": [
+   {
+    "slug": "cloudflare-platform",
+    "name": "Cloudflare",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "netlify",
+    "name": "Netlify",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "vercel",
+    "name": "Vercel",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://porkbun.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "bench-accounting",
+  "name": "Bench Accounting",
+  "category": "Productivity",
+  "vendor": "Bench",
+  "tagline": "Done-for-you bookkeeping and tax filing for small businesses, with a human bookkeeper and tax-ready financials.",
+  "freeShort": "No free plan listed on official pricing page",
+  "paidLabel": "Bookkeeping Light $199/mo or $1,910/yr on a 12-month plan, for businesses at $250K revenue or less; Bookkeeping $399/mo; Bookkeeping + Tax $649/mo",
+  "paidNum": 159.17,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The cheapest Light plan is limited to businesses doing $250K a year or less in revenue. Annual pricing is a 12-month plan, and QuickBooks complexity tiers run from $399/mo to from $999/mo.",
+  "bestFor": "Small business owners who want monthly bookkeeping handled for them",
+  "officialUrl": "https://www.bench.co/pricing",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No free plan was listed on the official pricing page checked on 24 Dec 2026. Catch-up bookkeeping was shown as free when signing up for an annual plan.",
+  "freePros": [
+   "Published monthly and annual prices for each service",
+   "Catch-up bookkeeping free with an annual plan, per official page"
+  ],
+  "freeCons": [
+   "No free plan listed",
+   "Light plan capped at $250K annual revenue"
+  ],
+  "paidPros": [
+   "Human bookkeeping service rather than software alone",
+   "Bookkeeping plus tax filing and advisory in one plan"
+  ],
+  "paidCons": [
+   "Bookkeeping + Tax rises to $649/mo",
+   "Complexity tiers reach from $999/mo"
+  ],
+  "useCases": [
+   "Monthly bookkeeping without hiring in-house",
+   "Year-end tax-ready financial statements",
+   "Bookkeeping combined with business tax filing"
+  ],
+  "alternatives": [
+   {
+    "slug": "quickbooks",
+    "name": "QuickBooks",
+    "category": "Productivity"
+   },
+   {
+    "slug": "xero",
+    "name": "Xero",
+    "category": "Productivity"
+   },
+   {
+    "slug": "freshbooks",
+    "name": "FreshBooks",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.bench.co",
+  "logoUrl": null
+ },
+ {
+  "slug": "circle",
+  "name": "Circle",
+  "category": "Productivity",
+  "vendor": "Circle",
+  "tagline": "Community, courses, events and payments platform for running a creator or membership business.",
+  "freeShort": "No permanent free plan; 14-day free trial",
+  "paidLabel": "Professional $89/mo billed annually ($129/mo billed monthly); Business $199/mo billed annually; Scale $419/mo billed annually",
+  "paidNum": 89,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Headline prices are based on annual billing and exclude taxes. Add-ons such as branded apps and email tools can cost extra, and Circle Plus is flexible pricing by quote.",
+  "bestFor": "Creators and coaches running a paid community with courses and events",
+  "officialUrl": "https://circle.so/pricing-plans",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was listed. The official pricing page offers a free 14-day trial; card requirement for the trial was not confirmed in the official snippet checked, so it is left unknown.",
+  "freePros": [
+   "14-day free trial to test the community setup",
+   "Annual and monthly prices both shown on official page"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Monthly billing costs more than the $89 headline"
+  ],
+  "paidPros": [
+   "Community, courses, events and payments in one place",
+   "AI credits included on paid plans, per official page"
+  ],
+  "paidCons": [
+   "Professional starts at $89/mo billed annually",
+   "Higher tiers and add-ons raise the total quickly"
+  ],
+  "useCases": [
+   "Paid membership communities",
+   "Online courses with a community",
+   "Coaching programmes with live events"
+  ],
+  "alternatives": [
+   {
+    "slug": "skool",
+    "name": "Skool",
+    "category": "Productivity"
+   },
+   {
+    "slug": "slack",
+    "name": "Slack",
+    "category": "Productivity"
+   },
+   {
+    "slug": "notion-ai",
+    "name": "Notion AI",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://circle.so",
+  "logoUrl": null
+ },
+ {
+  "slug": "learnworlds",
+  "name": "LearnWorlds",
+  "category": "Productivity",
+  "vendor": "LearnWorlds",
+  "tagline": "Online course and LMS platform to create, sell and deliver training under your own school site.",
+  "freeShort": "No permanent free plan; 30-day free trial, no credit card needed",
+  "paidLabel": "Starter $44/mo billed annually ($49/mo billed monthly) plus $5 per course enrollment; Pro Trainer $79/mo billed annually; Learning Center $249/mo billed annually",
+  "paidNum": 44,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Starter adds a $5 fee per course enrollment and is limited to 1,000 active learners a month and 1 admin. Prices exclude VAT, and live payments unlock on a paid plan.",
+  "bestFor": "Course creators and training businesses selling structured online courses",
+  "officialUrl": "https://www.learnworlds.com/pricing/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was listed. The official pricing page states a 30-day trial with no credit card needed; taking live payments, white-label, automations and API access unlock on a paid plan.",
+  "freePros": [
+   "30-day trial with no credit card needed",
+   "Build courses, assessments, certificates and community in the trial"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Live payments are locked until a paid plan"
+  ],
+  "paidPros": [
+   "No enrollment fees from Pro Trainer upward",
+   "Subscriptions and memberships on higher plans"
+  ],
+  "paidCons": [
+   "Starter charges $5 per course enrollment",
+   "Learning Center rises to $249/mo billed annually"
+  ],
+  "useCases": [
+   "Selling a first paid course",
+   "Membership and subscription training",
+   "Corporate or client training portals"
+  ],
+  "alternatives": [
+   {
+    "slug": "teachable",
+    "name": "Teachable",
+    "category": "Productivity"
+   },
+   {
+    "slug": "skool",
+    "name": "Skool",
+    "category": "Productivity"
+   },
+   {
+    "slug": "gumroad",
+    "name": "Gumroad",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.learnworlds.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "stan-store",
+  "name": "Stan Store",
+  "category": "Marketing & SEO",
+  "vendor": "Stan",
+  "tagline": "Link-in-bio storefront for creators to sell digital products, courses, coaching and memberships.",
+  "freeShort": "No free plan; 14-day free trial",
+  "paidLabel": "Creator $29/mo billed monthly or $300/year; Creator Pro $99/mo billed monthly or $948/year; 0% Stan platform transaction fees",
+  "paidNum": 25,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "There is no free plan, only a 14-day trial. Advanced pricing, payment plans, pixel tracking and unlimited emails sit on Creator Pro, and standard payment processing fees may still apply.",
+  "bestFor": "Creators selling digital products and coaching from a social bio link",
+  "officialUrl": "https://stan.store/blog/stan-store-pricing/",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "Stan states there is currently a 14-day free trial and not a free plan, on its official pricing post checked 24 Dec 2026.",
+  "freePros": [
+   "14-day trial before committing",
+   "0% Stan platform transaction fees on both plans shown"
+  ],
+  "freeCons": [
+   "No free plan",
+   "Marketing features such as unlimited emails need Creator Pro"
+  ],
+  "paidPros": [
+   "Creator covers the core storefront and selling workflow",
+   "Annual billing lowers Creator to $300/year"
+  ],
+  "paidCons": [
+   "Creator Pro jumps to $99/mo billed monthly",
+   "Payment processing fees are separate from the plan price"
+  ],
+  "useCases": [
+   "Selling ebooks and templates from a bio link",
+   "Booking paid coaching calls",
+   "Running a paid membership or course"
+  ],
+  "alternatives": [
+   {
+    "slug": "podia",
+    "name": "Podia",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "kajabi",
+    "name": "Kajabi",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "beehiiv",
+    "name": "Beehiiv",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://stan.store",
+  "logoUrl": null
+ },
+ {
+  "slug": "saleshandy",
+  "name": "Saleshandy",
+  "category": "Marketing & SEO",
+  "vendor": "Saleshandy",
+  "tagline": "Cold email outreach platform with sequences, mailbox warm-up and a B2B lead finder database.",
+  "freeShort": "No free plan; 7-day free trial, no credit card required",
+  "paidLabel": "Starter $34/mo billed annually ($408/year) or $41/mo billed monthly; Pro $76/mo billed annually; Scale $149/mo billed annually",
+  "paidNum": 34,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Starter is limited to 1 user, 2,000 active prospects and 6,000 emails a month. The trial is capped at 100 emails, and add-ons such as Dialer and email infrastructure cost extra.",
+  "bestFor": "Founders and sales teams running cold email outbound",
+  "officialUrl": "https://www.saleshandy.com/pricing",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "No permanent free plan was listed. The official pricing page states a free 7-day trial with no credit card required, limited to 100 emails during the trial.",
+  "freePros": [
+   "7-day trial with no credit card",
+   "Lead Finder credits included on paid plans"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial sending is capped at 100 emails"
+  ],
+  "paidPros": [
+   "Unlimited connected email accounts with warm-up",
+   "Lead data and sequences in one subscription"
+  ],
+  "paidCons": [
+   "Starter allows only 1 user",
+   "Dialer and mailbox infrastructure are paid add-ons"
+  ],
+  "useCases": [
+   "Cold email campaigns for lead generation",
+   "Finding verified B2B prospects",
+   "Scaling outbound across multiple mailboxes"
+  ],
+  "alternatives": [
+   {
+    "slug": "instantly",
+    "name": "Instantly",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "lemlist",
+    "name": "Lemlist",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "smartlead",
+    "name": "Smartlead",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.saleshandy.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "enscape",
+  "name": "Enscape",
+  "category": "Image & Design",
+  "vendor": "Chaos",
+  "tagline": "Real-time rendering and virtual reality plugin for architectural design inside host CAD and BIM tools.",
+  "freeShort": "14-day free trial; no permanent free plan listed",
+  "paidLabel": "Enscape Solo $47.90/mo for 1 licence, billed annually at $574.80; Premium $55.90/mo billed annually at $670.80",
+  "paidNum": 47.9,
+  "commStatus": "paid",
+  "commLabel": "Chaos states all Chaos products are intended for professional use only and not for consumer use",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Prices exclude taxes and renew automatically until cancelled. Enscape is a plugin, so a licensed host application is also needed. Official Chaos pages differed on the Collection tier price, so this record uses only the Solo and Premium prices that agreed.",
+  "bestFor": "Architects and designers who want real-time renders while modelling",
+  "officialUrl": "https://www.chaos.com/enscape",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "A 14-day free trial is offered on the official Chaos Enscape page. No permanent free plan was listed, and card requirement for the trial was not stated in the pages checked.",
+  "freePros": [
+   "14-day trial of the full feature range",
+   "Solo includes cloud collaboration and render-ready assets"
+  ],
+  "freeCons": [
+   "No permanent free plan listed",
+   "A separate host application licence is required"
+  ],
+  "paidPros": [
+   "Real-time rendering inside the design workflow",
+   "Chaos AI credits included monthly on paid plans"
+  ],
+  "paidCons": [
+   "Annual billing is required for the $47.90/mo Solo rate",
+   "Taxes are not included in the listed prices"
+  ],
+  "useCases": [
+   "Architectural walkthroughs for clients",
+   "Real-time design reviews",
+   "Virtual reality presentations of a model"
+  ],
+  "alternatives": [
+   {
+    "slug": "sketchup",
+    "name": "SketchUp",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "rhino",
+    "name": "Rhino",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "unreal-engine",
+    "name": "Unreal Engine",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://www.chaos.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "meetedgar",
+  "name": "MeetEdgar",
+  "category": "Marketing & SEO",
+  "vendor": "MeetEdgar",
+  "tagline": "Social media scheduling tool that recycles evergreen posts from a categorised content library.",
+  "freeShort": "30-day free trial on every plan; no permanent free plan listed",
+  "paidLabel": "Eddie $24.91/mo billed annually ($299/year, or $29.99/mo billed monthly); Edgar $41.58/mo billed annually ($499/year)",
+  "paidNum": 24.91,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Eddie covers 5 social accounts, 10 weekly automations and 4 content categories, with no social inbox. Extra accounts cost more, and prices exclude applicable taxes.",
+  "bestFor": "Freelancers and small teams recycling evergreen social content",
+  "officialUrl": "https://meetedgar.com/pricing",
+  "lastChecked": "2026-12-24",
+  "freeDetail": "The official pricing page states every plan includes a 30-day free trial, 20 team members and unlimited scheduled posts. No permanent free plan was listed, and trial card terms were not stated on the page checked.",
+  "freePros": [
+   "30-day free trial on every plan",
+   "20 team members included at no extra seat cost"
+  ],
+  "freeCons": [
+   "No permanent free plan listed",
+   "Eddie has no social inbox"
+  ],
+  "paidPros": [
+   "Unlimited scheduled posts on both plans",
+   "Evergreen categories recycle content automatically"
+  ],
+  "paidCons": [
+   "Extra social accounts are paid add-ons",
+   "Edgar rises to $499/year billed annually"
+  ],
+  "useCases": [
+   "Recycling evergreen blog promotion posts",
+   "Scheduling social content for a small team",
+   "Automating weekly social queues"
+  ],
+  "alternatives": [
+   {
+    "slug": "buffer",
+    "name": "Buffer",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "socialbee",
+    "name": "SocialBee",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "publer",
+    "name": "Publer",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-24",
+  "website": "https://meetedgar.com",
+  "logoUrl": null
  }
 ]
