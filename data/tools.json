@@ -81328,5 +81328,3055 @@
   "addedAt": "2026-12-24",
   "website": "https://meetedgar.com",
   "logoUrl": null
+ },
+ {
+  "slug": "count",
+  "name": "Count",
+  "category": "Research",
+  "vendor": "Count",
+  "tagline": "AI analytics workspace and BI tool where answers show the reasoning chain behind each claim.",
+  "freeShort": "Free: 1 project, 3 canvases, up to 5 users, no card required",
+  "paidLabel": "Pro $49 per editor/month, viewers free; Enterprise custom",
+  "paidNum": 49,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free is capped at 1 project, 3 canvases, up to 5 users, daily AI credit limits on limited models and 1 database or MCP connection. Pro AI credits are unlimited on a fair use basis, and Enterprise is quote based.",
+  "bestFor": "Small teams that want AI analysis with checkable reasoning and free viewers",
+  "officialUrl": "https://count.co/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Free plan is $0 with no card required, 1 project, 3 canvases, up to 5 users, daily AI credit limits, 1 database or MCP connection, web search, file uploads and 2 automations.",
+  "freePros": [
+   "No card required to start free",
+   "Viewers are free on paid plans and free includes a database connection"
+  ],
+  "freeCons": [
+   "Only 1 project and 3 canvases on free",
+   "Daily AI credit limits and limited models on free"
+  ],
+  "paidPros": [
+   "Pro adds unlimited canvases, projects, reports and automations",
+   "Unlimited AI credits on Pro on a fair use basis"
+  ],
+  "paidCons": [
+   "$49 per editor per month adds up for larger editor teams",
+   "Enterprise features such as SSO and row level security need a quote"
+  ],
+  "useCases": [
+   "Checking AI answers claim by claim before sharing",
+   "Team dashboards with free viewers",
+   "SQL and Python analysis on a shared canvas"
+  ],
+  "alternatives": [
+   {
+    "slug": "hex",
+    "name": "Hex",
+    "category": "Productivity"
+   },
+   {
+    "slug": "metabase",
+    "name": "Metabase",
+    "category": "Research"
+   },
+   {
+    "slug": "julius-ai",
+    "name": "Julius AI",
+    "category": "Research"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://count.co",
+  "logoUrl": null
+ },
+ {
+  "slug": "thoughtspot",
+  "name": "ThoughtSpot",
+  "category": "Research",
+  "vendor": "ThoughtSpot",
+  "tagline": "AI powered analytics platform for natural language search, interactive dashboards and governed semantic models.",
+  "freeShort": "No free plan; 14-day free trial stated",
+  "paidLabel": "Essentials from $25/user/month billed annually; Pro from $50/user/month billed annually",
+  "paidNum": 25,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Essentials is for 10 to 50 users and up to 25M rows, Pro for 25 to 1,000 users and up to 250M rows, both billed annually at starting prices. Enterprise and embedded pricing are custom, and several features are add-ons.",
+  "bestFor": "Business teams asking questions in plain language over live warehouse data",
+  "officialUrl": "https://www.thoughtspot.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "No permanent free plan was stated on the official pricing page. ThoughtSpot states a 14-day free trial is available.",
+  "freePros": [
+   "14-day free trial to test natural language analytics",
+   "Trial covers the governed semantic layer approach"
+  ],
+  "freeCons": [
+   "No permanent free plan stated",
+   "Trial card terms were not stated on the pricing page checked"
+  ],
+  "paidPros": [
+   "Essentials starts at $25 per user per month billed annually",
+   "No LLM token charges stated on the pricing page"
+  ],
+  "paidCons": [
+   "Minimum team sizes and annual billing apply",
+   "Enterprise, embedded and several add-ons are custom priced"
+  ],
+  "useCases": [
+   "Self-service dashboards from plain language questions",
+   "Governed metrics for business teams",
+   "Embedded analytics in a product"
+  ],
+  "alternatives": [
+   {
+    "slug": "tableau",
+    "name": "Tableau",
+    "category": "Research"
+   },
+   {
+    "slug": "microsoft-power-bi",
+    "name": "Microsoft Power BI",
+    "category": "Productivity"
+   },
+   {
+    "slug": "looker",
+    "name": "Looker",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.thoughtspot.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "lightdash",
+  "name": "Lightdash",
+  "category": "Research",
+  "vendor": "Lightdash",
+  "tagline": "Open source agentic analytics platform with metrics in code, dashboards and AI agents for data teams.",
+  "freeShort": "Open source core free to self-host; 21-day Cloud trial, no payment details",
+  "paidLabel": "Cloud Pro from $3,000/month, unlimited users; Enterprise custom",
+  "paidNum": 3000,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "The free option is the self-hosted open source core, which you must host and maintain. AI agents, MCP, smart caching and API access are paid Cloud Pro or Enterprise features, and Cloud Pro includes 5,000 AI credits a month.",
+  "bestFor": "Data teams using dbt that want unlimited dashboard users without per-seat fees",
+  "officialUrl": "https://www.lightdash.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "The open source core is free to self-host. Lightdash also states a 21-day free trial of Cloud with no payment details required.",
+  "freePros": [
+   "Open source core is free to self-host",
+   "No per-seat pricing on Cloud Pro"
+  ],
+  "freeCons": [
+   "Self-hosting means running and maintaining it yourself",
+   "AI agents and MCP are paid features, not in the free core"
+  ],
+  "paidPros": [
+   "Cloud Pro is a flat fee from $3,000 a month with unlimited users",
+   "Includes 5,000 AI credits a month for agents, MCP and data apps"
+  ],
+  "paidCons": [
+   "$3,000 a month starting price is enterprise level",
+   "AI usage beyond the included credits costs more"
+  ],
+  "useCases": [
+   "dbt based dashboards with metrics in code",
+   "Company wide self-service without seat rationing",
+   "AI agents querying governed metrics"
+  ],
+  "alternatives": [
+   {
+    "slug": "metabase",
+    "name": "Metabase",
+    "category": "Research"
+   },
+   {
+    "slug": "hex",
+    "name": "Hex",
+    "category": "Productivity"
+   },
+   {
+    "slug": "looker",
+    "name": "Looker",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.lightdash.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "wordreference",
+  "name": "WordReference",
+  "category": "Translation",
+  "vendor": "WordReference",
+  "tagline": "Online bilingual and English dictionaries with forums for usage questions, not translation software.",
+  "freeShort": "Free online dictionaries; no paid plan stated on official pages checked",
+  "paidLabel": "No paid plan stated on official pages checked",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "WordReference states it provides online dictionaries, not translation software, so full sentences must be looked up word by word or asked about in the forums.",
+  "bestFor": "Word meanings, principal translations and forum help on usage",
+  "officialUrl": "https://www.wordreference.com/definition/price",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Official dictionary pages are openly accessible, including English definitions and bilingual entries, with no paid plan stated on pages checked.",
+  "freePros": [
+   "Detailed principal and additional translations",
+   "Forums for tricky usage questions"
+  ],
+  "freeCons": [
+   "Not sentence translation software",
+   "Long phrases need word by word lookup"
+  ],
+  "paidPros": [
+   "No paid tier needed for the dictionaries checked",
+   "Compound forms help with set phrases"
+  ],
+  "paidCons": [
+   "No paid upgrade stated",
+   "No document translation offer stated"
+  ],
+  "useCases": [
+   "Checking a word before using it in writing",
+   "Comparing translations by sense",
+   "Asking native speakers in the forums"
+  ],
+  "alternatives": [
+   {
+    "slug": "reverso",
+    "name": "Reverso",
+    "category": "Translation"
+   },
+   {
+    "slug": "deepl",
+    "name": "DeepL",
+    "category": "Translation"
+   },
+   {
+    "slug": "papago",
+    "name": "Papago",
+    "category": "Translation"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.wordreference.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "redash",
+  "name": "Redash",
+  "category": "Research",
+  "vendor": "Redash",
+  "tagline": "Open source tool to query databases, build visualisations and share dashboards from SQL and NoSQL sources.",
+  "freeShort": "Free open source self-hosted version; hosted service discontinued in 2021",
+  "paidLabel": "No paid plan stated on official pages checked; self-hosting costs are your own",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "The hosted service at app.redash.io was discontinued on 30 November 2021, so you must run the open source version on your own Linux server, VM or Docker container and maintain it yourself.",
+  "bestFor": "SQL teams who want self-hosted dashboards without a per-seat BI bill",
+  "officialUrl": "https://redash.io/help/faq/general/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Official docs describe an Open Source and Self-Hosted version needing a Linux server or VM or Docker container, with a query editor, schema browser, visualisations and shareable dashboards.",
+  "freePros": [
+   "Query editor with schema browser and auto-complete",
+   "Dashboards and visualisations shareable by URL"
+  ],
+  "freeCons": [
+   "You host, upgrade and back up the instance yourself",
+   "No hosted Redash service to sign up for"
+  ],
+  "paidPros": [
+   "No Redash licence fee stated for the open source version",
+   "Runs on infrastructure you control"
+  ],
+  "paidCons": [
+   "Server and maintenance costs are yours",
+   "Support is community based on pages checked"
+  ],
+  "useCases": [
+   "Internal SQL dashboards for a product team",
+   "Scheduled query results shared with colleagues",
+   "Exploring a database without a BI seat licence"
+  ],
+  "alternatives": [
+   {
+    "slug": "metabase",
+    "name": "Metabase",
+    "category": "Research"
+   },
+   {
+    "slug": "tableau",
+    "name": "Tableau",
+    "category": "Research"
+   },
+   {
+    "slug": "looker",
+    "name": "Looker",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://redash.io",
+  "logoUrl": null
+ },
+ {
+  "slug": "apache-superset",
+  "name": "Apache Superset",
+  "category": "Research",
+  "vendor": "Apache Software Foundation",
+  "tagline": "Open source business intelligence platform for data exploration and visualisation with a no-code chart builder and SQL editor.",
+  "freeShort": "Free open source; official site lists price 0 USD",
+  "paidLabel": "No paid plan stated on official pages checked; self-hosting costs are your own",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Superset does not ship bundled database connectivity, so you install the Python DB-API driver and SQLAlchemy dialect for each database and run the application, metadata database and optional cache and workers yourself.",
+  "bestFor": "Teams who want enterprise style BI charts on SQL data without licence fees",
+  "officialUrl": "https://superset.apache.org/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "The official site calls Superset an open-source modern data exploration and visualisation platform, lists price 0 USD, and offers a no-code chart interface, a web SQL editor and a lightweight semantic layer.",
+  "freePros": [
+   "No-code charts plus a powerful SQL editor",
+   "Queries any SQL datastore with a Python driver"
+  ],
+  "freeCons": [
+   "Database drivers must be installed separately",
+   "You operate the deployment and upgrades"
+  ],
+  "paidPros": [
+   "No licence fee stated on official pages",
+   "Semantic layer for custom dimensions and metrics"
+  ],
+  "paidCons": [
+   "Hosting and admin time are your cost",
+   "No vendor support plan stated on pages checked"
+  ],
+  "useCases": [
+   "Company dashboards over a data warehouse",
+   "Ad hoc SQL exploration with charts",
+   "Replacing a proprietary BI tool for internal reporting"
+  ],
+  "alternatives": [
+   {
+    "slug": "metabase",
+    "name": "Metabase",
+    "category": "Research"
+   },
+   {
+    "slug": "tableau",
+    "name": "Tableau",
+    "category": "Research"
+   },
+   {
+    "slug": "microsoft-power-bi",
+    "name": "Microsoft Power BI",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://superset.apache.org",
+  "logoUrl": null
+ },
+ {
+  "slug": "posthog",
+  "name": "PostHog",
+  "category": "Marketing & SEO",
+  "vendor": "PostHog",
+  "tagline": "Product analytics platform with session replay, feature flags, experiments, surveys and error tracking, priced by usage in USD.",
+  "freeShort": "Free every month: 1M events, 5K session replays, no card required",
+  "paidLabel": "Usage based in USD after free tiers; analytics from $0.00005 per event",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free allowances reset monthly and do not roll over, the free plan has 1 project and 1 year data retention, and identified events cost more than anonymous events once you pass the free tier.",
+  "bestFor": "Product teams who want analytics, replay and flags in one usage priced tool",
+  "officialUrl": "https://posthog.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "PostHog states no credit card, not a trial, with 1 million product analytics events, 5,000 session recordings, 1 million feature flag requests and unlimited team members free every month.",
+  "freePros": [
+   "1 million events free every month, no card",
+   "Unlimited team members and no per-seat charges"
+  ],
+  "freeCons": [
+   "Free plan limited to 1 project and 1 year retention",
+   "Usage stops at free limits unless you add a card"
+  ],
+  "paidPros": [
+   "Pay only for usage above the free tier",
+   "Per-event price falls as volume grows"
+  ],
+  "paidCons": [
+   "Identified events are billed at a higher rate",
+   "Costs scale with every product you enable"
+  ],
+  "useCases": [
+   "Funnel and retention analysis for a web app",
+   "Session replay to debug user drop-off",
+   "Feature flags and experiments without a separate tool"
+  ],
+  "alternatives": [
+   {
+    "slug": "mixpanel",
+    "name": "Mixpanel",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "amplitude",
+    "name": "Amplitude",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "hotjar",
+    "name": "Hotjar",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://posthog.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "lucky-orange",
+  "name": "Lucky Orange",
+  "category": "Marketing & SEO",
+  "vendor": "Lucky Orange",
+  "tagline": "Conversion optimisation tool with session recordings, dynamic heatmaps, funnels, surveys, live chat and form analytics.",
+  "freeShort": "No permanent free plan stated; 7-day free trial",
+  "paidLabel": "Build $32/mo paid annually or $39/mo monthly, 3,500 sessions",
+  "paidNum": 32,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Plans differ mainly by monthly sessions tracked, base data storage starts at 60 days, Discovery AI and extra websites cost extra, and Enterprise is custom priced.",
+  "bestFor": "Marketers who want recordings, heatmaps and surveys in one published price",
+  "officialUrl": "https://www.luckyorange.com/plans",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "No permanent free plan was stated on the official plans page checked. Lucky Orange offers a 7-day free trial with full access to all features, including Discovery AI.",
+  "freePros": [
+   "7-day trial covers the full feature set",
+   "All features are available on all plan levels"
+  ],
+  "freeCons": [
+   "Trial lasts only 7 days",
+   "No permanent free plan stated"
+  ],
+  "paidPros": [
+   "Build starts at $32 a month paid annually",
+   "Unlimited team members on plans shown"
+  ],
+  "paidCons": [
+   "Session caps drive the plan price up quickly",
+   "Discovery AI and extra sites are paid add-ons"
+  ],
+  "useCases": [
+   "Watching checkout sessions to find friction",
+   "Heatmaps on landing pages",
+   "On-site surveys and announcements"
+  ],
+  "alternatives": [
+   {
+    "slug": "hotjar",
+    "name": "Hotjar",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "zoho-pagesense",
+    "name": "Zoho PageSense",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "logrocket",
+    "name": "LogRocket",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.luckyorange.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "microsoft-clarity",
+  "name": "Microsoft Clarity",
+  "category": "Marketing & SEO",
+  "vendor": "Microsoft",
+  "tagline": "Free behaviour analytics with session recordings, heatmaps, rage and dead click insights and Copilot session insights.",
+  "freeShort": "Free forever, unlimited heatmaps, websites and team members",
+  "paidLabel": "No paid version; Microsoft states free forever with no traffic limits",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Microsoft explains Clarity is one of the ways it gathers behaviour data, while stating it will never share your data with third parties. There is no paid upgrade path if you need enterprise controls.",
+  "bestFor": "Site owners who want unlimited recordings and heatmaps at zero cost",
+  "officialUrl": "https://clarity.microsoft.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "The official pricing page says it is free forever, with all features at zero cost, no traffic limits, no forced upgrade, and unlimited heatmaps, websites and team members.",
+  "freePros": [
+   "Unlimited heatmaps, websites and team members",
+   "No traffic limits or forced paid upgrade"
+  ],
+  "freeCons": [
+   "No paid tier for extra support or controls",
+   "Microsoft gathers behaviour data through the product"
+  ],
+  "paidPros": [
+   "Full feature access costs nothing",
+   "Copilot and session insights included free"
+  ],
+  "paidCons": [
+   "No enterprise plan to buy",
+   "Product direction is set by Microsoft"
+  ],
+  "useCases": [
+   "Finding rage clicks on a checkout page",
+   "Scroll and click heatmaps for content pages",
+   "Session recordings for UX fixes"
+  ],
+  "alternatives": [
+   {
+    "slug": "hotjar",
+    "name": "Hotjar",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "zoho-pagesense",
+    "name": "Zoho PageSense",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "mixpanel",
+    "name": "Mixpanel",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://clarity.microsoft.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "contentsquare",
+  "name": "Contentsquare",
+  "category": "Marketing & SEO",
+  "vendor": "Contentsquare",
+  "tagline": "Experience analytics platform with session replay, heatmaps, funnels, surveys and error and performance monitoring.",
+  "freeShort": "Free forever: 200,000 sessions/mo, 10,000 replay captures, no card",
+  "paidLabel": "Growth from $39/mo with annual billing; Pro and Enterprise custom",
+  "paidNum": 39,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Growth is the published entry paid plan, while the wider Experience Platform Pro and Enterprise plans are custom priced. European customers are billed in euros and customers outside Europe in USD, per the help centre.",
+  "bestFor": "Teams who want a large free session allowance before paying for journeys and AI",
+  "officialUrl": "https://contentsquare.com/ai-info/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Contentsquare states a free plan with up to 200,000 monthly sessions, 10,000 session replay captures, heatmaps, funnels, 100 survey responses a month and unlimited team members, with no credit card and no end date.",
+  "freePros": [
+   "200,000 free sessions a month is unusually large",
+   "Unlimited heatmaps and team members on free"
+  ],
+  "freeCons": [
+   "Replay captures cap at 10,000 on free",
+   "Survey responses cap at 100 a month on free"
+  ],
+  "paidPros": [
+   "Growth adds Journeys, zone heatmaps and Sense AI",
+   "Published Growth entry price from $39 a month annual"
+  ],
+  "paidCons": [
+   "Pro and Enterprise pricing is custom",
+   "Billing currency depends on your region"
+  ],
+  "useCases": [
+   "Heatmaps and replay for ecommerce journeys",
+   "Funnels to find checkout drop-off",
+   "Surveys paired with session data"
+  ],
+  "alternatives": [
+   {
+    "slug": "hotjar",
+    "name": "Hotjar",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "mixpanel",
+    "name": "Mixpanel",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "amplitude",
+    "name": "Amplitude",
+    "category": "Marketing & SEO"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://contentsquare.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "gmail",
+  "name": "Gmail",
+  "category": "Productivity",
+  "vendor": "Google",
+  "tagline": "Free email from Google with storage shared across Gmail, Drive and Photos, plus paid Google One storage upgrades.",
+  "freeShort": "Free: up to 15 GB shared storage",
+  "paidLabel": "Google One Basic $1.99/mo for 100 GB storage",
+  "paidNum": 1.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "The free 15 GB is shared across Gmail, Google Drive and Google Photos, not Gmail alone. More storage is sold through Google One, and plan names, prices and availability vary by region.",
+  "bestFor": "Everyday personal email with generous free storage",
+  "officialUrl": "https://one.google.com/about/plans?hl=en_GB",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Every Google Account comes with up to 15 GB of free cloud storage shared across Google Drive, Gmail and Google Photos, at 0 USD on the official plans page checked.",
+  "freePros": [
+   "Up to 15 GB free shared storage",
+   "Works across web and mobile apps"
+  ],
+  "freeCons": [
+   "Storage is shared with Drive and Photos",
+   "No custom domain on a free personal account stated"
+  ],
+  "paidPros": [
+   "Google One Basic raises total storage to 100 GB",
+   "Storage can be shared with up to five others on Basic and above"
+  ],
+  "paidCons": [
+   "Paid storage is a separate Google One subscription",
+   "Prices and plan availability vary by region"
+  ],
+  "useCases": [
+   "Personal inbox and attachments",
+   "Email alongside Drive files and Photos",
+   "Upgrading storage when the free pool fills"
+  ],
+  "alternatives": [
+   {
+    "slug": "proton-mail",
+    "name": "Proton Mail",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zoho-mail",
+    "name": "Zoho Mail",
+    "category": "Productivity"
+   },
+   {
+    "slug": "fastmail",
+    "name": "Fastmail",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://mail.google.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "microsoft-outlook",
+  "name": "Microsoft Outlook",
+  "category": "Productivity",
+  "vendor": "Microsoft",
+  "tagline": "Free email and calendar from Microsoft, with ad-free Microsoft 365 plans for more mailbox storage.",
+  "freeShort": "Free: 15 GB mailbox storage",
+  "paidLabel": "Microsoft 365 Basic $19.99/yr",
+  "paidNum": 1.67,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free Outlook includes 15 GB of mailbox storage. Microsoft 365 Basic at $19.99 a year makes Outlook ad-free and raises mailbox storage to 100 GB, and subscriptions renew automatically unless cancelled.",
+  "bestFor": "Email and calendar in one place on web, desktop and mobile",
+  "officialUrl": "https://www.microsoft.com/en-us/microsoft-365/outlook/log-in",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Outlook is free for 1 person with email and calendar on web, desktop and mobile apps, core security features like spam filters, and 15 GB of mailbox storage.",
+  "freePros": [
+   "Free email and calendar across devices",
+   "15 GB of mailbox storage"
+  ],
+  "freeCons": [
+   "Ad-free experience needs a paid Microsoft 365 plan",
+   "Advanced security features are on paid plans"
+  ],
+  "paidPros": [
+   "Basic gives ad-free Outlook and 100 GB mailbox storage",
+   "Family covers 1 to 6 people at $129.99 a year"
+  ],
+  "paidCons": [
+   "Subscriptions renew automatically unless cancelled",
+   "Higher Copilot usage needs higher Microsoft 365 plans"
+  ],
+  "useCases": [
+   "Personal email and calendar",
+   "Managing appointments alongside mail",
+   "Upgrading for an ad-free inbox and more storage"
+  ],
+  "alternatives": [
+   {
+    "slug": "zoho-mail",
+    "name": "Zoho Mail",
+    "category": "Productivity"
+   },
+   {
+    "slug": "proton-mail",
+    "name": "Proton Mail",
+    "category": "Productivity"
+   },
+   {
+    "slug": "icloud-plus",
+    "name": "iCloud+",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.microsoft.com/en-us/microsoft-365/outlook",
+  "logoUrl": null
+ },
+ {
+  "slug": "startmail",
+  "name": "StartMail",
+  "category": "Productivity",
+  "vendor": "StartMail",
+  "tagline": "Paid private encrypted email with unlimited aliases, custom domains and servers in the Netherlands.",
+  "freeShort": "No free plan; 7-day free trial, payment details required",
+  "paidLabel": "Personal $4.99/mo billed annually ($59.88/yr); Business $6.99/mo billed annually",
+  "paidNum": 4.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "There is no free plan. Personal is $4.99 a month billed annually with 20 GB storage and one custom domain, Business is $6.99 a month billed annually with 30 GB and unlimited domains, and payment details are required for the 7-day trial.",
+  "bestFor": "Private encrypted email with unlimited aliases and a custom domain",
+  "officialUrl": "https://www.startmail.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "No permanent free plan was stated. Every plan starts with a 7-day free trial, and StartMail states payment details are needed for a trial account to prevent abuse.",
+  "freePros": [
+   "7-day trial covers the paid features",
+   "Unlimited aliases are included on paid plans"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Payment details required for the trial"
+  ],
+  "paidPros": [
+   "Personal includes 20 GB storage and one custom domain",
+   "Business includes 30 GB storage and unlimited domains"
+  ],
+  "paidCons": [
+   "Lowest price requires annual billing",
+   "Additional accounts cost extra, at 25% off"
+  ],
+  "useCases": [
+   "Private personal email",
+   "Custom domain email for a small team",
+   "Disposable aliases to protect a main address"
+  ],
+  "alternatives": [
+   {
+    "slug": "proton-mail",
+    "name": "Proton Mail",
+    "category": "Productivity"
+   },
+   {
+    "slug": "tutanota",
+    "name": "Tutanota",
+    "category": "Productivity"
+   },
+   {
+    "slug": "fastmail",
+    "name": "Fastmail",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.startmail.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "cometchat",
+  "name": "CometChat",
+  "category": "Developer APIs",
+  "vendor": "CometChat",
+  "tagline": "In-app chat, voice and video calling and AI agents with prebuilt UI kits and APIs.",
+  "freeShort": "Free Build plan for development: up to 100 users, no card",
+  "paidLabel": "Basic $239/mo billed annually at 1,000 MAU; Advanced $359/mo billed annually",
+  "paidNum": 239,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pricing page checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Build is a free development plan for up to 100 users. Going live in production needs a paid plan, Basic starts at $239 a month billed annually at 1,000 MAU, and extra MAUs cost $0.10 each.",
+  "bestFor": "Teams that want chat and calling UI kits without building from scratch",
+  "officialUrl": "https://www.cometchat.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "The Build plan is $0 a month for development, testing and integrating, with all features, up to 100 users, 10,000 free voice and video minutes and no credit card required. A staging app can stay on it, but production needs a paid plan.",
+  "freePros": [
+   "All features available while building",
+   "No credit card required"
+  ],
+  "freeCons": [
+   "Free plan is for development, not production launch",
+   "Capped at 100 users"
+  ],
+  "paidPros": [
+   "Basic includes rich chat, push notifications and basic moderation",
+   "Bandwidth, storage, translation and search are included in plan pricing"
+  ],
+  "paidCons": [
+   "Paid plans start at $239 a month billed annually",
+   "Voice and video calling are priced separately by the minute"
+  ],
+  "useCases": [
+   "Chat inside a mobile or web app",
+   "Voice and video calls in a product",
+   "AI agents with a chat interface"
+  ],
+  "alternatives": [
+   {
+    "slug": "pusher",
+    "name": "Pusher",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "ably",
+    "name": "Ably",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "firebase",
+    "name": "Firebase",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.cometchat.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "libreoffice",
+  "name": "LibreOffice",
+  "category": "Productivity",
+  "vendor": "The Document Foundation",
+  "tagline": "Free and open source office suite with Writer, Calc, Impress, Draw, Base and Math.",
+  "freeShort": "Free download for Windows, macOS and Linux",
+  "paidLabel": "No paid plan stated on official pages checked",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "App store editions may carry a small charge to cover store costs, while the official website download is free. Support is community based unless bought from a service provider.",
+  "bestFor": "Offline documents, spreadsheets and presentations without a subscription",
+  "officialUrl": "https://www.libreoffice.org/download/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Official LibreOffice guides state versions for Windows, macOS and Linux are freely available from the LibreOffice website, and Linux distributions often include it free.",
+  "freePros": [
+   "Full office suite at no cost",
+   "Works offline on desktop"
+  ],
+  "freeCons": [
+   "No vendor cloud collaboration included",
+   "Community support by default"
+  ],
+  "paidPros": [
+   "No paid tier needed for the suite",
+   "Optional paid support exists via service providers"
+  ],
+  "paidCons": [
+   "App store copies may cost a small amount",
+   "No official paid cloud plan stated"
+  ],
+  "useCases": [
+   "Writing and editing documents offline",
+   "Spreadsheets and presentations",
+   "Opening Microsoft Office format files"
+  ],
+  "alternatives": [
+   {
+    "slug": "google-docs",
+    "name": "Google Docs",
+    "category": "Productivity"
+   },
+   {
+    "slug": "microsoft-word",
+    "name": "Microsoft Word",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zoho-notebook",
+    "name": "Zoho Notebook",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.libreoffice.org",
+  "logoUrl": null
+ },
+ {
+  "slug": "onlyoffice",
+  "name": "ONLYOFFICE",
+  "category": "Productivity",
+  "vendor": "ONLYOFFICE",
+  "tagline": "Office editors and DocSpace rooms for documents, spreadsheets, presentations and PDFs.",
+  "freeShort": "Free desktop and mobile editors; free DocSpace Startup cloud plan",
+  "paidLabel": "Docs Home $149 per server per year; DocSpace Business from $20 per admin per month",
+  "paidNum": 12.42,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "The free DocSpace Startup plan is capped at 3 admins, 12 rooms and 2 GB. Self-hosted Enterprise is priced from $33 per year on the official pricing page, with the billing unit not shown in the page text checked, and Developer is quote based.",
+  "bestFor": "Self-hosted or cloud document collaboration with Microsoft format editors",
+  "officialUrl": "https://www.onlyoffice.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "ONLYOFFICE states desktop editors for Windows, Linux and macOS and mobile apps are free, and the DocSpace Startup cloud plan is free with 3 admins, up to 12 rooms, unlimited users and guests, and 2 GB storage.",
+  "freePros": [
+   "Free desktop editors",
+   "Unlimited users and guests on free DocSpace"
+  ],
+  "freeCons": [
+   "Free cloud storage is only 2 GB",
+   "Free cloud capped at 3 admins and 12 rooms"
+  ],
+  "paidPros": [
+   "Home self-hosting is a flat server price",
+   "Business bills admins only, users and guests free"
+  ],
+  "paidCons": [
+   "Developer edition is quote based",
+   "Enterprise billing unit needs confirmation at checkout"
+  ],
+  "useCases": [
+   "Team document rooms",
+   "Self-hosted office editing",
+   "Client document sharing"
+  ],
+  "alternatives": [
+   {
+    "slug": "google-docs",
+    "name": "Google Docs",
+    "category": "Productivity"
+   },
+   {
+    "slug": "microsoft-word",
+    "name": "Microsoft Word",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zoho-notebook",
+    "name": "Zoho Notebook",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.onlyoffice.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "wps-office",
+  "name": "WPS Office",
+  "category": "Productivity",
+  "vendor": "WPS",
+  "tagline": "Office suite with Writer, Spreadsheet, Presentation and PDF tools for desktop and mobile.",
+  "freeShort": "WPS Standard free with 1 GB cloud storage",
+  "paidLabel": "WPS Pro+ $69.99 per year",
+  "paidNum": 5.83,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free Standard includes ads, basic PDF tools, limited template downloads and limited AI use. Prices can differ by platform and region, and AI tools on Pro+ have a daily cap.",
+  "bestFor": "Free desktop office editing with an optional PDF and AI upgrade",
+  "officialUrl": "https://www.wps.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Official WPS pages state Standard is free with the core editors, PDF reading, limited templates and 1 GB cloud storage, with no card required to start.",
+  "freePros": [
+   "Core editors free with no time limit",
+   "1 GB cloud storage included"
+  ],
+  "freeCons": [
+   "Ads and limited templates on free",
+   "Full PDF editing needs Pro+"
+  ],
+  "paidPros": [
+   "Pro+ adds full PDF editing and conversion",
+   "20 GB cloud storage and no ads"
+  ],
+  "paidCons": [
+   "Yearly billing for the headline price",
+   "AI use is capped daily on Pro+"
+  ],
+  "useCases": [
+   "Documents, spreadsheets and slides",
+   "PDF reading and annotation",
+   "Editing Microsoft Office files"
+  ],
+  "alternatives": [
+   {
+    "slug": "google-docs",
+    "name": "Google Docs",
+    "category": "Productivity"
+   },
+   {
+    "slug": "microsoft-word",
+    "name": "Microsoft Word",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zoho-notebook",
+    "name": "Zoho Notebook",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.wps.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "zoho-workplace",
+  "name": "Zoho Workplace",
+  "category": "Productivity",
+  "vendor": "Zoho",
+  "tagline": "Business email, office apps, file storage, chat and meetings in one workplace suite.",
+  "freeShort": "No free Workplace plan; 15-day free trial, no credit card required",
+  "paidLabel": "Workplace Standard US$3 per user per month billed annually, US$4 billed monthly; Professional US$6 annually, US$7 monthly",
+  "paidNum": 3,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "The Forever Free plan on the same page is Zoho Mail only, for up to 5 users on one domain in select data centers, without IMAP, POP or Active Sync. Workplace Enterprise is contact sales for custom pricing, and local taxes are extra.",
+  "bestFor": "Small teams wanting email, documents and meetings at a low per user price",
+  "officialUrl": "https://www.zoho.com/workplace/pricing.html",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Zoho offers a 15-day trial of the highest edition with no credit card required. The separate Mail Free plan covers one domain for up to 5 users with 5 GB mail storage per user.",
+  "freePros": [
+   "Trial needs no credit card",
+   "Separate Mail Free plan exists for tiny teams"
+  ],
+  "freeCons": [
+   "No permanent free Workplace plan",
+   "Mail Free has no IMAP, POP or Active Sync"
+  ],
+  "paidPros": [
+   "Standard includes 30 GB mail and office apps",
+   "Professional raises mail to 100 GB per user"
+  ],
+  "paidCons": [
+   "Per user pricing adds up with team size",
+   "Enterprise pricing is quote based"
+  ],
+  "useCases": [
+   "Business email on a custom domain",
+   "Team documents and spreadsheets",
+   "Chat and video meetings"
+  ],
+  "alternatives": [
+   {
+    "slug": "google-workspace",
+    "name": "Google Workspace",
+    "category": "Productivity"
+   },
+   {
+    "slug": "microsoft-365",
+    "name": "Microsoft 365",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zoho-mail",
+    "name": "Zoho Mail",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.zoho.com/workplace/",
+  "logoUrl": null
+ },
+ {
+  "slug": "collabora-online",
+  "name": "Collabora Online",
+  "category": "Productivity",
+  "vendor": "Collabora Productivity",
+  "tagline": "Browser based office editing built on LibreOffice technology, deployed on your own servers.",
+  "freeShort": "Development Edition free for home, testing and start ups",
+  "paidLabel": "Business $3.58 per user per month for up to 99 users; Enterprise volume pricing",
+  "paidNum": 3.58,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "The free Development Edition is for testing and home use with rolling updates, not a supported production deployment. Enterprise for 100 or more users uses personalised volume discounts, and education or NGO pricing is on request.",
+  "bestFor": "Self-hosted collaborative editing alongside Nextcloud or similar file platforms",
+  "officialUrl": "https://www.collaboraonline.com/subscriptions/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "The official subscriptions page lists the Development Edition as free, on premise, with rolling updates, for testing and home use.",
+  "freePros": [
+   "Free edition to test on your own server",
+   "Full office editing in the browser"
+  ],
+  "freeCons": [
+   "Free edition is not for production support",
+   "You run and maintain the server"
+  ],
+  "paidPros": [
+   "Business adds long term support and an SLA",
+   "Signed security updates and customer portal"
+  ],
+  "paidCons": [
+   "Enterprise pricing is quote based",
+   "Per user cost at larger team sizes"
+  ],
+  "useCases": [
+   "Nextcloud document editing",
+   "Private cloud office suite",
+   "Testing self-hosted collaboration"
+  ],
+  "alternatives": [
+   {
+    "slug": "google-docs",
+    "name": "Google Docs",
+    "category": "Productivity"
+   },
+   {
+    "slug": "microsoft-word",
+    "name": "Microsoft Word",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zoho-notebook",
+    "name": "Zoho Notebook",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.collaboraonline.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "microsoft-onenote",
+  "name": "Microsoft OneNote",
+  "category": "Productivity",
+  "vendor": "Microsoft",
+  "tagline": "Digital notebook for typed notes, ink, images and files across devices.",
+  "freeShort": "Free to download and use with a Microsoft account",
+  "paidLabel": "No paid OneNote plan stated; Microsoft 365 subscriptions are optional",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Notebooks sync through OneDrive or SharePoint, so storage limits of the account apply. Premium features such as Copilot need a Microsoft 365 subscription.",
+  "bestFor": "Handwritten and typed notebooks that sync across Windows, Mac and mobile",
+  "officialUrl": "https://www.microsoft.com/en-us/microsoft-365/onenote/digital-note-taking-app",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Microsoft pages present OneNote as free to sign up and use, with Microsoft 365 plans sold separately for storage, other Office apps and Copilot.",
+  "freePros": [
+   "Full notebook app at no cost",
+   "Works on Windows, Mac, mobile and web"
+  ],
+  "freeCons": [
+   "Cloud notebooks depend on account storage",
+   "Copilot needs a paid subscription"
+  ],
+  "paidPros": [
+   "Microsoft 365 adds storage and Office apps",
+   "Optional, OneNote itself stays free"
+  ],
+  "paidCons": [
+   "Paying is for the bundle, not OneNote alone",
+   "Subscription renews automatically"
+  ],
+  "useCases": [
+   "Class and meeting notes",
+   "Pen and ink sketching",
+   "Shared project notebooks"
+  ],
+  "alternatives": [
+   {
+    "slug": "evernote",
+    "name": "Evernote",
+    "category": "Productivity"
+   },
+   {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zoho-notebook",
+    "name": "Zoho Notebook",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.microsoft.com/en-us/microsoft-365/onenote",
+  "logoUrl": null
+ },
+ {
+  "slug": "standard-notes",
+  "name": "Standard Notes",
+  "category": "Productivity",
+  "vendor": "Standard Notes",
+  "tagline": "End-to-end encrypted notes app with plain text free and rich note types on paid plans.",
+  "freeShort": "Standard free: encrypted plain text notes, unlimited device sync",
+  "paidLabel": "Productivity $90 per year; Professional $120 per year",
+  "paidNum": 7.5,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Paid plans are billed yearly with no trial system at present, though refund windows apply. Markdown, rich text, folders and spreadsheets need Productivity, and encrypted file storage needs Professional.",
+  "bestFor": "Private notes where encryption matters more than rich formatting",
+  "officialUrl": "https://standardnotes.com/plans",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "The free Standard plan includes end-to-end encryption, unlimited device sync, plain text notes, offline access, tags, password protected notes, full export and two-factor authentication.",
+  "freePros": [
+   "Encryption and sync are free",
+   "Full data export included"
+  ],
+  "freeCons": [
+   "Free notes are plain text only",
+   "No folders or file storage on free"
+  ],
+  "paidPros": [
+   "Productivity adds Super notes and spreadsheets",
+   "Professional adds 100 GB encrypted storage"
+  ],
+  "paidCons": [
+   "Yearly billing only on plans checked",
+   "No trial for paid features"
+  ],
+  "useCases": [
+   "Private journaling",
+   "Secure work notes",
+   "Encrypted note archive"
+  ],
+  "alternatives": [
+   {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "category": "Productivity"
+   },
+   {
+    "slug": "joplin",
+    "name": "Joplin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "bear",
+    "name": "Bear",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://standardnotes.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "simplenote",
+  "name": "Simplenote",
+  "category": "Productivity",
+  "vendor": "Automattic",
+  "tagline": "Plain text notes that sync across iOS, Android, Mac, Windows, Linux and browser.",
+  "freeShort": "Completely free: apps, backups, syncing and sharing",
+  "paidLabel": "No paid plan stated on official pages checked",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Simplenote is text focused, so images and rich formatting are not its strength. No paid tier was stated on the official homepage checked.",
+  "bestFor": "Fast plain text capture that syncs everywhere for free",
+  "officialUrl": "https://simplenote.com",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "The official homepage states apps, backups, syncing and sharing are all completely free, with Markdown support, tags, search and note history.",
+  "freePros": [
+   "Everything is free, including sync",
+   "Apps for every major platform"
+  ],
+  "freeCons": [
+   "Plain text focus, no rich media notes",
+   "No paid upgrade path stated"
+  ],
+  "paidPros": [
+   "No paid tier needed",
+   "Sharing and publishing included free"
+  ],
+  "paidCons": [
+   "No premium features to buy",
+   "Feature scope stays minimal"
+  ],
+  "useCases": [
+   "Quick capture notes",
+   "Shared to-do lists",
+   "Markdown drafts"
+  ],
+  "alternatives": [
+   {
+    "slug": "bear",
+    "name": "Bear",
+    "category": "Productivity"
+   },
+   {
+    "slug": "joplin",
+    "name": "Joplin",
+    "category": "Productivity"
+   },
+   {
+    "slug": "evernote",
+    "name": "Evernote",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://simplenote.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "google-keep",
+  "name": "Google Keep",
+  "category": "Productivity",
+  "vendor": "Google",
+  "tagline": "Notes, lists, photos, drawings and voice memos synced to a Google account.",
+  "freeShort": "Free app and web version with a Google account",
+  "paidLabel": "No paid Keep plan stated on official pages checked",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Keep is built for quick capture rather than long documents or notebook organisation. Business use sits inside Google Workspace plans, which are priced separately.",
+  "bestFor": "Quick notes, checklists and reminders inside a Google account",
+  "officialUrl": "https://play.google.com/store/apps/details?id=com.google.android.keep&hl=en_ZA",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "The official Google Play listing prices Keep at 0 USD and describes notes, lists, photos and voice memos that sync across phone, tablet, computer and Wear OS.",
+  "freePros": [
+   "Free with a Google account",
+   "Voice memos transcribe automatically"
+  ],
+  "freeCons": [
+   "Not built for long structured documents",
+   "Organisation is labels and pins, not notebooks"
+  ],
+  "paidPros": [
+   "No paid tier needed for Keep itself",
+   "Workspace plans add admin controls"
+  ],
+  "paidCons": [
+   "Workspace pricing is separate and per user",
+   "No standalone Keep upgrade stated"
+  ],
+  "useCases": [
+   "Shopping and to-do lists",
+   "Quick reminders",
+   "Photo and voice capture"
+  ],
+  "alternatives": [
+   {
+    "slug": "evernote",
+    "name": "Evernote",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zoho-notebook",
+    "name": "Zoho Notebook",
+    "category": "Productivity"
+   },
+   {
+    "slug": "bear",
+    "name": "Bear",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://keep.google.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "microsoft-to-do",
+  "name": "Microsoft To Do",
+  "category": "Productivity",
+  "vendor": "Microsoft",
+  "tagline": "Task lists and daily planning that sync across iPhone, Android, Windows and web.",
+  "freeShort": "Free, syncs across devices",
+  "paidLabel": "No paid To Do plan stated on official pages checked",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "To Do integrates with Outlook Tasks, so the fullest experience sits inside a Microsoft account. Mobile app availability varies by country or region.",
+  "bestFor": "Personal task lists linked to Outlook and Microsoft accounts",
+  "officialUrl": "https://www.microsoft.com/en/microsoft-365/microsoft-to-do-list-app",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Microsoft states To Do is available for free and syncs across iPhone, Android, Windows and the web, with integration into Outlook Tasks.",
+  "freePros": [
+   "Free on all major platforms",
+   "Outlook Tasks integration"
+  ],
+  "freeCons": [
+   "Best with a Microsoft account",
+   "No team project features stated"
+  ],
+  "paidPros": [
+   "No paid tier needed",
+   "Works with Outlook at no extra cost"
+  ],
+  "paidCons": [
+   "No premium upgrade stated",
+   "Availability varies by region"
+  ],
+  "useCases": [
+   "Daily task planning",
+   "Shared household lists",
+   "Outlook task management"
+  ],
+  "alternatives": [
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "trello",
+    "name": "Trello",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://to-do.microsoft.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "kanbanflow",
+  "name": "KanbanFlow",
+  "category": "Productivity",
+  "vendor": "CodeKick",
+  "tagline": "Kanban boards with WIP limits, Pomodoro timer and flow analytics.",
+  "freeShort": "Free version with no time limit",
+  "paidLabel": "Premium price not stated in official page text checked",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Premium features can be enabled for selected boards only, and one person pays for the entire team. Confirm the Premium price and currency on the official pricing page before paying, as no USD figure appeared in the page text checked.",
+  "bestFor": "Lean kanban boards with work in progress limits and time tracking",
+  "officialUrl": "https://kanbanflow.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "KanbanFlow states the free version has no time limit. The official pricing page lists board, time management, analytics, integration and security features across Free and Premium.",
+  "freePros": [
+   "Free version has no time limit",
+   "WIP limits and Pomodoro timer included"
+  ],
+  "freeCons": [
+   "Some board features need Premium",
+   "Premium price not confirmed in page text"
+  ],
+  "paidPros": [
+   "Premium can be enabled per board",
+   "Priority support on Premium"
+  ],
+  "paidCons": [
+   "One person pays for the whole team",
+   "Confirm price and currency before paying"
+  ],
+  "useCases": [
+   "Team kanban boards",
+   "Pomodoro focused work",
+   "Flow and cycle time tracking"
+  ],
+  "alternatives": [
+   {
+    "slug": "trello",
+    "name": "Trello",
+    "category": "Productivity"
+   },
+   {
+    "slug": "asana",
+    "name": "Asana",
+    "category": "Productivity"
+   },
+   {
+    "slug": "clickup",
+    "name": "ClickUp AI",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://kanbanflow.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "jsfiddle",
+  "name": "JSFiddle",
+  "category": "Developer Tools",
+  "vendor": "JSFiddle",
+  "tagline": "Browser code playground for testing and sharing HTML, CSS and JavaScript snippets.",
+  "freeShort": "Free editor with ads; PRO price not stated on official pages checked",
+  "paidLabel": "PRO price not stated on official pages checked",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "The free editor carries ads and PRO removes them and adds private fiddles, collections and Fiddle Pages. No PRO price in USD was shown on the official pages checked, so confirm the price and currency before paying.",
+  "bestFor": "Quick front-end snippets, demos and bug reproductions to share by link",
+  "officialUrl": "https://jsfiddle.net/pro/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "The official PRO page lists ad-free use, Fiddle Pages on a custom domain, pre-released features, collections and private fiddles and collections. No price was shown in the page text checked.",
+  "freePros": [
+   "Free to test and share snippets",
+   "No install needed, runs in the browser"
+  ],
+  "freeCons": [
+   "Ads in the free editor",
+   "Private fiddles and collections need PRO"
+  ],
+  "paidPros": [
+   "PRO removes ads and adds private fiddles",
+   "Fiddle Pages host a fiddle on a custom domain"
+  ],
+  "paidCons": [
+   "PRO price was not stated on pages checked",
+   "Confirm currency and total at checkout"
+  ],
+  "useCases": [
+   "Sharing a front-end bug reproduction",
+   "Testing a CSS or JavaScript idea",
+   "Embedding live code examples"
+  ],
+  "alternatives": [
+   {
+    "slug": "codesandbox",
+    "name": "CodeSandbox",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "stackblitz",
+    "name": "StackBlitz",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "codepen",
+    "name": "CodePen",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://jsfiddle.net",
+  "logoUrl": null
+ },
+ {
+  "slug": "ovhcloud",
+  "name": "OVHcloud",
+  "category": "Developer Tools",
+  "vendor": "OVHcloud",
+  "tagline": "Public cloud, dedicated servers and hosting with hourly and monthly instance pricing.",
+  "freeShort": "No free plan stated on official pricing page checked",
+  "paidLabel": "Discovery d2-2 $0.0129/hr, $7.08/mo; Compute c3-4 $0.054/hr, 12-month Savings Plan $33.51/mo",
+  "paidNum": 7.08,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Instances do not include an IPv4 address by default, and the cheapest monthly figures are small Discovery instances or 12-month Savings Plans. Taxes and add-ons can raise the total.",
+  "bestFor": "Teams that want public cloud instances with published hourly prices",
+  "officialUrl": "https://us.ovhcloud.com/public-cloud/prices",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "No permanent free plan was stated on the official US pricing page checked. It lists Discovery d2-2 at $0.0129 per hour and $7.08 per month, and c3-4 at $0.054 per hour with a 12-month Savings Plan at $33.51 per month.",
+  "freePros": [
+   "Published USD prices on the official page",
+   "Entry price visible before buying"
+  ],
+  "freeCons": [
+   "No permanent free plan stated",
+   "IPv4 address is a paid option"
+  ],
+  "paidPros": [
+   "Hourly billing for flexible use",
+   "Savings Plans lower the monthly rate"
+  ],
+  "paidCons": [
+   "Smallest instances have shared resources",
+   "Taxes and add-ons are extra"
+  ],
+  "useCases": [
+   "Hosting a website or web application",
+   "Running a small staging server",
+   "Comparing entry hosting costs"
+  ],
+  "alternatives": [
+   {
+    "slug": "digitalocean",
+    "name": "DigitalOcean",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "linode",
+    "name": "Linode",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "vultr",
+    "name": "Vultr",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://us.ovhcloud.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "freedcamp",
+  "name": "Freedcamp",
+  "category": "Productivity",
+  "vendor": "Freedcamp",
+  "tagline": "Project management with tasks, discussions, calendar, files, milestones, time and passwords.",
+  "freeShort": "Free: unlimited projects, tasks, storage and users, 10 MB per file",
+  "paidLabel": "Pro $2.99/user/mo billed annually or $3.99 monthly",
+  "paidNum": 2.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free file uploads cap at 10 MB per file and total storage is subject to fair usage. Premium apps such as Gantt, Wiki and CRM need Business at $7.99/user/mo billed annually.",
+  "bestFor": "Teams wanting unlimited users and projects free",
+  "officialUrl": "https://freedcamp.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Free is $0 per user with unlimited projects, tasks, storage and users under fair usage, core apps included, and no credit card required.",
+  "freePros": [
+   "Unlimited users, projects and tasks free",
+   "Core apps cover tasks, calendar, files and time"
+  ],
+  "freeCons": [
+   "10 MB limit per file on free",
+   "Premium apps need Business"
+  ],
+  "paidPros": [
+   "Pro adds subtasks and recurring tasks cheaply",
+   "Guests and read-only users free on paid plans"
+  ],
+  "paidCons": [
+   "Price is per active user",
+   "Enterprise rises to $18.99/user/mo billed annually"
+  ],
+  "useCases": [
+   "Small team project tracking",
+   "Client projects with free guests",
+   "Replacing several basic team tools"
+  ],
+  "alternatives": [
+   {
+    "slug": "asana",
+    "name": "Asana",
+    "category": "Productivity"
+   },
+   {
+    "slug": "trello",
+    "name": "Trello",
+    "category": "Productivity"
+   },
+   {
+    "slug": "monday-com",
+    "name": "monday.com",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://freedcamp.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "ntask",
+  "name": "nTask",
+  "category": "Productivity",
+  "vendor": "nTask",
+  "tagline": "Task and project management with meetings, issue tracking and timesheets.",
+  "freeShort": "Basic free: up to 5 members, unlimited workspaces and tasks, 100 MB storage",
+  "paidLabel": "Premium $3/user/mo billed yearly; Business $8/user/mo billed yearly",
+  "paidNum": 3,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free Basic caps teams at 5 members and 100 MB storage. Enterprise is custom priced.",
+  "bestFor": "Small teams needing tasks, meetings and timesheets together",
+  "officialUrl": "https://www.ntaskmanager.com/blog/enterprise-task-management-software/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Official nTask pages state Basic is free for up to 5 members with unlimited workspaces, unlimited tasks, meetings, issue tracking, timesheets and 100 MB storage.",
+  "freePros": [
+   "Free for teams up to 5",
+   "Meetings and timesheets included free"
+  ],
+  "freeCons": [
+   "Only 100 MB free storage",
+   "5 member cap on free"
+  ],
+  "paidPros": [
+   "Premium is low cost per user",
+   "Business adds more project controls"
+  ],
+  "paidCons": [
+   "Enterprise pricing is custom",
+   "Costs scale per user"
+  ],
+  "useCases": [
+   "Small team task lists",
+   "Meeting actions and timesheets",
+   "Issue tracking for a small project"
+  ],
+  "alternatives": [
+   {
+    "slug": "asana",
+    "name": "Asana",
+    "category": "Productivity"
+   },
+   {
+    "slug": "trello",
+    "name": "Trello",
+    "category": "Productivity"
+   },
+   {
+    "slug": "monday-com",
+    "name": "monday.com",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.ntaskmanager.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "celoxis",
+  "name": "Celoxis",
+  "category": "Productivity",
+  "vendor": "Celoxis",
+  "tagline": "Project and portfolio management with Gantt, scheduling, dashboards and resource planning.",
+  "freeShort": "No free plan; 14-day free trial",
+  "paidLabel": "Core $10/Standard user/mo billed annually; Essentials $25, Professional $35, Business $45",
+  "paidNum": 10,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Every plan needs a minimum of 5 full-access users, so Core starts at $50/mo in practice. Contributor and timesheet seats are priced separately and Enterprise is custom.",
+  "bestFor": "PMO teams needing portfolio, resource and costing views",
+  "officialUrl": "https://www.celoxis.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "No permanent free plan was stated. Official pricing lists a 14-day free trial on every plan.",
+  "freePros": [
+   "14-day trial before paying",
+   "Read-only users included on paid plans"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial is only 14 days"
+  ],
+  "paidPros": [
+   "Published per user pricing",
+   "Higher tiers add resources, costing and billing"
+  ],
+  "paidCons": [
+   "5 full-access user minimum",
+   "Seat types add cost complexity"
+  ],
+  "useCases": [
+   "Portfolio planning across projects",
+   "Resource workload planning",
+   "Project costing and reporting"
+  ],
+  "alternatives": [
+   {
+    "slug": "clickup",
+    "name": "ClickUp AI",
+    "category": "Productivity"
+   },
+   {
+    "slug": "wrike",
+    "name": "Wrike",
+    "category": "Productivity"
+   },
+   {
+    "slug": "smartsheet",
+    "name": "Smartsheet",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.celoxis.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "scoro",
+  "name": "Scoro",
+  "category": "Productivity",
+  "vendor": "Scoro",
+  "tagline": "Professional services automation combining projects, resources, time, quotes and invoicing in mix and match apps.",
+  "freeShort": "No free plan; free 14-day trial",
+  "paidLabel": "Combinations start from $17/user/mo; annual billing saves 13 to 17 percent",
+  "paidNum": 17,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "All combinations need at least 5 users, so the starting combination is at least $85/mo before any annual discount. Add-ons and integrations can cost extra.",
+  "bestFor": "Service firms consolidating projects, resources and finances",
+  "officialUrl": "https://www.scoro.com/pricing/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "No permanent free plan was stated. Scoro states combinations start from $17/user/month with a free 14-day trial and a 5 user minimum.",
+  "freePros": [
+   "14-day trial to test combinations",
+   "Pick only the apps you need"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "5 user minimum"
+  ],
+  "paidPros": [
+   "Eight core apps can cover quote to invoice",
+   "Annual billing discount stated"
+  ],
+  "paidCons": [
+   "Add-ons priced separately",
+   "Cost scales with apps and users"
+  ],
+  "useCases": [
+   "Agency project and resource planning",
+   "Time tracking and client invoicing",
+   "Quote to cash workflow for a service firm"
+  ],
+  "alternatives": [
+   {
+    "slug": "clickup",
+    "name": "ClickUp AI",
+    "category": "Productivity"
+   },
+   {
+    "slug": "wrike",
+    "name": "Wrike",
+    "category": "Productivity"
+   },
+   {
+    "slug": "smartsheet",
+    "name": "Smartsheet",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.scoro.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "productive",
+  "name": "Productive",
+  "category": "Productivity",
+  "vendor": "Productive",
+  "tagline": "Agency and professional services platform for projects, budgets, resourcing and time tracking.",
+  "freeShort": "No free plan; 14-day free trial, no credit card required",
+  "paidLabel": "Essential $10/user/mo billed yearly or $12 monthly; Professional $25 yearly or $29 monthly",
+  "paidNum": 10,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Every plan needs at least 3 seats. Ultimate is priced on request, and some AI and approval features sit on higher plans.",
+  "bestFor": "Agencies tracking project budgets, resources and billable time",
+  "officialUrl": "https://productive.io/blog/ai-task-manager/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "No permanent free plan was stated. Productive states a free 14-day trial with no credit card required.",
+  "freePros": [
+   "Trial needs no credit card",
+   "Essential includes budgets and time tracking on paid plans"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "3 seat minimum"
+  ],
+  "paidPros": [
+   "Essential covers projects, budgets and resourcing",
+   "Free client accounts stated on official comparison"
+  ],
+  "paidCons": [
+   "Ultimate price is on request",
+   "Approvals need Professional or higher"
+  ],
+  "useCases": [
+   "Agency project budgets",
+   "Resource planning for client work",
+   "Billable time tracking"
+  ],
+  "alternatives": [
+   {
+    "slug": "clickup",
+    "name": "ClickUp AI",
+    "category": "Productivity"
+   },
+   {
+    "slug": "wrike",
+    "name": "Wrike",
+    "category": "Productivity"
+   },
+   {
+    "slug": "smartsheet",
+    "name": "Smartsheet",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://productive.io",
+  "logoUrl": null
+ },
+ {
+  "slug": "desktime",
+  "name": "DeskTime",
+  "category": "Productivity",
+  "vendor": "DeskTime",
+  "tagline": "Automatic employee time tracking with app and URL tracking and productivity reports.",
+  "freeShort": "No permanent free plan; 14-day free trial, no credit card required",
+  "paidLabel": "Pro $6.42/user/mo billed annually or $7 monthly, excluding VAT",
+  "paidNum": 6.42,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Prices exclude VAT. Screenshots, integrations and shift scheduling need Premium at $9.17/user/mo billed annually, and Enterprise for 200+ users is custom.",
+  "bestFor": "Teams wanting automatic time and productivity tracking",
+  "officialUrl": "https://desktime.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "DeskTime states there is no permanent free plan. It offers a 14-day free trial with no credit card required.",
+  "freePros": [
+   "Trial needs no credit card",
+   "Automatic tracking on Pro"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "VAT is extra"
+  ],
+  "paidPros": [
+   "Pro covers automatic time, app and URL tracking",
+   "Annual billing lowers the monthly rate"
+  ],
+  "paidCons": [
+   "Screenshots need Premium",
+   "Enterprise is custom priced"
+  ],
+  "useCases": [
+   "Hybrid team attendance and hours",
+   "Project time tracking",
+   "Productivity reports for managers"
+  ],
+  "alternatives": [
+   {
+    "slug": "toggl-track",
+    "name": "Toggl Track",
+    "category": "Productivity"
+   },
+   {
+    "slug": "clockify",
+    "name": "Clockify",
+    "category": "Productivity"
+   },
+   {
+    "slug": "harvest",
+    "name": "Harvest",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://desktime.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "rescuetime",
+  "name": "RescueTime",
+  "category": "Productivity",
+  "vendor": "RescueTime",
+  "tagline": "Automatic time tracking and focus tools that show where computer time goes.",
+  "freeShort": "Lite free: basic tracking and reporting, 2 weeks of report history",
+  "paidLabel": "Solo Focus $7/mo billed annually at $84 USD; Solo+ $12/mo billed annually",
+  "paidNum": 7,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free Lite limits report history to 2 weeks. Focus Sessions, blocking, alerts, offline tracking and unlimited history need a paid plan, and Timesheets need Solo+ or Team+.",
+  "bestFor": "Individuals who want automatic tracking and focus blocking",
+  "officialUrl": "http://www.RescueTime.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "RescueTime help states Lite is free with basic tracking and reporting. Paid plans include a 14-day free trial.",
+  "freePros": [
+   "Free Lite tracking with no time limit stated",
+   "Automatic app and website tracking"
+  ],
+  "freeCons": [
+   "Only 2 weeks of free report history",
+   "Blocking and alerts are paid features"
+  ],
+  "paidPros": [
+   "Solo Focus adds blocking and unlimited history",
+   "Annual price is stated in USD"
+  ],
+  "paidCons": [
+   "Timesheets need the higher Solo+ tier",
+   "Team plans cost more per user"
+  ],
+  "useCases": [
+   "Seeing where work time goes",
+   "Blocking distracting sites during focus",
+   "Timesheets with Solo+"
+  ],
+  "alternatives": [
+   {
+    "slug": "toggl-track",
+    "name": "Toggl Track",
+    "category": "Productivity"
+   },
+   {
+    "slug": "clockify",
+    "name": "Clockify",
+    "category": "Productivity"
+   },
+   {
+    "slug": "harvest",
+    "name": "Harvest",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.rescuetime.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "noisli",
+  "name": "Noisli",
+  "category": "Video & Audio",
+  "vendor": "Noisli",
+  "tagline": "Background sound mixer for focus and relaxation with curated playlists and a timer.",
+  "freeShort": "Basic free: 16 sounds for 1 user",
+  "paidLabel": "Pro $10/mo billed yearly for 1 user; Business $24/mo billed yearly for 2 users",
+  "paidNum": 10,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Prices are in USD and include VAT/GST. Free Basic has 16 sounds, while Pro adds 28 sounds, unlimited streaming, playlists and advanced timer and editor features. Web features are for desktop and laptop browsers.",
+  "bestFor": "Mixing background sounds for focused work",
+  "officialUrl": "https://www.noisli.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Noisli lists Basic at $0 for 1 user with 16 sounds. Paid plans renew automatically unless downgraded before the billing date.",
+  "freePros": [
+   "Free plan with 16 sounds",
+   "Simple sound mixing for focus"
+  ],
+  "freeCons": [
+   "Fewer sounds than Pro",
+   "Web features target desktop browsers"
+  ],
+  "paidPros": [
+   "Pro adds unlimited streaming and 28 sounds",
+   "Playlists, favorites and oscillation included"
+  ],
+  "paidCons": [
+   "Auto renews unless downgraded in time",
+   "Business starts at 2 users"
+  ],
+  "useCases": [
+   "Focus sessions with rain or cafe sounds",
+   "Relaxation sound mixes",
+   "Timed work sessions with background audio"
+  ],
+  "alternatives": [
+   {
+    "slug": "brain-fm",
+    "name": "Brain.fm",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "mubert",
+    "name": "Mubert",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "spotify",
+    "name": "Spotify",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.noisli.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "coffitivity",
+  "name": "Coffitivity",
+  "category": "Video & Audio",
+  "vendor": "Coffitivity",
+  "tagline": "Cafe ambience and soundscape streaming for focus, with sound colors and brain waves on Premium.",
+  "freeShort": "Free: 1 hour/day streaming, limited track access",
+  "paidLabel": "Plus $2.99/mo billed at $35.99 yearly; Premium $3.99/mo billed at $47.99 yearly",
+  "paidNum": 2.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free streaming caps at 1 hour per day with limited tracks. Plus removes the daily limit but keeps limited track access, so the full library needs Premium. Lifetime Premium is $239.99 one-time.",
+  "bestFor": "Cafe background noise for writing and study",
+  "officialUrl": "https://coffitivity.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Coffitivity lists Free at $0/month with 1 hour/day streaming and limited track access. Subscription plans include a 7-day free trial.",
+  "freePros": [
+   "Free daily cafe ambience",
+   "No payment needed to start free"
+  ],
+  "freeCons": [
+   "Only 1 hour per day free",
+   "Limited tracks on free and Plus"
+  ],
+  "paidPros": [
+   "Premium unlocks all cafe tracks and soundscapes",
+   "Low yearly billed monthly rate"
+  ],
+  "paidCons": [
+   "Full library needs Premium",
+   "Lifetime option is a large one-time cost"
+  ],
+  "useCases": [
+   "Writing with cafe ambience",
+   "Study sessions",
+   "Background sound for remote work"
+  ],
+  "alternatives": [
+   {
+    "slug": "brain-fm",
+    "name": "Brain.fm",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "mubert",
+    "name": "Mubert",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "spotify",
+    "name": "Spotify",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://coffitivity.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "mynoise",
+  "name": "myNoise",
+  "category": "Video & Audio",
+  "vendor": "myNoise",
+  "tagline": "Donation supported soundscapes and noise generators for focus, sleep and calm.",
+  "freeShort": "Free website: mostly free soundscapes, donation based",
+  "paidLabel": "No subscription for the website; voluntary donations, mobile app unlock priced separately",
+  "paidNum": 0,
+  "commStatus": "no",
+  "commLabel": "Personal or private use only on official pages; contact myNoise for licensing",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "The website is donation based and sound generators are for personal or private use only. Website donations do not unlock the mobile apps, which are funded and priced separately.",
+  "bestFor": "Free soundscapes for focus, tinnitus masking and sleep",
+  "officialUrl": "https://mynoise.net/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "myNoise states the website is mostly free, with a few perks for donors, and that it should remain free and accessible with a donation based model.",
+  "freePros": [
+   "Mostly free with no forced subscription",
+   "Large soundscape collection"
+  ],
+  "freeCons": [
+   "Donor perks need a contribution",
+   "Personal or private use only"
+  ],
+  "paidPros": [
+   "Donations unlock extra website features",
+   "No recurring subscription required for the website"
+  ],
+  "paidCons": [
+   "Apps are paid separately",
+   "Commercial use needs licensing contact"
+  ],
+  "useCases": [
+   "Focus noise for deep work",
+   "Sleep soundscapes",
+   "Tinnitus masking sounds"
+  ],
+  "alternatives": [
+   {
+    "slug": "brain-fm",
+    "name": "Brain.fm",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "mubert",
+    "name": "Mubert",
+    "category": "Video & Audio"
+   },
+   {
+    "slug": "spotify",
+    "name": "Spotify",
+    "category": "Video & Audio"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://mynoise.net",
+  "logoUrl": null
+ },
+ {
+  "slug": "flora",
+  "name": "Flora",
+  "category": "Productivity",
+  "vendor": "AppFinca Inc.",
+  "tagline": "Focus timer that grows a virtual tree while you work, with group sessions, to-dos and habit tracking.",
+  "freeShort": "Free: only one free version, no paid version stated",
+  "paidLabel": "No paid version stated on official FAQ",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Official FAQ says there is only one, free version. Optional in-app tours and a Price pledge exist, and a Price is charged only if you confirm you killed the tree.",
+  "bestFor": "Staying off your phone during study or work sessions",
+  "officialUrl": "https://flora.appfinca.com/faq/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Official FAQ states there is no paid version and only one free version of Flora.",
+  "freePros": [
+   "Full focus timer with no premium tier stated",
+   "Group planting, to-dos and habit tracker included"
+  ],
+  "freeCons": [
+   "Leaving the app can kill your tree",
+   "Optional tours and Price pledges can cost money"
+  ],
+  "paidPros": [
+   "No paid upgrade is needed for the app itself",
+   "Optional extras support real tree planting partners"
+  ],
+  "paidCons": [
+   "No paid tier means no extra premium features to buy",
+   "Price pledge amounts are set in the app, not on the FAQ"
+  ],
+  "useCases": [
+   "Study sessions without phone distractions",
+   "Group focus with friends",
+   "Habit tracking alongside focus time"
+  ],
+  "alternatives": [
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "trello",
+    "name": "Trello",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://flora.appfinca.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "calm",
+  "name": "Calm",
+  "category": "Productivity",
+  "vendor": "Calm",
+  "tagline": "Meditation and sleep app with guided meditations, Sleep Stories and music.",
+  "freeShort": "Limited free content; 14-day Premium trial on web",
+  "paidLabel": "Premium $79.99/yr after web trial",
+  "paidNum": 6.67,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": true,
+  "hasFree": true,
+  "catchText": "Web trial needs a valid credit card or Google Pay and converts to $79.99 a year on day 15 unless cancelled at least 24 hours before it ends. Promotional first year offers may differ.",
+  "bestFor": "Sleep stories and guided meditation in one library",
+  "officialUrl": "https://support.calm.com/hc/en-us/articles/360003084493-Calm-Web-Free-Trial-Sign-Up-Cancellation-Steps",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Calm states limited free content on its official comparison page, and a 14-day web Premium trial for new users.",
+  "freePros": [
+   "Some content is available free",
+   "Trial unlocks the full library for 14 days"
+  ],
+  "freeCons": [
+   "Free content is limited",
+   "Web trial requires a card or Google Pay"
+  ],
+  "paidPros": [
+   "Full library of meditations, Sleep Stories and music",
+   "Works on website and mobile app with one account"
+  ],
+  "paidCons": [
+   "Annual billing is charged upfront after the trial",
+   "Auto-renews unless cancelled in time"
+  ],
+  "useCases": [
+   "Falling asleep with Sleep Stories",
+   "Daily guided meditation",
+   "Stress and anxiety sessions"
+  ],
+  "alternatives": [
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "trello",
+    "name": "Trello",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.calm.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "headspace",
+  "name": "Headspace",
+  "category": "Productivity",
+  "vendor": "Headspace",
+  "tagline": "Guided meditation, sleep, focus and movement app with structured courses.",
+  "freeShort": "No permanent free plan stated; 7-day monthly and 14-day annual trials",
+  "paidLabel": "$12.99/mo or $69.99/yr billed annually",
+  "paidNum": 5.83,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Trials convert to the paid subscription unless cancelled. Annual plan is $69.99 USD a year, shown as $5.83 USD a month, and monthly is $12.99 USD a month on official pages checked.",
+  "bestFor": "Learning meditation with structured guided courses",
+  "officialUrl": "https://www.headspace.com/articles/habits-to-improve-mental-health",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Official pages state trial periods rather than a permanent free plan: 7 days free on monthly and 14 days free on annual.",
+  "freePros": [
+   "Trial lets you test the full library",
+   "Annual plan lowers the monthly equivalent"
+  ],
+  "freeCons": [
+   "No permanent free plan stated",
+   "Full library needs a subscription after trial"
+  ],
+  "paidPros": [
+   "Structured meditation, sleep and focus library",
+   "Annual billing is much cheaper than monthly"
+  ],
+  "paidCons": [
+   "Monthly plan costs $12.99 USD",
+   "Coaching and therapy are separate services where offered"
+  ],
+  "useCases": [
+   "Beginner meditation course",
+   "Sleep wind-down sessions",
+   "Focus sessions during the workday"
+  ],
+  "alternatives": [
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "trello",
+    "name": "Trello",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.headspace.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "insight-timer",
+  "name": "Insight Timer",
+  "category": "Productivity",
+  "vendor": "Insight Timer",
+  "tagline": "Meditation app with a large free library, timer, courses and live events.",
+  "freeShort": "Free library and timer; MemberPlus optional",
+  "paidLabel": "MemberPlus $9.99/mo or $59.99 USD/yr",
+  "paidNum": 5.0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "MemberPlus auto-renews unless auto-renew is disabled at least 24 hours before renewal, and refunds are not provided for unused portions. Prices and currency vary by location.",
+  "bestFor": "A large free meditation library with an optional upgrade",
+  "officialUrl": "https://help.insighttimer.com/support/solutions/articles/67000664702-what-is-memberplus-",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Official help page describes MemberPlus as an optional premium subscription that expands on the free library.",
+  "freePros": [
+   "Free library and timer without subscribing",
+   "Optional upgrade rather than a hard paywall"
+  ],
+  "freeCons": [
+   "Courses and offline listening need MemberPlus",
+   "Premium tracks are members only"
+  ],
+  "paidPros": [
+   "Thousands of courses and premium tracks",
+   "Offline listening and advanced player controls"
+  ],
+  "paidCons": [
+   "Auto-renews through the app store account",
+   "No refunds for unused subscription time"
+  ],
+  "useCases": [
+   "Daily guided meditation",
+   "Sleep tracks and soundscapes",
+   "Structured multi-session courses"
+  ],
+  "alternatives": [
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "trello",
+    "name": "Trello",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://insighttimer.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "medito",
+  "name": "Medito",
+  "category": "Productivity",
+  "vendor": "Medito Foundation",
+  "tagline": "Non-profit meditation and sleep app with courses, sleep stories and breathing exercises.",
+  "freeShort": "Free forever: every meditation, course and feature",
+  "paidLabel": "No premium tier; voluntary donations only",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Funded primarily by voluntary donations. Official page says no subscription, no ads, no premium tier and no account required.",
+  "bestFor": "Complete meditation app with no paywall",
+  "officialUrl": "https://meditofoundation.org/free-meditation-app/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Official page states every meditation, course, sleep story and feature is free, with no premium version and no account required.",
+  "freePros": [
+   "Everything is free with no trial clock",
+   "No account, email or card needed to start"
+  ],
+  "freeCons": [
+   "Donation funded, so development depends on community support",
+   "Smaller library than large commercial apps"
+  ],
+  "paidPros": [
+   "No paid tier is needed for any feature",
+   "Donations are voluntary and unlock nothing extra"
+  ],
+  "paidCons": [
+   "No premium support tier to buy",
+   "Content cadence depends on donations and volunteers"
+  ],
+  "useCases": [
+   "Beginner meditation course",
+   "Sleep stories at night",
+   "Breathing exercises for stress"
+  ],
+  "alternatives": [
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "trello",
+    "name": "Trello",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://meditofoundation.org",
+  "logoUrl": null
+ },
+ {
+  "slug": "smiling-mind",
+  "name": "Smiling Mind",
+  "category": "Productivity",
+  "vendor": "Smiling Mind",
+  "tagline": "Australian charity mental wellbeing app with mindfulness programs for adults and children.",
+  "freeShort": "Free of charge to all service users",
+  "paidLabel": "No paid plan stated for the app",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "An account with a valid email address is required and anonymous access is not available. Funded through grants, donations and brand partnerships.",
+  "bestFor": "Free mindfulness programs for adults, parents and children",
+  "officialUrl": "https://www.smilingmind.com.au/app-product-information-statement",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Official statement says the app is currently available free of charge to all service users, funded by grants, donations and partnerships.",
+  "freePros": [
+   "Free for all service users",
+   "Programs for adults and primary school age children"
+  ],
+  "freeCons": [
+   "Account with valid email required",
+   "Not a therapeutic or treatment tool"
+  ],
+  "paidPros": [
+   "No subscription is needed for the app",
+   "Charity funded model with no paywall stated"
+  ],
+  "paidCons": [
+   "No paid tier to unlock extra app features",
+   "Separate educator programs may be sold outside the app"
+  ],
+  "useCases": [
+   "Daily mindfulness practice",
+   "Parent and child wellbeing activities",
+   "Short sessions from a few minutes"
+  ],
+  "alternatives": [
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "trello",
+    "name": "Trello",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.smilingmind.com.au",
+  "logoUrl": null
+ },
+ {
+  "slug": "gliffy",
+  "name": "Gliffy",
+  "category": "Image & Design",
+  "vendor": "Gliffy",
+  "tagline": "Diagramming app for Confluence with flowcharts, UML and technical diagrams.",
+  "freeShort": "Free for Confluence up to 10 users, no time limit",
+  "paidLabel": "Zero Egress as low as $2.80/user/mo; Diagrams 11-100 users $3.80/user/mo billed annually",
+  "paidNum": 2.8,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Pricing shown is for Gliffy Confluence apps and licensing is handled only on Atlassian Marketplace. Zero Egress price is shown as an as low as figure, and enterprise pricing requires contact.",
+  "bestFor": "Technical diagrams inside Confluence",
+  "officialUrl": "https://www.gliffy.com/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Official pricing page states Gliffy Diagrams for Confluence is free up to 10 users with no time limit.",
+  "freePros": [
+   "Free up to 10 Confluence users",
+   "No time limit on the free tier"
+  ],
+  "freeCons": [
+   "Needs Confluence to use the priced apps",
+   "Free tier stops at 10 users"
+  ],
+  "paidPros": [
+   "Per user pricing stays low at small team sizes",
+   "Zero Egress option for compliance focused teams"
+  ],
+  "paidCons": [
+   "Billed through Atlassian Marketplace",
+   "Larger instances and enterprise need separate pricing"
+  ],
+  "useCases": [
+   "Flowcharts in Confluence pages",
+   "UML and technical diagrams",
+   "Team process documentation"
+  ],
+  "alternatives": [
+   {
+    "slug": "lucidchart",
+    "name": "Lucidchart",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "miro",
+    "name": "Miro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "excalidraw",
+    "name": "Excalidraw",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.gliffy.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "cacoo",
+  "name": "Cacoo",
+  "category": "Image & Design",
+  "vendor": "Nulab",
+  "tagline": "Real-time collaborative online diagramming for flowcharts, wireframes and mind maps.",
+  "freeShort": "Free plan: unlimited users, 6 sheets",
+  "paidLabel": "Pro $6/mo for 1 user; Team $6/user/mo",
+  "paidNum": 6,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free is capped at 6 sheets and PNG exports. Pro is single user, Team is priced per user, and Enterprise is contact for pricing. An official comparison table lists an individual annual figure of $60, but the fetched pricing section did not show annual billing terms, so paidNum uses the stated $6 monthly price.",
+  "bestFor": "Team diagrams with real-time editing and comments",
+  "officialUrl": "https://nulab.com/cacoo-lp/concept-map/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Free plan listed with unlimited users, 6 sheets, templates and shapes, PNG exports, real-time editing, in-app video chat, comments and follow mode. Card requirement was not stated on the page checked.",
+  "freePros": [
+   "Unlimited users can join on the free plan",
+   "Real-time editing, comments and video chat are included"
+  ],
+  "freeCons": [
+   "Only 6 sheets on free",
+   "Free exports are PNG only"
+  ],
+  "paidPros": [
+   "Pro removes the sheet cap for a single user",
+   "Team pricing is a flat $6 per user per month"
+  ],
+  "paidCons": [
+   "Pro covers 1 user only",
+   "Enterprise pricing needs a quote"
+  ],
+  "useCases": [
+   "Flowcharts with a remote team",
+   "Wireframes and site maps",
+   "Mind maps and kanban boards"
+  ],
+  "alternatives": [
+   {
+    "slug": "lucidchart",
+    "name": "Lucidchart",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "diagrams-net",
+    "name": "diagrams.net",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "whimsical",
+    "name": "Whimsical",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://cacoo.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "conceptdraw",
+  "name": "ConceptDraw",
+  "category": "Image & Design",
+  "vendor": "CS Odessa",
+  "tagline": "Professional diagramming and business visualization software for Windows and macOS.",
+  "freeShort": "No free plan; 21-day fully functional trial",
+  "paidLabel": "ConceptDraw DIAGRAM $199 one-time perpetual licence per named user",
+  "paidNum": 199,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "One-time licence, so paidNum is 0 and the $199 price is in the label, consistent with other one-time tools in this slice. The price was in official datasheet product offer data rather than a visible pricing table. DIAGRAM, MINDMAP and PROJECT are separate products, and extra solution libraries may cost more.",
+  "bestFor": "Perpetual desktop diagramming without a subscription",
+  "officialUrl": "https://www.conceptdraw.com/products/drawing-tool/data-sheet",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "No permanent free plan was found. The official datasheet lists a 21-day fully functional trial.",
+  "freePros": [
+   "Trial is fully functional for 21 days",
+   "Desktop apps for Windows and macOS"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial ends after 21 days"
+  ],
+  "paidPros": [
+   "Perpetual one-time licence, no subscription",
+   "Install on two computers for the same named user"
+  ],
+  "paidCons": [
+   "Mind mapping and project tools are separate products",
+   "Extra libraries and templates may cost more"
+  ],
+  "useCases": [
+   "Business and technical diagrams",
+   "Org charts and process maps",
+   "Floor plans and network diagrams"
+  ],
+  "alternatives": [
+   {
+    "slug": "lucidchart",
+    "name": "Lucidchart",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "diagrams-net",
+    "name": "diagrams.net",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "excalidraw",
+    "name": "Excalidraw",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://conceptdraw.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "mindmup",
+  "name": "MindMup",
+  "category": "Productivity",
+  "vendor": "Sauf Pompiers Limited",
+  "tagline": "Online mind mapping software for creating, sharing and publishing maps.",
+  "freeShort": "Starter free: up to 3 mind maps, with watermark",
+  "paidLabel": "Personal $6/mo billed annually ($72/yr); $9/mo billed monthly",
+  "paidNum": 6,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free Starter caps you at 3 mind maps and includes a watermark. Official policy says Starter accounts inactive for 12 consecutive months are eligible for permanent deletion. Card requirement was not stated on the page checked.",
+  "bestFor": "Simple online mind maps you can share and publish",
+  "officialUrl": "https://www.mindmup.com/pricing/",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "Starter is free with up to 3 mind maps, notes and annotations, sharing and publishing, and a watermark.",
+  "freePros": [
+   "Free Starter includes sharing and publishing",
+   "Notes and annotations work on free"
+  ],
+  "freeCons": [
+   "Only 3 mind maps on free",
+   "Free maps carry a watermark"
+  ],
+  "paidPros": [
+   "Personal adds unlimited mind maps",
+   "Image and file attachments and advanced sharing on paid"
+  ],
+  "paidCons": [
+   "Lowest price needs annual billing",
+   "Inactive free accounts can be deleted after 12 months"
+  ],
+  "useCases": [
+   "Brainstorming a project outline",
+   "Study notes as a map",
+   "Sharing a plan with a team"
+  ],
+  "alternatives": [
+   {
+    "slug": "mindnode",
+    "name": "MindNode",
+    "category": "Productivity"
+   },
+   {
+    "slug": "miro",
+    "name": "Miro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "whimsical",
+    "name": "Whimsical",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.mindmup.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "scapple",
+  "name": "Scapple",
+  "category": "Productivity",
+  "vendor": "Literature & Latte",
+  "tagline": "Freeform mind-mapping software for placing notes anywhere and connecting them.",
+  "freeShort": "No free plan; 30-day trial of the full version",
+  "paidLabel": "$20.99 one-time Standard Licence for macOS or Windows",
+  "paidNum": 20.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "One-time licence, so paidNum is 0 and the $20.99 price is in the label, consistent with other one-time tools in this slice. Each licence covers one platform only. The $16.79 educational licence needs student or academic affiliation. A future major version may need a paid upgrade.",
+  "bestFor": "Freeform note boards for writers and planners",
+  "officialUrl": "https://www.literatureandlatte.com/store/scapple",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "No permanent free plan. The trial is the full version for 30 days of use.",
+  "freePros": [
+   "Trial matches the full version",
+   "Notes can sit anywhere, no forced tree layout"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial stops after 30 days of use"
+  ],
+  "paidPros": [
+   "Low one-time price with no subscription",
+   "Household licence covers machines you own and mainly use"
+  ],
+  "paidCons": [
+   "macOS and Windows licences are separate",
+   "Major upgrades may cost extra"
+  ],
+  "useCases": [
+   "Plotting a story or essay",
+   "Mapping research ideas",
+   "Planning a project on one board"
+  ],
+  "alternatives": [
+   {
+    "slug": "mindnode",
+    "name": "MindNode",
+    "category": "Productivity"
+   },
+   {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "category": "Productivity"
+   },
+   {
+    "slug": "miro",
+    "name": "Miro",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.literatureandlatte.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "tinderbox",
+  "name": "Tinderbox",
+  "category": "Productivity",
+  "vendor": "Eastgate",
+  "tagline": "Mac software for storing, organizing, mapping and analyzing notes, plans and ideas.",
+  "freeShort": "No free plan; free demo limited to about 30 notes",
+  "paidLabel": "$289 one-time licence for Tinderbox 12 for Mac, includes 1 year of updates",
+  "paidNum": 289,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "One-time licence, so paidNum is 0 and the $289 price is in the label, consistent with other one-time tools in this slice. Mac only, macOS 12 or later. Updates after the first year need an upgrade ($98 from any previous version) or the optional update subscription.",
+  "bestFor": "Long-lived personal knowledge bases on Mac",
+  "officialUrl": "https://www.eastgate.com/Tinderbox/updates/Tinderbox9.html",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "No permanent free plan was stated. A free demonstration does everything Tinderbox does but can only make about thirty notes.",
+  "freePros": [
+   "Demo includes the full feature set",
+   "Notes, maps and analysis in one app"
+  ],
+  "freeCons": [
+   "Demo caps at about 30 notes",
+   "Mac only"
+  ],
+  "paidPros": [
+   "Licence includes a full year of updates",
+   "Upgrade from any previous version is $98"
+  ],
+  "paidCons": [
+   "High upfront licence price",
+   "Continued updates cost extra after year one"
+  ],
+  "useCases": [
+   "Research note collections",
+   "Planning and outlining complex projects",
+   "Analyzing linked notes over time"
+  ],
+  "alternatives": [
+   {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "category": "Productivity"
+   },
+   {
+    "slug": "evernote",
+    "name": "Evernote",
+    "category": "Productivity"
+   },
+   {
+    "slug": "amplenote",
+    "name": "Amplenote",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.eastgate.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "devonthink",
+  "name": "DEVONthink",
+  "category": "Productivity",
+  "vendor": "DEVONtechnologies",
+  "tagline": "Document and information management app for Mac.",
+  "freeShort": "No free plan; trial 30 days or 150 hours of runtime",
+  "paidLabel": "Standard $99 one-time licence, two seats for two Macs",
+  "paidNum": 99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "One-time licence, so paidNum is 0 and the $99 price is in the label, consistent with other one-time tools in this slice. One year of updates is included, then updates stop unless extended for $49 a year, but the app stays fully functional. Tax or VAT may be added at checkout.",
+  "bestFor": "Organizing large document collections on Mac",
+  "officialUrl": "https://www.devontechnologies.com/apps/devonthink/pricing",
+  "lastChecked": "2026-12-25",
+  "freeDetail": "No permanent free plan. The trial runs 30 days or 150 hours of runtime, whichever is later, then a licence is required.",
+  "freePros": [
+   "Generous trial by days or runtime hours",
+   "Licence covers two Macs"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Mac app, no Windows version in this offer"
+  ],
+  "paidPros": [
+   "One-time price in US dollars, no subscription",
+   "App remains yours and functional after updates end"
+  ],
+  "paidCons": [
+   "Update extension is $49 a year",
+   "Extra seats cost $49 each"
+  ],
+  "useCases": [
+   "Archiving research documents",
+   "Managing PDFs and notes together",
+   "Building a personal reference library"
+  ],
+  "alternatives": [
+   {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "category": "Productivity"
+   },
+   {
+    "slug": "evernote",
+    "name": "Evernote",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zoho-notebook",
+    "name": "Zoho Notebook",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-25",
+  "website": "https://www.devontechnologies.com",
+  "logoUrl": null
  }
 ]
