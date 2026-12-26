@@ -59499,7 +59499,7 @@
   "tagline": "Word processor for documents on the web, desktop and mobile.",
   "freeShort": "Word for the web is free for anyone to use online",
   "paidLabel": "Word standalone $179.99 one-time purchase (PC or Mac)",
-  "paidNum": 15.0,
+  "paidNum": 15,
   "commStatus": "na",
   "commLabel": "Not stated on the official pricing page",
   "cardRequired": null,
@@ -63159,7 +63159,7 @@
   "tagline": "Gamified habit and task manager that turns goals into a role-playing game.",
   "freeShort": "Free to use; optional subscriptions",
   "paidLabel": "$47.99/year or $4.99/month for an individual subscription",
-  "paidNum": 4.0,
+  "paidNum": 4,
   "commStatus": "na",
   "commLabel": "Not stated on the official pricing page",
   "cardRequired": null,
@@ -71272,7 +71272,7 @@
   "tagline": "Cloud-native CAD and PDM in the browser",
   "freeShort": "Free plan, non-commercial, public documents",
   "paidLabel": "Standard US$1,500 per user per year; Professional US$2,500 per user per year",
-  "paidNum": 125.0,
+  "paidNum": 125,
   "commStatus": "paid",
   "commLabel": "Only paid plans support private data and commercial use",
   "cardRequired": false,
@@ -72088,7 +72088,7 @@
   "tagline": "One-on-one language lessons with teachers who set their own rates",
   "freeShort": "Free account and community; discounted trial lessons are paid, Plus has a 30-day trial",
   "paidLabel": "italki Plus $5.99/mo or $59.99/year; lessons paid separately per teacher",
-  "paidNum": 5.0,
+  "paidNum": 5,
   "commLabel": "Commercial use not stated on official pricing page checked",
   "hasFree": false,
   "catchText": "Plus is only AI study tools and does not include lessons; most lessons cost $4 to $40 each on top",
@@ -72149,7 +72149,7 @@
   "tagline": "Read-it-later app for saving articles with highlighting and text-to-speech",
   "freeShort": "Free version with unlimited library, saving, tags and organisation",
   "paidLabel": "Premium $8/mo or $60/year on official Matter page",
-  "paidNum": 5.0,
+  "paidNum": 5,
   "commLabel": "Commercial use not stated on official page checked",
   "hasFree": true,
   "catchText": "Official web page price may differ from app store pricing; check the price shown before subscribing",
@@ -83777,7 +83777,7 @@
   "tagline": "Meditation app with a large free library, timer, courses and live events.",
   "freeShort": "Free library and timer; MemberPlus optional",
   "paidLabel": "MemberPlus $9.99/mo or $59.99 USD/yr",
-  "paidNum": 5.0,
+  "paidNum": 5,
   "commStatus": "na",
   "commLabel": "Not stated on official pages checked",
   "cardRequired": null,
@@ -84377,6 +84377,3056 @@
   "updates": [],
   "addedAt": "2026-12-25",
   "website": "https://www.devontechnologies.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "adp",
+  "name": "ADP",
+  "category": "Productivity",
+  "vendor": "ADP",
+  "tagline": "Payroll and HR services for businesses, from one-person S corp payroll to larger workforce packages.",
+  "freeShort": "No free plan stated on official pages checked",
+  "paidLabel": "ADP for One from $500/year billed annually for one-time annual payroll (about $41.67/month); quarterly $127.95/quarter",
+  "paidNum": 41.67,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The published $500 starting price is for ADP for One, built for S corps and solopreneurs with one employee. ADP says the final price depends on services needed and integrations or related products can affect it; broader package pricing was not published on the page checked.",
+  "bestFor": "Solo S corp owners who want payroll taxes deducted and filed for them",
+  "officialUrl": "https://www.adp.com/what-we-offer/payroll/payroll-for-one-employee",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "No permanent free plan or free trial was stated on the official ADP for One page checked.",
+  "freePros": [
+   "Published starting price for one-person payroll",
+   "24/7 payroll support is stated on the page"
+  ],
+  "freeCons": [
+   "No free plan stated",
+   "Cheapest published package covers one employee only"
+  ],
+  "paidPros": [
+   "Taxes automatically deducted and filed",
+   "Guided setup with ADP support stated"
+  ],
+  "paidCons": [
+   "Final price depends on services and integrations",
+   "Add-ons such as retirement and insurance cost extra"
+  ],
+  "useCases": [
+   "Paying yourself a wage as an S corp owner",
+   "Filing payroll taxes for a one-person business",
+   "Adding contractor payments and bill pay"
+  ],
+  "alternatives": [
+   {
+    "slug": "gusto",
+    "name": "Gusto",
+    "category": "Productivity"
+   },
+   {
+    "slug": "onpay",
+    "name": "OnPay",
+    "category": "Productivity"
+   },
+   {
+    "slug": "patriot-payroll",
+    "name": "Patriot Payroll",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.adp.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "paychex",
+  "name": "Paychex",
+  "category": "Productivity",
+  "vendor": "Paychex",
+  "tagline": "Payroll and HR platform, with a self-serve Essentials package for businesses with 1 to 9 employees.",
+  "freeShort": "No free plan stated; no cost until your first payroll on Essentials",
+  "paidLabel": "Paychex Flex Essentials limited-time offer $39/mo + $5 per employee (1 to 9 employees)",
+  "paidNum": 44,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The $39 plus $5 price is a limited-time offer for Paychex Flex Essentials for 1 to 9 employees. Businesses with 10 or more employees are directed to other Paychex Flex packages, whose prices were not stated on the page checked.",
+  "bestFor": "Very small businesses that want online payroll setup with tax filing handled",
+  "officialUrl": "https://www.paychex.com/payroll/paychex-flex-essentials",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "No permanent free plan was stated. Paychex states there is no cost or obligation until your first payroll on Essentials.",
+  "freePros": [
+   "No cost until the first payroll runs",
+   "Payroll history transfer at no extra cost stated"
+  ],
+  "freeCons": [
+   "No free plan for ongoing payroll",
+   "Published price covers only 1 to 9 employees"
+  ],
+  "paidPros": [
+   "Unlimited payroll runs with no added fees stated",
+   "Federal, state and local payroll taxes calculated, paid and filed"
+  ],
+  "paidCons": [
+   "Price is a limited-time offer",
+   "Larger teams need other packages with unpublished prices"
+  ],
+  "useCases": [
+   "Running payroll for a team of 1 to 9",
+   "Handing payroll tax filing to a provider",
+   "Switching payroll providers mid-year"
+  ],
+  "alternatives": [
+   {
+    "slug": "gusto",
+    "name": "Gusto",
+    "category": "Productivity"
+   },
+   {
+    "slug": "onpay",
+    "name": "OnPay",
+    "category": "Productivity"
+   },
+   {
+    "slug": "justworks",
+    "name": "Justworks",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.paychex.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "time-doctor",
+  "name": "Time Doctor",
+  "category": "Productivity",
+  "vendor": "Time Doctor",
+  "tagline": "Workforce analytics and time tracking with activity records, workload views and AI in one plan.",
+  "freeShort": "No free plan on current pricing page; 14-day free trial, no credit card required",
+  "paidLabel": "One plan $12/user/month billed annually or $14/user/month billed monthly; Data and Security add-on +$3/user/month billed annually",
+  "paidNum": 12,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Everyone with a login, including managers and admins, counts as a user per the official FAQ. SSO, SCIM, audit logs, HRIS integration, API access and 2-year data history sit in the Data and Security add-on with a 15-user minimum.",
+  "bestFor": "Distributed teams that want verified time records and workload visibility",
+  "officialUrl": "https://www.timedoctor.com/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "The current official pricing page states a free 14-day trial and no credit card required, with no permanent free plan listed.",
+  "freePros": [
+   "14-day trial with no credit card required",
+   "One plan means the trial covers the full feature set"
+  ],
+  "freeCons": [
+   "No permanent free plan on the current pricing page",
+   "Managers and admins count as paid users"
+  ],
+  "paidPros": [
+   "One price per user with no feature gates stated",
+   "AI and MCP access included at no extra cost stated"
+  ],
+  "paidCons": [
+   "Security and API features need a paid add-on",
+   "Add-on has a 15-user minimum"
+  ],
+  "useCases": [
+   "Verifying hours for remote team payroll",
+   "Spotting overloaded team members",
+   "Client access to tracked work records"
+  ],
+  "alternatives": [
+   {
+    "slug": "hubstaff",
+    "name": "Hubstaff",
+    "category": "Productivity"
+   },
+   {
+    "slug": "desktime",
+    "name": "DeskTime",
+    "category": "Productivity"
+   },
+   {
+    "slug": "toggl-track",
+    "name": "Toggl Track",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.timedoctor.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "suitecrm",
+  "name": "SuiteCRM",
+  "category": "Productivity",
+  "vendor": "SalesAgility",
+  "tagline": "Full-featured open-source CRM you can self-host with no per-user licence fees.",
+  "freeShort": "Free open-source software, free to download and self-host",
+  "paidLabel": "Software free with no licence fees; optional managed hosting from 50 GBP/month and support priced in GBP on official page",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Self-hosting means your team manages servers, updates and security, plus your own infrastructure costs. Optional fully managed hosting, implementation and support are priced in GBP, not USD, on the official pricing page, and managed hosting requires application support.",
+  "bestFor": "Technical teams that want a CRM they own without per-user licence fees",
+  "officialUrl": "https://suitecrm.com/pricing/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "SuiteCRM is open source and free to download for self-hosting, with free community forums and knowledge base access. No per-user licensing fees are charged.",
+  "freePros": [
+   "No per-user licence fees as the team grows",
+   "Full platform access in the free software"
+  ],
+  "freeCons": [
+   "You run and secure your own servers",
+   "Expert support is a paid extra"
+  ],
+  "paidPros": [
+   "Managed hosting removes server and update work",
+   "Quick Start setup includes training"
+  ],
+  "paidCons": [
+   "Managed services are priced in GBP, not USD",
+   "Managed hosting requires paid application support"
+  ],
+  "useCases": [
+   "Self-hosted CRM on your own infrastructure",
+   "Replacing a per-seat CRM licence",
+   "Tailoring CRM code to your processes"
+  ],
+  "alternatives": [
+   {
+    "slug": "zoho-crm",
+    "name": "Zoho CRM",
+    "category": "Productivity"
+   },
+   {
+    "slug": "freshsales",
+    "name": "Freshsales",
+    "category": "Productivity"
+   },
+   {
+    "slug": "odoo",
+    "name": "Odoo",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://suitecrm.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "hubdoc",
+  "name": "Hubdoc",
+  "category": "Productivity",
+  "vendor": "Hubdoc",
+  "tagline": "Document capture that extracts key data from bills, statements, invoices and receipts and syncs it to Xero or QuickBooks Online.",
+  "freeShort": "30-day free trial, no credit card required",
+  "paidLabel": "$12 USD per month after trial",
+  "paidNum": 12,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Hubdoc is included in select Xero plans, so Xero users on those plans may not need a separate Hubdoc subscription. Trial organisations downgrade to read-only after 30 days without payment details.",
+  "bestFor": "Bookkeepers and small businesses capturing bills and receipts into Xero or QuickBooks",
+  "officialUrl": "https://www.hubdoc.com/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "No permanent free plan was stated for a business organisation. Hubdoc offers a free 30-day trial with no credit card required, with a limit of 50 documents uploaded in a 24-hour period during trial.",
+  "freePros": [
+   "30-day trial with no credit card required",
+   "Unlimited usage and multiple collaborators on the paid plan shown"
+  ],
+  "freeCons": [
+   "Trial is capped at 50 documents per 24 hours",
+   "Read-only after trial without payment details"
+  ],
+  "paidPros": [
+   "Flat $12 USD per month with unlimited usage stated",
+   "Syncs to Xero and QuickBooks Online and backs up documents"
+  ],
+  "paidCons": [
+   "Separate subscription unless included in your Xero plan",
+   "Payment is by credit card only, per Hubdoc billing help"
+  ],
+  "useCases": [
+   "Capturing supplier bills into accounting software",
+   "Receipt capture by mobile photo or email forwarding",
+   "Client document collection for a bookkeeping practice"
+  ],
+  "alternatives": [
+   {
+    "slug": "expensify",
+    "name": "Expensify",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zoho-expense",
+    "name": "Zoho Expense",
+    "category": "Productivity"
+   },
+   {
+    "slug": "bill",
+    "name": "BILL",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.hubdoc.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "autoentry",
+  "name": "AutoEntry",
+  "category": "Productivity",
+  "vendor": "AutoEntry",
+  "tagline": "Data entry automation that extracts invoices, receipts and statements and publishes them to Xero, Sage or QuickBooks.",
+  "freeShort": "Free trial with 25 free credits, no card details required",
+  "paidLabel": "Bronze $13/mo excl. VAT for 50 credits, US Dollar pricing",
+  "paidNum": 13,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Pricing is credit based and excludes VAT. Bank statements cost 3 credits per page, so document type changes how far credits go. Unused credits keep for up to 90 days.",
+  "bestFor": "Accountants and businesses automating invoice and receipt data entry by credit volume",
+  "officialUrl": "https://www.autoentry.com/small-medium-business",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "No permanent free plan was stated. The free trial includes 25 free credits with no time limit to use them and no card details required, enough for up to 25 invoices or receipts per AutoEntry.",
+  "freePros": [
+   "25 free trial credits with no card required",
+   "All subscription plans have identical features, priced by credits"
+  ],
+  "freeCons": [
+   "Trial credits run out after about 25 documents",
+   "Bank statement pages cost 3 credits each"
+  ],
+  "paidPros": [
+   "Bronze is $13/mo for 50 credits with unlimited users",
+   "Rolling monthly subscription, cancel up to 24 hours before renewal"
+  ],
+  "paidCons": [
+   "Credit allowances cap monthly document volume",
+   "Prices exclude VAT and payment is by credit or debit card only"
+  ],
+  "useCases": [
+   "Extracting supplier invoices into accounting software",
+   "Processing bank and credit card statements",
+   "Receipt capture for client bookkeeping"
+  ],
+  "alternatives": [
+   {
+    "slug": "expensify",
+    "name": "Expensify",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zoho-expense",
+    "name": "Zoho Expense",
+    "category": "Productivity"
+   },
+   {
+    "slug": "bill",
+    "name": "BILL",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.autoentry.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "google-classroom",
+  "name": "Google Classroom",
+  "category": "Productivity",
+  "vendor": "Google",
+  "tagline": "Class management in Google Workspace for Education, free for qualifying institutions with paid Education Plus upgrades.",
+  "freeShort": "Free: Education Fundamentals for qualifying institutions, includes Classroom",
+  "paidLabel": "Education Plus $6.00 USD per user per year",
+  "paidNum": 0.5,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Classroom is included in every Google Workspace for Education edition. Fundamentals is no cost only for qualifying institutions, and Education Plus is a paid per user annual edition sold for the whole domain.",
+  "bestFor": "Schools that want classes, assignments and Drive in one suite",
+  "officialUrl": "https://edu.google.com/workspace-for-education/editions/overview/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Education Fundamentals is provided at no cost to qualifying educational institutions and includes Classroom with Gmail, Docs, Drive, Meet and 100 TB of pooled storage.",
+  "freePros": [
+   "Classroom included at no cost for qualifying institutions",
+   "Core services like Classroom have no ads"
+  ],
+  "freeCons": [
+   "Free edition is limited to qualifying institutions",
+   "Advanced security and premium tools need a paid edition"
+  ],
+  "paidPros": [
+   "Education Plus adds advanced security and analytics",
+   "Plus adds premium teaching and learning tools"
+  ],
+  "paidCons": [
+   "Paid editions are annual per user subscriptions",
+   "Add-ons are sold separately"
+  ],
+  "useCases": [
+   "Posting class assignments",
+   "Collecting student work in Drive",
+   "School-wide class management"
+  ],
+  "alternatives": [
+   {
+    "slug": "padlet",
+    "name": "Padlet",
+    "category": "Productivity"
+   },
+   {
+    "slug": "nearpod",
+    "name": "Nearpod",
+    "category": "Presentations"
+   },
+   {
+    "slug": "quizizz",
+    "name": "Quizizz",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://edu.google.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "360learning",
+  "name": "360Learning",
+  "category": "Productivity",
+  "vendor": "360Learning",
+  "tagline": "AI-powered collaborative LMS for employee, customer and partner training, with a self-serve Team plan.",
+  "freeShort": "No free plan; 30-day free trial stated",
+  "paidLabel": "Team $8 per user per month billed monthly; Business and Enterprise custom",
+  "paidNum": 8,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The published $8 rate is the Team plan for small to mid-sized training audiences. Business and Enterprise use custom pricing and generally annual contracts, and add-on solutions can cost extra.",
+  "bestFor": "Teams that want employees to co-author training courses",
+  "officialUrl": "https://360learning.com/pricing/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "No permanent free plan was stated on the official pricing page. 360Learning states you can start with a 30-day free trial before any commitment.",
+  "freePros": [
+   "30-day trial before commitment",
+   "No minimum number of users stated"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Larger plans are custom priced"
+  ],
+  "paidPros": [
+   "Team plan is billed monthly with no annual commitment",
+   "Pay only for active users, with no hidden fees stated"
+  ],
+  "paidCons": [
+   "Business and Enterprise pricing is custom",
+   "Add-on solutions cost extra per user"
+  ],
+  "useCases": [
+   "Employee onboarding",
+   "Compliance training",
+   "Customer and partner education"
+  ],
+  "alternatives": [
+   {
+    "slug": "talentlms",
+    "name": "TalentLMS",
+    "category": "Productivity"
+   },
+   {
+    "slug": "ispring-learn",
+    "name": "iSpring Learn",
+    "category": "Productivity"
+   },
+   {
+    "slug": "learnworlds",
+    "name": "LearnWorlds",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://360learning.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "kami",
+  "name": "Kami",
+  "category": "Productivity",
+  "vendor": "Kami",
+  "tagline": "PDF annotation and classroom collaboration tool with a free Basic plan and paid teacher and workplace plans.",
+  "freeShort": "Free: Basic plan with 10+ essential tools and unlimited collaborators",
+  "paidLabel": "Pro USD$85/year billed annually (USD$12/month monthly); Teacher Plan USD$149/year",
+  "paidNum": 7.08,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Basic is free, but LMS integrations and all 40+ tools need a paid plan. School or district pricing is custom, and new teacher accounts get a 30-day Teacher License trial.",
+  "bestFor": "Teachers marking up PDFs and worksheets with students",
+  "officialUrl": "https://www.kamiapp.com/pricing/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "The Basic plan is free and includes access to 10+ essential tools, Google Drive and OneDrive integration, 1000+ templates and unlimited collaborators. Kami states no credit card is required to start free.",
+  "freePros": [
+   "Free Basic plan with unlimited collaborators",
+   "Drive and OneDrive integration included"
+  ],
+  "freeCons": [
+   "Only 10+ essential tools on Basic",
+   "LMS integrations need a paid plan"
+  ],
+  "paidPros": [
+   "Teacher Plan unlocks all 40+ tools and LMS integrations",
+   "Pro annual billing is USD$85 a year"
+  ],
+  "paidCons": [
+   "School or district plan is quote based",
+   "Teacher Plan is USD$149 a year"
+  ],
+  "useCases": [
+   "Annotating student worksheets",
+   "PDF feedback in class",
+   "Collaborative document markup"
+  ],
+  "alternatives": [
+   {
+    "slug": "padlet",
+    "name": "Padlet",
+    "category": "Productivity"
+   },
+   {
+    "slug": "pear-deck",
+    "name": "Pear Deck",
+    "category": "Presentations"
+   },
+   {
+    "slug": "nearpod",
+    "name": "Nearpod",
+    "category": "Presentations"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.kamiapp.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "anki",
+  "name": "Anki",
+  "category": "Research",
+  "vendor": "Anki Software, LLC",
+  "tagline": "Flashcard program with spaced repetition, free desktop and sync service, and a paid official iOS app.",
+  "freeShort": "Free: desktop app, AnkiWeb sync and AnkiDroid for Android",
+  "paidLabel": "No paid plan price stated on official page checked; AnkiMobile purchases mentioned without a price",
+  "paidNum": 0,
+  "commStatus": "yes-caveat",
+  "commLabel": "Yes with caveat: official FAQ says the computer version may be used in a school or company, subject to its licence terms",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "AnkiWeb sync, the desktop program and AnkiDroid are free. The official page says AnkiMobile purchases help fund development but does not state an iOS price, and AnkiWeb decks can expire after 6 months without access.",
+  "bestFor": "Long-term memorisation with spaced repetition flashcards",
+  "officialUrl": "https://apps.ankiweb.net/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "The free AnkiWeb synchronization service syncs cards across devices, AnkiDroid for Android is free, and AnkiWeb terms state use of the service is currently free.",
+  "freePros": [
+   "Free sync across devices",
+   "Handles decks of 100,000+ cards"
+  ],
+  "freeCons": [
+   "Official iOS app is a purchase, price not stated on page checked",
+   "Unused AnkiWeb account data can expire after 6 months"
+  ],
+  "paidPros": [
+   "AnkiMobile is the official iOS app",
+   "Purchases help fund Anki development"
+  ],
+  "paidCons": [
+   "No iOS price stated on the official page checked",
+   "A copy must be purchased for each AnkiMobile user, per official FAQ"
+  ],
+  "useCases": [
+   "Medical and language study decks",
+   "Exam revision with spaced repetition",
+   "Syncing flashcards between computer and phone"
+  ],
+  "alternatives": [
+   {
+    "slug": "quizlet",
+    "name": "Quizlet",
+    "category": "Research"
+   },
+   {
+    "slug": "brilliant",
+    "name": "Brilliant",
+    "category": "Research"
+   },
+   {
+    "slug": "notebooklm",
+    "name": "NotebookLM",
+    "category": "Research"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://apps.ankiweb.net",
+  "logoUrl": null
+ },
+ {
+  "slug": "brainscape",
+  "name": "Brainscape",
+  "category": "Research",
+  "vendor": "Brainscape",
+  "tagline": "Flashcard platform with spaced repetition, free unlimited self-made cards and a paid Pro upgrade.",
+  "freeShort": "Free: make or import unlimited flashcards and study with spaced repetition",
+  "paidLabel": "Pro from $7.99/month stated on official Brainscape page; billing term not stated there",
+  "paidNum": 7.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Creating and studying your own unlimited flashcards is free. Pro is needed for unlimited AI flashcard creation, certified content, private content and advanced stats, and school or company licences are separate.",
+  "bestFor": "Students who want confidence-based spaced repetition flashcards",
+  "officialUrl": "https://www.brainscape.com/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Brainscape states it is free to make or import unlimited flashcards, share them, study with spaced repetition, try AI features and set study reminders.",
+  "freePros": [
+   "Unlimited self-made flashcards free",
+   "No ads, including on the free plan, per official comparison page"
+  ],
+  "freeCons": [
+   "Certified content access needs Pro",
+   "Unlimited AI creation needs an upgrade"
+  ],
+  "paidPros": [
+   "Pro unlocks certified and third-party content",
+   "Pro adds images, audio, reverse studying and privacy controls"
+  ],
+  "paidCons": [
+   "Billing term for the $7.99 rate was not stated on the page checked",
+   "Enterprise licensing is custom"
+  ],
+  "useCases": [
+   "Exam flashcard decks",
+   "Class flashcard sharing",
+   "Certified subject curricula"
+  ],
+  "alternatives": [
+   {
+    "slug": "quizlet",
+    "name": "Quizlet",
+    "category": "Research"
+   },
+   {
+    "slug": "brilliant",
+    "name": "Brilliant",
+    "category": "Research"
+   },
+   {
+    "slug": "quizizz",
+    "name": "Quizizz",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.brainscape.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "knowt",
+  "name": "Knowt",
+  "category": "Research",
+  "vendor": "Knowt",
+  "tagline": "AI study platform with free file creation and resources, plus Ultra for ad-free AI summarizers and test prep.",
+  "freeShort": "Free: Basic with unlimited file creation, live collaboration and storage",
+  "paidLabel": "Ultra $7.99/month billed upfront for $95.99/year; $24.99/month monthly",
+  "paidNum": 7.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Basic is free with unlimited file creation and browsing of 5 million resources. Ultra annual billing is charged upfront, refunds are limited to 24 hours minus transaction fees, and iOS or Android purchases are not refundable by Knowt.",
+  "bestFor": "Students turning notes and files into AI study material",
+  "officialUrl": "https://knowt.com/plans",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "The Basic plan is free at no cost, with unlimited file creation, live collaboration and storage, and access to browse 5 million resources.",
+  "freePros": [
+   "Unlimited file creation on free Basic",
+   "Browse 5 million resources free"
+  ],
+  "freeCons": [
+   "Free plan is not ad free",
+   "AI summarizers and voice tutor need Ultra"
+  ],
+  "paidPros": [
+   "Ultra adds AI PDF, video and lecture summarizers",
+   "Full AP, SAT and ACT prep access on Ultra"
+  ],
+  "paidCons": [
+   "Lowest price requires upfront annual billing",
+   "Monthly Ultra is $24.99 a month"
+  ],
+  "useCases": [
+   "Summarizing lecture recordings",
+   "AP, SAT and ACT preparation",
+   "AI flashcards and study files"
+  ],
+  "alternatives": [
+   {
+    "slug": "quizlet",
+    "name": "Quizlet",
+    "category": "Research"
+   },
+   {
+    "slug": "notebooklm",
+    "name": "NotebookLM",
+    "category": "Research"
+   },
+   {
+    "slug": "brilliant",
+    "name": "Brilliant",
+    "category": "Research"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://knowt.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "godaddy",
+  "name": "GoDaddy",
+  "category": "Image & Design",
+  "vendor": "GoDaddy",
+  "tagline": "AI website and app builder with a free credit-based plan and paid plans for publishing on your own domain.",
+  "freeShort": "Free: 50 AI credits/mo, renews monthly, no credit card required",
+  "paidLabel": "Starter $9.99/mo billed annually; Professional $24.99/mo billed annually",
+  "paidNum": 9.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free gives 50 AI credits a month to build and preview. Publishing one site or app on your own domain needs Starter at $9.99 a month billed annually, and credits expire at the end of each billing cycle.",
+  "bestFor": "Small businesses launching a first site or app without code",
+  "officialUrl": "https://www.godaddy.com/websites/website-builder/selectplan?itc=plp_wsb",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "The Free plan includes 50 AI credits a month, renews monthly, needs no credit card, and lets you build and preview a site, app, bookings or online store.",
+  "freePros": [
+   "50 AI credits a month free, no card required",
+   "Build and preview before paying"
+  ],
+  "freeCons": [
+   "Publishing on your own domain needs a paid plan",
+   "Credits expire each billing cycle and do not roll over"
+  ],
+  "paidPros": [
+   "Starter publishes 1 site or app with a free custom domain",
+   "Professional publishes up to 10 sites or apps"
+  ],
+  "paidCons": [
+   "Lowest price requires annual billing",
+   "Ultimate is $99.99 a month billed annually"
+  ],
+  "useCases": [
+   "Small business website",
+   "Online store launch",
+   "Portfolio or bookings site"
+  ],
+  "alternatives": [
+   {
+    "slug": "wix",
+    "name": "Wix",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "squarespace",
+    "name": "Squarespace",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "webflow",
+    "name": "Webflow",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.godaddy.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "surveysparrow",
+  "name": "SurveySparrow",
+  "category": "Research",
+  "vendor": "SurveySparrow",
+  "tagline": "Conversational online survey and feedback platform for customer, employee and market research surveys.",
+  "freeShort": "Forever free plan: 3 active surveys, 10 questions per survey",
+  "paidLabel": "Basic $19 per month billed yearly ($228 per year), 1 user, 2,500 responses per year",
+  "paidNum": 19,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Official free response limits conflict on the same pricing page: 75 responses per quarter at the top and 50 responses per month in the FAQ. A 14-day Business trial downgrades to Free, and exceeding paid response limits requires buying more responses.",
+  "bestFor": "Conversational surveys with a low cost entry paid plan",
+  "officialUrl": "https://surveysparrow.com/pricing/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official pricing page states a forever free plan with 3 active surveys and 10 questions per survey, and that a free account can be created without a credit card. Its free response cap is stated inconsistently, so check the limit in your account.",
+  "freePros": [
+   "Forever free plan with no credit card required",
+   "3 active surveys on free"
+  ],
+  "freeCons": [
+   "Only 10 questions per survey on free",
+   "Free response cap is stated inconsistently on the official page"
+  ],
+  "paidPros": [
+   "Basic is $19 per month billed yearly",
+   "2,500 responses per year on Basic"
+  ],
+  "paidCons": [
+   "Yearly billing for the headline price",
+   "Extra responses cost more once the yearly cap is hit"
+  ],
+  "useCases": [
+   "Customer satisfaction surveys",
+   "Employee feedback surveys",
+   "Conversational lead forms"
+  ],
+  "alternatives": [
+   {
+    "slug": "zoho-survey",
+    "name": "Zoho Survey",
+    "category": "Research"
+   },
+   {
+    "slug": "typeform",
+    "name": "Typeform",
+    "category": "Productivity"
+   },
+   {
+    "slug": "jotform",
+    "name": "Jotform",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://surveysparrow.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "alchemer",
+  "name": "Alchemer",
+  "category": "Research",
+  "vendor": "Alchemer",
+  "tagline": "Online survey software for customer, employee and stakeholder feedback, from one-time surveys to ongoing programmes.",
+  "freeShort": "No free plan; 7-day free trial, no card required up front",
+  "paidLabel": "Collaborator $55 per month or $315 per year",
+  "paidNum": 26.25,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "There is no permanent free plan. Small team plans cap at 3 users, more than 3 users requires a Business Platform account through Sales, and API access is Business Platform only. The seat basis was not stated in the pricing page text checked.",
+  "bestFor": "Feedback programmes for small teams that can start with a trial",
+  "officialUrl": "https://www.alchemer.com/plans-pricing/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official pricing page states a 7-day free trial with full access to the selected plan and no credit card required up front. No permanent free plan was stated.",
+  "freePros": [
+   "7-day trial with full plan features",
+   "No credit card required up front for the trial"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial lasts only 7 days"
+  ],
+  "paidPros": [
+   "Published USD pricing, listed and billed in USD",
+   "Annual Collaborator price works out to $26.25 per month"
+  ],
+  "paidCons": [
+   "More than 3 users requires a sales-led Business Platform account",
+   "API access is not on the small team plans"
+  ],
+  "useCases": [
+   "Customer feedback surveys",
+   "Employee surveys",
+   "Stakeholder feedback programmes"
+  ],
+  "alternatives": [
+   {
+    "slug": "zoho-survey",
+    "name": "Zoho Survey",
+    "category": "Research"
+   },
+   {
+    "slug": "typeform",
+    "name": "Typeform",
+    "category": "Productivity"
+   },
+   {
+    "slug": "jotform",
+    "name": "Jotform",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.alchemer.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "questionpro",
+  "name": "QuestionPro",
+  "category": "Research",
+  "vendor": "QuestionPro",
+  "tagline": "Online survey and research platform for surveys, market research, customer experience and employee experience.",
+  "freeShort": "Essentials free plan: 1 user, unlimited surveys, 200 responses per survey, 30 question types",
+  "paidLabel": "Advanced $99 per user per month billed annually, 25,000 responses per year",
+  "paidNum": 99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Advanced is billed annually. Team Edition is $83 per user per month billed annually but requires 5+ users, so the minimum total is higher. Research Suite and Customer Experience pricing is contact sales.",
+  "bestFor": "Surveys and research with a generous permanent free tier",
+  "officialUrl": "https://www.questionpro.com/pricing/qp-index.html",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official pricing page lists Essentials as free with 1 user, 200 responses per survey and 30 question types, and official pricing material describes the free plan as never expiring with unlimited surveys.",
+  "freePros": [
+   "Permanent free plan with unlimited surveys",
+   "200 responses per survey and 30 question types on free"
+  ],
+  "freeCons": [
+   "Only 1 user on the free plan",
+   "200 responses per survey cap on free"
+  ],
+  "paidPros": [
+   "25,000 responses per year on Advanced",
+   "Published per user USD pricing"
+  ],
+  "paidCons": [
+   "$99 per user per month is high for a single user",
+   "Annual billing only for the headline price"
+  ],
+  "useCases": [
+   "Market research surveys",
+   "Customer experience surveys",
+   "Employee experience surveys"
+  ],
+  "alternatives": [
+   {
+    "slug": "zoho-survey",
+    "name": "Zoho Survey",
+    "category": "Research"
+   },
+   {
+    "slug": "typeform",
+    "name": "Typeform",
+    "category": "Productivity"
+   },
+   {
+    "slug": "jotform",
+    "name": "Jotform",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.questionpro.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "google-forms",
+  "name": "Google Forms",
+  "category": "Productivity",
+  "vendor": "Google",
+  "tagline": "Online form, survey and questionnaire builder with responses analysed in Google Sheets.",
+  "freeShort": "Free with Google Workspace Essentials Starter: 15 GB Drive storage per person, up to 100 team users",
+  "paidLabel": "No standalone paid Forms plan stated; included in Google Workspace Starter at $7 per user per month with a one-year commitment ($8.40 billed monthly)",
+  "paidNum": 7,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Forms is bundled into Google Workspace rather than sold on its own. Essentials Starter requires a current work email address. A new customer introductory Starter price of $6.30 per user per month for the first 20 users for 12 months was also shown on official pricing material.",
+  "bestFor": "Simple forms and surveys tied to Google Sheets",
+  "officialUrl": "https://workspace.google.com/products/forms/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official Google pages state Workspace Essentials Starter is available at no cost with no trial period or time limit and no credit card required, includes Forms, and provides 15 GB of Drive storage per person for up to 100 users in the same team account.",
+  "freePros": [
+   "Free plan with no time limit and no card required",
+   "Responses flow into Google Sheets"
+  ],
+  "freeCons": [
+   "Free Essentials Starter requires a work email address",
+   "15 GB storage per person cap on the free tier"
+  ],
+  "paidPros": [
+   "Workspace Starter adds business email and 30 GB pooled storage per user",
+   "Published USD bundle pricing"
+  ],
+  "paidCons": [
+   "No standalone paid Forms plan, so upgrading means buying Workspace",
+   "Lowest price needs a one-year commitment"
+  ],
+  "useCases": [
+   "Event registration forms",
+   "Class and team surveys",
+   "Simple order and feedback forms"
+  ],
+  "alternatives": [
+   {
+    "slug": "typeform",
+    "name": "Typeform",
+    "category": "Productivity"
+   },
+   {
+    "slug": "jotform",
+    "name": "Jotform",
+    "category": "Productivity"
+   },
+   {
+    "slug": "tally",
+    "name": "Tally",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://workspace.google.com/lp/forms",
+  "logoUrl": null
+ },
+ {
+  "slug": "microsoft-forms",
+  "name": "Microsoft Forms",
+  "category": "Productivity",
+  "vendor": "Microsoft",
+  "tagline": "Survey, quiz and poll builder with real-time results and Excel export.",
+  "freeShort": "Free with a personal Microsoft account: up to 400 forms, 200 questions and 200 responses per form",
+  "paidLabel": "No standalone paid Forms plan stated; included in Microsoft 365 Business Basic at $7.00 per user per month paid yearly",
+  "paidNum": 7,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Forms is bundled into Microsoft 365 rather than sold on its own. Free personal accounts are limited to 200 responses per form, and Copilot in Forms requires a Microsoft 365 account and a Copilot licence.",
+  "bestFor": "Surveys and quizzes for Microsoft 365 users",
+  "officialUrl": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-plan-chooser",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official Microsoft support material states free personal Microsoft accounts can create up to 400 forms or quizzes and 400 polls, with up to 200 questions and 200 responses per form or quiz.",
+  "freePros": [
+   "Free with a personal Microsoft account",
+   "Up to 400 forms and 200 questions per form on free"
+  ],
+  "freeCons": [
+   "200 responses per form cap on free personal accounts",
+   "Paid use means buying a Microsoft 365 bundle"
+  ],
+  "paidPros": [
+   "Business Basic includes Forms plus web and mobile Office apps",
+   "Published USD bundle pricing"
+  ],
+  "paidCons": [
+   "No standalone paid Forms plan stated",
+   "Business Basic has no desktop Office apps"
+  ],
+  "useCases": [
+   "Team surveys and polls",
+   "Quizzes with automatic marking",
+   "Customer feedback forms"
+  ],
+  "alternatives": [
+   {
+    "slug": "typeform",
+    "name": "Typeform",
+    "category": "Productivity"
+   },
+   {
+    "slug": "jotform",
+    "name": "Jotform",
+    "category": "Productivity"
+   },
+   {
+    "slug": "tally",
+    "name": "Tally",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://forms.microsoft.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "cognito-forms",
+  "name": "Cognito Forms",
+  "category": "Productivity",
+  "vendor": "Cognito Forms",
+  "tagline": "Online form builder with workflow automation, payments and integrations.",
+  "freeShort": "Individual free plan: unlimited forms, 100 entries per month, 1 user, 100 MB storage, payments included",
+  "paidLabel": "Pro $19 per month billed annually ($24 per month on monthly billing), 2,000 entries per month",
+  "paidNum": 19,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "The free plan carries Cognito Forms branding, allows only 1 user with no guest access, and caps entries at 100 per month. Sales tax may apply, and extra guests, storage or API usage can cost more through a usage wallet on annual plans.",
+  "bestFor": "Payment and workflow forms that start free",
+  "officialUrl": "https://www.cognitoforms.com/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official pricing page lists the Individual plan as free with unlimited forms, 100 entries per month, 1 user, payments, 100 MB storage and Cognito Forms branding, with prices shown in USD.",
+  "freePros": [
+   "Unlimited forms and payments on the free plan",
+   "14-day trial of paid features with no card required"
+  ],
+  "freeCons": [
+   "Cognito Forms branding on free forms",
+   "Only 100 entries per month and 1 user on free"
+  ],
+  "paidPros": [
+   "Pro removes branding and adds e-signatures and save and resume",
+   "2,000 entries per month on Pro"
+  ],
+  "paidCons": [
+   "Annual billing for the $19 headline price",
+   "Extra usage can add wallet charges"
+  ],
+  "useCases": [
+   "Payment collection forms",
+   "Application and intake forms",
+   "Workflow approval forms"
+  ],
+  "alternatives": [
+   {
+    "slug": "jotform",
+    "name": "Jotform",
+    "category": "Productivity"
+   },
+   {
+    "slug": "typeform",
+    "name": "Typeform",
+    "category": "Productivity"
+   },
+   {
+    "slug": "fillout",
+    "name": "Fillout",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.cognitoforms.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "youcanbookme",
+  "name": "YouCanBookMe",
+  "category": "Productivity",
+  "vendor": "YouCanBookMe",
+  "tagline": "Online appointment scheduling and booking pages linked to calendars, with optional Stripe payments.",
+  "freeShort": "Free plan: 1 calendar connection, 1 booking page, 1 appointment type, 30 bookings per month",
+  "paidLabel": "Individual $9 per month billed monthly, $8.10 per month billed annually, or $7.20 per month on a 2-year subscription",
+  "paidNum": 7.2,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free is limited to 30 bookings per month with 1 calendar and 1 booking page. Payments carry additional fees and SMS features cost extra. Official pages conflict on the Professional booking page limit, 6 in the Help Center table versus 10 on the main pricing page.",
+  "bestFor": "Simple appointment booking pages linked to your calendar",
+  "officialUrl": "https://youcanbook.me/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official pricing page lists a free plan with 1 calendar connection, 1 booking page, 1 appointment type and 30 bookings per calendar month, and official pages describe it as free forever.",
+  "freePros": [
+   "Free forever plan for one booking page",
+   "14-day paid trial with no card required"
+  ],
+  "freeCons": [
+   "Only 30 bookings per month on free",
+   "One calendar and one appointment type on free"
+  ],
+  "paidPros": [
+   "Individual adds a second calendar and booking page with unlimited bookings",
+   "Low monthly price even on monthly billing"
+  ],
+  "paidCons": [
+   "Lowest price needs a 2-year subscription",
+   "Payment and SMS features cost extra"
+  ],
+  "useCases": [
+   "Consultation booking pages",
+   "Tutoring and coaching appointments",
+   "Service business scheduling"
+  ],
+  "alternatives": [
+   {
+    "slug": "calendly",
+    "name": "Calendly",
+    "category": "Productivity"
+   },
+   {
+    "slug": "cal-com",
+    "name": "Cal.com",
+    "category": "Productivity"
+   },
+   {
+    "slug": "acuity-scheduling",
+    "name": "Acuity Scheduling",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://youcanbook.me",
+  "logoUrl": null
+ },
+ {
+  "slug": "formsite",
+  "name": "Formsite",
+  "category": "Productivity",
+  "vendor": "Formsite",
+  "tagline": "Online form and survey builder with hosted forms, results, integrations and payment collection.",
+  "freeShort": "Free level: 5 forms, 100 items per form, 10 results per form, 50 MB file space",
+  "paidLabel": "Personal $24.95 per month or $249.95 per year",
+  "paidNum": 20.83,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "The free result cap is very low at 10 results per form. A 14-day Professional trial runs first and then reverts to Free. Plans auto-renew until cancelled and add-ons such as sub-users and extra storage cost extra.",
+  "bestFor": "Hosted forms with payment collection and detailed result limits",
+  "officialUrl": "https://www.formsite.com/pricing/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official pricing page states the Free service level limits are 5 forms, 10 results per form and 50 MB file space, with no credit card required. The detailed features page lists 100 items per form on Free.",
+  "freePros": [
+   "Permanent free level with 5 forms",
+   "No credit card required to start"
+  ],
+  "freeCons": [
+   "Only 10 results per form on free",
+   "50 MB file space on free"
+  ],
+  "paidPros": [
+   "Personal raises results to 500 per form and items to 1,000 per form",
+   "Yearly billing saves about $49 per year"
+  ],
+  "paidCons": [
+   "Add-ons such as sub-users and storage cost extra",
+   "Plans auto-renew until cancelled"
+  ],
+  "useCases": [
+   "Registration forms",
+   "Surveys with file uploads",
+   "Payment forms"
+  ],
+  "alternatives": [
+   {
+    "slug": "jotform",
+    "name": "Jotform",
+    "category": "Productivity"
+   },
+   {
+    "slug": "typeform",
+    "name": "Typeform",
+    "category": "Productivity"
+   },
+   {
+    "slug": "fillout",
+    "name": "Fillout",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.formsite.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "dynadot",
+  "name": "Dynadot",
+  "category": "Developer Tools",
+  "vendor": "Dynadot",
+  "tagline": "Domain registrar for registering, transferring and managing domains across 800+ extensions.",
+  "freeShort": "No free plan; free WHOIS privacy on eligible domains, website builder, one email address and DNS management with a paid domain",
+  "paidLabel": "Usage based per domain per year; .com registration and renewal $11.62 per year on the official page checked, no fixed monthly plan",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Pricing is per domain and per extension, and renewal prices can be much higher than first-year prices on many extensions. Premium domains cost more, privacy is free only on eligible extensions, and a separate $8.99 first-year .com promo uses a partner registrar with a 60-day renewal lock.",
+  "bestFor": "Registering and managing domains with free privacy and DNS tools",
+  "officialUrl": "https://www.dynadot.com/domain/prices?page=9",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "No free domain plan was stated. Official pages state every domain comes with free privacy protection on eligible domains, a website builder, one email address and full DNS management.",
+  "freePros": [
+   "Free privacy, website builder, email and DNS tools with a domain",
+   "Full API access included with domains"
+  ],
+  "freeCons": [
+   "No free plan without buying a domain",
+   "Renewal prices can jump on many extensions"
+  ],
+  "paidPros": [
+   "Published per extension USD registration and renewal prices",
+   "800+ extensions available"
+  ],
+  "paidCons": [
+   "Premium names cost more than standard prices",
+   "First-year promo prices are not the renewal price"
+  ],
+  "useCases": [
+   "Registering a .com domain",
+   "Managing DNS for multiple domains",
+   "Transferring domains between registrars"
+  ],
+  "alternatives": [
+   {
+    "slug": "namecheap",
+    "name": "Namecheap",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "porkbun",
+    "name": "Porkbun",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "cloudflare-platform",
+    "name": "Cloudflare",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.dynadot.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "kamatera",
+  "name": "Kamatera",
+  "category": "Developer Tools",
+  "vendor": "Kamatera",
+  "tagline": "Cloud server and VPS hosting with configurable CPU, RAM and storage, billed monthly or hourly.",
+  "freeShort": "No free plan; 30-day free trial for one server worth up to $100, card required",
+  "paidLabel": "Basic cloud server $4 per month: 1 vCPU, 1 GB RAM, 20 GB NVMe SSD, 5 TB traffic",
+  "paidNum": 4,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": true,
+  "hasFree": false,
+  "catchText": "A valid credit card is required to start the trial, and the server must be terminated before the trial ends to avoid charges beyond trial limits. Type A CPU is non-dedicated with no guaranteed resources, monthly servers are prepaid, and extra traffic and storage cost more.",
+  "bestFor": "Low cost configurable cloud servers with monthly or hourly billing",
+  "officialUrl": "https://www.kamatera.com/pricing/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official pricing page states a 30-day free trial for one cloud server with a configuration worth up to $100 and 1 TB of combined traffic, and that a valid credit card is needed to start. No permanent free plan was stated.",
+  "freePros": [
+   "30-day trial worth up to $100",
+   "No charge within trial limits if terminated in time"
+  ],
+  "freeCons": [
+   "Credit card required for the trial",
+   "No permanent free plan"
+  ],
+  "paidPros": [
+   "Basic server is $4 per month with 5 TB traffic",
+   "No long-term contract required"
+  ],
+  "paidCons": [
+   "Cheapest CPU type is non-dedicated with no guaranteed resources",
+   "Monthly servers are prepaid"
+  ],
+  "useCases": [
+   "Small VPS hosting",
+   "Test and staging servers",
+   "Self-hosted web apps"
+  ],
+  "alternatives": [
+   {
+    "slug": "digitalocean",
+    "name": "DigitalOcean",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "vultr",
+    "name": "Vultr",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "linode",
+    "name": "Linode",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.kamatera.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "booksy",
+  "name": "Booksy",
+  "category": "Productivity",
+  "vendor": "Booksy",
+  "tagline": "Booking, calendar, payments and marketplace listing for beauty and barber businesses.",
+  "freeShort": "No free plan; 14-day free trial, no credit card required",
+  "paidLabel": "Pro $34.99/mo plus tax for 1 user, plus $20/mo per additional user",
+  "paidNum": 34.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Tax is extra and each additional user adds $20/mo. Card processing is charged per transaction and optional Boost takes 30% of a new Boost client first visit.",
+  "bestFor": "Salons and barbers wanting booking plus marketplace discovery",
+  "officialUrl": "https://biz.booksy.com/pricing-plans",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "No permanent free plan was stated. Official pricing offers a 14-day free trial with no credit card required.",
+  "freePros": [
+   "14-day trial needs no card",
+   "All features included in one plan"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial is only 14 days"
+  ],
+  "paidPros": [
+   "Unlimited 24/7 online booking and reminders",
+   "Free marketplace listing and bookings included"
+  ],
+  "paidCons": [
+   "Price rises $20 per extra user plus tax",
+   "Processing and optional Boost fees are extra"
+  ],
+  "useCases": [
+   "Salon appointment booking",
+   "Barber team scheduling",
+   "Finding new clients through the marketplace"
+  ],
+  "alternatives": [
+   {
+    "slug": "calendly",
+    "name": "Calendly",
+    "category": "Productivity"
+   },
+   {
+    "slug": "acuity-scheduling",
+    "name": "Acuity Scheduling",
+    "category": "Productivity"
+   },
+   {
+    "slug": "setmore",
+    "name": "Setmore",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://biz.booksy.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "fresha",
+  "name": "Fresha",
+  "category": "Productivity",
+  "vendor": "Fresha",
+  "tagline": "Booking, payments, marketing and team management for beauty and wellness businesses.",
+  "freeShort": "No free plan; 7-day free trial, no credit card required",
+  "paidLabel": "Independent $19.95/mo for 1 bookable member; Team $14.95/mo per bookable member",
+  "paidNum": 14.95,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Team pricing is per bookable member, so a team pays for each member. New marketplace clients carry a one-time fee and card processing, extra messages and add-ons can cost extra.",
+  "bestFor": "Beauty and wellness businesses wanting booking with a client marketplace",
+  "officialUrl": "https://www.fresha.com/en-GB/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "No permanent free plan was stated on official pages checked. Fresha states a 7-day free trial with no credit card required and a monthly subscription that can be cancelled at any time.",
+  "freePros": [
+   "7-day trial needs no card",
+   "Unlimited bookings at no extra booking fee stated"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial is only 7 days"
+  ],
+  "paidPros": [
+   "Independent plan covers a solo bookable member",
+   "Team adds multi-user calendar, commissions and timesheets"
+  ],
+  "paidCons": [
+   "Cost scales per bookable member",
+   "Marketplace new client fee and processing are extra"
+  ],
+  "useCases": [
+   "Salon online booking",
+   "Spa team scheduling",
+   "Beauty business payments and reminders"
+  ],
+  "alternatives": [
+   {
+    "slug": "calendly",
+    "name": "Calendly",
+    "category": "Productivity"
+   },
+   {
+    "slug": "acuity-scheduling",
+    "name": "Acuity Scheduling",
+    "category": "Productivity"
+   },
+   {
+    "slug": "setmore",
+    "name": "Setmore",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.fresha.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "vagaro",
+  "name": "Vagaro",
+  "category": "Productivity",
+  "vendor": "Vagaro",
+  "tagline": "Salon, spa and fitness management with booking, calendar, payments, marketing and payroll tools.",
+  "freeShort": "No free plan; 30-day free trial on Standard and Free with Credit Card Processing",
+  "paidLabel": "Standard $23.99/mo for first 6 months, regularly $30/mo, for 1 calendar; extra calendars $10 each up to 7",
+  "paidNum": 23.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The $23.99 rate is an exclusive rate for the first 6 months and the regular Standard price is $30/mo. Extra calendars add $10 each up to 7, and the $0 processing plan depends on processing enough transactions.",
+  "bestFor": "Salons, spas and fitness businesses needing booking to checkout in one place",
+  "officialUrl": "https://www.vagaro.com/pro/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "No permanent free plan was stated. Official pricing lists a 30-day free trial and a Free with Credit Card Processing option that can drop to $0/mo when enough transactions are processed.",
+  "freePros": [
+   "30-day trial before paying",
+   "Marketplace listing with $0 taken from booking revenue stated"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "$0 price depends on transaction volume"
+  ],
+  "paidPros": [
+   "Standard includes booking, reminders, reporting and 24/7 support",
+   "Extra calendars cap at 7 paid calendars"
+  ],
+  "paidCons": [
+   "Intro rate rises to $30/mo after 6 months",
+   "Add-ons and processing terms can add cost"
+  ],
+  "useCases": [
+   "Salon booking and checkout",
+   "Spa calendar and reminders",
+   "Fitness class and membership management"
+  ],
+  "alternatives": [
+   {
+    "slug": "calendly",
+    "name": "Calendly",
+    "category": "Productivity"
+   },
+   {
+    "slug": "acuity-scheduling",
+    "name": "Acuity Scheduling",
+    "category": "Productivity"
+   },
+   {
+    "slug": "setmore",
+    "name": "Setmore",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.vagaro.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "oncehub",
+  "name": "OnceHub",
+  "category": "Productivity",
+  "vendor": "OnceHub",
+  "tagline": "Scheduling with booking links, routing forms, round robin, chatbots and an AI phone agent.",
+  "freeShort": "Basic free: 1 user, 1 connected calendar, 1 booking link",
+  "paidLabel": "Schedule $10/seat/mo billed yearly or $12 monthly; Route $19 or $23; Engage $39 or $47",
+  "paidNum": 10,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free Basic is limited to 1 user, 1 calendar and 1 booking link. Routing needs Route, chatbots need Engage, Enterprise is quote based for 30+ users, and a Security and Compliance add-on costs extra.",
+  "bestFor": "Client facing teams that qualify and route meetings before booking",
+  "officialUrl": "https://www.oncehub.com/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official OnceHub pages state Basic is free for 1 user, 1 connected calendar and 1 booking link. New signups also get a 14-day Engage trial with no credit card required on official pages checked.",
+  "freePros": [
+   "Permanent free plan for 1 user",
+   "Free booking link with calendar connection"
+  ],
+  "freeCons": [
+   "Only 1 user, calendar and booking link free",
+   "Routing and chatbots need paid tiers"
+  ],
+  "paidPros": [
+   "Schedule adds unlimited links and calendars stated on official pages",
+   "Route adds routing forms and round robin"
+  ],
+  "paidCons": [
+   "Price is per seat",
+   "Security and Compliance add-on costs extra"
+  ],
+  "useCases": [
+   "Sales meeting booking",
+   "Lead routing to the right host",
+   "Phone and web booking for client teams"
+  ],
+  "alternatives": [
+   {
+    "slug": "calendly",
+    "name": "Calendly",
+    "category": "Productivity"
+   },
+   {
+    "slug": "acuity-scheduling",
+    "name": "Acuity Scheduling",
+    "category": "Productivity"
+   },
+   {
+    "slug": "setmore",
+    "name": "Setmore",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.oncehub.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "reamaze",
+  "name": "Reamaze",
+  "category": "Productivity",
+  "vendor": "Re:amaze",
+  "tagline": "Helpdesk with shared inbox, live chat, chatbots, FAQ and an AI agent for support teams.",
+  "freeShort": "No free plan; 14-day free trial, no credit card required",
+  "paidLabel": "Basic $26.10/team member/mo billed annually or $29 monthly; Starter $59 flat/mo",
+  "paidNum": 26.1,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Basic, Pro and Plus are per team member. AI Agent resolutions beyond the included allowance cost $0.85 each, and Starter caps responded conversations at 500 per month.",
+  "bestFor": "Ecommerce and SaaS teams handling support across email, chat and social",
+  "officialUrl": "https://www.reamaze.com/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "No permanent free plan was stated. Official pricing offers a 14-day free trial with no credit card required and no contracts.",
+  "freePros": [
+   "14-day trial needs no card",
+   "Trial includes all features stated"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "AI resolutions beyond allowance cost extra"
+  ],
+  "paidPros": [
+   "Basic includes unlimited email inboxes, live chat and chatbots",
+   "Starter is flat rate for unlimited team members"
+  ],
+  "paidCons": [
+   "Per member pricing scales with team size",
+   "Starter caps responded conversations"
+  ],
+  "useCases": [
+   "Ecommerce customer support inbox",
+   "Live chat and FAQ self service",
+   "AI assisted ticket replies"
+  ],
+  "alternatives": [
+   {
+    "slug": "freshdesk",
+    "name": "Freshdesk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "gorgias",
+    "name": "Gorgias",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zendesk-ai",
+    "name": "Zendesk AI",
+    "category": "Automation & Agents"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.reamaze.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "liveagent",
+  "name": "LiveAgent",
+  "category": "Productivity",
+  "vendor": "LiveAgent",
+  "tagline": "Help desk with email ticketing, live chat, call centre on higher plans, knowledge base and AI agents.",
+  "freeShort": "No free plan; 30-day free trial, no credit card required",
+  "paidLabel": "Starter $15/agent/mo billed annually or $19 monthly; Team $29 or $35; Business $49 or $59",
+  "paidNum": 15,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Prices are in USD and exclude VAT. Starter caps at 15 agents and lacks social channels, call centre and reporting, and AI features run on your own AI provider account billed separately.",
+  "bestFor": "Support teams wanting email, chat and AI agents with a long trial",
+  "officialUrl": "https://www.liveagent.com/pricing/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "No permanent free plan was stated. Official pricing offers a 30-day free trial on every plan with no credit card required.",
+  "freePros": [
+   "30-day trial needs no card",
+   "AI features on every plan stated"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "AI usage is billed by your own provider"
+  ],
+  "paidPros": [
+   "Starter includes email, live chat, knowledge base and SSO",
+   "Team adds social channels, calls and reporting"
+  ],
+  "paidCons": [
+   "Starter and Team have agent caps",
+   "VAT is extra where it applies"
+  ],
+  "useCases": [
+   "Email and live chat support",
+   "Call centre for support teams",
+   "AI chatbot and answer drafts"
+  ],
+  "alternatives": [
+   {
+    "slug": "freshdesk",
+    "name": "Freshdesk",
+    "category": "Productivity"
+   },
+   {
+    "slug": "gorgias",
+    "name": "Gorgias",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zendesk-ai",
+    "name": "Zendesk AI",
+    "category": "Automation & Agents"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.liveagent.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "appointlet",
+  "name": "Appointlet",
+  "category": "Productivity",
+  "vendor": "Appointlet",
+  "tagline": "Online scheduling with booking pages, calendar sync, intake forms, reminders and payments on Premium.",
+  "freeShort": "Free: up to 5 members, 25 meetings/mo, 1 scheduling page",
+  "paidLabel": "Premium $9/member/mo billed annually or $12 monthly; Enterprise by quote",
+  "paidNum": 9,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free caps at 5 members, 25 meetings per month and 1 scheduling page. Reminders, payments, round robin and branding removal need Premium, and Enterprise is quote based.",
+  "bestFor": "Small teams needing a free booking page with intake forms",
+  "officialUrl": "https://www.appointlet.com/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official Appointlet pages state the free plan is permanent with no credit card and no expiry, covering up to 5 members and 25 meetings a month. New accounts start with a 14-day Premium trial.",
+  "freePros": [
+   "Permanent free plan for up to 5 members",
+   "Intake forms included on free stated"
+  ],
+  "freeCons": [
+   "25 meetings per month cap on free",
+   "Only 1 scheduling page on free"
+  ],
+  "paidPros": [
+   "Premium adds reminders, payments and round robin",
+   "One main paid plan keeps pricing simple"
+  ],
+  "paidCons": [
+   "Price is per member",
+   "Enterprise price needs a quote"
+  ],
+  "useCases": [
+   "Consultant booking pages",
+   "Team appointment scheduling",
+   "Paid consults with intake questions"
+  ],
+  "alternatives": [
+   {
+    "slug": "calendly",
+    "name": "Calendly",
+    "category": "Productivity"
+   },
+   {
+    "slug": "acuity-scheduling",
+    "name": "Acuity Scheduling",
+    "category": "Productivity"
+   },
+   {
+    "slug": "setmore",
+    "name": "Setmore",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.appointlet.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "square-appointments",
+  "name": "Square Appointments",
+  "category": "Productivity",
+  "vendor": "Square",
+  "tagline": "Online booking and calendar management inside Square plans, with payments and point of sale.",
+  "freeShort": "Free $0/mo per location, plus transaction fees",
+  "paidLabel": "Plus $49/mo per location; Premium $149/mo per location; Pro custom",
+  "paidNum": 49,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Paid plans are per location and every plan also charges per transaction processing fees. Cancellation and no-show fees and waitlists need Plus, and resource management needs Premium.",
+  "bestFor": "Service businesses wanting free booking with Square payments",
+  "officialUrl": "https://squareup.com/us/en/campaigns/appointments-online-booking-site-v1",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official Square pricing lists Free at $0/mo per location with unlimited staff accounts, a custom booking site and automated reminders. Plus and Premium include a 30-day trial.",
+  "freePros": [
+   "Free plan with unlimited staff accounts",
+   "Booking site and reminders included free"
+  ],
+  "freeCons": [
+   "Transaction fees apply on Free",
+   "No-show fees and waitlists need Plus"
+  ],
+  "paidPros": [
+   "Plus adds cancellation policy, no-show fees and waitlists",
+   "Premium adds resource management and service cost tracking"
+  ],
+  "paidCons": [
+   "Paid price is per location",
+   "Processing fees apply on every plan"
+  ],
+  "useCases": [
+   "Salon online booking",
+   "Service business scheduling and payments",
+   "Multi staff appointment booking"
+  ],
+  "alternatives": [
+   {
+    "slug": "calendly",
+    "name": "Calendly",
+    "category": "Productivity"
+   },
+   {
+    "slug": "acuity-scheduling",
+    "name": "Acuity Scheduling",
+    "category": "Productivity"
+   },
+   {
+    "slug": "setmore",
+    "name": "Setmore",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://squareup.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "opencart",
+  "name": "OpenCart",
+  "category": "Image & Design",
+  "vendor": "OpenCart",
+  "tagline": "Free open source shopping cart software you install on your own hosting to run an online store.",
+  "freeShort": "Free self-hosted download, no licence or monthly platform fee",
+  "paidLabel": "No required paid platform plan for the self-hosted software; optional OpenCart Cloud hosting fee not priced on the current official page checked",
+  "paidNum": 0,
+  "commStatus": "yes",
+  "commLabel": "Yes, official pages describe selling with no platform fee and no cut of sales on the free self-hosted software",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "You pay for your own hosting and domain, and handle updates and backups yourself. Optional themes, extensions and OpenCart Cloud managed hosting cost extra; older official blog posts list conflicting Cloud prices, so no Cloud price is stated here.",
+  "bestFor": "Running your own store without a monthly platform fee",
+  "officialUrl": "https://www.opencart.com/blog/how-to-create-your-first-online-store-for-free",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official page states OpenCart is free and open source, with no licence fee and no monthly platform charge, and can be installed locally for free before going live.",
+  "freePros": [
+   "Full store software at no licence cost",
+   "You own the store, data and hosting choice"
+  ],
+  "freeCons": [
+   "Hosting, domain and upkeep are your responsibility",
+   "Some themes and extensions are paid"
+  ],
+  "paidPros": [
+   "Optional Cloud hosting removes server management",
+   "Paid extensions can add features without switching platform"
+  ],
+  "paidCons": [
+   "Cloud and extension prices are not stated on the current page checked",
+   "Self-hosting still needs technical setup"
+  ],
+  "useCases": [
+   "Launching a small online store",
+   "Moving a store off a subscription platform",
+   "Multi-store selling on your own hosting"
+  ],
+  "alternatives": [
+   {
+    "slug": "shopify",
+    "name": "Shopify",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "bigcommerce",
+    "name": "BigCommerce",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "wix",
+    "name": "Wix",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.opencart.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "weebly",
+  "name": "Weebly",
+  "category": "Image & Design",
+  "vendor": "Weebly",
+  "tagline": "Drag and drop website and online store builder with hosting, SSL and Square commerce tools included.",
+  "freeShort": "Free plan for basic use at $0/mo",
+  "paidLabel": "Personal $13/mo billed annually or $16 month to month",
+  "paidNum": 13,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Custom domain connection starts on Personal. Annual billing is cheaper than month to month, and higher tiers add domain, stats, password protection and commerce features.",
+  "bestFor": "A simple website or small store without coding",
+  "officialUrl": "https://www.weebly.com/pricing?lang=en_GB",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official pricing page lists a Free plan at $0 per month for basic use, with free SSL security.",
+  "freePros": [
+   "Free plan with SSL included",
+   "Store features such as basket and unlimited items are listed across plans"
+  ],
+  "freeCons": [
+   "Custom domain needs a paid plan",
+   "Free plan is for basic use only"
+  ],
+  "paidPros": [
+   "Personal connects a custom domain for $13/mo billed annually",
+   "Performance adds growth and operations features"
+  ],
+  "paidCons": [
+   "Annual billing is charged upfront for the lower rate",
+   "Advanced commerce features sit on higher tiers"
+  ],
+  "useCases": [
+   "Small business website",
+   "Simple online store",
+   "Portfolio or club site"
+  ],
+  "alternatives": [
+   {
+    "slug": "wix",
+    "name": "Wix",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "squarespace",
+    "name": "Squarespace",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "shopify",
+    "name": "Shopify",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.weebly.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "duda",
+  "name": "Duda",
+  "category": "Image & Design",
+  "vendor": "Duda",
+  "tagline": "Website building platform for agencies and professionals building client sites, with hosting and AI tools included.",
+  "freeShort": "No permanent free plan; 14-day free trial with White Label features, no credit card",
+  "paidLabel": "Basic $19/mo billed annually or $25/mo billed monthly, USD per account",
+  "paidNum": 19,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Prices are in USD per account and annual plans are charged upfront. eCommerce and Bookings may require additional purchases, and extra published projects cost extra.",
+  "bestFor": "Agencies building and managing client websites at scale",
+  "officialUrl": "https://www.duda.co/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official pricing page offers a 14-day free trial with White Label plan features and states no credit card or commitment is needed; no permanent free plan is listed.",
+  "freePros": [
+   "14-day trial includes White Label features",
+   "Trial needs no credit card"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial ends after 14 days"
+  ],
+  "paidPros": [
+   "Basic includes 1 core project, unlimited storage and bandwidth",
+   "Agency and White Label add more projects, seats and white labelling"
+  ],
+  "paidCons": [
+   "eCommerce and Bookings can cost extra",
+   "Additional published projects are paid add-ons"
+  ],
+  "useCases": [
+   "Agency client websites",
+   "White label site building for clients",
+   "Multi-site management with team seats"
+  ],
+  "alternatives": [
+   {
+    "slug": "webflow",
+    "name": "Webflow",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "wix",
+    "name": "Wix",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "framer",
+    "name": "Framer",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.duda.co",
+  "logoUrl": null
+ },
+ {
+  "slug": "lunacy",
+  "name": "Lunacy",
+  "category": "Image & Design",
+  "vendor": "Icons8",
+  "tagline": "Free vector design app for interfaces, graphics and prototypes, with built-in icons, photos and illustrations.",
+  "freeShort": "Completely free for personal and commercial use; free cloud documents up to 10",
+  "paidLabel": "Personal cloud plan $4.99/mo; full graphics subscription $9.99/mo in app",
+  "paidNum": 4.99,
+  "commStatus": "yes-caveat",
+  "commLabel": "Yes for the app, official docs say completely free for personal and commercial use; free built-in graphics need an Icons8 attribution link",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free graphics require an attribution link. Cloud documents are capped at 10 on free options, version history is 30 days, and graphics, cloud and team subscriptions are separate purchases.",
+  "bestFor": "UI and vector design without a subscription",
+  "officialUrl": "https://lunacy.docs.icons8.com/subscriptions/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official docs state Lunacy is completely free for personal and commercial use, with up to 10 free cloud documents and up to 10 editors or exporters.",
+  "freePros": [
+   "Full design app free for commercial use",
+   "Built-in graphics library included"
+  ],
+  "freeCons": [
+   "Free graphics need attribution",
+   "Cloud documents capped at 10 free"
+  ],
+  "paidPros": [
+   "Cloud plan removes document and editor limits",
+   "Graphics subscription removes attribution for premium assets"
+  ],
+  "paidCons": [
+   "Cloud, team and graphics subscriptions are separate",
+   "Full graphics price is only valid in the app"
+  ],
+  "useCases": [
+   "Interface design and prototyping",
+   "Vector graphics and icons",
+   "Team design documents in the cloud"
+  ],
+  "alternatives": [
+   {
+    "slug": "figma",
+    "name": "Figma",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "sketch",
+    "name": "Sketch",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "adobe-illustrator",
+    "name": "Adobe Illustrator",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://icons8.com/lunacy",
+  "logoUrl": null
+ },
+ {
+  "slug": "gimp",
+  "name": "GIMP",
+  "category": "Image & Design",
+  "vendor": "GIMP project",
+  "tagline": "Free open source image editor for photo retouching, image composition and image authoring.",
+  "freeShort": "Free software under GPL v3 or later, no paid plan stated",
+  "paidLabel": "No paid plan stated on official pages checked",
+  "paidNum": 0,
+  "commStatus": "yes",
+  "commLabel": "Yes, official FAQ says you can use GIMP commercially with no restrictions on the work you produce",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Support is community based. Distributing a modified version requires publishing source changes under GPLv3 or later, and CMYK support for desktop publishing is still a roadmap item on the official FAQ.",
+  "bestFor": "Photo editing and image composition without subscription cost",
+  "officialUrl": "https://www.gimp.org/docs/userfaq.html",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official FAQ states GIMP is free software under GPL v3 and later, free to use for any purpose, and usable commercially.",
+  "freePros": [
+   "Full image editor at no cost",
+   "Commercial use allowed with no restrictions on output"
+  ],
+  "freeCons": [
+   "Community support only",
+   "Interface differs from Photoshop habits"
+  ],
+  "paidPros": [
+   "No paid tier to buy",
+   "Donations are optional"
+  ],
+  "paidCons": [
+   "No vendor support plan",
+   "GPL terms apply when distributing modified versions"
+  ],
+  "useCases": [
+   "Photo retouching",
+   "Image composition and authoring",
+   "Graphics for web and print projects"
+  ],
+  "alternatives": [
+   {
+    "slug": "adobe-photoshop",
+    "name": "Adobe Photoshop",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "canva",
+    "name": "Canva AI",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "clip-studio-paint",
+    "name": "Clip Studio Paint",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.gimp.org",
+  "logoUrl": null
+ },
+ {
+  "slug": "krita",
+  "name": "Krita",
+  "category": "Image & Design",
+  "vendor": "Krita Foundation",
+  "tagline": "Free open source digital painting app for sketching, illustration, comics and concept art.",
+  "freeShort": "Free download; no purchase needed and no features locked behind a paywall",
+  "paidLabel": "No required paid plan; optional store versions and resource packs are paid, price not stated on current official docs checked",
+  "paidNum": 0,
+  "commStatus": "yes",
+  "commLabel": "Yes, official licence page says Krita is free to use for any purpose including commercial work, and your artwork is yours",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Store versions cost money for automatic updates but are the same program with no locked features. Resource packs, training and Android supporter packs are optional extras.",
+  "bestFor": "Digital painting and illustration without a subscription",
+  "officialUrl": "https://docs.krita.org/en/user_manual/supporting_krita.html",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official manual states Krita is free, you do not need to purchase anything to use it, and no features are locked behind a paywall.",
+  "freePros": [
+   "Full painting program free",
+   "Artwork you create is your property"
+  ],
+  "freeCons": [
+   "Store auto-updates require a paid store version",
+   "Some resource bundles are paid extras"
+  ],
+  "paidPros": [
+   "Store purchase adds automatic updates and supports development",
+   "Supporter packs add convenient resource bundle downloads"
+  ],
+  "paidCons": [
+   "Buying in one store does not give access in another store",
+   "Optional packs add cost beyond the free program"
+  ],
+  "useCases": [
+   "Digital illustration and concept art",
+   "Comics and storyboard painting",
+   "Texture and game art creation"
+  ],
+  "alternatives": [
+   {
+    "slug": "clip-studio-paint",
+    "name": "Clip Studio Paint",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "procreate",
+    "name": "Procreate",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "adobe-photoshop",
+    "name": "Adobe Photoshop",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://krita.org",
+  "logoUrl": null
+ },
+ {
+  "slug": "inkscape",
+  "name": "Inkscape",
+  "category": "Image & Design",
+  "vendor": "Inkscape project",
+  "tagline": "Free open source vector graphics editor for logos, illustrations, web graphics and print-ready design.",
+  "freeShort": "Free of cost, free to use and distribute, open source",
+  "paidLabel": "No paid plan stated on official pages checked",
+  "paidNum": 0,
+  "commStatus": "yes",
+  "commLabel": "Yes, official overview says Inkscape is free of cost and free to use and distribute, with exports for web browsers and commercial printer rooms",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Support is community based and the project asks users to consider donations. It is a vector editor, so raster photo work needs a different tool.",
+  "bestFor": "Logos and scalable vector illustration at no cost",
+  "officialUrl": "https://www.inkscape.org/about/overview/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official overview states Inkscape is free of cost, free to use and distribute, and open source, running on Windows, Mac OS X and Linux.",
+  "freePros": [
+   "Professional vector tools at no cost",
+   "Cross-platform on Windows, Mac and Linux"
+  ],
+  "freeCons": [
+   "Community support only",
+   "Not a raster photo editor"
+  ],
+  "paidPros": [
+   "No paid tier to buy",
+   "Donations are optional"
+  ],
+  "paidCons": [
+   "No vendor support plan",
+   "Learning curve for new vector designers"
+  ],
+  "useCases": [
+   "Logo and brand mark design",
+   "Illustrations and cartooning",
+   "Web graphics and print-ready artwork"
+  ],
+  "alternatives": [
+   {
+    "slug": "adobe-illustrator",
+    "name": "Adobe Illustrator",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "coreldraw",
+    "name": "CorelDRAW",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "figma",
+    "name": "Figma",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://inkscape.org",
+  "logoUrl": null
+ },
+ {
+  "slug": "paint-net",
+  "name": "Paint.NET",
+  "category": "Image & Design",
+  "vendor": "dotPDN LLC",
+  "tagline": "Free Windows image and photo editor with layers, effects and plugin support.",
+  "freeShort": "Classic release free of charge from the official website",
+  "paidLabel": "No required paid plan; optional Microsoft Store release is paid, price not stated on official pages checked",
+  "paidNum": 0,
+  "commStatus": "yes",
+  "commLabel": "Yes, official licensing page says Paint.NET may be used for business and commercial use on as many systems as you like",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Windows only. The Classic and Store releases have the same functionality except fully automatic updating in the Store release, and you may not modify or distribute modified copies of the software.",
+  "bestFor": "Everyday Windows photo editing without cost",
+  "officialUrl": "https://mail.getpaint.net/license.html",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official licensing page states the Classic release is provided free of charge and may be used for personal, academic, commercial, government and business use.",
+  "freePros": [
+   "Full editor free for commercial use",
+   "Install on as many systems as you like"
+  ],
+  "freeCons": [
+   "Windows only",
+   "Classic release updates are manual"
+  ],
+  "paidPros": [
+   "Store release adds fully automatic updating",
+   "Store purchase supports development"
+  ],
+  "paidCons": [
+   "Store price is not stated on official pages checked",
+   "Same functionality as the free Classic release"
+  ],
+  "useCases": [
+   "Photo touch-ups and resizing",
+   "Simple graphics and screenshots markup",
+   "Layered image editing on Windows"
+  ],
+  "alternatives": [
+   {
+    "slug": "adobe-photoshop",
+    "name": "Adobe Photoshop",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "canva",
+    "name": "Canva AI",
+    "category": "Image & Design"
+   },
+   {
+    "slug": "clip-studio-paint",
+    "name": "Clip Studio Paint",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.getpaint.net",
+  "logoUrl": null
+ },
+ {
+  "slug": "jenkins",
+  "name": "Jenkins",
+  "category": "Developer Tools",
+  "vendor": "Jenkins project",
+  "tagline": "Open source automation server for building, deploying and automating software projects.",
+  "freeShort": "Free open source, self-hosted",
+  "paidLabel": "No paid plan stated on official pages checked; free open source",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "You run and maintain your own controller and agents, so infrastructure and upkeep are on you. No paid plan was stated on the official page checked.",
+  "bestFor": "Self-hosted CI/CD with a large plugin ecosystem",
+  "officialUrl": "https://www.jenkins.io/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official site calls Jenkins the leading open source automation server, with 2300+ community plugins and packages for Windows, Linux, macOS and other Unix-like systems.",
+  "freePros": [
+   "No licence fee stated; open source",
+   "2300+ community plugins"
+  ],
+  "freeCons": [
+   "Self-hosted, so you run the infrastructure",
+   "Plugin and upgrade upkeep is yours"
+  ],
+  "paidPros": [
+   "No paid plan stated on official pages checked",
+   "Distributed builds across multiple machines"
+  ],
+  "paidCons": [
+   "No hosted plan stated on the official page checked",
+   "You pay for your own servers and maintenance"
+  ],
+  "useCases": [
+   "Continuous integration builds",
+   "Continuous delivery pipelines",
+   "Automating deployment tasks"
+  ],
+  "alternatives": [
+   {
+    "slug": "circleci",
+    "name": "CircleCI",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "travis-ci",
+    "name": "Travis CI",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "docker",
+    "name": "Docker",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.jenkins.io/",
+  "logoUrl": null
+ },
+ {
+  "slug": "github-actions",
+  "name": "GitHub Actions",
+  "category": "Developer Tools",
+  "vendor": "GitHub",
+  "tagline": "CI/CD automation that runs workflows in GitHub repositories.",
+  "freeShort": "Free: standard runners free in public repos; GitHub Free includes $12/mo compute",
+  "paidLabel": "Usage based: standard Linux 2-core $0.006/min, Windows $0.010/min, macOS $0.062/min after included compute",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Private repo usage draws from included compute ($12/mo on GitHub Free) and is then billed per minute. Larger runners are billed even in public repositories. Without a valid payment method, usage is blocked once included compute is consumed.",
+  "bestFor": "CI/CD inside GitHub repositories",
+  "officialUrl": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Standard GitHub-hosted runners are free in public repositories and self-hosted runners remain free. GitHub Free includes $12 USD of compute per month and 500 MB artifact storage.",
+  "freePros": [
+   "Standard runners free in public repositories",
+   "$12/mo included compute on GitHub Free"
+  ],
+  "freeCons": [
+   "Private usage beyond included compute is billed per minute",
+   "macOS runners cost $0.062 per minute"
+  ],
+  "paidPros": [
+   "Pay only for minutes beyond included compute",
+   "Larger runners available on Team and Enterprise Cloud"
+  ],
+  "paidCons": [
+   "Costs rise with runner size and operating system",
+   "Artifact and cache storage billed beyond allowances"
+  ],
+  "useCases": [
+   "Testing pull requests",
+   "Building and deploying applications",
+   "Scheduled repository automation"
+  ],
+  "alternatives": [
+   {
+    "slug": "circleci",
+    "name": "CircleCI",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "travis-ci",
+    "name": "Travis CI",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "github",
+    "name": "GitHub",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://github.com/features/actions",
+  "logoUrl": null
+ },
+ {
+  "slug": "argo-cd",
+  "name": "Argo CD",
+  "category": "Developer Tools",
+  "vendor": "Argo Project",
+  "tagline": "Declarative GitOps continuous delivery tool for Kubernetes.",
+  "freeShort": "Free open source, self-hosted in Kubernetes",
+  "paidLabel": "No paid plan stated on official pages checked; free open source",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Argo CD runs as a Kubernetes controller in your own cluster, so cluster infrastructure and operations are yours. No paid plan was stated on the official docs checked.",
+  "bestFor": "GitOps deployment to Kubernetes",
+  "officialUrl": "https://argo-cd.readthedocs.io/en/release-3.3/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official docs describe Argo CD as a declarative, GitOps continuous delivery tool for Kubernetes, installed into a cluster with kubectl, with automated or manual syncing.",
+  "freePros": [
+   "No licence fee stated; open source",
+   "Automated and manual sync with rollback"
+  ],
+  "freeCons": [
+   "Kubernetes only",
+   "You operate the controller and cluster"
+  ],
+  "paidPros": [
+   "No paid plan stated on official pages checked",
+   "Multi-cluster management and RBAC included"
+  ],
+  "paidCons": [
+   "No hosted plan stated on the official docs checked",
+   "Support is community based on pages checked"
+  ],
+  "useCases": [
+   "Deploying apps from Git to Kubernetes",
+   "Detecting configuration drift",
+   "Rolling back deployments"
+  ],
+  "alternatives": [
+   {
+    "slug": "docker",
+    "name": "Docker",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "terraform",
+    "name": "Terraform",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "circleci",
+    "name": "CircleCI",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://argo-cd.readthedocs.io/",
+  "logoUrl": null
+ },
+ {
+  "slug": "bigquery",
+  "name": "BigQuery",
+  "category": "Developer Tools",
+  "vendor": "Google Cloud",
+  "tagline": "Serverless data analytics platform for querying large datasets with SQL.",
+  "freeShort": "Free tier: first 1 TiB queries and 10 GiB storage per month",
+  "paidLabel": "Usage based: on-demand queries $6.25 per TiB scanned after first 1 TiB free; editions from $0.04 per slot-hour",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Prices vary by region; figures here are the Iowa (us-central1) on-demand rate on the official pricing page. Storage, streaming and other services are billed separately, and every project has a billing account attached.",
+  "bestFor": "Serverless SQL analytics at scale",
+  "officialUrl": "https://cloud.google.com/bigquery/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Free usage tier: first 1 TiB of query data processed per month is free on on-demand pricing, and the first 10 GiB of storage per month is free per official pricing details.",
+  "freePros": [
+   "1 TiB of queries free each month",
+   "Serverless, no instances to provision"
+  ],
+  "freeCons": [
+   "Queries billed by data scanned after free tier",
+   "Storage and extra services billed separately"
+  ],
+  "paidPros": [
+   "On-demand pricing needs no capacity reservation",
+   "Capacity editions from $0.04 per slot-hour"
+  ],
+  "paidCons": [
+   "Regional prices differ",
+   "Careless queries can scan costly data volumes"
+  ],
+  "useCases": [
+   "Warehouse analytics with SQL",
+   "Reporting on large datasets",
+   "Machine learning on warehouse data"
+  ],
+  "alternatives": [
+   {
+    "slug": "snowflake",
+    "name": "Snowflake",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "databricks",
+    "name": "Databricks",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "supabase",
+    "name": "Supabase",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://cloud.google.com/bigquery",
+  "logoUrl": null
+ },
+ {
+  "slug": "clickhouse",
+  "name": "ClickHouse",
+  "category": "Developer Tools",
+  "vendor": "ClickHouse",
+  "tagline": "Fast analytical database, open source to self-host or managed as ClickHouse Cloud.",
+  "freeShort": "Free open source distribution; Cloud trial $300 credits for 30 days",
+  "paidLabel": "Usage based Cloud: Basic compute $0.2181 per unit/hr plus storage $25.30 per TB/mo",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "ClickHouse Cloud has no permanent free tier stated; the trial is $300 in credits for 30 days. Cloud compute and storage are metered separately and egress is billed. The open source distribution is described as forever-free on the pricing page.",
+  "bestFor": "Real-time analytics on large event data",
+  "officialUrl": "https://clickhouse.com/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Pricing page offers a forever-free open source distribution to download. ClickHouse Cloud starts with $300 in credits for 30 days.",
+  "freePros": [
+   "Open source edition is forever-free",
+   "Cloud scales compute to zero when idle"
+  ],
+  "freeCons": [
+   "Cloud trial credits expire after 30 days",
+   "Basic Cloud is capped at 1 TB storage and 1 replica"
+  ],
+  "paidPros": [
+   "Scale and Enterprise add replicas and unlimited storage",
+   "Pay only for compute and storage used"
+  ],
+  "paidCons": [
+   "Usage billing can grow with always-on compute",
+   "Egress billed from $0.1152 per GB"
+  ],
+  "useCases": [
+   "Product analytics queries",
+   "Log and event analysis",
+   "Real-time dashboards"
+  ],
+  "alternatives": [
+   {
+    "slug": "snowflake",
+    "name": "Snowflake",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "databricks",
+    "name": "Databricks",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "mongodb-atlas",
+    "name": "MongoDB Atlas",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://clickhouse.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "confluent",
+  "name": "Confluent",
+  "category": "Developer Tools",
+  "vendor": "Confluent",
+  "tagline": "Managed Apache Kafka platform for real-time data streaming.",
+  "freeShort": "Basic starts at $0/mo; first eCKU free, data and storage billed",
+  "paidLabel": "Usage based: Basic then $0.14 per eCKU-hour; Standard from about $385/mo, Enterprise from about $895/mo",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Basic starting at $0 does not mean all usage is free: data in/out is $0.05 per GB and storage is $0.08 per GB-month on Basic. Estimated starting costs assume about 70% utilisation.",
+  "bestFor": "Managed Kafka without running brokers",
+  "officialUrl": "https://www.confluent.io/pricing/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Basic serverless clusters start at $0/month with the first eCKU free, then $0.14 per eCKU-hour, plus per-GB data and storage charges.",
+  "freePros": [
+   "Basic starts at $0 with first eCKU free",
+   "Fully managed serverless Kafka clusters"
+  ],
+  "freeCons": [
+   "Data transfer and storage are billed on Basic",
+   "Basic storage limit is 5 TB"
+  ],
+  "paidPros": [
+   "Standard adds infinite storage and higher SLA",
+   "Enterprise adds private networking"
+  ],
+  "paidCons": [
+   "Standard starts around $385/mo estimated",
+   "Usage meters stack across compute, data and storage"
+  ],
+  "useCases": [
+   "Event streaming pipelines",
+   "Real-time data integration",
+   "Stream processing with connectors"
+  ],
+  "alternatives": [
+   {
+    "slug": "airbyte",
+    "name": "Airbyte",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "fivetran",
+    "name": "Fivetran",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "databricks",
+    "name": "Databricks",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.confluent.io/",
+  "logoUrl": null
+ },
+ {
+  "slug": "apache-airflow",
+  "name": "Apache Airflow",
+  "category": "Automation & Agents",
+  "vendor": "Apache Software Foundation",
+  "tagline": "Open source platform for developing, scheduling and monitoring batch workflows in Python.",
+  "freeShort": "Free open source, self-hosted",
+  "paidLabel": "No paid plan stated on official pages checked; free open source",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "You host and operate Airflow yourself. Official docs note Airflow is for finite batch workflows and is not a streaming solution. No paid plan was stated on the official pages checked.",
+  "bestFor": "Scheduling Python data pipelines",
+  "officialUrl": "https://airflow.apache.org/docs/apache-airflow/3.3.1/",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official docs call Apache Airflow an open-source platform for developing, scheduling and monitoring workflows, defined entirely in Python code.",
+  "freePros": [
+   "No licence fee stated; open source",
+   "Workflows as Python code with a web UI"
+  ],
+  "freeCons": [
+   "Self-hosted operations are yours",
+   "Not built for streaming workloads"
+  ],
+  "paidPros": [
+   "No paid plan stated on official pages checked",
+   "Extensible with providers for many technologies"
+  ],
+  "paidCons": [
+   "No hosted plan stated on the official pages checked",
+   "Scaling workers is your responsibility"
+  ],
+  "useCases": [
+   "Nightly ETL pipelines",
+   "Scheduled data transformations",
+   "Backfilling historical runs"
+  ],
+  "alternatives": [
+   {
+    "slug": "n8n",
+    "name": "n8n",
+    "category": "Automation & Agents"
+   },
+   {
+    "slug": "make",
+    "name": "Make",
+    "category": "Automation & Agents"
+   },
+   {
+    "slug": "zapier",
+    "name": "Zapier",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://airflow.apache.org/",
+  "logoUrl": null
+ },
+ {
+  "slug": "prefect",
+  "name": "Prefect",
+  "category": "Automation & Agents",
+  "vendor": "Prefect",
+  "tagline": "Workflow orchestration platform for scheduling and observing Python workflows.",
+  "freeShort": "Hobby free forever: 2 users, up to 5 deployments, 500 min Serverless/mo",
+  "paidLabel": "Starter $100/mo; Team $100/user/mo; Enterprise custom",
+  "paidNum": 100,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Hobby is capped at 2 users, 5 deployments and 7 days run retention. Team pricing is per user, so cost grows with seats, and Enterprise is custom.",
+  "bestFor": "Python workflow orchestration with a free hosted tier",
+  "officialUrl": "https://www.prefect.io/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Hobby is free forever with workflow scheduling, 2 users, up to 5 deployments, 500 minutes of Prefect Serverless, logging and alerting, and 7 days run retention.",
+  "freePros": [
+   "Free forever Hobby tier",
+   "500 Serverless minutes included monthly"
+  ],
+  "freeCons": [
+   "Only 2 users and 5 deployments on Hobby",
+   "7 days run retention on Hobby and Starter"
+  ],
+  "paidPros": [
+   "Starter adds bring-your-own compute and webhooks",
+   "Pricing is flat by seats, not per run"
+  ],
+  "paidCons": [
+   "Starter is $100/mo flat",
+   "Team is $100 per user per month"
+  ],
+  "useCases": [
+   "Scheduling data pipelines",
+   "Monitoring workflow runs",
+   "Alerting on failures"
+  ],
+  "alternatives": [
+   {
+    "slug": "n8n",
+    "name": "n8n",
+    "category": "Automation & Agents"
+   },
+   {
+    "slug": "make",
+    "name": "Make",
+    "category": "Automation & Agents"
+   },
+   {
+    "slug": "zapier",
+    "name": "Zapier",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.prefect.io/",
+  "logoUrl": null
+ },
+ {
+  "slug": "dagster",
+  "name": "Dagster",
+  "category": "Automation & Agents",
+  "vendor": "Dagster",
+  "tagline": "Data orchestration platform for building and observing data pipelines and assets.",
+  "freeShort": "Free open source to self-host; Dagster+ 30-day trial stated in official search result",
+  "paidLabel": "Dagster+ Solo $10/mo plus $0.040 per credit; Starter $100/mo plus $0.035 per credit",
+  "paidNum": 10,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Dagster+ is base fee plus per-credit usage, and Serverless compute adds $0.010 per minute; Hybrid has no serverless compute charge. The hosted service has no permanent free tier stated, while the open source core is free to self-host.",
+  "bestFor": "Asset-based data pipeline orchestration",
+  "officialUrl": "https://support.dagster.io/articles/3171123463-dagster-solo-and-starter-pricing-updates-may-2026",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official Dagster pages state Dagster is open source under Apache 2.0 and can run on your own infrastructure, and managed Dagster can be tried free for 30 days.",
+  "freePros": [
+   "Open source core free to self-host",
+   "Managed option starts at $10/mo base fee"
+  ],
+  "freeCons": [
+   "Hosted Dagster+ has no permanent free tier stated",
+   "Per-credit usage adds to the base fee"
+  ],
+  "paidPros": [
+   "Solo base fee is only $10/mo",
+   "Hybrid mode has no serverless compute charge"
+  ],
+  "paidCons": [
+   "Credits and Serverless minutes are metered",
+   "Pro pricing is not published on pages checked"
+  ],
+  "useCases": [
+   "Orchestrating dbt and warehouse pipelines",
+   "Tracking data assets and lineage",
+   "Scheduling recurring data jobs"
+  ],
+  "alternatives": [
+   {
+    "slug": "n8n",
+    "name": "n8n",
+    "category": "Automation & Agents"
+   },
+   {
+    "slug": "make",
+    "name": "Make",
+    "category": "Automation & Agents"
+   },
+   {
+    "slug": "airbyte",
+    "name": "Airbyte",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://dagster.io/",
+  "logoUrl": null
+ },
+ {
+  "slug": "dbt",
+  "name": "dbt",
+  "category": "Developer Tools",
+  "vendor": "dbt Labs",
+  "tagline": "Analytics engineering tool for building and testing data transformations in the warehouse.",
+  "freeShort": "Developer free: 1 seat, 1 project, 3,000 successful models built/mo",
+  "paidLabel": "Starter $100 per user/mo; Enterprise and Enterprise+ custom",
+  "paidNum": 100,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free Developer is one seat and one project. Starter is per user and capped at five developer seats and one project on the pricing page; Enterprise plans are custom. Add-ons are pay-as-you-go.",
+  "bestFor": "SQL data transformation and testing",
+  "officialUrl": "https://www.getdbt.com/pricing",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Developer plan is free with one developer seat, 3,000 successful models built per month, 1 project, browser IDE, job scheduling and CI checks.",
+  "freePros": [
+   "Free Developer plan with browser IDE",
+   "3,000 successful models built monthly"
+  ],
+  "freeCons": [
+   "One seat and one project on free",
+   "No queried metrics allowance shown for free"
+  ],
+  "paidPros": [
+   "Starter adds lineage and Semantic Layer",
+   "Up to five developer seats on Starter"
+  ],
+  "paidCons": [
+   "Starter is $100 per user per month",
+   "Enterprise pricing is custom"
+  ],
+  "useCases": [
+   "Building warehouse models in SQL",
+   "Testing data transformations",
+   "Documenting data lineage"
+  ],
+  "alternatives": [
+   {
+    "slug": "airbyte",
+    "name": "Airbyte",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "fivetran",
+    "name": "Fivetran",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "snowflake",
+    "name": "Snowflake",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.getdbt.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "gocd",
+  "name": "GoCD",
+  "category": "Developer Tools",
+  "vendor": "GoCD project",
+  "tagline": "Open source continuous delivery server with pipeline modelling and value stream maps.",
+  "freeShort": "Free open source, self-hosted",
+  "paidLabel": "No paid plan stated on official pages checked; free open source",
+  "paidNum": 0,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Official project status page says GoCD has had no organisational backing or commercial support offering since January 2021 and development is not thriving, though it is neither officially end-of-life nor fully abandoned. You host server and agents yourself.",
+  "bestFor": "Self-hosted continuous delivery pipelines",
+  "officialUrl": "https://www.gocd.org/2023/02/13/gocd-project-status.html",
+  "lastChecked": "2026-12-26",
+  "freeDetail": "Official pages describe GoCD as free and open source; previously commercial features were open-sourced in May 2020 and commercial support ended in December 2020.",
+  "freePros": [
+   "No licence fee stated; open source",
+   "Pipeline modelling with value stream maps"
+  ],
+  "freeCons": [
+   "Very small maintainer group",
+   "No commercial support offering stated"
+  ],
+  "paidPros": [
+   "No paid plan stated on official pages checked",
+   "Runs on Windows, Linux and macOS"
+  ],
+  "paidCons": [
+   "No hosted plan stated on the official pages checked",
+   "Maintenance risk noted by the project itself"
+  ],
+  "useCases": [
+   "Continuous delivery pipelines",
+   "Release orchestration",
+   "Build and deployment automation"
+  ],
+  "alternatives": [
+   {
+    "slug": "circleci",
+    "name": "CircleCI",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "travis-ci",
+    "name": "Travis CI",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "docker",
+    "name": "Docker",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-26",
+  "website": "https://www.gocd.org/",
   "logoUrl": null
  }
 ]
