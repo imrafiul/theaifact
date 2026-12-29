@@ -36572,19 +36572,19 @@
   "vendor": "tl;dv",
   "tagline": "Meeting recorder for Meet, Zoom and Teams with unlimited free recording and transcription, the AI notes are the paid part.",
   "freeShort": "Unlimited recordings/transcripts · AI notes for 10 meetings (lifetime)",
-  "paidLabel": "Pro €18/seat/mo billed annually (€29 monthly)",
+  "paidLabel": "Pro $18/seat/mo billed annually ($29 monthly)",
   "paidNum": 18,
   "commStatus": "na",
   "commLabel": "Unclear, no commercial-use statement appears on the official pricing page",
   "cardRequired": false,
   "hasFree": true,
-  "catchText": "The paywall sits on AI, not minutes: after your first 10 meetings (a lifetime cap), only the first 10 minutes of each meeting get AI notes. Prices are in EUR on the official page, not USD.",
+  "catchText": "The paywall sits on AI, not minutes: after your first 10 meetings (a lifetime cap), only the first 10 minutes of each meeting get AI notes. Prices are in USD on the official page.",
   "bestFor": "Recording and transcribing every meeting free, paying only for AI notes",
   "officialUrl": "https://tldv.io/app/pricing/",
-  "lastChecked": "2026-11-29",
-  "freeDetail": "Free is €0: unlimited video recordings, unlimited transcription in 100+ languages, email/calendar integrations and mobile apps, with AI notes for 10 meetings and 10 Ask AI queries. Per tl;dv's help centre those AI limits are lifetime, not monthly (secondary-confirmed); recordings are kept up to 3 months, with 40 web recordings/week and 5 uploads.",
+  "lastChecked": "2026-12-28",
+  "freeDetail": "Free is $0: unlimited video recordings, unlimited transcription in 100+ languages, email/calendar integrations and mobile apps, with AI notes for 10 meetings and 10 Ask AI queries. Per tl;dv's help centre those AI limits are lifetime, not monthly (secondary-confirmed); recordings are kept up to 3 months, with 40 web recordings/week and 5 uploads.",
   "freePros": [
-   "Unlimited recordings and transcription at €0, unusually generous",
+   "Unlimited recordings and transcription at $0, unusually generous",
    "No credit card required (stated on the official page)",
    "100+ transcription languages"
   ],
@@ -36594,12 +36594,12 @@
    "Uploads capped at 5 on free"
   ],
   "paidPros": [
-   "Pro (€18/seat/mo billed annually) makes AI notes and Ask AI unlimited",
+   "Pro ($18/seat/mo billed annually) makes AI notes and Ask AI unlimited",
    "Custom note templates, follow-up email drafting and global search",
    "Unlimited uploads and storage on Pro"
   ],
   "paidCons": [
-   "Priced per seat in EUR",
+   "Priced per seat in USD",
    "Business tier is needed for some team-wide AI features"
   ],
   "useCases": [
@@ -93538,6 +93538,3056 @@
   "updates": [],
   "addedAt": "2026-12-28",
   "website": "https://www.duolingo.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "follow-up-boss",
+  "name": "Follow Up Boss",
+  "category": "Marketing & SEO",
+  "vendor": "Follow Up Boss",
+  "tagline": "Real estate CRM for solo agents, teams and brokerages, with lead routing, follow-up automation and built-in AI features.",
+  "freeShort": "Free trial, no contract, cancel any time; trial length not stated on the official pricing page",
+  "paidLabel": "$58/user/month billed annually (Grow, includes 2 months free), or $69/user/month billed monthly, plus tax where applicable",
+  "paidNum": 58,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "No permanent free plan is stated. Calling is a paid add-on on Grow at $33/user billed annually or $39/user billed monthly. Pro is $416/month billed annually including 10 users, and Platform is $833/month billed annually including 30 users, plus tax where applicable.",
+  "bestFor": "Real estate agents and teams that want lead follow-up, routing and reporting in one CRM.",
+  "officialUrl": "https://www.followupboss.com/pricing",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "The official pricing page states a free trial with no contract and cancel any time. It does not state the trial length or whether a card is required.",
+  "freePros": [
+   "Free trial with no contract stated",
+   "Unlimited contacts, lead sources and integrations on every plan"
+  ],
+  "freeCons": [
+   "Trial length is not stated on the pricing page",
+   "No permanent free plan is stated"
+  ],
+  "paidPros": [
+   "Grow includes lead distribution, Smart Lists, Action Plans and AI features",
+   "Pro adds unlimited calling and texting for all users"
+  ],
+  "paidCons": [
+   "Calling costs extra on Grow",
+   "Prices are plus tax where applicable"
+  ],
+  "useCases": [
+   "Routing new real estate leads to agents",
+   "Automating follow-up with Action Plans",
+   "Reporting on agent and lead source performance"
+  ],
+  "alternatives": [
+   {
+    "slug": "hubspot",
+    "name": "HubSpot",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "pipedrive",
+    "name": "Pipedrive",
+    "category": "Marketing & SEO"
+   },
+   {
+    "slug": "zoho-crm",
+    "name": "Zoho CRM",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.followupboss.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "wellnessliving",
+  "name": "WellnessLiving",
+  "category": "Productivity",
+  "vendor": "WellnessLiving",
+  "tagline": "Scheduling, memberships, payments and marketing for fitness and wellness businesses",
+  "freeShort": "No free plan stated on official pages checked; demo offered",
+  "paidLabel": "Starter $69/mo; Business $199/mo; BusinessPro $349/mo; Enterprise custom",
+  "paidNum": 69,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Promotions and add-ons can change the total; Enterprise is custom priced",
+  "bestFor": "Gyms, studios and wellness businesses wanting one management system",
+  "officialUrl": "https://www.wellnessliving.com/blog/abc-fitness-vs-wellnessliving-which-is-right-for-your-gym/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "No permanent free plan or trial length was stated on official pages checked. WellnessLiving states published plans starting at $69 a month, with Starter, Business and BusinessPro tiers.",
+  "freePros": [
+   "Published starting price needs no sales call",
+   "Demo is offered before buying"
+  ],
+  "freeCons": [
+   "No free plan stated",
+   "Higher tiers cost $199/mo and $349/mo"
+  ],
+  "paidPros": [
+   "Starter covers core business management at a published price",
+   "Business adds unlimited staff and marketing tools as stated by the vendor"
+  ],
+  "paidCons": [
+   "Add-ons and processing can raise the total",
+   "Enterprise pricing is not published"
+  ],
+  "useCases": [
+   "Gym class scheduling",
+   "Studio memberships and billing",
+   "Wellness business marketing"
+  ],
+  "alternatives": [
+   {
+    "slug": "mindbody",
+    "name": "Mindbody",
+    "category": "Productivity"
+   },
+   {
+    "slug": "vagaro",
+    "name": "Vagaro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "acuity-scheduling",
+    "name": "Acuity Scheduling",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.wellnessliving.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "simplepractice",
+  "name": "SimplePractice",
+  "category": "Productivity",
+  "vendor": "SimplePractice, LLC",
+  "tagline": "Practice management and EHR software for therapists and health practices, with scheduling, telehealth, documentation and billing.",
+  "freeShort": "30-day free trial, no credit card required; no permanent free plan stated",
+  "paidLabel": "Starter $49/mo, Essential $79/mo, Plus $99/mo, billed monthly",
+  "paidNum": 49,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Starter is for solo practices only and omits customisable note templates, secure messaging and calendar sync. Extra clinicians, add-ons, claim fees and an annual $20 AMA CPT fee can add cost.",
+  "bestFor": "Solo and group therapy practices wanting scheduling, notes and billing in one place",
+  "officialUrl": "https://www.simplepractice.com/resource/best-ehr-for-therapists/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Official pages state a 30-day free trial with no credit card required and no permanent free plan.",
+  "freePros": [
+   "30-day trial needs no card",
+   "Trial starts on the Plus plan on official pricing pages"
+  ],
+  "freeCons": [
+   "No permanent free plan stated",
+   "Starter limits reminders to telehealth sessions"
+  ],
+  "paidPros": [
+   "Essential adds customisable notes, secure messaging and calendar sync",
+   "Plus adds group appointments and team members"
+  ],
+  "paidCons": [
+   "Extra clinicians cost extra on Plus",
+   "Add-ons such as Note Taker cost extra"
+  ],
+  "useCases": [
+   "Therapy scheduling and telehealth",
+   "Client intake and documentation",
+   "Insurance and client billing"
+  ],
+  "alternatives": [
+   {
+    "slug": "fresha",
+    "name": "Fresha",
+    "category": "Productivity"
+   },
+   {
+    "slug": "vagaro",
+    "name": "Vagaro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "mindbody",
+    "name": "Mindbody",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.simplepractice.com/",
+  "logoUrl": null
+ },
+ {
+  "commStatus": "na",
+  "commLabel": "Commercial use terms not stated on the official pages checked.",
+  "cardRequired": null,
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "category": "Productivity",
+  "slug": "macrofactor",
+  "name": "MacroFactor",
+  "vendor": "MacroFactor",
+  "tagline": "Nutrition and workout coaching apps with subscription plans for one app or both.",
+  "freeShort": "No permanent free plan listed on the official subscription page checked.",
+  "paidLabel": "$11.99/month, $47.99/half year or $71.99/year for one app; bundle $89.99/year (USD)",
+  "paidNum": 6.0,
+  "hasFree": false,
+  "catchText": "Prices listed in USD and may vary by location exchange rate and tax. Nutrition and Workouts are separate subscriptions unless bundled.",
+  "bestFor": "People who want app-based nutrition or workout coaching.",
+  "officialUrl": "https://help.macrofactorapp.com/en/articles/393-how-macrofactor-subscriptions-and-bundles-work",
+  "freeDetail": "The official page checked lists paid subscription options only, with no permanent free plan stated.",
+  "freePros": [
+   "Pricing for single-app and bundle plans is published in USD.",
+   "Monthly, half-year and annual billing options are listed."
+  ],
+  "freeCons": [
+   "No permanent free plan was stated on the page checked.",
+   "Using both apps requires the bundle or two subscriptions."
+  ],
+  "paidPros": [
+   "Annual single-app billing works out lower per month than monthly billing.",
+   "Bundle covers both Nutrition and Workouts."
+  ],
+  "paidCons": [
+   "Bundle is annual at $89.99/year on the page checked.",
+   "Prices may vary by location and tax."
+  ],
+  "useCases": [
+   "Tracking nutrition with a coaching app",
+   "Following a workout programme in a companion app",
+   "Choosing between single-app and bundled access"
+  ],
+  "alternatives": [
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "day-one",
+    "name": "Day One",
+    "category": "Productivity"
+   }
+  ],
+  "website": "https://macrofactorapp.com"
+ },
+ {
+  "addedAt": "2026-12-29",
+  "alternatives": [
+   {
+    "category": "Translation",
+    "name": "Duolingo",
+    "slug": "duolingo"
+   },
+   {
+    "category": "Translation",
+    "name": "Babbel",
+    "slug": "babbel"
+   },
+   {
+    "category": "Translation",
+    "name": "Busuu",
+    "slug": "busuu"
+   }
+  ],
+  "bestFor": "Learners who want daily lessons across many languages",
+  "cardRequired": null,
+  "catchText": "Access to all lessons and AI conversations are Premium features, and the official pages checked state the $9.99 monthly price without an annual price.",
+  "category": "Translation",
+  "commLabel": "Not stated on official pages checked",
+  "commStatus": "na",
+  "freeCons": [
+   "Access to all lessons needs Premium",
+   "AI conversations need Premium"
+  ],
+  "freeDetail": "The official Free vs Premium page lists a free plan with daily lessons and weekly and monthly challenges. Premium adds access to all lessons, AI conversations, vocabulary review and custom profile designs.",
+  "freePros": [
+   "Free plan with daily lessons",
+   "Weekly and monthly challenges on free"
+  ],
+  "freeShort": "Free plan with daily lessons and weekly and monthly challenges",
+  "hasFree": true,
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "name": "Mondly",
+  "officialUrl": "https://explore.mondly.com/free-vs-premium",
+  "paidCons": [
+   "Premium costs $9.99 per month",
+   "No annual price was stated on the official pages checked"
+  ],
+  "paidLabel": "Premium $9.99/month",
+  "paidNum": 9.99,
+  "paidPros": [
+   "Access to all lessons in 41 languages",
+   "AI conversations, speech recognition and offline access"
+  ],
+  "slug": "mondly",
+  "tagline": "Language learning app with daily lessons, speech recognition and AI conversations across 41 languages",
+  "updates": [],
+  "useCases": [
+   "Daily language practice",
+   "Speaking practice with AI conversations",
+   "Learning one of 41 languages"
+  ],
+  "vendor": "Mondly by Pearson",
+  "website": "https://www.mondly.com"
+ },
+ {
+  "addedAt": "2026-12-29",
+  "alternatives": [
+   {
+    "category": "Productivity",
+    "name": "Slack",
+    "slug": "slack"
+   },
+   {
+    "category": "Productivity",
+    "name": "Gusto",
+    "slug": "gusto"
+   },
+   {
+    "category": "Productivity",
+    "name": "BambooHR",
+    "slug": "bamboohr"
+   }
+  ],
+  "bestFor": "Teams that want everyday peer recognition with redeemable rewards",
+  "cardRequired": false,
+  "catchText": "All plans are billed annually. Rewards are separate from the subscription: you pay face value when employees redeem, and a card is needed to unlock gift card redemption during the trial. Organization pricing is custom.",
+  "category": "Productivity",
+  "commLabel": "Not applicable; workplace recognition software, no output commercial-use terms stated on the pricing page",
+  "commStatus": "na",
+  "freeCons": [
+   "Trial only, with no permanent free plan shown on the pricing page",
+   "Redeeming points for gift cards needs a payment method added"
+  ],
+  "freeDetail": "No permanent free plan was shown on the official pricing page. The official trial page offers a 30-day free trial with no credit card, full access to peer recognition, collaboration tools, integrations and team insights, plus basic collectible rewards.",
+  "freePros": [
+   "30-day trial needs no card and gives full access to team features",
+   "No limit on how many teammates you invite to the trial"
+  ],
+  "freeShort": "30-day free trial, no credit card required",
+  "hasFree": false,
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "name": "Bonusly",
+  "officialUrl": "https://bonusly.com/pricing",
+  "paidCons": [
+   "Plans are billed annually, so there is no true monthly commitment option",
+   "Rewards spend is on top of the subscription, at face value on redemption"
+  ],
+  "paidLabel": "Team $30/user/year without Bizy AI ($3/user/mo), or $50/user/year with Bizy AI ($5/user/mo); plans billed annually",
+  "paidNum": 2.5,
+  "paidPros": [
+   "Team pricing is published per user, with a cheaper option without Bizy AI",
+   "Integrations are included at no extra charge, per the pricing page"
+  ],
+  "slug": "bonusly",
+  "tagline": "Employee recognition and rewards platform with peer shoutouts, milestones, 1:1s and a global rewards catalogue.",
+  "updates": [],
+  "useCases": [
+   "Peer-to-peer recognition in Slack or Microsoft Teams",
+   "Automated birthday and work anniversary celebrations",
+   "Manager 1:1s and check-ins alongside recognition"
+  ],
+  "vendor": "Bonusly",
+  "website": "https://bonusly.com"
+ },
+ {
+  "slug": "hygraph",
+  "name": "Hygraph",
+  "category": "Developer Tools",
+  "vendor": "Hygraph",
+  "tagline": "GraphQL-native headless CMS for structured content across channels.",
+  "freeShort": "Free Hobby plan, $0 always, with hard limits",
+  "paidLabel": "Growth from $199/month; Enterprise custom",
+  "paidNum": 199,
+  "commStatus": "na",
+  "commLabel": "Commercial use terms were not stated on the official pricing pages checked.",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Hobby has hard limits. Growth adds overages, including $0.20 per 10,000 API calls.",
+  "bestFor": "Teams delivering structured content to websites and apps through a GraphQL API.",
+  "officialUrl": "https://hygraph.com/pricing",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Hobby is free forever with hard limits. Official pages list 3 seats, 2 locales, 1,000 content entries and 500,000 API calls a month. No credit card is needed to sign up for Hobby or the 30-day Enterprise trial.",
+  "freePros": [
+   "Free forever with no credit card required",
+   "Includes live preview and 500,000 API calls a month"
+  ],
+  "freeCons": [
+   "Hard limits on entries, seats and API calls",
+   "Only 2 locales on Hobby"
+  ],
+  "paidPros": [
+   "Growth raises seats, locales and entry limits",
+   "Overages let usage grow past included API calls"
+  ],
+  "paidCons": [
+   "Growth starts at $199/month",
+   "Enterprise pricing is custom"
+  ],
+  "useCases": [
+   "Headless websites",
+   "Multi-channel content delivery",
+   "Structured content for apps"
+  ],
+  "alternatives": [
+   {
+    "slug": "contentful",
+    "name": "Contentful",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "sanity",
+    "name": "Sanity",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "strapi",
+    "name": "Strapi",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://hygraph.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "guesty",
+  "name": "Guesty",
+  "category": "Productivity",
+  "vendor": "Guesty",
+  "tagline": "Vacation rental software and channel manager for hosts and property managers, from one listing to large portfolios.",
+  "freeShort": "14-day free trial on Guesty Lite",
+  "paidLabel": "$9/listing/month plus 1% per reservation (Guesty Lite, 1 to 3 listings, includes PriceOptimizer)",
+  "paidNum": 9,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Lite is built for 1 to 3 listings. Guesty Pro covers 4 to 199 listings and is priced per listing by quote, with monthly or annual billing. Enterprise starts at 200 listings with a customised offer. The official page does not state whether a card is required for the trial.",
+  "bestFor": "Hosts with 1 to 3 listings who want channel sync, a unified inbox and a direct booking website.",
+  "officialUrl": "https://www.guesty.com/pricing/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Guesty Lite comes with a 14-day free trial, as stated on the official pricing page. No permanent free plan is stated.",
+  "freePros": [
+   "14-day free trial on Lite",
+   "Lite syncs with Airbnb, Booking.com and Vrbo"
+  ],
+  "freeCons": [
+   "Trial is on Lite for 1 to 3 listings",
+   "No permanent free plan is stated"
+  ],
+  "paidPros": [
+   "Lite includes PriceOptimizer, a multi-calendar and a unified inbox",
+   "Pro adds 70+ booking channels, an owners portal and revenue management"
+  ],
+  "paidCons": [
+   "Lite adds 1% per reservation on top of the monthly price",
+   "Pro and Enterprise pricing is by quote"
+  ],
+  "useCases": [
+   "Syncing Airbnb, Booking.com and Vrbo calendars",
+   "Managing guest messages in a unified inbox",
+   "Taking direct bookings through a booking website"
+  ],
+  "alternatives": [
+   {
+    "slug": "airtable",
+    "name": "Airtable",
+    "category": "Productivity"
+   },
+   {
+    "slug": "monday-com",
+    "name": "monday.com",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zapier",
+    "name": "Zapier",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.guesty.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "styleseat",
+  "name": "StyleSeat",
+  "category": "Productivity",
+  "vendor": "StyleSeat",
+  "tagline": "Booking, payments and client marketing for independent beauty professionals",
+  "freeShort": "No free plan; 21-day free trial, no credit card needed",
+  "paidLabel": "One plan $19/mo, or $199/year paid annually; list price $35/mo stated on official blog",
+  "paidNum": 19,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "New Client Connection is 30% of a new marketplace client's first visit capped at $50; Smart Pricing, processing, texts and a custom website can cost extra",
+  "bestFor": "Independent stylists and beauty pros wanting booking plus a client marketplace",
+  "officialUrl": "https://www.styleseat.com/blog/styleseat-vs-square/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "StyleSeat states its free plan is retired. New pros get a 21-day free trial with no credit card needed, and booking, New Client Connection and Smart Pricing fees are waived during the trial.",
+  "freePros": [
+   "21-day trial needs no card",
+   "Trial waives several marketplace and booking fees"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial lasts 21 days"
+  ],
+  "paidPros": [
+   "One plan includes booking, marketing, loyalty and a marketplace listing",
+   "Annual option is $199/year as stated"
+  ],
+  "paidCons": [
+   "Marketplace and Smart Pricing fees apply on top",
+   "Card processing is charged separately"
+  ],
+  "useCases": [
+   "Salon appointment booking",
+   "Beauty pro client marketing",
+   "Mobile stylist scheduling"
+  ],
+  "alternatives": [
+   {
+    "slug": "fresha",
+    "name": "Fresha",
+    "category": "Productivity"
+   },
+   {
+    "slug": "booksy",
+    "name": "Booksy",
+    "category": "Productivity"
+   },
+   {
+    "slug": "vagaro",
+    "name": "Vagaro",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.styleseat.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "therapynotes",
+  "name": "TherapyNotes",
+  "category": "Productivity",
+  "vendor": "TherapyNotes",
+  "tagline": "Practice management and EHR software for mental health practices, with notes, scheduling, billing and telehealth.",
+  "freeShort": "30-day free trial on every plan; no permanent free plan for practices stated",
+  "paidLabel": "Solo $69/mo for one user; Group $89/mo first clinician plus $60/mo per additional clinician",
+  "paidNum": 69,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Group pricing rises per clinician. Premium Telehealth, ePrescribe, TherapyFuel, claims, reminders and card processing cost extra. Classroom use is free, which is separate from practice plans.",
+  "bestFor": "Mental health practices wanting notes, scheduling and billing in one system",
+  "officialUrl": "https://www.therapynotes.com/pricing/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Official pages state every plan starts with a 30-day free trial. Free classroom use is stated for education, not as a permanent free practice plan.",
+  "freePros": [
+   "30-day trial on every plan",
+   "Basic Telehealth is listed as free"
+  ],
+  "freeCons": [
+   "No permanent free practice plan stated",
+   "Card requirement for the trial was not stated on pages checked"
+  ],
+  "paidPros": [
+   "Solo rate covers a single user",
+   "Group includes unlimited non-clinical users"
+  ],
+  "paidCons": [
+   "Extra clinicians add $60/mo each on Group",
+   "Several features are paid add-ons"
+  ],
+  "useCases": [
+   "Therapy notes and documentation",
+   "Appointment scheduling and reminders",
+   "Insurance claims and client payments"
+  ],
+  "alternatives": [
+   {
+    "slug": "fresha",
+    "name": "Fresha",
+    "category": "Productivity"
+   },
+   {
+    "slug": "vagaro",
+    "name": "Vagaro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "mindbody",
+    "name": "Mindbody",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.therapynotes.com/",
+  "logoUrl": null
+ },
+ {
+  "commStatus": "na",
+  "commLabel": "Commercial use terms not stated on the official pages checked.",
+  "cardRequired": null,
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "category": "Productivity",
+  "slug": "noom",
+  "name": "Noom",
+  "vendor": "Noom",
+  "tagline": "Weight and health programmes with lessons, tracking tools and optional coaching.",
+  "freeShort": "Noom Free: food logging, habit tracking and motivation at no cost.",
+  "paidLabel": "Noom Weight $209 for 12 months ($17.42/month average), $179 for 6 months or $169 for 4 months; 7-day trial stated",
+  "paidNum": 17.42,
+  "hasFree": true,
+  "catchText": "Noom Weight plans are auto-renewing and billed up front. Pricing may vary by promotions or sign-up method, and medication is not included with Noom Weight.",
+  "bestFor": "People who want a psychology-based weight programme with tracking tools.",
+  "officialUrl": "https://www.noom.com/blog/weight-management/noom-cost-2/",
+  "freeDetail": "Noom Free is described as a simplified experience with food logging, habit tracking and motivation, without any cost.",
+  "freePros": [
+   "Free tier includes food logging and habit tracking.",
+   "No cost stated for Noom Free."
+  ],
+  "freeCons": [
+   "Free experience is described as simplified.",
+   "Full programme features sit in paid plans."
+  ],
+  "paidPros": [
+   "12-month plan has the lowest average monthly cost listed.",
+   "Includes lessons, tracking tools, personalised insights and a fitness library."
+  ],
+  "paidCons": [
+   "Plans are billed up front and auto-renew.",
+   "Medication is separate where a clinical programme is chosen."
+  ],
+  "useCases": [
+   "Building weight-loss habits with lessons",
+   "Logging food and habits daily",
+   "Adding optional coaching to a programme"
+  ],
+  "alternatives": [
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "day-one",
+    "name": "Day One",
+    "category": "Productivity"
+   }
+  ],
+  "website": "https://www.noom.com"
+ },
+ {
+  "addedAt": "2026-12-29",
+  "alternatives": [
+   {
+    "category": "Translation",
+    "name": "Duolingo",
+    "slug": "duolingo"
+   },
+   {
+    "category": "Translation",
+    "name": "Babbel",
+    "slug": "babbel"
+   },
+   {
+    "category": "Translation",
+    "name": "Busuu",
+    "slug": "busuu"
+   }
+  ],
+  "bestFor": "Learners who want structured courses with grammar explanations",
+  "cardRequired": null,
+  "catchText": "Free content varies by course, platform and app version, and official help says prices vary by country, platform and plan. The $14.99 web monthly price was stated on the official blog as checked on 11 October 2026.",
+  "category": "Translation",
+  "commLabel": "Not stated on official pages checked",
+  "commStatus": "na",
+  "freeCons": [
+   "Free content varies by course and platform",
+   "Full courses need Premium"
+  ],
+  "freeDetail": "Free access may include alphabet lessons, the first unit of the main course, review exercises for free units, Test Outs and selected Booster activities, depending on the course. Eligible users may receive a 7-day free trial with selected subscription offers.",
+  "freePros": [
+   "Selected learning content is free without a membership",
+   "Alphabet and first unit content can be tried free"
+  ],
+  "freeShort": "Free selected content: alphabet, first unit, Test Outs and selected activities",
+  "hasFree": true,
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "name": "LingoDeer",
+  "officialUrl": "https://blog.lingodeer.com/best-duolingo-alternative-for-japanese/",
+  "paidCons": [
+   "Web monthly plan is $14.99 per month",
+   "Prices vary by country, platform and plan"
+  ],
+  "paidLabel": "Premium web monthly plan $14.99/month; eligible users may get a 7-day free trial on selected offers",
+  "paidNum": 14.99,
+  "paidPros": [
+   "Premium unlocks all available language courses",
+   "Offline learning and cross-device progress synchronisation"
+  ],
+  "slug": "lingodeer",
+  "tagline": "Structured language courses with grammar explanations, native speaker audio and review features",
+  "updates": [],
+  "useCases": [
+   "Structured language study",
+   "Grammar and sentence building practice",
+   "Offline lesson review"
+  ],
+  "vendor": "LingoDeer",
+  "website": "https://www.lingodeer.com"
+ },
+ {
+  "addedAt": "2026-12-29",
+  "alternatives": [
+   {
+    "category": "Productivity",
+    "name": "Slack",
+    "slug": "slack"
+   },
+   {
+    "category": "Productivity",
+    "name": "Lattice",
+    "slug": "lattice"
+   },
+   {
+    "category": "Productivity",
+    "name": "Gusto",
+    "slug": "gusto"
+   }
+  ],
+  "bestFor": "Organisations that want values-based recognition with optional rewards",
+  "cardRequired": null,
+  "catchText": "The official page gives a $2 to $5 per user per month range rather than fixed plan prices, and another official comparison page describes Kudos pricing as quote-based. Rewards are optional and are never marked up, per Kudos.",
+  "category": "Productivity",
+  "commLabel": "Not applicable; workplace recognition software, no output commercial-use terms stated on the official page checked",
+  "commStatus": "na",
+  "freeCons": [
+   "No free plan was stated on the official pages checked",
+   "Exact per-user price depends on user count and contract length"
+  ],
+  "freeDetail": "No permanent free plan or trial length was stated on the official pages checked. Kudos states rewards are optional, so a recognition programme can run without a rewards budget.",
+  "freePros": [
+   "Rewards are optional, so recognition can run without reward spend",
+   "Kudos states it never marks up points or rewards"
+  ],
+  "freeShort": "No free plan stated on official pages checked",
+  "hasFree": false,
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "name": "Kudos",
+  "officialUrl": "https://www.kudos.com/blog/best-employee-recognition-platforms",
+  "paidCons": [
+   "Quote-based in practice, so the exact price needs a sales conversation",
+   "Rewards budget, if used, sits on top of the subscription"
+  ],
+  "paidLabel": "$2 to $5/user/mo, with discounts based on number of users and contract length",
+  "paidNum": 2,
+  "paidPros": [
+   "Published range of $2 to $5 per user per month on the official site",
+   "Recognition, awards, milestones and analytics in one platform"
+  ],
+  "slug": "kudos",
+  "tagline": "Employee recognition, rewards and culture platform with values-tagged recognition, awards, milestones and analytics.",
+  "updates": [],
+  "useCases": [
+   "Values-tagged peer and manager recognition",
+   "Automated birthdays, anniversaries and eCards",
+   "Awards, nominations and incentive challenges"
+  ],
+  "vendor": "Kudos Inc.",
+  "website": "https://www.kudos.com"
+ },
+ {
+  "slug": "storyblok",
+  "name": "Storyblok",
+  "category": "Developer Tools",
+  "vendor": "Storyblok",
+  "tagline": "Headless CMS with a visual editor for developers and marketers.",
+  "freeShort": "Free Starter plan for testing and personal projects",
+  "paidLabel": "Growth $99/month ($90.75/month billed annually); Growth Plus $349/month",
+  "paidNum": 90.75,
+  "commStatus": "na",
+  "commLabel": "Commercial use terms were not stated on the official pricing pages checked.",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Starter is limited to 1 space, 1 included seat, 100GB traffic and 100,000 API requests a month. A 45-day free trial of Growth Plus is offered.",
+  "bestFor": "Teams that want visual editing with a headless CMS.",
+  "officialUrl": "https://www.storyblok.com/pricing",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Starter is free with 1 space, 1 seat included (up to 2), 100GB traffic, 100,000 API requests, 2 locales and 25,000 AI credits. Storyblok also offers a 45-day free trial of Growth Plus.",
+  "freePros": [
+   "Free Starter plan with visual editor included",
+   "100GB traffic and 100,000 API requests included"
+  ],
+  "freeCons": [
+   "Only 1 space and 1 included seat",
+   "Limited to 2 locales"
+  ],
+  "paidPros": [
+   "Growth raises API requests to 1,000,000 a month",
+   "Annual billing gives one month free"
+  ],
+  "paidCons": [
+   "Growth starts at $99/month",
+   "Premium and Elite pricing is custom"
+  ],
+  "useCases": [
+   "Marketing websites",
+   "Ecommerce content",
+   "Multi-language publishing"
+  ],
+  "alternatives": [
+   {
+    "slug": "contentful",
+    "name": "Contentful",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "sanity",
+    "name": "Sanity",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "strapi",
+    "name": "Strapi",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.storyblok.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "lodgify",
+  "name": "Lodgify",
+  "category": "Productivity",
+  "vendor": "Lodgify",
+  "tagline": "Vacation rental software with a channel manager, unified inbox and direct booking website builder.",
+  "freeShort": "7-day free trial, no credit card required",
+  "paidLabel": "$14/month billed annually (Basic, starting price for 1 property)",
+  "paidNum": 14,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Pricing scales with the number of properties and varies by billing cycle. Starter starts at $26/month, Professional at $42/month and Ultimate at $62/month on official Lodgify pages. Prices are exclusive of taxes, the amount due is subject to the prevailing exchange rate, and a 1% transaction fee applies to guest payments made online through a gateway such as Stripe or PayPal, plus the gateway fee. There is no booking fee and no setup fee.",
+  "bestFor": "Independent hosts who want channel management and commission-free direct bookings.",
+  "officialUrl": "https://www.lodgify.com/pricing/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Try Lodgify free for 7 days with no credit card required, as stated on the official pricing page. No permanent free plan is stated.",
+  "freePros": [
+   "7-day free trial with no credit card required",
+   "No setup fee, with free onboarding included"
+  ],
+  "freeCons": [
+   "Trial lasts 7 days",
+   "No permanent free plan is stated"
+  ],
+  "paidPros": [
+   "Basic includes a unified calendar and AI-powered unified inbox for 1 property",
+   "Starter adds the no-code website builder and booking engine with 0% Lodgify booking fees"
+  ],
+  "paidCons": [
+   "Price rises with the number of properties",
+   "A 1% transaction fee applies to online guest payments through a gateway, plus gateway fees"
+  ],
+  "useCases": [
+   "Syncing Airbnb, Vrbo and Booking.com calendars",
+   "Building a direct booking website on Starter and above",
+   "Automating guest confirmations and follow-ups"
+  ],
+  "alternatives": [
+   {
+    "slug": "airtable",
+    "name": "Airtable",
+    "category": "Productivity"
+   },
+   {
+    "slug": "monday-com",
+    "name": "monday.com",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zapier",
+    "name": "Zapier",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.lodgify.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "glossgenius",
+  "name": "GlossGenius",
+  "category": "Productivity",
+  "vendor": "GlossGenius",
+  "tagline": "Booking, payments and marketing for salon, spa and wellness businesses",
+  "freeShort": "No free plan; 14-day free trial, no credit card required",
+  "paidLabel": "Standard $24/mo billed annually or $28/mo monthly; Gold $48/mo billed annually or $56/mo monthly; Platinum $148/mo billed annually or $168/mo monthly",
+  "paidNum": 24,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "In-person processing is 2.4% + 15c; extra locations and add-ons such as Reception and Payroll cost extra",
+  "bestFor": "Salons and spas wanting flat-rate plans with no per-staff charge",
+  "officialUrl": "https://glossgenius.com/glossgenius-pricing-update-16-08-26",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "No permanent free plan was stated. GlossGenius states a free 14-day trial for new customers to explore any subscription plan without a credit card.",
+  "freePros": [
+   "14-day trial needs no card",
+   "Any plan can be tried as stated"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial lasts 14 days"
+  ],
+  "paidPros": [
+   "Standard includes booking site, scheduling, POS and basic marketing",
+   "Gold covers teams of up to 9 with no per-person fees as stated"
+  ],
+  "paidCons": [
+   "Processing fees apply on payments",
+   "Extra locations and add-ons cost extra"
+  ],
+  "useCases": [
+   "Salon online booking",
+   "Spa team scheduling",
+   "Beauty business payments"
+  ],
+  "alternatives": [
+   {
+    "slug": "fresha",
+    "name": "Fresha",
+    "category": "Productivity"
+   },
+   {
+    "slug": "booksy",
+    "name": "Booksy",
+    "category": "Productivity"
+   },
+   {
+    "slug": "vagaro",
+    "name": "Vagaro",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://glossgenius.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "jane-app",
+  "name": "Jane App",
+  "category": "Productivity",
+  "vendor": "Jane Software Inc.",
+  "tagline": "Practice management software for health and wellness clinics, with online booking, charting, telehealth, invoicing and payments.",
+  "freeShort": "No permanent free plan or free trial stated on pricing pages checked; 1-month free offer with code stated on official pages",
+  "paidLabel": "Balance USD $59/mo, Practice USD $79/mo, Thrive USD $99/mo",
+  "paidNum": 59,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Balance is limited to one practitioner and 20 appointments a month. Extra practitioners, AI Scribe, Group Telehealth, Insurance Billing and card processing fees add cost.",
+  "bestFor": "Clinics wanting booking, charting and payments with per-practitioner pricing",
+  "officialUrl": "https://meet.jane.app/mental-health/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "No permanent free plan was stated. Official pages promote 1 month free with a code, rather than a standard free plan.",
+  "freePros": [
+   "Admin and biller profiles are free on every plan",
+   "1-month free offer is promoted with a code"
+  ],
+  "freeCons": [
+   "No permanent free plan stated",
+   "Balance caps appointments at 20 a month"
+  ],
+  "paidPros": [
+   "Practice adds unlimited appointments and SMS reminders",
+   "Thrive adds packages, memberships and waitlists"
+  ],
+  "paidCons": [
+   "Extra practitioners are billed per licence",
+   "Add-ons and card fees are extra"
+  ],
+  "useCases": [
+   "Clinic online booking",
+   "Charting and intake forms",
+   "Telehealth and client payments"
+  ],
+  "alternatives": [
+   {
+    "slug": "fresha",
+    "name": "Fresha",
+    "category": "Productivity"
+   },
+   {
+    "slug": "vagaro",
+    "name": "Vagaro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "mindbody",
+    "name": "Mindbody",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://jane.app/",
+  "logoUrl": null
+ },
+ {
+  "commStatus": "na",
+  "commLabel": "Commercial use terms not stated on the official pages checked.",
+  "cardRequired": true,
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "category": "Productivity",
+  "slug": "fitbit",
+  "name": "Fitbit",
+  "vendor": "Google",
+  "tagline": "Fitbit and Pixel Watch health tracking with Google Health Premium, formerly Fitbit Premium.",
+  "freeShort": "No permanent free plan stated on the official pages checked; eligible trial offers stated.",
+  "paidLabel": "Google Health Premium (formerly Fitbit Premium) $9.99/month after trial",
+  "paidNum": 9.99,
+  "hasFree": false,
+  "catchText": "Fitbit Premium was renamed Google Health Premium on 19 May 2026. Premium requires a Google Account, the app, a compatible device and internet; coaching features require a Fitbit or Pixel Watch and age 18 or over. Trial offers stated a valid form of payment is required.",
+  "bestFor": "Fitbit and Pixel Watch owners who want premium health insights and coaching.",
+  "officialUrl": "https://support.google.com/googlehealth/answer/14237941",
+  "freeDetail": "Official pages checked state trial offers, including a 3-month trial for new or returning users after updating to the Google Health app, and do not state a permanent free Premium plan.",
+  "freePros": [
+   "Trial offers are stated on official pages.",
+   "Premium is included at no extra cost with some Google AI Pro and Ultra memberships, per official support."
+  ],
+  "freeCons": [
+   "Premium features require a paid subscription after any trial.",
+   "Coaching features are limited by device, age and country."
+  ],
+  "paidPros": [
+   "Monthly price is published at $9.99/month.",
+   "Adds personalised guidance and workout videos, per official support."
+  ],
+  "paidCons": [
+   "A compatible Fitbit or Pixel Watch is needed for coaching features.",
+   "Availability varies by country."
+  ],
+  "useCases": [
+   "Reviewing sleep and activity insights from a Fitbit device",
+   "Using premium workout videos in the app",
+   "Getting personalised health guidance with a Pixel Watch"
+  ],
+  "alternatives": [
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "day-one",
+    "name": "Day One",
+    "category": "Productivity"
+   }
+  ],
+  "website": "https://store.google.com/category/watches_trackers?hl=en-US"
+ },
+ {
+  "addedAt": "2026-12-29",
+  "alternatives": [
+   {
+    "category": "Productivity",
+    "name": "PandaDoc",
+    "slug": "pandadoc"
+   },
+   {
+    "category": "Productivity",
+    "name": "DocuSign",
+    "slug": "docusign"
+   },
+   {
+    "category": "Presentations",
+    "name": "Qwilr",
+    "slug": "qwilr"
+   }
+  ],
+  "bestFor": "Sales teams that create and track proposals",
+  "cardRequired": false,
+  "catchText": "The trial lasts 14 days and is not a permanent free plan. Some plans limit document sends per month, with a one-time fee per additional send.",
+  "category": "Productivity",
+  "commLabel": "Not stated on official pages checked",
+  "commStatus": "na",
+  "freeCons": [
+   "Trial ends after 14 days",
+   "No permanent free plan is stated"
+  ],
+  "freeDetail": "The official pricing page says get started for free with no credit card needed, and its FAQ says the free trial gives access to Team plan features for 14 days. No permanent free plan is stated.",
+  "freePros": [
+   "14-day free trial with no credit card needed",
+   "Real proposals can be sent during the trial"
+  ],
+  "freeShort": "14-day free trial, no credit card needed; no permanent free plan stated",
+  "hasFree": false,
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "name": "Proposify",
+  "officialUrl": "https://www.proposify.com/pricing",
+  "paidCons": [
+   "Build is $39 per user per month billed annually",
+   "Some plans charge per additional document send"
+  ],
+  "paidLabel": "Build $39/user/month billed annually, or $49/user/month billed monthly",
+  "paidNum": 39,
+  "paidPros": [
+   "Build includes unlimited documents and signatures",
+   "Content library, AI, document insights and integrations"
+  ],
+  "slug": "proposify",
+  "tagline": "Proposal software with document editor, e-signatures, content library and document analytics",
+  "updates": [],
+  "useCases": [
+   "Creating sales proposals",
+   "Collecting e-signatures on documents",
+   "Tracking document views and analytics"
+  ],
+  "vendor": "Proposify",
+  "website": "https://www.proposify.com"
+ },
+ {
+  "addedAt": "2026-12-29",
+  "alternatives": [
+   {
+    "category": "Image & Design",
+    "name": "Shopify",
+    "slug": "shopify"
+   },
+   {
+    "category": "Marketing & SEO",
+    "name": "WooCommerce",
+    "slug": "woocommerce"
+   },
+   {
+    "category": "Marketing & SEO",
+    "name": "BigCommerce",
+    "slug": "bigcommerce"
+   }
+  ],
+  "bestFor": "Sellers who want print-on-demand fulfilment without holding inventory",
+  "cardRequired": null,
+  "catchText": "The free plan has no subscription fee, but every order still costs the product base price plus shipping. Growth discounts are up to 33% depending on category, not a flat 33% on everything.",
+  "category": "Marketing & SEO",
+  "commLabel": "Built for selling your own products; you set the retail price and pay product and shipping costs per order",
+  "commStatus": "yes",
+  "freeCons": [
+   "No product discounts, so margins are thinner than on Growth",
+   "Product and shipping costs apply to every order"
+  ],
+  "freeDetail": "Printful Free is $0.00/month with 635 premium products and 20% off sample orders, per the official plans pages. Signing up is free and you only pay when an order comes in.",
+  "freePros": [
+   "No monthly fee and no inventory to hold",
+   "20% off sample orders on the free plan"
+  ],
+  "freeShort": "Free plan $0/mo; pay per product and shipping when an order comes in",
+  "hasFree": true,
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "name": "Printful",
+  "officialUrl": "https://www.printful.com/growth-perks",
+  "paidCons": [
+   "Growth costs $24.99 a month whether or not orders come in",
+   "Discounts vary by category, down to up to 9% on embroidery"
+  ],
+  "paidLabel": "Printful Growth $24.99/mo, with a 14-day free trial; free for a year once yearly sales reach $12K",
+  "paidNum": 24.99,
+  "paidPros": [
+   "Up to 33% off custom products and 25% off sample orders on Growth",
+   "Growth is free for a year once yearly sales reach $12K"
+  ],
+  "slug": "printful",
+  "tagline": "Print-on-demand fulfilment for custom products, with a free plan and an optional Growth discount plan.",
+  "updates": [],
+  "useCases": [
+   "Selling custom apparel through your own online store",
+   "Ordering discounted samples to check print quality",
+   "Adding branded labels and packaging to products"
+  ],
+  "vendor": "Printful",
+  "website": "https://www.printful.com"
+ },
+ {
+  "slug": "typesense",
+  "name": "Typesense",
+  "category": "Developer APIs",
+  "vendor": "Typesense",
+  "tagline": "Open source search engine you can self-host or run as a managed cloud cluster.",
+  "freeShort": "Free to self-host forever; Cloud has a one-time free tier",
+  "paidLabel": "Typesense Cloud from about $21.60/month for a 0.5 GB Oregon node ($0.03/hour), plus bandwidth",
+  "paidNum": 21.6,
+  "commStatus": "na",
+  "commLabel": "Commercial use terms were not stated on the official pricing pages checked.",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Cloud bills dedicated RAM and CPU hourly plus bandwidth, usually about 9 to 12 cents per GB. The Cloud free tier is one-time: 720 node hours and 10 GB of bandwidth.",
+  "bestFor": "Adding typo-tolerant search to a product without per-search fees.",
+  "officialUrl": "https://typesense.org/typesense-vs-algolia/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "The open source server is free to self-host forever. Typesense Cloud has a one-time free tier with 720 node hours and 10 GB of bandwidth.",
+  "freePros": [
+   "Self-hosting is free forever",
+   "No per-search or per-record charges on Cloud"
+  ],
+  "freeCons": [
+   "Self-hosting means running your own infrastructure",
+   "Cloud free tier is one-time, not monthly"
+  ],
+  "paidPros": [
+   "Dedicated cluster pricing is published by configuration",
+   "Pay as you go with no long-term contracts"
+  ],
+  "paidCons": [
+   "Hourly cluster fees run whether or not you get traffic",
+   "Bandwidth is billed on top of cluster fees"
+  ],
+  "useCases": [
+   "Site and app search",
+   "Ecommerce product search",
+   "Vector and hybrid search"
+  ],
+  "alternatives": [
+   {
+    "slug": "algolia",
+    "name": "Algolia",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "meilisearch",
+    "name": "Meilisearch",
+    "category": "Developer APIs"
+   },
+   {
+    "slug": "elasticsearch",
+    "name": "Elasticsearch",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://typesense.org/",
+  "logoUrl": null
+ },
+ {
+  "slug": "hospitable",
+  "name": "Hospitable",
+  "category": "Productivity",
+  "vendor": "Hospitable",
+  "tagline": "Vacation rental software with a unified inbox, guest messaging automation and dynamic pricing.",
+  "freeShort": "Free Essentials plan, plus a 14-day free trial of all features with no credit card required",
+  "paidLabel": "$29/month (Host, 1 property included, maximum 2 properties; annual billing saves 12%)",
+  "paidNum": 29,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Host includes 1 property and costs $10/month per additional property, capped at 2 properties. Professional is $59/month including 2 properties, then $15/month per additional property. Mogul is $99/month including 3 properties, then $30/month per additional property. Prices exclude tax. Dynamic Pricing on Essentials is free for the first 3 bookings or 30 days, then $15/property/month.",
+  "bestFor": "Hosts who want a free start, then automated messaging and dynamic pricing as they grow.",
+  "officialUrl": "https://hospitable.com/pricing",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Essentials is free with no monthly fee and unlimited properties, including Airbnb, Vrbo, Booking.com and Agoda sync, a unified inbox and calendar, and scheduled guest messages. All features can be tried free for 14 days with no credit card required.",
+  "freePros": [
+   "Free Essentials plan with unlimited properties",
+   "14-day trial of all features with no credit card required"
+  ],
+  "freeCons": [
+   "Scheduled guest messages are limited on Essentials",
+   "Dynamic Pricing on Essentials costs $15/property/month after the free period"
+  ],
+  "paidPros": [
+   "Host adds automated guest messaging and Dynamic Pricing at no additional cost",
+   "Professional adds a direct booking website and smart lock and thermostat automations"
+  ],
+  "paidCons": [
+   "Host is capped at 2 properties",
+   "Extra properties and taxes add to the base price"
+  ],
+  "useCases": [
+   "Managing guest messages across booking channels",
+   "Automating guest messaging and pricing",
+   "Taking direct bookings on Professional and Mogul"
+  ],
+  "alternatives": [
+   {
+    "slug": "airtable",
+    "name": "Airtable",
+    "category": "Productivity"
+   },
+   {
+    "slug": "monday-com",
+    "name": "monday.com",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zapier",
+    "name": "Zapier",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://hospitable.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "pike13",
+  "name": "Pike13",
+  "category": "Productivity",
+  "vendor": "Pike13",
+  "tagline": "Scheduling, enrolment, billing and skill tracking for activity-based businesses",
+  "freeShort": "No free plan; 7-day free trial, no credit card required",
+  "paidLabel": "Essential $139/mo annual rate; Advanced $195/mo annual rate; Premium $249/mo annual rate",
+  "paidNum": 139,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "All plans are 12-month contracts as stated; some features are add-ons on lower plans",
+  "bestFor": "Studios, schools and academies running classes and enrolments",
+  "officialUrl": "https://www.pike13.com/explore-our-features",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "No permanent free plan was stated. Pike13 states a 7-day free trial with no credit card required and free onboarding.",
+  "freePros": [
+   "7-day trial needs no card",
+   "Onboarding is stated as free"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial is only 7 days"
+  ],
+  "paidPros": [
+   "Unlimited staff seats and client profiles on every plan as stated",
+   "Essential covers scheduling, enrolment, billing and mobile apps"
+  ],
+  "paidCons": [
+   "12-month contract applies",
+   "Advanced features need higher plans or add-ons"
+  ],
+  "useCases": [
+   "Fitness studio class scheduling",
+   "Music and swim school enrolment",
+   "Martial arts academy billing"
+  ],
+  "alternatives": [
+   {
+    "slug": "mindbody",
+    "name": "Mindbody",
+    "category": "Productivity"
+   },
+   {
+    "slug": "vagaro",
+    "name": "Vagaro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "acuity-scheduling",
+    "name": "Acuity Scheduling",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.pike13.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "healthie",
+  "name": "Healthie",
+  "category": "Productivity",
+  "vendor": "Healthie",
+  "tagline": "EHR and practice management platform for health practices, with scheduling, charting, telehealth, programmes and billing.",
+  "freeShort": "14-day free trial; no permanent free plan stated",
+  "paidLabel": "Essentials $45/mo billed annually or $49.99/mo billed monthly; Plus $115/mo billed annually or $129.99/mo monthly; Group from $135/mo billed annually",
+  "paidNum": 45,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Essentials is a solo-provider plan capped at 250 active clients. Group adds $50/mo per added clinician, Enterprise is quote based, and annual billing is needed for the lower monthly figure.",
+  "bestFor": "Health practices wanting an EHR that scales from solo to group",
+  "officialUrl": "https://www.gethealthie.com/healthie-pricing",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Official pages state a 14-day free trial and no permanent free plan.",
+  "freePros": [
+   "14-day trial before paying",
+   "Annual billing saves 10% on stated plans"
+  ],
+  "freeCons": [
+   "No permanent free plan stated",
+   "Essentials caps active clients at 250"
+  ],
+  "paidPros": [
+   "Plus adds unlimited clients and group telehealth",
+   "Group adds shared calendar and team roles"
+  ],
+  "paidCons": [
+   "Added clinicians cost $50/mo each on Group",
+   "Enterprise pricing needs contact with sales"
+  ],
+  "useCases": [
+   "Nutrition and health coaching practices",
+   "Telehealth and client programmes",
+   "Charting, forms and claims"
+  ],
+  "alternatives": [
+   {
+    "slug": "fresha",
+    "name": "Fresha",
+    "category": "Productivity"
+   },
+   {
+    "slug": "vagaro",
+    "name": "Vagaro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "mindbody",
+    "name": "Mindbody",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.gethealthie.com/",
+  "logoUrl": null
+ },
+ {
+  "commStatus": "na",
+  "commLabel": "Commercial use terms not stated on the official pages checked.",
+  "cardRequired": null,
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "category": "Productivity",
+  "slug": "whoop",
+  "name": "Whoop",
+  "vendor": "WHOOP",
+  "tagline": "Wearable membership for strain, sleep, recovery and health insights, with device included.",
+  "freeShort": "No permanent free plan; 1-month free trial of Peak with a certified pre-owned device stated.",
+  "paidLabel": "WHOOP One $199/year, Peak $239/year, Life $359/year (USD); monthly after 12-month commitment $25, $30 or $40/month",
+  "paidNum": 16.58,
+  "hasFree": false,
+  "catchText": "Membership includes hardware. A 30-day trial converts to a 12-month Peak membership at $239/year if not cancelled, and cancelling without returning hardware incurs a $110 restocking fee, per official support. Monthly billing is only for members who completed a 12-month commitment.",
+  "bestFor": "Athletes who want recovery, strain and sleep tracking from a wearable.",
+  "officialUrl": "https://support.whoop.com/s/article/Membership-Pricing",
+  "freeDetail": "Official pages state a 1-month or 30-day free trial for new members, not a permanent free plan.",
+  "freePros": [
+   "Trial lets new members test Peak membership.",
+   "Device is included with membership."
+  ],
+  "freeCons": [
+   "Trial auto-converts unless cancelled.",
+   "Not returning trial hardware incurs a restocking fee."
+  ],
+  "paidPros": [
+   "Three membership levels with published annual USD prices.",
+   "Hardware, band and charger are included."
+  ],
+  "paidCons": [
+   "Monthly billing is restricted until after a 12-month commitment.",
+   "Higher tiers cost $239 to $359 per year."
+  ],
+  "useCases": [
+   "Tracking recovery and sleep for training",
+   "Monitoring strain and stress",
+   "Reviewing long-term health trends"
+  ],
+  "alternatives": [
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "day-one",
+    "name": "Day One",
+    "category": "Productivity"
+   }
+  ],
+  "website": "https://www.whoop.com/us/en/membership/"
+ },
+ {
+  "addedAt": "2026-12-29",
+  "alternatives": [
+   {
+    "category": "Productivity",
+    "name": "QuickBooks",
+    "slug": "quickbooks"
+   },
+   {
+    "category": "Productivity",
+    "name": "Xero",
+    "slug": "xero"
+   },
+   {
+    "category": "Productivity",
+    "name": "BILL",
+    "slug": "bill"
+   }
+  ],
+  "bestFor": "Small businesses that want clean books without hiring a bookkeeper",
+  "cardRequired": null,
+  "catchText": "The $99 monthly figure covers up to $100,000 in monthly expenses with cash-basis bookkeeping. Tax and CFO services are priced separately on the official pricing page.",
+  "category": "Productivity",
+  "commLabel": "Not stated on official pages checked",
+  "commStatus": "na",
+  "freeCons": [
+   "No free bookkeeping plan stated",
+   "No trial stated on the pricing page checked"
+  ],
+  "freeDetail": "No free bookkeeping plan or trial is stated on the official pricing page checked.",
+  "freePros": [
+   "No free plan is claimed, so pricing is stated up front",
+   "Entry price is published on the official pricing page"
+  ],
+  "freeShort": "No free bookkeeping plan stated on the official pricing page",
+  "hasFree": false,
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "name": "Pilot",
+  "officialUrl": "https://pilot.com/pricing",
+  "paidCons": [
+   "Entry plan is cash-basis bookkeeping only",
+   "Tax and CFO services cost extra"
+  ],
+  "paidLabel": "Bookkeeping from $99/month for up to $100,000 in monthly expenses",
+  "paidNum": 99,
+  "paidPros": [
+   "AI categorises transactions, reconciles accounts and closes books monthly",
+   "Year-end package for a tax preparer is included"
+  ],
+  "slug": "pilot",
+  "tagline": "Bookkeeping, tax and CFO services for startups and small businesses",
+  "updates": [],
+  "useCases": [
+   "Monthly bookkeeping for a small business",
+   "Preparing a year-end package for a tax preparer",
+   "Checking past transactions and cash flow"
+  ],
+  "vendor": "Pilot.com Inc.",
+  "website": "https://pilot.com"
+ },
+ {
+  "addedAt": "2026-12-29",
+  "alternatives": [
+   {
+    "category": "Image & Design",
+    "name": "Shopify",
+    "slug": "shopify"
+   },
+   {
+    "category": "Marketing & SEO",
+    "name": "WooCommerce",
+    "slug": "woocommerce"
+   },
+   {
+    "category": "Marketing & SEO",
+    "name": "BigCommerce",
+    "slug": "bigcommerce"
+   }
+  ],
+  "bestFor": "Sellers who want to choose print providers by price and location",
+  "cardRequired": null,
+  "catchText": "Free still means paying product and shipping costs on every sale. Premium discounts are up to 33% on products and custom branding, and Premium plans are non-refundable per the official blog guide, so cancel before renewal.",
+  "category": "Marketing & SEO",
+  "commLabel": "Built for selling your own products; Printify states AI Image Generator designs can be used commercially under its terms of use",
+  "commStatus": "yes",
+  "freeCons": [
+   "No Premium product discounts, so base costs are higher",
+   "Capped at 5 stores per account"
+  ],
+  "freeDetail": "The Free plan is $0/month with up to 5 stores per account and unlimited product designs, per Printify's official facts page updated 16 December 2026. Merchants pay only for products they sell, plus shipping.",
+  "freePros": [
+   "Free plan covers 5 stores and unlimited designs",
+   "No upfront cost or inventory; you pay after a sale"
+  ],
+  "freeShort": "Free plan $0/mo, up to 5 stores, unlimited product designs",
+  "hasFree": true,
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "name": "Printify",
+  "officialUrl": "https://printify.com/about/facts/",
+  "paidCons": [
+   "Premium is $39 a month unless you commit to $299 yearly billing",
+   "Enterprise pricing is custom, for significant daily sales"
+  ],
+  "paidLabel": "Premium $39/mo, or $24.99/mo billed yearly ($299/year); Enterprise custom",
+  "paidNum": 24.99,
+  "paidPros": [
+   "Up to 33% discount on products and custom branding on Premium",
+   "10 stores per account, plus Printify Connect order management"
+  ],
+  "slug": "printify",
+  "tagline": "Print-on-demand platform connecting your store to a network of independent Print Providers who produce and ship each order.",
+  "updates": [],
+  "useCases": [
+   "Selling custom products on Etsy, Shopify or WooCommerce",
+   "Choosing Print Providers by price and delivery location",
+   "Running a free Printify Pop-Up Store with no commission fees"
+  ],
+  "vendor": "Printify",
+  "website": "https://printify.com"
+ },
+ {
+  "slug": "checkly",
+  "name": "Checkly",
+  "category": "Developer Tools",
+  "vendor": "Checkly",
+  "tagline": "Monitoring as code for API, browser and uptime checks.",
+  "freeShort": "Free Hobby plan, free forever, no credit card",
+  "paidLabel": "Starter $24/month billed annually; Team $64/month billed annually; Enterprise custom",
+  "paidNum": 24,
+  "commStatus": "na",
+  "commLabel": "Commercial use terms were not stated on the official pricing pages checked.",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Plans include set monitor and run volumes, with extra runs billed per block. Communicate and Resolve packages are priced separately on the pricing page.",
+  "bestFor": "Developer teams that want synthetic monitoring defined in code.",
+  "officialUrl": "https://www.checklyhq.com/pricing/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Hobby is $0 and free forever, with 10 uptime monitors and 1,000 browser runs a month listed on official pages. No credit card is required for the free plan.",
+  "freePros": [
+   "Free forever with no credit card",
+   "Browser and API checks included on free plan"
+  ],
+  "freeCons": [
+   "Only 10 uptime monitors on Hobby",
+   "Run volumes are limited on the free plan"
+  ],
+  "paidPros": [
+   "Starter includes 50 uptime monitors and 25,000 API runs a month",
+   "Not priced per user seat"
+  ],
+  "paidCons": [
+   "Extra runs and monitors cost extra per block",
+   "Enterprise pricing is custom"
+  ],
+  "useCases": [
+   "API uptime monitoring",
+   "Browser flow checks",
+   "Status pages"
+  ],
+  "alternatives": [
+   {
+    "slug": "uptimerobot",
+    "name": "UptimeRobot",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "better-stack",
+    "name": "Better Stack",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "pingdom",
+    "name": "Pingdom",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.checklyhq.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "ownerrez",
+  "name": "OwnerRez",
+  "category": "Productivity",
+  "vendor": "OwnerRez",
+  "tagline": "Vacation rental software with per-property pricing, channel management and unlimited bookings.",
+  "freeShort": "14-day free trial",
+  "paidLabel": "$40/month for 1 property (base plan, before premium features)",
+  "paidNum": 40,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": true,
+  "hasFree": false,
+  "catchText": "Base pricing is per property on a sliding scale: $55/month for 2 properties, $70 for 3, $88 for 5 and $127 for 10, before premium features. Premium features such as Property Management, QuickBooks Integration, Hosted Websites, SMS Messaging and Rezzy AI are billed extra. Each account must have a credit card on file, billed monthly. No setup fees, booking fees or contracts are stated.",
+  "bestFor": "Vacation rental owners and managers who want one account price regardless of user count.",
+  "officialUrl": "https://www.ownerrez.com/pricing?properties=1",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "A 14-day free trial is stated on the official pricing page, covering premium features turned on during the trial. No permanent free plan is stated.",
+  "freePros": [
+   "14-day free trial including premium features used in the trial",
+   "Unlimited bookings, emails, payments and widgets on all accounts"
+  ],
+  "freeCons": [
+   "Trial lasts 14 days",
+   "A credit card on file is required for each account"
+  ],
+  "paidPros": [
+   "Channel Management and Digital Signatures are included in the price",
+   "Pricing is per account, so user count does not change the price"
+  ],
+  "paidCons": [
+   "Premium features are billed extra on top of the base price",
+   "The minimum monthly fee is $40 for the first property"
+  ],
+  "useCases": [
+   "Managing bookings across Airbnb, Vrbo and Booking.com",
+   "Sending digital rental agreements for signature",
+   "Automating guest emails with triggers and auto-responders"
+  ],
+  "alternatives": [
+   {
+    "slug": "airtable",
+    "name": "Airtable",
+    "category": "Productivity"
+   },
+   {
+    "slug": "monday-com",
+    "name": "monday.com",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zapier",
+    "name": "Zapier",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.ownerrez.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "glofox",
+  "name": "Glofox",
+  "category": "Productivity",
+  "vendor": "ABC Glofox",
+  "tagline": "Booking, billing and member management for boutique fitness studios and gyms",
+  "freeShort": "No free plan stated on official pages checked; demo offered",
+  "paidLabel": "Essential $275/mo; Boost $375/mo; Elite $625/mo, plus applicable taxes; new studios $99/mo for the first year on Essential as stated",
+  "paidNum": 275,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Payment processing and SMS beyond the included limit are billed on top; taxes apply",
+  "bestFor": "Boutique fitness studios and gyms wanting member apps and automation",
+  "officialUrl": "https://www.glofox.com/plans/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "No permanent free plan or trial length was stated on official pages checked. Glofox offers a demo and states monthly or annual terms are available.",
+  "freePros": [
+   "Published plan prices in USD",
+   "Monthly or annual terms stated"
+  ],
+  "freeCons": [
+   "No free plan stated",
+   "Entry price is high for small studios"
+  ],
+  "paidPros": [
+   "Essential covers day-to-day booking, billing and member management",
+   "Elite includes the branded member app as stated"
+  ],
+  "paidCons": [
+   "Processing and extra SMS cost extra",
+   "Boost and Elite cost $375/mo and $625/mo"
+  ],
+  "useCases": [
+   "Gym membership management",
+   "Boutique studio class booking",
+   "Fitness member app and billing"
+  ],
+  "alternatives": [
+   {
+    "slug": "mindbody",
+    "name": "Mindbody",
+    "category": "Productivity"
+   },
+   {
+    "slug": "vagaro",
+    "name": "Vagaro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "acuity-scheduling",
+    "name": "Acuity Scheduling",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.glofox.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "practice-better",
+  "name": "Practice Better",
+  "category": "Productivity",
+  "vendor": "Practice Better",
+  "tagline": "All-in-one EHR and practice management software for health and wellness practitioners, with scheduling, charting, programmes and payments.",
+  "freeShort": "Free Sprout plan for students and recent graduates, up to 3 clients; 14-day trials on paid plans, 30 days on Team",
+  "paidLabel": "Starter $25/mo billed annually or $35/mo monthly; Professional $69/mo; Plus $99/mo; Team $155/mo",
+  "paidNum": 25,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Sprout is aimed at students and recent graduates and caps clients at 3. Starter caps clients at 10, extra practitioners and add-ons cost extra, and the lowest Starter figure needs annual billing.",
+  "bestFor": "Wellness practitioners wanting client management, programmes and payments in one place",
+  "officialUrl": "https://practicebetter.io/pricing",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Official pages state a free Sprout plan for students and recent graduates with up to 3 clients, plus 14-day trials on most paid plans and 30 days on Team.",
+  "freePros": [
+   "Sprout is free with up to 3 clients",
+   "Paid plans have 14-day trials, Team has 30 days"
+  ],
+  "freeCons": [
+   "Sprout targets students and recent graduates",
+   "Free plan storage and clients are tightly capped"
+  ],
+  "paidPros": [
+   "Professional covers up to 300 clients",
+   "Plus adds unlimited clients and SMS reminders"
+  ],
+  "paidCons": [
+   "Team and extra practitioners cost more",
+   "Add-ons such as Nutrition Planning cost extra"
+  ],
+  "useCases": [
+   "Wellness client scheduling",
+   "Online programmes and protocols",
+   "Charting, messaging and payments"
+  ],
+  "alternatives": [
+   {
+    "slug": "fresha",
+    "name": "Fresha",
+    "category": "Productivity"
+   },
+   {
+    "slug": "vagaro",
+    "name": "Vagaro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "mindbody",
+    "name": "Mindbody",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://practicebetter.io/",
+  "logoUrl": null
+ },
+ {
+  "commStatus": "na",
+  "commLabel": "Commercial use terms not stated on the official pages checked.",
+  "cardRequired": true,
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "category": "Productivity",
+  "slug": "oura",
+  "name": "Oura",
+  "vendor": "Oura",
+  "tagline": "Smart ring and membership for sleep, activity, stress and health insights.",
+  "freeShort": "No permanent free membership; first month free for new members, limited use without membership.",
+  "paidLabel": "Oura Membership $5.99/month or $69.99/year in the US; first month free for new members",
+  "paidNum": 5.83,
+  "hasFree": false,
+  "catchText": "Ring hardware is sold separately. Without membership the ring works only with limited functionality. Official support states payment details are asked for when activating membership, including gifted rings.",
+  "bestFor": "People who want sleep and readiness insights from a smart ring.",
+  "officialUrl": "https://ouraring.com/blog/oura-ring-what-to-know-2026/",
+  "freeDetail": "New members get their first month free. Official pages state the ring can be used without membership only with limited functionality.",
+  "freePros": [
+   "First month of membership is free for new members.",
+   "Membership is tied to the account and carries over on ring upgrade."
+  ],
+  "freeCons": [
+   "Full app insights require paid membership.",
+   "Ring hardware cost is separate."
+  ],
+  "paidPros": [
+   "Published US monthly and annual membership prices.",
+   "Annual billing works out lower per month than monthly."
+  ],
+  "paidCons": [
+   "Membership is an ongoing cost on top of the ring.",
+   "Pricing varies by region and currency outside the US."
+  ],
+  "useCases": [
+   "Tracking sleep and readiness",
+   "Monitoring activity and stress",
+   "Reviewing women health and heart health metrics"
+  ],
+  "alternatives": [
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "day-one",
+    "name": "Day One",
+    "category": "Productivity"
+   }
+  ],
+  "website": "https://ouraring.com"
+ },
+ {
+  "addedAt": "2026-12-29",
+  "alternatives": [
+   {
+    "category": "Productivity",
+    "name": "BILL",
+    "slug": "bill"
+   },
+   {
+    "category": "Productivity",
+    "name": "Ramp",
+    "slug": "ramp"
+   },
+   {
+    "category": "Productivity",
+    "name": "QuickBooks",
+    "slug": "quickbooks"
+   }
+  ],
+  "bestFor": "Finance teams automating accounts payable and global payouts",
+  "cardRequired": null,
+  "catchText": "The $99 monthly starting price excludes transaction pricing per invoice and payment, and total pricing depends on payment volume, entities, modules, methods and currencies. Tipalti recommends a custom quote for accurate pricing.",
+  "category": "Productivity",
+  "commLabel": "Not stated on official pages checked",
+  "commStatus": "na",
+  "freeCons": [
+   "No free tier",
+   "No trial stated on the pricing page checked"
+  ],
+  "freeDetail": "The official pricing page states Tipalti does not offer a free tier.",
+  "freePros": [
+   "No free tier is claimed, so limits are clear",
+   "Starting prices are published on the official pricing page"
+  ],
+  "freeShort": "No free tier, stated on the official pricing page",
+  "hasFree": false,
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "name": "Tipalti",
+  "officialUrl": "https://tipalti.com/pricing/",
+  "paidCons": [
+   "Transaction pricing is charged on top of the platform fee",
+   "Extra modules and complex implementation can cost more"
+  ],
+  "paidLabel": "Accounts Payable plans from $99/month plus transaction pricing per invoice and payment; Mass Payments from $249/month plus transaction pricing",
+  "paidNum": 99,
+  "paidPros": [
+   "Unlimited users with a self-service supplier portal",
+   "No per-user or per-approver fees"
+  ],
+  "slug": "tipalti",
+  "tagline": "Accounts payable automation and global payouts with supplier onboarding and tax compliance",
+  "updates": [],
+  "useCases": [
+   "Automating invoice processing and approvals",
+   "Paying global suppliers and payees",
+   "Collecting supplier tax forms"
+  ],
+  "vendor": "Tipalti",
+  "website": "https://tipalti.com"
+ },
+ {
+  "addedAt": "2026-12-29",
+  "alternatives": [
+   {
+    "category": "Image & Design",
+    "name": "Shopify",
+    "slug": "shopify"
+   },
+   {
+    "category": "Marketing & SEO",
+    "name": "WooCommerce",
+    "slug": "woocommerce"
+   },
+   {
+    "category": "Image & Design",
+    "name": "Squarespace",
+    "slug": "squarespace"
+   }
+  ],
+  "bestFor": "Sellers who want local production close to customers in many countries",
+  "cardRequired": null,
+  "catchText": "Free has no product discounts and only 2 connected stores and 2 account users. Gelato+ discounts are up to 33% and may vary per market, per the official subscription page.",
+  "category": "Marketing & SEO",
+  "commLabel": "Built for selling your own products through connected stores; product and shipping costs apply per order",
+  "commStatus": "yes",
+  "freeCons": [
+   "No product discounts on the free plan",
+   "Only 2 stores and 2 account users"
+  ],
+  "freeDetail": "The Free plan is $0/forever on both monthly and annual billing views, with 2 connected ecommerce stores, 2 account users and no product discounts, per the official subscription plans page.",
+  "freePros": [
+   "Free forever with local production in 32 countries",
+   "Sell on Shopify, Etsy, via API and Order Desk"
+  ],
+  "freeShort": "Free plan $0/forever, 2 stores and 2 account users, no product discounts",
+  "hasFree": true,
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "name": "Gelato",
+  "officialUrl": "https://www.gelato.com/subscription-plans",
+  "paidCons": [
+   "Gelato+ costs $29.99 a month on monthly billing",
+   "Discounts may vary per market"
+  ],
+  "paidLabel": "Gelato+ $29.99/mo billed monthly, or $19.99/mo billed annually; Platinum custom",
+  "paidNum": 19.99,
+  "paidPros": [
+   "Up to 33% product discounts and unlimited stores and users on Gelato+",
+   "Annual billing saves $120 a year versus monthly billing"
+  ],
+  "slug": "gelato",
+  "tagline": "Print-on-demand with local production in 32 countries, a free plan and an optional Gelato+ discount subscription.",
+  "updates": [],
+  "useCases": [
+   "Selling posters and apparel produced near the customer",
+   "Connecting several Shopify or Etsy stores under one account",
+   "Using Magic Mockups for product images"
+  ],
+  "vendor": "Gelato",
+  "website": "https://www.gelato.com"
+ },
+ {
+  "slug": "insomnia",
+  "name": "Insomnia",
+  "category": "Developer Tools",
+  "vendor": "Kong",
+  "tagline": "API client for designing, debugging and testing APIs.",
+  "freeShort": "Free Essentials plan with unlimited cloud collaboration",
+  "paidLabel": "Pro $12 per user/month; Enterprise $45 per user/month",
+  "paidNum": 12,
+  "commStatus": "na",
+  "commLabel": "Commercial use terms were not stated on the official pricing pages checked.",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Git sync is free for up to 3 users; larger teams need a paid plan for Git sync and role-based access control. Enterprise has a free 14-day trial with no credit card required.",
+  "bestFor": "Developers and small teams testing REST, GraphQL and gRPC APIs.",
+  "officialUrl": "https://insomnia.rest/pricing",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Essentials is free, with unlimited cloud collaboration, unlimited collection runs and Git sync for up to 3 users. A local-only Scratch Pad is free forever without login.",
+  "freePros": [
+   "Unlimited users and collection runs on the free plan",
+   "Git sync free for teams of up to 3"
+  ],
+  "freeCons": [
+   "Git sync for larger teams needs a paid plan",
+   "SSO and SCIM are Enterprise features"
+  ],
+  "paidPros": [
+   "Pro adds role-based access control at $12 per user/month",
+   "Enterprise includes SSO, SCIM and vault integrations"
+  ],
+  "paidCons": [
+   "Per-user pricing adds up for large teams",
+   "Enterprise is $45 per user/month"
+  ],
+  "useCases": [
+   "API debugging",
+   "API design with OpenAPI",
+   "Automated API testing"
+  ],
+  "alternatives": [
+   {
+    "slug": "postman",
+    "name": "Postman",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "bruno",
+    "name": "Bruno",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "readme",
+    "name": "ReadMe",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://insomnia.rest/",
+  "logoUrl": null
+ },
+ {
+  "slug": "pricelabs",
+  "name": "PriceLabs",
+  "category": "Productivity",
+  "vendor": "PriceLabs",
+  "tagline": "Dynamic pricing software for vacation rentals, with automated rate and minimum stay updates.",
+  "freeShort": "30-day free trial, no credit card needed to start",
+  "paidLabel": "$19.99 USD/listing/month for the first listing in the USA, UK, Canada, Europe, Australia, New Zealand and Israel, plus taxes where applicable; $9.99 USD/listing/month in the rest of the world",
+  "paidNum": 19.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": false,
+  "hasFree": false,
+  "catchText": "Rates are discounted from the second listing onwards on a sliding scale. A 1% of booking revenue plan is available instead of per-listing pricing. Add-ons such as Customer API usage, Booking Surge Protection and Last Minute Time-of-Day Pricing cost $1.00/listing/month each, and additional automated syncs cost $1/listing/month. Taxes apply where applicable.",
+  "bestFor": "Vacation rental hosts and managers who want automated dynamic pricing per listing.",
+  "officialUrl": "https://hello.pricelabs.co/plans/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Dynamic Pricing comes with a 30-day free trial when listings are added for the first time, with no payment or credit card information needed. No permanent free plan is stated.",
+  "freePros": [
+   "30-day free trial with no credit card needed",
+   "Manual syncs are free and unlimited on the paid plan"
+  ],
+  "freeCons": [
+   "Trial lasts 30 days",
+   "No permanent free plan is stated"
+  ],
+  "paidPros": [
+   "Automated daily rate and minimum stay updates based on market data",
+   "Direct integrations with Airbnb, Vrbo and Booking.com, plus 200+ PMS integrations"
+  ],
+  "paidCons": [
+   "Taxes and $1/listing/month add-ons can raise the total",
+   "The first listing costs more than additional listings on the sliding scale"
+  ],
+  "useCases": [
+   "Automating nightly rates for vacation rental listings",
+   "Setting minimum stays from market data",
+   "Comparing listing performance across a portfolio"
+  ],
+  "alternatives": [
+   {
+    "slug": "airtable",
+    "name": "Airtable",
+    "category": "Productivity"
+   },
+   {
+    "slug": "monday-com",
+    "name": "monday.com",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zapier",
+    "name": "Zapier",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://hello.pricelabs.co",
+  "logoUrl": null
+ },
+ {
+  "slug": "teamup",
+  "name": "TeamUp",
+  "category": "Productivity",
+  "vendor": "TeamUp",
+  "tagline": "Class booking, memberships and payments for gyms and fitness studios",
+  "freeShort": "No free plan stated; 7-day free trial stated on official offer pages",
+  "paidLabel": "From $119/mo for 0 to 100 active customers, scaling to $379/mo; custom branded app $99/mo extra",
+  "paidNum": 119,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Price scales with active customers each month; Marketing Suite and branded app are paid add-ons",
+  "bestFor": "Class-based gyms and studios wanting all core features in one plan",
+  "officialUrl": "https://goteamup.com/blog/acuity-gym-software-alternatives",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "No permanent free plan was stated. TeamUp states a 7-day free trial on its official offer pages and a flexible month-to-month subscription.",
+  "freePros": [
+   "7-day trial stated",
+   "Month-to-month subscription stated"
+  ],
+  "freeCons": [
+   "No permanent free plan",
+   "Trial is only 7 days"
+  ],
+  "paidPros": [
+   "All core features included in every plan as stated",
+   "Price adjusts with active customer count"
+  ],
+  "paidCons": [
+   "Bill rises as active customers grow",
+   "Branded app and Marketing Suite cost extra"
+  ],
+  "useCases": [
+   "Gym class scheduling",
+   "Studio memberships and packs",
+   "Fitness payments and reporting"
+  ],
+  "alternatives": [
+   {
+    "slug": "mindbody",
+    "name": "Mindbody",
+    "category": "Productivity"
+   },
+   {
+    "slug": "vagaro",
+    "name": "Vagaro",
+    "category": "Productivity"
+   },
+   {
+    "slug": "acuity-scheduling",
+    "name": "Acuity Scheduling",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://goteamup.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "betterhelp",
+  "name": "BetterHelp",
+  "category": "Productivity",
+  "vendor": "BetterHelp",
+  "tagline": "Online therapy platform matching members with licensed therapists for live sessions and messaging.",
+  "freeShort": "No permanent free plan stated on official pages checked",
+  "paidLabel": "$70 to $100 per week billed weekly or every four weeks, about $280 to $400 per four-week cycle",
+  "paidNum": 280,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "The weekly rate varies by location, referral source, preferences, therapist availability and promotions, so the exact price appears during sign-up. Insurance copays vary by plan and coverage.",
+  "bestFor": "People wanting weekly live online therapy with messaging between sessions",
+  "officialUrl": "https://www.betterhelp.com/advice/psychology/how-much-does-better-help-cost-what-to-know-before-signing-up/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "No permanent free plan was stated on official pages checked. Official pages describe subscription pricing and insurance copay options.",
+  "freePros": [
+   "Weekly live session is included in the subscription",
+   "Insurance may lower the member cost where covered"
+  ],
+  "freeCons": [
+   "No permanent free plan stated",
+   "Exact weekly rate varies and is set during sign-up"
+  ],
+  "paidPros": [
+   "Messaging and tools are included between sessions",
+   "Billing can be weekly or every four weeks"
+  ],
+  "paidCons": [
+   "Out-of-pocket cost is $280 to $400 per four weeks at stated rates",
+   "Insurance coverage and copays vary"
+  ],
+  "useCases": [
+   "Weekly online therapy sessions",
+   "Messaging a therapist between sessions",
+   "Therapy with insurance where covered"
+  ],
+  "alternatives": [
+   {
+    "slug": "calm",
+    "name": "Calm",
+    "category": "Productivity"
+   },
+   {
+    "slug": "headspace",
+    "name": "Headspace",
+    "category": "Productivity"
+   },
+   {
+    "slug": "insight-timer",
+    "name": "Insight Timer",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.betterhelp.com/",
+  "logoUrl": null
+ },
+ {
+  "commStatus": "na",
+  "commLabel": "Commercial use terms not stated on the official pages checked.",
+  "cardRequired": true,
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "category": "Productivity",
+  "slug": "peloton",
+  "name": "Peloton",
+  "vendor": "Peloton",
+  "tagline": "App and equipment memberships for live and on-demand fitness classes.",
+  "freeShort": "No permanent free plan stated; 30-day free trial for new App members.",
+  "paidLabel": "App One $12.99/month or $129/year via app stores; App+ $28.99/month or $289/year; All-Access $49.99/month (USD, plus tax)",
+  "paidNum": 12.99,
+  "hasFree": false,
+  "catchText": "Credit card required for the trial, which auto-converts to a paid monthly subscription. App One bought through iOS costs more ($15.99/month). Annual App memberships are only available via app stores. App membership does not give access to classes on Peloton equipment touchscreens.",
+  "bestFor": "People who want instructor-led classes at home, with or without Peloton equipment.",
+  "officialUrl": "https://support.onepeloton.com/s/article/Peloton-Membership-Understanding-Your-App-Membership",
+  "freeDetail": "Official pages state a 30-day free trial for new App members, with a credit card required, and no permanent free plan stated.",
+  "freePros": [
+   "30-day trial for new App members.",
+   "No Peloton equipment needed for App membership."
+  ],
+  "freeCons": [
+   "Credit card required for the trial.",
+   "Trial converts to paid unless cancelled."
+  ],
+  "paidPros": [
+   "Published US monthly and annual prices for App One and App+.",
+   "App+ adds full equipment-class access in the app."
+  ],
+  "paidCons": [
+   "All-Access equipment membership is $49.99/month plus tax.",
+   "iOS billing for App One costs more than buying direct."
+  ],
+  "useCases": [
+   "Taking strength and yoga classes at home",
+   "Following cycling or treadmill classes in the app",
+   "Training with Peloton equipment under All-Access"
+  ],
+  "alternatives": [
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "notion-ai",
+    "name": "Notion AI",
+    "category": "Productivity"
+   }
+  ],
+  "website": "https://www.onepeloton.com/app"
+ },
+ {
+  "addedAt": "2026-12-29",
+  "alternatives": [
+   {
+    "category": "Productivity",
+    "name": "Lattice",
+    "slug": "lattice"
+   },
+   {
+    "category": "Productivity",
+    "name": "BambooHR",
+    "slug": "bamboohr"
+   },
+   {
+    "category": "Productivity",
+    "name": "Rippling",
+    "slug": "rippling"
+   }
+  ],
+  "bestFor": "Managers running pulse surveys, feedback and one-on-ones",
+  "cardRequired": false,
+  "catchText": "The free plan is limited to a single team. Essential and Pro prices on the official Workleap page are shown billed annually.",
+  "category": "Productivity",
+  "commLabel": "Not stated on official pages checked",
+  "commStatus": "na",
+  "freeCons": [
+   "Free plan is limited to a single team",
+   "Multiple teams need Essential"
+  ],
+  "freeDetail": "The official Workleap Officevibe page lists Free at US$0 per user per month for a single team, including pulse survey, feedback, one-on-one and goals tools, with no credit card required.",
+  "freePros": [
+   "Free plan for a single team at US$0 per user per month",
+   "No credit card required to get started"
+  ],
+  "freeShort": "Free US$0 per user/month for a single team, no credit card required",
+  "hasFree": true,
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "name": "Officevibe",
+  "officialUrl": "https://go.workleap.com/one-on-one-meeting-signup",
+  "paidCons": [
+   "Essential is US$3.50 per user per month billed annually",
+   "Custom survey needs the Pro plan at US$5 per user per month"
+  ],
+  "paidLabel": "Essential US$3.50/user/month and Pro US$5/user/month, billed annually",
+  "paidNum": 3.5,
+  "paidPros": [
+   "Essential adds one-on-one templates, participation reports and multiple teams",
+   "Pro adds a custom organisation survey"
+  ],
+  "slug": "officevibe",
+  "tagline": "Employee engagement, pulse surveys, feedback, goals and one-on-one meeting tools",
+  "updates": [],
+  "useCases": [
+   "Running employee pulse surveys",
+   "Preparing one-on-one meetings",
+   "Setting team and individual goals"
+  ],
+  "vendor": "Workleap",
+  "website": "https://workleap.com"
+ },
+ {
+  "addedAt": "2026-12-29",
+  "alternatives": [
+   {
+    "category": "Image & Design",
+    "name": "WordPress.com",
+    "slug": "wordpress-com"
+   },
+   {
+    "category": "Image & Design",
+    "name": "Webflow",
+    "slug": "webflow"
+   },
+   {
+    "category": "Marketing & SEO",
+    "name": "Ghost",
+    "slug": "ghost"
+   }
+  ],
+  "bestFor": "Building a website on an open-source CMS without licence fees",
+  "cardRequired": null,
+  "catchText": "The free hosted site must be renewed by logging in at least once a month and selecting Renew. Self-hosting is free software, but hosting and a domain cost money from a provider you choose.",
+  "category": "Developer Tools",
+  "commLabel": "Open-source CMS; the free hosted site sits on a joomla.com subdomain managed by CloudAccess.net, and self-hosting needs your own paid hosting and domain",
+  "commStatus": "yes-caveat",
+  "freeCons": [
+   "Free hosted site needs a monthly login and renewal to stay alive",
+   "Free site lives on a joomla.com subdomain, not your own domain"
+  ],
+  "freeDetail": "The official Joomla guide says a joomla.com subdomain gives a completely free Joomla website for an unlimited time with all core CMS functionalities, managed by CloudAccess.net. You must log in monthly and renew to keep it alive.",
+  "freePros": [
+   "Free hosted site with full core CMS features, no time limit stated",
+   "Self-hosted Joomla software itself carries no licence fee"
+  ],
+  "freeShort": "Free hosted joomla.com site for an unlimited time; self-hosting the CMS is free",
+  "hasFree": true,
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "name": "Joomla",
+  "officialUrl": "https://guide.joomla.org/user-guide/hosting/hosting-free-hosting",
+  "paidCons": [
+   "The guide does not list exactly which premium features the $5 unlocks",
+   "Self-hosting adds separate hosting and domain costs"
+  ],
+  "paidLabel": "Unlock Premium Features on the hosted joomla.com service for $5/mo, per the official Joomla guide",
+  "paidNum": 5,
+  "paidPros": [
+   "Premium Features on the hosted service are a published $5 per month",
+   "Moving to your own hosting keeps full control of the site"
+  ],
+  "slug": "joomla",
+  "tagline": "Open-source content management system you can self-host, with a free hosted joomla.com subdomain option.",
+  "updates": [],
+  "useCases": [
+   "Trying Joomla on a free hosted subdomain before committing",
+   "Running a small business or community website",
+   "Self-hosting a site you fully control"
+  ],
+  "vendor": "Open Source Matters",
+  "website": "https://www.joomla.org"
+ },
+ {
+  "slug": "stoplight",
+  "name": "Stoplight",
+  "category": "Developer Tools",
+  "vendor": "Stoplight",
+  "tagline": "API design platform with visual OpenAPI editing, docs and mock servers.",
+  "freeShort": "Free plan with 1 user and 1 project",
+  "paidLabel": "Basic $44/month billed annually ($56/month billed monthly); Startup $113/month billed annually",
+  "paidNum": 44,
+  "commStatus": "na",
+  "commLabel": "Commercial use terms were not stated on the official pricing pages checked.",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Free is limited to 1 user and 1 project. Paid plans charge per additional user beyond the included seats.",
+  "bestFor": "Teams designing APIs with OpenAPI and publishing interactive docs.",
+  "officialUrl": "https://stoplight.io/pricing",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "The Free plan includes 1 user and a maximum of 1 project, with the OpenAPI visual designer, interactive docs and mock servers.",
+  "freePros": [
+   "Free plan with visual OpenAPI designer",
+   "Interactive docs and instant mock servers included"
+  ],
+  "freeCons": [
+   "Only 1 user and 1 project on Free",
+   "Private projects need a paid plan"
+  ],
+  "paidPros": [
+   "Basic includes 3 users and unlimited projects",
+   "Annual billing is cheaper than monthly"
+  ],
+  "paidCons": [
+   "Additional users cost $11 each per month billed annually",
+   "Enterprise pricing is by quote"
+  ],
+  "useCases": [
+   "OpenAPI design",
+   "API documentation",
+   "Mock servers for development"
+  ],
+  "alternatives": [
+   {
+    "slug": "readme",
+    "name": "ReadMe",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "postman",
+    "name": "Postman",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "gitbook",
+    "name": "GitBook",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://stoplight.io/",
+  "logoUrl": null
+ },
+ {
+  "slug": "wheelhouse",
+  "name": "Wheelhouse",
+  "category": "Productivity",
+  "vendor": "Wheelhouse",
+  "tagline": "Dynamic pricing software for vacation rentals, with a free plan and flat or revenue-share paid plans.",
+  "freeShort": "Free plan with pricing insights for connected listings",
+  "paidLabel": "Pro Flex 1% per automated booking, minimum $2.99/listing/month; or Pro Flat $19.99/listing/month",
+  "paidNum": 2.99,
+  "commStatus": "na",
+  "commLabel": "Not stated on the official pricing page",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "The Free plan is for reviewing recommended prices and settings; syncing prices and settings needs a Pro plan. Pro Flat is billed monthly in advance per listing, and Pro Flex is billed on bookings on the next invoice, with credits for cancelled bookings. Paid Dynamic Sets cost $12.99/set/month. The official help page does not state whether a card is required to start.",
+  "bestFor": "Hosts who want to review pricing recommendations free, then pay flat or by booking revenue to automate.",
+  "officialUrl": "https://help.usewheelhouse.com/en/articles/5721798-how-does-wheelhouse-s-billing-structure-work",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Creating an account is free and connected listings sit on the Free Plan, with free insights into 12 months of forward-looking pricing and the settings that could be implemented.",
+  "freePros": [
+   "Free plan for connected listings with forward-looking pricing insights",
+   "Choice of flat or revenue-share billing on Pro"
+  ],
+  "freeCons": [
+   "Free plan does not sync prices and settings",
+   "Paid Dynamic Sets cost $12.99/set/month"
+  ],
+  "paidPros": [
+   "Pro syncs prices and settings to listings",
+   "Pro Flex credits cancelled bookings on the next invoice"
+  ],
+  "paidCons": [
+   "Pro Flex has a $2.99/listing/month minimum even in quiet months",
+   "Pro Flat is billed in advance each month per listing"
+  ],
+  "useCases": [
+   "Reviewing recommended nightly prices before automating",
+   "Automating prices on a flat per-listing plan",
+   "Paying a share of booking revenue instead of a flat fee"
+  ],
+  "alternatives": [
+   {
+    "slug": "airtable",
+    "name": "Airtable",
+    "category": "Productivity"
+   },
+   {
+    "slug": "monday-com",
+    "name": "monday.com",
+    "category": "Productivity"
+   },
+   {
+    "slug": "zapier",
+    "name": "Zapier",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.usewheelhouse.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "toast",
+  "name": "Toast",
+  "category": "Productivity",
+  "vendor": "Toast",
+  "tagline": "Point of sale, payments and operations for restaurants and retailers",
+  "freeShort": "Starter Kit $0/mo software for eligible new single-location restaurants, pay-as-you-go processing",
+  "paidLabel": "Point of Sale from $69/mo; Starter Kit $0/mo for eligible customers; Build Your Own custom",
+  "paidNum": 69,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": true,
+  "catchText": "Starter Kit eligibility, hardware, installation and higher pay-as-you-go processing rates apply; add-ons change the total",
+  "bestFor": "Restaurants wanting POS with integrated payments and operations tools",
+  "officialUrl": "https://pos.toasttab.com/blog/on-the-line/toast-pricing",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Toast states a Starter Kit at $0 per month for software for eligible new, single-location restaurants with one or two terminals, with pay-as-you-go processing and terms applying.",
+  "freePros": [
+   "$0/mo software option for eligible restaurants",
+   "Starter Kit includes order management, payments and basic reporting as stated"
+  ],
+  "freeCons": [
+   "Eligibility limits apply",
+   "Pay-as-you-go processing rate is higher as stated"
+  ],
+  "paidPros": [
+   "Point of Sale plan carries a lower processing rate as stated",
+   "Plans scale to custom multi-location setups"
+  ],
+  "paidCons": [
+   "Hardware and add-ons cost extra",
+   "Build Your Own pricing is custom"
+  ],
+  "useCases": [
+   "Restaurant point of sale",
+   "Cafe order and payment processing",
+   "Retail POS for food businesses"
+  ],
+  "alternatives": [
+   {
+    "slug": "square",
+    "name": "Square",
+    "category": "Productivity"
+   },
+   {
+    "slug": "square-appointments",
+    "name": "Square Appointments",
+    "category": "Productivity"
+   },
+   {
+    "slug": "shopify",
+    "name": "Shopify",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://pos.toasttab.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "talkspace",
+  "name": "Talkspace",
+  "category": "Productivity",
+  "vendor": "Talkspace",
+  "tagline": "Online therapy and psychiatry platform with messaging, live video sessions and workshops.",
+  "freeShort": "No permanent free plan stated; Tee AI guide has a 7-day free trial",
+  "paidLabel": "Messaging $69/week, Video plus messaging $99/week, Video plus messaging plus workshops $109/week, billed monthly, quarterly or biannually",
+  "paidNum": 276,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Out-of-pocket therapy is billed by plan cycle, not per message. Psychiatry is priced per session, extra live sessions cost extra, and insurance copays vary.",
+  "bestFor": "People wanting online therapy by messaging, video, or both",
+  "officialUrl": "https://www.talkspace.com/pricing",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "No permanent free therapy plan was stated. Official pricing lists a 7-day free trial for Tee, its AI mental health guide, at $19.99/mo after trial.",
+  "freePros": [
+   "Messaging plan allows contact any time",
+   "Most insured members are stated to have a $0 copay"
+  ],
+  "freeCons": [
+   "No permanent free therapy plan stated",
+   "Messaging-only plan has no live video sessions"
+  ],
+  "paidPros": [
+   "Video plan adds up to four 30-minute sessions a month",
+   "Workshops plan adds weekly workshops"
+  ],
+  "paidCons": [
+   "Weekly pricing adds up over a month",
+   "Psychiatry and extra sessions cost extra"
+  ],
+  "useCases": [
+   "Text-based online therapy",
+   "Video therapy sessions",
+   "Online psychiatry evaluations"
+  ],
+  "alternatives": [
+   {
+    "slug": "calm",
+    "name": "Calm",
+    "category": "Productivity"
+   },
+   {
+    "slug": "headspace",
+    "name": "Headspace",
+    "category": "Productivity"
+   },
+   {
+    "slug": "insight-timer",
+    "name": "Insight Timer",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.talkspace.com/",
+  "logoUrl": null
+ },
+ {
+  "commStatus": "na",
+  "commLabel": "Commercial use terms not stated on the official pages checked.",
+  "cardRequired": null,
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "category": "Productivity",
+  "slug": "zwift",
+  "name": "Zwift",
+  "vendor": "Zwift",
+  "tagline": "Virtual indoor cycling and running training with group rides and workouts.",
+  "freeShort": "No permanent free plan stated; monthly membership includes a 14-day free trial.",
+  "paidLabel": "Zwift $19.99/month or $199.99/year in the US; Zwift Plus $29.99/month or $299.99/year (USD)",
+  "paidNum": 19.99,
+  "hasFree": false,
+  "catchText": "Taxes may be added or included based on billing location, and App Store pricing may vary by region. A 14-day free trial is stated for monthly memberships.",
+  "bestFor": "Indoor cyclists and runners who want virtual routes and group training.",
+  "officialUrl": "https://support.zwift.com/en_us/-HygeG0ybH7",
+  "freeDetail": "Official support states monthly memberships include a 14-day free trial, with no permanent free plan stated.",
+  "freePros": [
+   "14-day trial on monthly membership.",
+   "Annual billing costs less than twelve monthly payments."
+  ],
+  "freeCons": [
+   "No permanent free plan was stated.",
+   "Indoor training hardware is a separate cost."
+  ],
+  "paidPros": [
+   "Published US monthly and annual prices.",
+   "Zwift Plus tier is available for coaching and video routes."
+  ],
+  "paidCons": [
+   "Standard membership is $19.99/month in the US.",
+   "Tax treatment varies by billing location."
+  ],
+  "useCases": [
+   "Indoor cycling training on virtual routes",
+   "Joining group rides and events",
+   "Running workouts indoors"
+  ],
+  "alternatives": [
+   {
+    "slug": "todoist",
+    "name": "Todoist",
+    "category": "Productivity"
+   },
+   {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "category": "Productivity"
+   },
+   {
+    "slug": "notion-ai",
+    "name": "Notion AI",
+    "category": "Productivity"
+   }
+  ],
+  "website": "https://www.zwift.com"
+ },
+ {
+  "addedAt": "2026-12-29",
+  "alternatives": [
+   {
+    "category": "Developer Tools",
+    "name": "Strapi",
+    "slug": "strapi"
+   },
+   {
+    "category": "Developer Tools",
+    "name": "Sanity",
+    "slug": "sanity"
+   },
+   {
+    "category": "Developer Tools",
+    "name": "Contentful",
+    "slug": "contentful"
+   }
+  ],
+  "bestFor": "Developers who want instant APIs and an admin UI over an existing SQL database",
+  "cardRequired": null,
+  "catchText": "Core is limited to 3 user seats, 25 Collections and 5 Flows, and SSO is not available on Core at all. Directus Cloud adds $89/mo billed yearly, or $99 monthly, on Core and Team.",
+  "category": "Developer Tools",
+  "commLabel": "Grant gives qualifying small organisations fully permissive access at no software cost; larger organisations need a paid plan",
+  "commStatus": "yes-caveat",
+  "freeCons": [
+   "Free grant is limited to under $5M revenue and under 50 employees",
+   "Cloud hosting for grant users still costs $99 a month"
+  ],
+  "freeDetail": "The Open Innovation Grant gives organisations under $5M in annual revenue and fewer than 50 employees full access at no cost, free to self-host, with cloud hosting at $99/mo, per the official pricing page. Paid plans include a 14-day free trial.",
+  "freePros": [
+   "Qualifying small organisations get full access free when self-hosted",
+   "Connect any SQL database and get REST and GraphQL APIs automatically"
+  ],
+  "freeShort": "Free Open Innovation Grant for organisations under $5M revenue and under 50 employees, self-hosted",
+  "hasFree": true,
+  "lastChecked": "2026-12-29",
+  "logoUrl": null,
+  "name": "Directus",
+  "officialUrl": "https://directus.com/pricing",
+  "paidCons": [
+   "Core caps at 3 seats and has no SSO, even as an add-on",
+   "Extra seats are $50/seat/mo and extra Collections $100 per 25-pack"
+  ],
+  "paidLabel": "Core $89/mo billed yearly, or $99/mo monthly; Team $588/mo billed yearly, or $698/mo monthly; Enterprise custom",
+  "paidNum": 89,
+  "paidPros": [
+   "Core and Team prices are published, with yearly and monthly options",
+   "Team adds SSO seats, more Collections and basic support"
+  ],
+  "slug": "directus",
+  "tagline": "Backend and headless CMS that sits on your SQL database with instant APIs, a no-code Studio and an MCP server.",
+  "updates": [],
+  "useCases": [
+   "Headless CMS for a website or app front end",
+   "Internal tools and back-office data management",
+   "Connecting AI tools to governed data via MCP"
+  ],
+  "vendor": "Directus",
+  "website": "https://directus.com"
+ },
+ {
+  "slug": "hevo",
+  "name": "Hevo",
+  "category": "Developer Tools",
+  "vendor": "Hevo Data",
+  "tagline": "No-code data pipeline platform for loading data into a warehouse.",
+  "freeShort": "Free plan with up to 1 million events a month",
+  "paidLabel": "Starter from $265/month billed annually ($299/month billed monthly); Professional from $750/month billed annually",
+  "paidNum": 265,
+  "commStatus": "na",
+  "commLabel": "Commercial use terms were not stated on the official pricing pages checked.",
+  "cardRequired": false,
+  "hasFree": true,
+  "catchText": "Free is limited to 1 million events a month and limited connectors. Usage above your plan quota is charged on demand. A 14-day free trial needs no credit card.",
+  "bestFor": "Data teams moving SaaS and database data into a warehouse without code.",
+  "officialUrl": "https://hevodata.com/pricing/pipeline/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "The Free plan covers up to 1 million events a month for limited connectors. Hevo also offers a 14-day free trial with no credit card required.",
+  "freePros": [
+   "Free plan with 1 million events a month",
+   "14-day trial with no credit card required"
+  ],
+  "freeCons": [
+   "Limited connectors on the free plan",
+   "Event quota is fixed at 1 million a month"
+  ],
+  "paidPros": [
+   "Starter includes dbt integration and 24x7 support",
+   "Professional adds unlimited users and pipeline APIs"
+  ],
+  "paidCons": [
+   "Starter starts at $265/month billed annually",
+   "Overage events are charged on top of the plan"
+  ],
+  "useCases": [
+   "Warehouse loading",
+   "SaaS data replication",
+   "Database change data capture"
+  ],
+  "alternatives": [
+   {
+    "slug": "fivetran",
+    "name": "Fivetran",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "airbyte",
+    "name": "Airbyte",
+    "category": "Developer Tools"
+   },
+   {
+    "slug": "segment",
+    "name": "Segment",
+    "category": "Developer Tools"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://hevodata.com/",
+  "logoUrl": null
+ },
+ {
+  "slug": "lightspeed",
+  "name": "Lightspeed",
+  "category": "Productivity",
+  "vendor": "Lightspeed Commerce",
+  "tagline": "Retail point of sale with inventory, payments and eCommerce",
+  "freeShort": "No free plan stated; free trial offered, length not stated on pages checked",
+  "paidLabel": "Lightspeed Retail starts at $89 USD/mo including POS, inventory, payments and eCom as stated",
+  "paidNum": 89,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Plan, outlet and register count change the price; Lightspeed Payments card-present rate is 2.6% + 10c as stated",
+  "bestFor": "Retailers wanting POS, inventory and online selling in one system",
+  "officialUrl": "https://www.lightspeedhq.com/pos/retail/sporting-goods-point-of-sale/",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "No permanent free plan was stated on official pages checked. Lightspeed offers a free trial, with no trial length stated on the pages checked.",
+  "freePros": [
+   "Free trial offered",
+   "Starting price published in USD"
+  ],
+  "freeCons": [
+   "No permanent free plan stated",
+   "Trial length not stated on pages checked"
+  ],
+  "paidPros": [
+   "Starting price includes POS, inventory, payments and eCom as stated",
+   "Plans scale by outlet and register"
+  ],
+  "paidCons": [
+   "Processing fees apply",
+   "Higher plans and extra registers cost more"
+  ],
+  "useCases": [
+   "Retail point of sale",
+   "Shop inventory management",
+   "In-store and online selling"
+  ],
+  "alternatives": [
+   {
+    "slug": "square",
+    "name": "Square",
+    "category": "Productivity"
+   },
+   {
+    "slug": "square-appointments",
+    "name": "Square Appointments",
+    "category": "Productivity"
+   },
+   {
+    "slug": "shopify",
+    "name": "Shopify",
+    "category": "Image & Design"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.lightspeedhq.com",
+  "logoUrl": null
+ },
+ {
+  "slug": "waking-up",
+  "name": "Waking Up",
+  "category": "Productivity",
+  "vendor": "Waking Up, LLC",
+  "tagline": "Meditation app with guided meditations, lessons and conversations, led by Sam Harris and other teachers.",
+  "freeShort": "Free trial stated on official pages, length varies by offer; free membership on request if cost is a barrier",
+  "paidLabel": "Annual $129.99/yr, shown as $10.83/mo, or Monthly $19.99/mo; recurring billing",
+  "paidNum": 10.83,
+  "commStatus": "na",
+  "commLabel": "Not stated on official pages checked",
+  "cardRequired": null,
+  "hasFree": false,
+  "catchText": "Subscriptions are billed as one payment with recurring billing. Official offer pages show different trial lengths and discounted annual prices, so the checkout figure is the one that counts.",
+  "bestFor": "People wanting meditation practice with lessons on the mind and consciousness",
+  "officialUrl": "https://www.wakingup.com/checkout",
+  "lastChecked": "2026-12-29",
+  "freeDetail": "Official pages state free trials, with length varying by offer, and a free membership on request for anyone who cannot afford it. No standard permanent free plan was stated.",
+  "freePros": [
+   "Free membership is offered if cost is a barrier",
+   "Trial gives full access before paying"
+  ],
+  "freeCons": [
+   "No standard permanent free plan stated",
+   "Trial length varies by offer page"
+  ],
+  "paidPros": [
+   "Annual plan is cheaper per month than monthly",
+   "Membership includes the full library stated on official pages"
+  ],
+  "paidCons": [
+   "Monthly plan costs $19.99/mo",
+   "Annual plan is billed upfront and auto-renews"
+  ],
+  "useCases": [
+   "Daily guided meditation",
+   "Lessons on mindfulness and consciousness",
+   "Conversations with teachers and thinkers"
+  ],
+  "alternatives": [
+   {
+    "slug": "calm",
+    "name": "Calm",
+    "category": "Productivity"
+   },
+   {
+    "slug": "headspace",
+    "name": "Headspace",
+    "category": "Productivity"
+   },
+   {
+    "slug": "medito",
+    "name": "Medito",
+    "category": "Productivity"
+   }
+  ],
+  "updates": [],
+  "addedAt": "2026-12-29",
+  "website": "https://www.wakingup.com/",
   "logoUrl": null
  }
 ]
