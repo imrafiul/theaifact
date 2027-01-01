@@ -8,6 +8,13 @@ export const dynamic = "force-static";
 export default function robots() {
   return {
     rules: [{ userAgent: "*", allow: "/" }],
-    sitemap: `${siteUrl}/sitemap.xml`,
+    sitemap: [
+      `${siteUrl}/sitemap.xml`,
+      `${siteUrl}/sitemap/reviews.xml`,
+      `${siteUrl}/sitemap/alternatives.xml`,
+      `${siteUrl}/sitemap/compare.xml`,
+      `${siteUrl}/sitemap/articles.xml`,
+      `${siteUrl}/sitemap/sections.xml`,
+    ],
   };
 }

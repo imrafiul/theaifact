@@ -4,6 +4,7 @@ import { attractiveTitle, toolFaqs, quickAnswer } from "../../lib/derived";
 import { LogoTile } from "../../components/ToolCard";
 import ShareButtons from "../../components/ShareButtons";
 import { reviewDecision } from "../../lib/product";
+import { categoryContext, relatedTools, money, cardLabel } from "../../lib/indexing";
 
 export function generateStaticParams() {
   return tools.map((t) => ({ reviewSlug: `${t.slug}-review` }));
@@ -62,17 +63,9 @@ export default function ToolReview({ params }) {
         </div>
       </div>
 
-      <div className="snippet">
-        <strong>theaifact.com/{tool.slug}-review/</strong>
-        <br />
-        {tool.name} Review: {title} | The AI Fact
-        <br />
-        {quickAnswer(tool)}
-      </div>
-
       <div className="quick-answer">
         <h2>Quick answer</h2>
-        <p>{quickAnswer(tool)}</p>
+        <p>{quickAnswer(tool)} Card required for free: {cardLabel(tool)}.</p>
       </div>
 
       <h2>{title}</h2>
@@ -86,12 +79,9 @@ export default function ToolReview({ params }) {
         <>
           <h2>Should you pay for {tool.name}?</h2>
           <ul>
-            <li><strong>Who should use it:</strong> {d.whoShouldUse}</li>
-            <li><strong>Who should avoid paying:</strong> {d.whoShouldAvoidPaying}</li>
-            <li><strong>Free versus paid:</strong> {d.freeVsPaid}</li>
-            <li><strong>Limits and hidden costs:</strong> {d.limitsAndCatch}</li>
-            <li><strong>Card required for free:</strong> {d.cardRequired}</li>
-            <li><strong>Commercial use on free:</strong> {d.commercialUse}</li>
+            <li><strong>Pay when:</strong> {d.payWhen}</li>
+            <li><strong>Stay free if:</strong> {d.stayFreeIf}</li>
+            <li><strong>Avoid paying if:</strong> {d.avoidPayingIf}</li>
           </ul>
           <p>
             Evidence: <a href={d.pricingUrl} rel="noopener noreferrer">official pricing page</a>,
@@ -204,6 +194,47 @@ export default function ToolReview({ params }) {
           </p>
         </>
       )}
+
+      {(() => { const c = categoryContext(tool, tools); return (
+        <>
+          <h2>How {tool.name} compares in {c.category}</h2>
+          <p>
+            We track {c.total} tools in {c.category}. {c.withFree} of them
+            have a free plan and {c.commercialBanned} ban commercial use on
+            free. The median first paid price in this category is{" "}
+            {money(c.medianPaid)} a month, across {c.pricedCount} tools that
+            publish a first paid price above zero.
+            {c.rank !== null
+              ? ` ${tool.name} ranks ${c.rank} of ${c.pricedCount} by first paid price, with ${c.cheaperCount} cheaper option${c.cheaperCount === 1 ? "" : "s"} in the category.`
+              : ` ${tool.name} does not publish a simple first paid price above zero, so it is not ranked by price here.`}
+          </p>
+          <p className="muted">
+            Method: computed from the verified catalog facts on this site.
+            First paid price is the entry paid tier recorded for each tool.
+            Transaction-only and custom-pricing tools are excluded from the
+            ranking and the median.
+          </p>
+        </>
+      ); })()}
+
+      {(() => { const related = relatedTools(tool, tools); return related.length > 0 && (
+        <>
+          <h2>Related tools in {tool.category}</h2>
+          <ul>
+            {related.map((t) => (
+              <li key={t.slug}>
+                <a href={`/${t.slug}-review/`}>{t.name} review</a>:{" "}
+                {t.hasFree ? `Free: ${t.freeShort}` : "No free plan"}. First
+                paid: {t.paidLabel}.
+              </li>
+            ))}
+          </ul>
+          <p>
+            See the full <a href={categoryPath(tool.category)}>{tool.category} list</a>{" "}
+            or compare <a href={`/alternatives/${tool.slug}/`}>alternatives to {tool.name}</a>.
+          </p>
+        </>
+      ); })()}
 
       <section className="faq">
         <h2>FAQs</h2>

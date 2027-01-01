@@ -1142,7 +1142,7 @@ describe("markSubmissionPublished", () => {
     assert.equal(res.status, "published");
     assert.equal(res.published_slug, "chatgpt");
     assert.equal(res.published_at, todayString());
-    assert.match(res.published_evidence, /theaifact\.com\/sitemap\.xml/);
+    assert.match(res.published_evidence, /theaifact\.com\/sitemap\/reviews\.xml/);
     assert.match(res.published_evidence, /chatgpt-review/);
     assert.match(res.published_evidence, new RegExp(todayString()));
     const update = db.calls.find((c) => c.mode === "update" && c.table === "submissions");
@@ -1207,7 +1207,7 @@ describe("checkPublishedInLiveCatalog and live catalog states", () => {
 </urlset>`;
 
   test("the live catalog URL is the deployed sitemap", () => {
-    assert.equal(LIVE_CATALOG_URL, "https://theaifact.com/sitemap.xml");
+    assert.equal(LIVE_CATALOG_URL, "https://www.theaifact.com/sitemap/reviews.xml");
     assert.equal(liveReviewUrl("chatgpt"), "https://theaifact.com/chatgpt-review/");
   });
 
@@ -1227,7 +1227,7 @@ describe("checkPublishedInLiveCatalog and live catalog states", () => {
     });
     assert.equal(res.status, "published");
     assert.equal(res.slug, "chatgpt");
-    assert.match(res.evidence, /theaifact\.com\/sitemap\.xml/);
+    assert.match(res.evidence, /theaifact\.com\/sitemap\/reviews\.xml/);
     assert.match(res.evidence, /chatgpt-review/);
     assert.match(res.evidence, new RegExp(todayString()));
     assert.equal(res.matchedUrl, "https://theaifact.com/chatgpt-review/");
