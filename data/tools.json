@@ -105844,7 +105844,7 @@
       {
         "slug": "discord",
         "name": "Discord",
-        "category": "Productivity"
+        "category": "Chat & Writing"
       },
       {
         "slug": "circle",
@@ -106210,7 +106210,7 @@
       {
         "slug": "shopify",
         "name": "Shopify",
-        "category": "Marketing & SEO"
+        "category": "Image & Design"
       },
       {
         "slug": "woocommerce",
@@ -106332,7 +106332,7 @@
       {
         "slug": "gumroad",
         "name": "Gumroad",
-        "category": "Marketing & SEO"
+        "category": "Productivity"
       },
       {
         "slug": "payhip",
@@ -106581,7 +106581,7 @@
       {
         "slug": "help-scout",
         "name": "Help Scout",
-        "category": "Productivity"
+        "category": "Automation & Agents"
       },
       {
         "slug": "gorgias",
@@ -106642,7 +106642,7 @@
       {
         "slug": "help-scout",
         "name": "Help Scout",
-        "category": "Productivity"
+        "category": "Automation & Agents"
       },
       {
         "slug": "gorgias",
@@ -106703,7 +106703,7 @@
       {
         "slug": "help-scout",
         "name": "Help Scout",
-        "category": "Productivity"
+        "category": "Automation & Agents"
       },
       {
         "slug": "gorgias",
@@ -106759,17 +106759,17 @@
       {
         "slug": "aircall",
         "name": "Aircall",
-        "category": "Productivity"
+        "category": "Meetings & Transcription"
       },
       {
         "slug": "dialpad",
         "name": "Dialpad",
-        "category": "Productivity"
+        "category": "Meetings & Transcription"
       },
       {
         "slug": "ringcentral",
         "name": "RingCentral",
-        "category": "Productivity"
+        "category": "Meetings & Transcription"
       }
     ],
     "updates": [],
@@ -106947,7 +106947,7 @@
       {
         "slug": "obsidian",
         "name": "Obsidian",
-        "category": "Chat & Writing"
+        "category": "Productivity"
       },
       {
         "slug": "ulysses",
@@ -107003,7 +107003,7 @@
       {
         "slug": "fathom",
         "name": "Fathom",
-        "category": "Marketing & SEO"
+        "category": "Meetings & Transcription"
       },
       {
         "slug": "microsoft-clarity",
@@ -107064,7 +107064,7 @@
       {
         "slug": "obsidian",
         "name": "Obsidian",
-        "category": "Chat & Writing"
+        "category": "Productivity"
       },
       {
         "slug": "scrivener",
@@ -107135,7 +107135,7 @@
       {
         "slug": "logrocket",
         "name": "LogRocket",
-        "category": "Marketing & SEO"
+        "category": "Developer Tools"
       }
     ],
     "updates": [],
@@ -107369,17 +107369,17 @@
       {
         "slug": "jira",
         "name": "Jira",
-        "category": "Developer Tools"
+        "category": "Productivity"
       },
       {
         "slug": "linear",
         "name": "Linear",
-        "category": "Developer Tools"
+        "category": "Productivity"
       },
       {
         "slug": "clickup",
         "name": "ClickUp AI",
-        "category": "Developer Tools"
+        "category": "Productivity"
       }
     ],
     "updates": [],
@@ -107796,17 +107796,17 @@
       {
         "slug": "hubspot",
         "name": "HubSpot",
-        "category": "Research"
+        "category": "Marketing & SEO"
       },
       {
         "slug": "salesforce",
         "name": "Salesforce",
-        "category": "Research"
+        "category": "Productivity"
       },
       {
         "slug": "zoho-crm",
         "name": "Zoho CRM",
-        "category": "Research"
+        "category": "Productivity"
       }
     ],
     "updates": [],
@@ -107857,17 +107857,17 @@
       {
         "slug": "hubspot",
         "name": "HubSpot",
-        "category": "Research"
+        "category": "Marketing & SEO"
       },
       {
         "slug": "salesforce",
         "name": "Salesforce",
-        "category": "Research"
+        "category": "Productivity"
       },
       {
         "slug": "pipedrive",
         "name": "Pipedrive",
-        "category": "Research"
+        "category": "Marketing & SEO"
       }
     ],
     "updates": [],
@@ -108289,12 +108289,12 @@
       {
         "slug": "donorbox",
         "name": "Donorbox",
-        "category": "Productivity"
+        "category": "Marketing & SEO"
       },
       {
         "slug": "givebutter",
         "name": "Givebutter",
-        "category": "Productivity"
+        "category": "Marketing & SEO"
       }
     ],
     "updates": [],
@@ -108350,12 +108350,12 @@
       {
         "slug": "donorbox",
         "name": "Donorbox",
-        "category": "Productivity"
+        "category": "Marketing & SEO"
       },
       {
         "slug": "givebutter",
         "name": "Givebutter",
-        "category": "Productivity"
+        "category": "Marketing & SEO"
       }
     ],
     "updates": [],
@@ -108411,12 +108411,12 @@
       {
         "slug": "donorbox",
         "name": "Donorbox",
-        "category": "Productivity"
+        "category": "Marketing & SEO"
       },
       {
         "slug": "givebutter",
         "name": "Givebutter",
-        "category": "Productivity"
+        "category": "Marketing & SEO"
       }
     ],
     "updates": [],
@@ -108467,12 +108467,12 @@
       {
         "slug": "donorbox",
         "name": "Donorbox",
-        "category": "Productivity"
+        "category": "Marketing & SEO"
       },
       {
         "slug": "givebutter",
         "name": "Givebutter",
-        "category": "Productivity"
+        "category": "Marketing & SEO"
       },
       {
         "slug": "bloomerang",
@@ -108528,12 +108528,12 @@
       {
         "slug": "donorbox",
         "name": "Donorbox",
-        "category": "Productivity"
+        "category": "Marketing & SEO"
       },
       {
         "slug": "givebutter",
         "name": "Givebutter",
-        "category": "Productivity"
+        "category": "Marketing & SEO"
       },
       {
         "slug": "bloomerang",
@@ -108589,12 +108589,12 @@
       {
         "slug": "donorbox",
         "name": "Donorbox",
-        "category": "Productivity"
+        "category": "Marketing & SEO"
       },
       {
         "slug": "givebutter",
         "name": "Givebutter",
-        "category": "Productivity"
+        "category": "Marketing & SEO"
       },
       {
         "slug": "bloomerang",
