@@ -105739,5 +105739,3055 @@
       }
     ],
     "website": "https://www.bizzabo.com/"
+  },
+  {
+    "slug": "mendeley",
+    "name": "Mendeley",
+    "category": "Research",
+    "vendor": "Elsevier",
+    "tagline": "Free reference manager for organising, reading and citing research",
+    "freeShort": "Free reference manager",
+    "paidLabel": "No paid plan figure stated on the official pricing page checked",
+    "paidNum": 0,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": true,
+    "catchText": "No paid plan figure was shown on the official page checked, so paid pricing is unknown beyond the free tool",
+    "bestFor": "Researchers who need a free reference library and citation workflow",
+    "officialUrl": "https://www.mendeley.com/the-future-of-mendeley?dgcid=md%3Amrm_download_social_media",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Mendeley Reference Manager is described on the official page as a free reference management tool, with duplicate removal, PDF search, collections, tags and notebook notes.",
+    "freePros": [
+      "Free reference manager with collections and tags",
+      "PDF search, duplicate removal and Word citation add-in described by the vendor"
+    ],
+    "freeCons": [
+      "No paid plan figure was shown on the official page checked",
+      "Storage limits were not stated on the official page checked"
+    ],
+    "paidPros": [
+      "No paid upgrade figure was evidenced, so there is no paid tier to compare",
+      "The free tool already covers library, annotation and citation basics"
+    ],
+    "paidCons": [
+      "Paid pricing and storage limits are unknown from the page checked",
+      "Institutional editions may differ and were not priced on the page checked"
+    ],
+    "useCases": [
+      "Organise papers into collections",
+      "Annotate PDFs and keep notes",
+      "Insert citations and build bibliographies"
+    ],
+    "alternatives": [
+      {
+        "slug": "zotero",
+        "name": "Zotero",
+        "category": "Research"
+      },
+      {
+        "slug": "endnote",
+        "name": "EndNote",
+        "category": "Research"
+      },
+      {
+        "slug": "paperpile",
+        "name": "Paperpile",
+        "category": "Research"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.mendeley.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "geneva",
+    "name": "Geneva",
+    "category": "Productivity",
+    "vendor": "Geneva",
+    "tagline": "Free group communication app for clubs and communities",
+    "freeShort": "Free to use, vendor says always free",
+    "paidLabel": "No paid plan figure, 5 percent kept from earnings on Geneva",
+    "paidNum": 0,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": true,
+    "catchText": "Free to use with no ads stated, but the vendor keeps 5 percent when you earn money on Geneva and premium features were described as in the works",
+    "bestFor": "Groups, clubs and communities that want chat, posts, audio, video and events in one app",
+    "officialUrl": "https://www.geneva.com/blog/hey",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "The official page says Geneva will always be free to use, with no ads and no sale of data, and homes with chat, post, audio, video and broadcast rooms plus events.",
+    "freePros": [
+      "Free to use with no ads stated by the vendor",
+      "Chat, post, audio, video, broadcast rooms and events in one place"
+    ],
+    "freeCons": [
+      "The vendor keeps 5 percent of earnings made on Geneva",
+      "Premium features were described as in the works, with no price stated"
+    ],
+    "paidPros": [
+      "No paid subscription figure was evidenced",
+      "Entry fees for homes and rooms were described as a way groups can charge"
+    ],
+    "paidCons": [
+      "A 5 percent share applies when earning money on Geneva",
+      "Premium pricing is unknown from the page checked"
+    ],
+    "useCases": [
+      "Run a club or community home",
+      "Host group events and discussions",
+      "Charge entry fees for a home or room when available"
+    ],
+    "alternatives": [
+      {
+        "slug": "discord",
+        "name": "Discord",
+        "category": "Productivity"
+      },
+      {
+        "slug": "circle",
+        "name": "Circle",
+        "category": "Productivity"
+      },
+      {
+        "slug": "heartbeat",
+        "name": "Heartbeat",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.geneva.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "charliehr",
+    "name": "CharlieHR",
+    "category": "Productivity",
+    "vendor": "CharlieHR",
+    "tagline": "HR software for small businesses, priced by headcount bracket",
+    "freeShort": "7 day free trial, no credit card required",
+    "paidLabel": "From £21 per month for 1 to 4 team members, excluding UK VAT",
+    "paidNum": 21,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": false,
+    "catchText": "Prices exclude UK VAT at plus 20 percent, and Charlie Grow and Charlie Recruit are not automatically included in the trial",
+    "bestFor": "UK small businesses that want core HR priced by headcount bracket",
+    "officialUrl": "https://www.charliehr.com/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No permanent free plan was shown. A 7 day free trial is offered with no credit card required, and Grow and Recruit add-ons are not automatically included in the trial.",
+    "freePros": [
+      "7 day trial with no credit card required",
+      "Core HR features are included in every Charlie plan"
+    ],
+    "freeCons": [
+      "Trial lasts only 7 days",
+      "Grow and Recruit are not automatically included in the trial"
+    ],
+    "paidPros": [
+      "Headcount bracket pricing is published in full on the pricing page",
+      "Every plan includes onboarding, time off, engagement, perks, records and reviews"
+    ],
+    "paidCons": [
+      "Prices exclude UK VAT",
+      "Add-ons such as Recruit from £55 per month cost extra"
+    ],
+    "useCases": [
+      "Manage employee records and onboarding",
+      "Track time off and performance reviews",
+      "Run engagement surveys and perks"
+    ],
+    "alternatives": [
+      {
+        "slug": "bamboohr",
+        "name": "BambooHR",
+        "category": "Productivity"
+      },
+      {
+        "slug": "factorial",
+        "name": "Factorial",
+        "category": "Productivity"
+      },
+      {
+        "slug": "lattice",
+        "name": "Lattice",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.charliehr.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "breathe",
+    "name": "Breathe",
+    "category": "Productivity",
+    "vendor": "Breathe",
+    "tagline": "UK HR software priced per organisation, not per person",
+    "freeShort": "14 day free trial, no card needed",
+    "paidLabel": "From £24 per month per organisation, excluding VAT",
+    "paidNum": 24,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": false,
+    "catchText": "Prices exclude VAT, plans cover up to 200 people, and modules such as rotas require a Core HR subscription",
+    "bestFor": "UK small and medium businesses that want HR priced by business size band",
+    "officialUrl": "https://www.breathehr.com/ppc/google/staff-management-software",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No permanent free plan was shown. A 14 day free trial with no card needed is offered, with every feature and add-on ready to go during the trial.",
+    "freePros": [
+      "14 day trial with no card needed",
+      "Trial includes every feature and add-on"
+    ],
+    "freeCons": [
+      "Trial lasts only 14 days",
+      "A card is asked for if you want to keep it after the trial"
+    ],
+    "paidPros": [
+      "Priced per organisation by size band, not per person",
+      "Core HR covers records, documents, reviews, holiday and onboarding"
+    ],
+    "paidCons": [
+      "Prices exclude VAT",
+      "Add modules from £11 per month and require Core HR"
+    ],
+    "useCases": [
+      "Manage holiday and absence",
+      "Keep employee records and documents",
+      "Add rotas and time tracking as a module"
+    ],
+    "alternatives": [
+      {
+        "slug": "bamboohr",
+        "name": "BambooHR",
+        "category": "Productivity"
+      },
+      {
+        "slug": "factorial",
+        "name": "Factorial",
+        "category": "Productivity"
+      },
+      {
+        "slug": "lattice",
+        "name": "Lattice",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.breathehr.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "employment-hero",
+    "name": "Employment Hero",
+    "category": "Productivity",
+    "vendor": "Employment Hero",
+    "tagline": "All-in-one HR, payroll and hiring platform for up to 2,000 employees",
+    "freeShort": "No free plan or trial stated on the pricing page checked",
+    "paidLabel": "Lite $21 per employee per month, conditions apply, minimum 10 users",
+    "paidNum": 21,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Minimum 10 users applies, billing uses the higher of agreed users or billable users, and conditions apply to the published figures",
+    "bestFor": "Businesses with at least 10 users that want HR, payroll and hiring in one platform",
+    "officialUrl": "https://employmenthero.com/pricing-list/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No free plan or free trial was stated on the official pricing page checked. Candidate matching, viewing and contacting is stated as free of charge, with a placement fee on a successful hire.",
+    "freePros": [
+      "Candidate matching and contacting stated as free of charge",
+      "Published per employee figures for Lite, Plus and Unlimited"
+    ],
+    "freeCons": [
+      "No free plan or trial was stated on the page checked",
+      "Minimum 10 users applies"
+    ],
+    "paidPros": [
+      "Lite includes ATS, rostering, time off, onboarding, offboarding and payroll",
+      "Plus adds performance, expenses, LMS, custom reporting and SSO"
+    ],
+    "paidCons": [
+      "Conditions apply and add-on upgrades cost extra",
+      "Billing is based on the higher of agreed or billable users"
+    ],
+    "useCases": [
+      "Run HR and payroll together",
+      "Hire with an applicant tracking system",
+      "Manage rosters and time off"
+    ],
+    "alternatives": [
+      {
+        "slug": "bamboohr",
+        "name": "BambooHR",
+        "category": "Productivity"
+      },
+      {
+        "slug": "factorial",
+        "name": "Factorial",
+        "category": "Productivity"
+      },
+      {
+        "slug": "lattice",
+        "name": "Lattice",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://employmenthero.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "gem",
+    "name": "Gem",
+    "category": "Productivity",
+    "vendor": "Gem",
+    "tagline": "AI-first all-in-one recruiting platform for recruiting firms",
+    "freeShort": "No free plan or trial stated on the pricing page checked",
+    "paidLabel": "Essentials $99 per user per month billed yearly for recruiting firms",
+    "paidNum": 99,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Published figures are for recruiting firms, Essentials is capped at up to 3 users per account, and monthly billing figures were not shown in the page text checked",
+    "bestFor": "Recruiting firms that want ATS, CRM, sourcing, scheduling and analytics together",
+    "officialUrl": "https://www-static.gem.com/staffing/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No free plan or free trial was stated on the official recruiting firms pricing page checked.",
+    "freePros": [
+      "All-in-one ATS, CRM, sourcing, scheduling and analytics in Essentials",
+      "150 email-finding credits per user monthly in Essentials"
+    ],
+    "freeCons": [
+      "No free plan or trial was stated on the page checked",
+      "Essentials is capped at up to 3 users per account"
+    ],
+    "paidPros": [
+      "Professional raises email-finding credits to 750 per user monthly",
+      "Enterprise adds AI suite, API access, SAML SSO and SOC 2 reporting"
+    ],
+    "paidCons": [
+      "Essentials and Professional figures are billed yearly",
+      "Enterprise pricing is Custom with no figure stated"
+    ],
+    "useCases": [
+      "Source candidates across social platforms",
+      "Run multi-step outreach sequences",
+      "Manage client pipelines and share projects"
+    ],
+    "alternatives": [
+      {
+        "slug": "ashby",
+        "name": "Ashby",
+        "category": "Productivity"
+      },
+      {
+        "slug": "workable",
+        "name": "Workable",
+        "category": "Productivity"
+      },
+      {
+        "slug": "jazzhr",
+        "name": "JazzHR",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.gem.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "novo",
+    "name": "Novo",
+    "category": "Productivity",
+    "vendor": "Novo Platform Inc.",
+    "tagline": "Free US business checking with invoicing and bookkeeping included",
+    "freeShort": "$0 monthly fee, no minimum balance, no paid plans",
+    "paidLabel": "No paid plans, $0 monthly fee",
+    "paidNum": 0,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": true,
+    "catchText": "Novo is a fintech, not a bank, approval depends on eligibility, and extras such as Express ACH, outgoing wires and Novo Payroll can carry fees",
+    "bestFor": "US independent businesses that want business checking with no monthly fee",
+    "officialUrl": "https://www.novo.co/lp2/no-fee-business-checking",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Novo Business Checking has a $0 monthly fee, no minimum balance, $0 standard ACH, $0 incoming wires, and invoicing and bookkeeping included. The page states one account and no paid plans.",
+    "freePros": [
+      "$0 monthly fee and no minimum balance",
+      "Unlimited invoices and bookkeeping included"
+    ],
+    "freeCons": [
+      "Approval depends on eligibility",
+      "Extras such as Express ACH and outgoing wires can have fees"
+    ],
+    "paidPros": [
+      "No paid plan is needed for the core account",
+      "ATM fees refunded up to $7 per month"
+    ],
+    "paidCons": [
+      "Novo Payroll is priced separately at $24 per month plus $5 per person paid",
+      "Checking does not earn interest according to the official page"
+    ],
+    "useCases": [
+      "Receive ACH and wire payments",
+      "Send invoices and track bookkeeping",
+      "Pay vendors from one account"
+    ],
+    "alternatives": [
+      {
+        "slug": "quickbooks",
+        "name": "QuickBooks",
+        "category": "Productivity"
+      },
+      {
+        "slug": "xero",
+        "name": "Xero",
+        "category": "Productivity"
+      },
+      {
+        "slug": "freshbooks",
+        "name": "FreshBooks",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.novo.co",
+    "logoUrl": null
+  },
+  {
+    "slug": "prestashop",
+    "name": "PrestaShop",
+    "category": "Marketing & SEO",
+    "vendor": "PrestaShop",
+    "tagline": "Ecommerce platform with a free self-hosted download and a paid hosted offer",
+    "freeShort": "Free Classic download, self-hosted",
+    "paidLabel": "Hosted from EUR 24 excl. VAT/month on annual payment, EUR 29/month with no commitment",
+    "paidNum": 24,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": true,
+    "catchText": "Classic hosting, domain and associated costs are not included, Hosted prices exclude VAT",
+    "bestFor": "Merchants who want a customizable store or a hosted launch",
+    "officialUrl": "https://prestashop.com/prestashop-offers/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Classic is a free download to self-host, with hosting and domain costs not included. Hosted has a free 14-day trial.",
+    "freePros": [
+      "Free Classic software download",
+      "Unlimited products in the catalog"
+    ],
+    "freeCons": [
+      "Hosting and domain cost extra on Classic",
+      "Technical knowledge is needed to install and customize"
+    ],
+    "paidPros": [
+      "Hosted includes 50 GB hosting, installation and support",
+      "Automatic VAT calculation and GDPR tools on Hosted"
+    ],
+    "paidCons": [
+      "Hosted price excludes VAT",
+      "Annual payment is needed for the EUR 24 rate"
+    ],
+    "useCases": [
+      "Launching an online store",
+      "Customizing a self-hosted store",
+      "Selling across countries and currencies"
+    ],
+    "alternatives": [
+      {
+        "slug": "shopify",
+        "name": "Shopify",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "woocommerce",
+        "name": "WooCommerce",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "bigcommerce",
+        "name": "BigCommerce",
+        "category": "Marketing & SEO"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://prestashop.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "vellum",
+    "name": "Vellum",
+    "category": "Automation & Agents",
+    "vendor": "Vellum",
+    "tagline": "Personal AI assistant with a free Base plan and paid Pro packages",
+    "freeShort": "Free Base plan, forever, pay-as-you-go credits",
+    "paidLabel": "Pro Mighty USD 30/month, Super USD 100/month, Ultra USD 200/month",
+    "paidNum": 30,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": true,
+    "catchText": "Paid work uses included usage first, then prepaid credits, taxes may be added",
+    "bestFor": "Users who want a hosted personal assistant with managed model credentials",
+    "officialUrl": "https://www.vellum.ai/docs/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Base is free forever with a small machine, 6 GiB storage and pay-as-you-go credits with no monthly minimum.",
+    "freePros": [
+      "Free forever Base plan",
+      "Managed LLM credentials included"
+    ],
+    "freeCons": [
+      "Small machine and 6 GiB storage only",
+      "Credits are paid on top of included usage"
+    ],
+    "paidPros": [
+      "Larger machines and storage on Super and Ultra",
+      "Monthly usage bundle included in Pro packages"
+    ],
+    "paidCons": [
+      "Mighty does not include the platform fee, email or subdomain",
+      "Included usage expires each billing cycle"
+    ],
+    "useCases": [
+      "Running a personal AI assistant",
+      "Web search and image generation through credits",
+      "Storing notes and conversation history"
+    ],
+    "alternatives": [
+      {
+        "slug": "lindy",
+        "name": "Lindy",
+        "category": "Automation & Agents"
+      },
+      {
+        "slug": "dust",
+        "name": "Dust",
+        "category": "Automation & Agents"
+      },
+      {
+        "slug": "manus",
+        "name": "Manus",
+        "category": "Automation & Agents"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.vellum.ai",
+    "logoUrl": null
+  },
+  {
+    "slug": "sendowl",
+    "name": "SendOwl",
+    "category": "Marketing & SEO",
+    "vendor": "SendOwl",
+    "tagline": "Checkout and delivery for digital products, priced by sales volume",
+    "freeShort": "No free plan stated on the official pages checked",
+    "paidLabel": "Launch USD 39/month, Grow USD 87/month, Scale USD 159/month",
+    "paidNum": 39,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Plans are capped by trailing 12-month orders and sales, exceeding limits upgrades the plan",
+    "bestFor": "Creators selling digital downloads and license keys",
+    "officialUrl": "https://www.sendowl.com/blog/tips-and-advice/sendowl-vs-payhip",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No free plan was stated. Launch covers up to 5,000 orders and USD 10,000 sales per year.",
+    "freePros": [
+      "All features included on every plan",
+      "Unlimited products and storage"
+    ],
+    "freeCons": [
+      "No permanent free plan stated",
+      "Launch caps sales at USD 10,000 per year"
+    ],
+    "paidPros": [
+      "0% transaction fee on paid plans per official comparison",
+      "Higher plans raise order and sales caps"
+    ],
+    "paidCons": [
+      "Automatic upgrade when volume limits are exceeded",
+      "Bandwidth allowance is capped per month"
+    ],
+    "useCases": [
+      "Selling ebooks and downloads",
+      "Delivering software license keys",
+      "Selling digital products from an existing site"
+    ],
+    "alternatives": [
+      {
+        "slug": "gumroad",
+        "name": "Gumroad",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "payhip",
+        "name": "Payhip",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "lemon-squeezy",
+        "name": "Lemon Squeezy",
+        "category": "Marketing & SEO"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.sendowl.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "thrivecart",
+    "name": "ThriveCart",
+    "category": "Marketing & SEO",
+    "vendor": "ThriveCart",
+    "tagline": "Checkout, funnels, courses and communities for creators",
+    "freeShort": "No free plan stated for new subscriptions, Academy courses included on some plans",
+    "paidLabel": "Standard USD 47/month or USD 444/year, Pro+ USD 87/month or USD 804/year, Standard lifetime USD 495 one-time",
+    "paidNum": 47,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Some features such as video hosting and AI require an ongoing subscription, even on lifetime",
+    "bestFor": "Creators who want checkout upsells plus courses and communities",
+    "officialUrl": "https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No free plan was stated for new subscriptions. Standard includes Academy Starter, Pro+ includes Academy Growth.",
+    "freePros": [
+      "Unlimited products and funnels on Standard",
+      "Academy Starter bundled with new Standard subscriptions"
+    ],
+    "freeCons": [
+      "Affiliate Center is not on Standard",
+      "Video hosting and AI need a subscription"
+    ],
+    "paidPros": [
+      "Pro+ adds multiple bumps, affiliates and dunning",
+      "Annual billing lowers the monthly equivalent"
+    ],
+    "paidCons": [
+      "Sales tax automation carries a fee on some plans",
+      "Lifetime does not include all subscription features"
+    ],
+    "useCases": [
+      "Selling courses and memberships",
+      "Checkout with order bumps and upsells",
+      "Affiliate and joint venture sales on Pro+"
+    ],
+    "alternatives": [
+      {
+        "slug": "kajabi",
+        "name": "Kajabi",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "clickfunnels",
+        "name": "ClickFunnels",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "podia",
+        "name": "Podia",
+        "category": "Marketing & SEO"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://thrivecart.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "samcart",
+    "name": "SamCart",
+    "category": "Marketing & SEO",
+    "vendor": "SamCart",
+    "tagline": "Checkout platform for digital products, courses and memberships",
+    "freeShort": "3-day free trial, no permanent free plan stated",
+    "paidLabel": "Core USD 79/month billed monthly, Pro USD 199/month billed monthly, yearly saves 25%",
+    "paidNum": 79,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Order bumps, upsells and affiliates start on Pro, Core has 1 team seat",
+    "bestFor": "Sellers who want unlimited pages, products and checkouts",
+    "officialUrl": "https://www.samcart.com/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Core and Pro both start with a 3-day free trial. No permanent free plan was stated.",
+    "freePros": [
+      "3-day free trial on Core and Pro",
+      "Unlimited pages, products and checkouts"
+    ],
+    "freeCons": [
+      "Trial is only 3 days",
+      "Core has 1 team seat"
+    ],
+    "paidPros": [
+      "No added fees on SamPay",
+      "Pro adds bumps, upsells, testing and affiliates"
+    ],
+    "paidCons": [
+      "Conversion tools require the Pro plan",
+      "Dedicated live support is a paid add-on"
+    ],
+    "useCases": [
+      "Selling digital products",
+      "Course and membership checkout",
+      "Recovering abandoned carts"
+    ],
+    "alternatives": [
+      {
+        "slug": "kajabi",
+        "name": "Kajabi",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "clickfunnels",
+        "name": "ClickFunnels",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "podia",
+        "name": "Podia",
+        "category": "Marketing & SEO"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.samcart.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "kartra",
+    "name": "Kartra",
+    "category": "Marketing & SEO",
+    "vendor": "Kartra",
+    "tagline": "All-in-one funnels, email, courses and memberships for experts",
+    "freeShort": "Free trial stated on pricing comparison, no permanent free plan",
+    "paidLabel": "Essentials USD 59/month billed monthly or USD 52/month billed annually",
+    "paidNum": 59,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Essentials charges 5% transaction fees and allows 1 product, 500 contacts and 5 pages",
+    "bestFor": "Coaches and experts launching an online business",
+    "officialUrl": "https://kartra.com/plans-and-pricing/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "A free trial is referenced in the plan comparison. Essentials is the entry paid plan with 500 contacts.",
+    "freePros": [
+      "Core funnels, email and checkout in one tool",
+      "Kartra AI included with limited uses"
+    ],
+    "freeCons": [
+      "Essentials allows only 1 product and 5 pages",
+      "5% transaction fees on Essentials"
+    ],
+    "paidPros": [
+      "Starter removes transaction fees and unlimits products",
+      "Growth adds affiliates, automations and helpdesk"
+    ],
+    "paidCons": [
+      "Higher plans cost USD 119/month and up billed monthly",
+      "Contact limits rise by plan tier"
+    ],
+    "useCases": [
+      "Building sales funnels",
+      "Hosting courses and memberships",
+      "Email and SMS marketing"
+    ],
+    "alternatives": [
+      {
+        "slug": "kajabi",
+        "name": "Kajabi",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "clickfunnels",
+        "name": "ClickFunnels",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "podia",
+        "name": "Podia",
+        "category": "Marketing & SEO"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://kartra.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "kayako",
+    "name": "Kayako",
+    "category": "Productivity",
+    "vendor": "Kayako",
+    "tagline": "AI support agent and helpdesk priced per resolved ticket",
+    "freeShort": "No free plan or trial stated on the pricing page checked",
+    "paidLabel": "USD 1 per resolved ticket, no seat fees and no setup fees stated",
+    "paidNum": 0,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "You pay only when Kay fully resolves a ticket, escalations and partial resolutions are not charged, full platform terms are not priced on the page",
+    "bestFor": "Support teams that want outcome-based AI resolution",
+    "officialUrl": "https://kayako.com/pricing/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No free plan was stated. Kayako One includes unified inbox, ticketing, knowledge base, live chat, automation and reporting.",
+    "freePros": [
+      "No seat fees stated",
+      "No setup fees stated"
+    ],
+    "freeCons": [
+      "No free plan stated on the page",
+      "Cost scales with resolved ticket volume"
+    ],
+    "paidPros": [
+      "Pay only for fully resolved tickets",
+      "Kay can take actions such as refunds and account updates"
+    ],
+    "paidCons": [
+      "Full platform pricing is not listed on the page",
+      "Resolution definition excludes escalations and deflections"
+    ],
+    "useCases": [
+      "Resolving refunds and exchanges",
+      "Password resets and account updates",
+      "Support across chat, email and voice"
+    ],
+    "alternatives": [
+      {
+        "slug": "freshdesk",
+        "name": "Freshdesk",
+        "category": "Productivity"
+      },
+      {
+        "slug": "help-scout",
+        "name": "Help Scout",
+        "category": "Productivity"
+      },
+      {
+        "slug": "gorgias",
+        "name": "Gorgias",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://kayako.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "kustomer",
+    "name": "Kustomer",
+    "category": "Productivity",
+    "vendor": "Kustomer",
+    "tagline": "Customer service CRM with a unified customer timeline",
+    "freeShort": "No free plan or trial stated on the official pages checked",
+    "paidLabel": "Enterprise USD 89/user/month, Ultimate USD 139/user/month, minimum 8 seats paid annually",
+    "paidNum": 89,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Pricing per user is based on a minimum of 8 seats and is paid annually",
+    "bestFor": "High-volume consumer support teams",
+    "officialUrl": "https://www.kustomer.com/resources/blog/hubspot-service-hub-alternatives/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No free plan was stated. Enterprise and Ultimate are the seat plans in the official pages.",
+    "freePros": [
+      "Core CRM and omnichannel timeline on Enterprise",
+      "Workflow automation included"
+    ],
+    "freeCons": [
+      "8-seat minimum paid annually",
+      "No free plan stated"
+    ],
+    "paidPros": [
+      "Ultimate raises limits over Enterprise",
+      "AI for customers and reps is available"
+    ],
+    "paidCons": [
+      "AI usage is charged separately per official pages",
+      "Annual payment and seat minimum raise entry cost"
+    ],
+    "useCases": [
+      "Omnichannel customer support",
+      "Unified customer history",
+      "Workflow automation for support teams"
+    ],
+    "alternatives": [
+      {
+        "slug": "freshdesk",
+        "name": "Freshdesk",
+        "category": "Productivity"
+      },
+      {
+        "slug": "help-scout",
+        "name": "Help Scout",
+        "category": "Productivity"
+      },
+      {
+        "slug": "gorgias",
+        "name": "Gorgias",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.kustomer.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "dixa",
+    "name": "Dixa",
+    "category": "Productivity",
+    "vendor": "Dixa",
+    "tagline": "Customer service helpdesk with every channel and an AI agent",
+    "freeShort": "No self-serve free trial, guided rollout stated",
+    "paidLabel": "Team EUR 49 per agent/month billed annually, Professional EUR 139 per agent/month billed annually, Enterprise Custom",
+    "paidNum": 49,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Mim AI is billed at EUR 0.40 per conversation whether it resolves or hands off, add-ons cost extra",
+    "bestFor": "Ecommerce and mid-market support teams needing phone, chat and social in one place",
+    "officialUrl": "https://www.dixa.com/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Dixa states it does not offer a self-serve trial. Every rollout is guided, with most teams live in 2 to 4 weeks.",
+    "freePros": [
+      "All channels included on every plan",
+      "Knowledge base and intelligent routing included"
+    ],
+    "freeCons": [
+      "No self-serve trial",
+      "Annual billing for the listed seat prices"
+    ],
+    "paidPros": [
+      "Professional adds IVR, SLA alerts and advanced automations",
+      "Mim AI agent is on every plan"
+    ],
+    "paidCons": [
+      "AI conversations and add-ons cost extra",
+      "Enterprise pricing is custom"
+    ],
+    "useCases": [
+      "Ecommerce support across channels",
+      "AI handling of chat, email and social",
+      "Phone support with call recording"
+    ],
+    "alternatives": [
+      {
+        "slug": "freshdesk",
+        "name": "Freshdesk",
+        "category": "Productivity"
+      },
+      {
+        "slug": "help-scout",
+        "name": "Help Scout",
+        "category": "Productivity"
+      },
+      {
+        "slug": "gorgias",
+        "name": "Gorgias",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.dixa.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "grasshopper",
+    "name": "Grasshopper",
+    "category": "Productivity",
+    "vendor": "Grasshopper (GoTo)",
+    "tagline": "Virtual phone system for entrepreneurs and small businesses",
+    "freeShort": "7-day free trial, no credit card required",
+    "paidLabel": "True Solo USD 14/month billed annually or USD 18/month billed monthly",
+    "paidNum": 14,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": false,
+    "catchText": "True Solo is 1 user, 1 phone number and 1 extension, higher plans add users, numbers and extensions",
+    "bestFor": "Solo founders and small teams sharing a business number",
+    "officialUrl": "https://grasshopper.com/ai-information",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "All plans include a free 7-day trial with no credit card required.",
+    "freePros": [
+      "7-day trial with no credit card",
+      "Flat account pricing, not per user on higher plans"
+    ],
+    "freeCons": [
+      "True Solo allows only 1 user and 1 extension",
+      "Trial lasts 7 days"
+    ],
+    "paidPros": [
+      "Solo Plus allows unlimited users on one number",
+      "Small Business adds 4 numbers and unlimited extensions"
+    ],
+    "paidCons": [
+      "Annual billing is needed for the lowest rate",
+      "Add-ons such as extra numbers cost extra"
+    ],
+    "useCases": [
+      "Business phone number for a solo founder",
+      "Shared number for a small team",
+      "Call forwarding and business texting"
+    ],
+    "alternatives": [
+      {
+        "slug": "aircall",
+        "name": "Aircall",
+        "category": "Productivity"
+      },
+      {
+        "slug": "dialpad",
+        "name": "Dialpad",
+        "category": "Productivity"
+      },
+      {
+        "slug": "ringcentral",
+        "name": "RingCentral",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://grasshopper.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "reedsy",
+    "name": "Reedsy",
+    "category": "Chat & Writing",
+    "vendor": "Reedsy",
+    "tagline": "Free book writing and formatting studio for authors, with optional paid add-ons",
+    "freeShort": "Free core writing and formatting, always free",
+    "paidLabel": "Craft add-on $4.99/month, Outlining add-on $7.99/month",
+    "paidNum": 4.99,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": true,
+    "catchText": "Core Studio is free, but advanced goals, history and outlining boards sit in paid add-ons",
+    "bestFor": "Authors writing and formatting a book in the browser",
+    "officialUrl": "https://reedsy.com/studio/resources/reedsy-studio-vs-atticus-vs-scrivener/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Reedsy Studio manuscript editor and formatter are free, with one writing goal, 30-day history and a single planning Board on the free core",
+    "freePros": [
+      "Manuscript editor and formatter are free",
+      "Collaboration features are available for free"
+    ],
+    "freeCons": [
+      "Free core limits history to 30 days and one planning Board",
+      "Studio is online only, with no true offline access"
+    ],
+    "paidPros": [
+      "Craft adds unlimited version history, advanced stats and customizable goals",
+      "Outlining adds unlimited Boards and Notes with Attributes"
+    ],
+    "paidCons": [
+      "Add-ons are separate subscriptions on top of the free core",
+      "Offline writing is not supported"
+    ],
+    "useCases": [
+      "Drafting a novel manuscript",
+      "Formatting a book for export",
+      "Co-writing or sharing chapters with an editor"
+    ],
+    "alternatives": [
+      {
+        "slug": "scrivener",
+        "name": "Scrivener",
+        "category": "Chat & Writing"
+      },
+      {
+        "slug": "ulysses",
+        "name": "Ulysses",
+        "category": "Chat & Writing"
+      },
+      {
+        "slug": "prowritingaid",
+        "name": "ProWritingAid",
+        "category": "Chat & Writing"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://reedsy.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "dabble",
+    "name": "Dabble",
+    "category": "Chat & Writing",
+    "vendor": "Dabble",
+    "tagline": "Novel writing software with plotting, manuscript organization and co-authoring",
+    "freeShort": "14-day free trial with all features, no card required",
+    "paidLabel": "Writer $15/month billed annually, $180/year",
+    "paidNum": 15,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": false,
+    "catchText": "No permanent free plan, and the lowest shown price requires annual billing",
+    "bestFor": "Fiction authors planning, drafting and revising novels",
+    "officialUrl": "https://www.dabblewriter.com/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Every plan starts with a 14-day free trial including every feature, with no credit card required",
+    "freePros": [
+      "Trial includes every feature from every plan",
+      "No credit card is required for the trial"
+    ],
+    "freeCons": [
+      "Trial lasts 14 days only, with no permanent free plan",
+      "After the trial, editing requires a paid plan, though manuscripts stay readable and exportable"
+    ],
+    "paidPros": [
+      "Writer includes unlimited manuscripts, cloud backup and sync, Plot Grid and co-authoring",
+      "Author adds track changes, grammar and style checks and beta reader support"
+    ],
+    "paidCons": [
+      "Lowest price shown is billed annually",
+      "Editing stops if the subscription lapses"
+    ],
+    "useCases": [
+      "Plotting a novel with Plot Grid",
+      "Drafting with story notes and character profiles alongside",
+      "Sharing drafts with a writing group or editor"
+    ],
+    "alternatives": [
+      {
+        "slug": "scrivener",
+        "name": "Scrivener",
+        "category": "Chat & Writing"
+      },
+      {
+        "slug": "ulysses",
+        "name": "Ulysses",
+        "category": "Chat & Writing"
+      },
+      {
+        "slug": "prowritingaid",
+        "name": "ProWritingAid",
+        "category": "Chat & Writing"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.dabblewriter.com/",
+    "logoUrl": null
+  },
+  {
+    "slug": "campfire",
+    "name": "Campfire",
+    "category": "Chat & Writing",
+    "vendor": "Campfire",
+    "tagline": "Modular writing and worldbuilding app for fiction authors",
+    "freeShort": "Free plan with limited access to all modules, no card required",
+    "paidLabel": "Standard Monthly $12/month for unlimited access to all modules",
+    "paidNum": 12,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": true,
+    "catchText": "Free plan caps each module, for example 25,000 manuscript words and 10 characters",
+    "bestFor": "Fiction writers who want manuscript, characters, maps and timelines in one place",
+    "officialUrl": "https://campfirewriting.com/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Free plan gives limited access to all modules, including 25,000 manuscript words, 10 characters, 20 timeline events and 2 maps, with no credit card required",
+    "freePros": [
+      "Free plan covers all modules with caps",
+      "Private projects and unlimited storage are included for every account"
+    ],
+    "freeCons": [
+      "Free caps are small for a full novel, at 25,000 manuscript words",
+      "Elements beyond free limits become read-only in browser and desktop apps"
+    ],
+    "paidPros": [
+      "Standard gives unlimited access to all modules across browser, desktop and mobile apps",
+      "Paid plans include future updates and bug fixes for included modules"
+    ],
+    "paidCons": [
+      "Monthly subscriptions are non-refundable",
+      "Individual module plans may cost less than Standard"
+    ],
+    "useCases": [
+      "Writing a novel manuscript",
+      "Building characters, locations and timelines for a fictional world",
+      "Exporting a print-ready PDF or EPUB"
+    ],
+    "alternatives": [
+      {
+        "slug": "scrivener",
+        "name": "Scrivener",
+        "category": "Chat & Writing"
+      },
+      {
+        "slug": "obsidian",
+        "name": "Obsidian",
+        "category": "Chat & Writing"
+      },
+      {
+        "slug": "ulysses",
+        "name": "Ulysses",
+        "category": "Chat & Writing"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://campfirewriting.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "matomo",
+    "name": "Matomo",
+    "category": "Marketing & SEO",
+    "vendor": "Matomo",
+    "tagline": "Privacy-focused web analytics, self-hosted free or hosted in the cloud",
+    "freeShort": "Free self-hosted Community edition, Cloud has a free trial with no card",
+    "paidLabel": "Matomo Cloud Business from €22/month for up to 50,000 hits, excl. tax",
+    "paidNum": 22,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": true,
+    "catchText": "Cloud price rises with traffic tiers, and the free route requires self-hosting",
+    "bestFor": "Sites that want analytics with data ownership and privacy controls",
+    "officialUrl": "https://matomo.org/pricing/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Matomo On-Premise Community is free forever with unlimited users and hits, and Matomo Cloud offers a free trial with no credit card required",
+    "freePros": [
+      "Self-hosted Community edition is free forever with unlimited users and hits",
+      "Cloud trial needs no credit card"
+    ],
+    "freeCons": [
+      "Self-hosting means running and maintaining your own server",
+      "Cloud has no permanent free plan, only a trial"
+    ],
+    "paidPros": [
+      "Cloud includes hosting, maintenance, automatic updates, security monitoring and daily backups",
+      "Cloud plans include access to all Matomo features"
+    ],
+    "paidCons": [
+      "Cloud pricing increases with traffic tiers",
+      "Enterprise Cloud pricing is custom"
+    ],
+    "useCases": [
+      "Measuring website traffic with full data ownership",
+      "Ecommerce and goal tracking without sampling",
+      "Heatmaps, session recordings and A/B testing in one platform"
+    ],
+    "alternatives": [
+      {
+        "slug": "fathom",
+        "name": "Fathom",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "microsoft-clarity",
+        "name": "Microsoft Clarity",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "posthog",
+        "name": "PostHog",
+        "category": "Marketing & SEO"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://matomo.org",
+    "logoUrl": null
+  },
+  {
+    "slug": "world-anvil",
+    "name": "World Anvil",
+    "category": "Chat & Writing",
+    "vendor": "World Anvil",
+    "tagline": "Worldbuilding and campaign management for writers and game masters",
+    "freeShort": "Free Freeman plan, no credit card needed",
+    "paidLabel": "Master $4.50/month, $54 billed annually",
+    "paidNum": 4.5,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": true,
+    "catchText": "Free worlds are public, private worlds and secrets require a paid membership",
+    "bestFor": "Game masters and worldbuilders organising campaigns and settings",
+    "officialUrl": "https://www.worldanvil.com/lp/dnd-campaign-manager",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Free Freeman plan includes 2 campaigns, 2 worlds, a Digital Storyteller Screen, 2 maps with 10 markers in total and 20 statblocks, with no credit card needed",
+    "freePros": [
+      "Free plan includes 2 campaigns and 2 worlds",
+      "No credit card is needed to start free"
+    ],
+    "freeCons": [
+      "Free worlds are public, with no private worlds or secrets",
+      "Free plan is capped at 2 maps and 20 statblocks"
+    ],
+    "paidPros": [
+      "Master adds private campaigns, worlds and secrets, plus unlimited statblocks and maps",
+      "Master allows up to 10 campaigns and 10 worlds with 10 players and 4 co-authors"
+    ],
+    "paidCons": [
+      "The $4.50 monthly rate is billed annually at $54",
+      "Higher tiers are needed for more players and subscribers"
+    ],
+    "useCases": [
+      "Running a tabletop RPG campaign",
+      "Building a fictional world with articles and maps",
+      "Keeping private prep and secrets hidden from players"
+    ],
+    "alternatives": [
+      {
+        "slug": "obsidian",
+        "name": "Obsidian",
+        "category": "Chat & Writing"
+      },
+      {
+        "slug": "scrivener",
+        "name": "Scrivener",
+        "category": "Chat & Writing"
+      },
+      {
+        "slug": "ulysses",
+        "name": "Ulysses",
+        "category": "Chat & Writing"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.worldanvil.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "mouseflow",
+    "name": "Mouseflow",
+    "category": "Marketing & SEO",
+    "vendor": "Mouseflow",
+    "tagline": "Behaviour analytics with session replay, heatmaps and funnels",
+    "freeShort": "Free Forever plan with 500 sessions/month, 14-day full trial, no card",
+    "paidLabel": "Essential from €25/month as stated on an official comparison page",
+    "paidNum": 25,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": true,
+    "catchText": "Free plan is limited to 500 sessions a month and 1 month of data history",
+    "bestFor": "Teams diagnosing friction on websites and checkout flows",
+    "officialUrl": "https://mouseflow.com/pricing/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Free Forever plan includes 500 monthly sessions, 1 website, 1 month data history and unlimited users, and the first 14 days include full-feature trial access with no credit card required",
+    "freePros": [
+      "Free plan includes session replay, heatmaps, friction detection and funnels",
+      "Unlimited users with no per-seat pricing on every plan"
+    ],
+    "freeCons": [
+      "Free plan is capped at 500 sessions a month",
+      "Free data history is 1 month, and form analytics and feedback surveys are not included"
+    ],
+    "paidPros": [
+      "Essential raises the limit to 5,000 monthly sessions and 3 months data history",
+      "Advanced and Premium add feedback surveys, form analytics and longer history"
+    ],
+    "paidCons": [
+      "Price rises with session volume across tiers",
+      "Enterprise pricing is custom"
+    ],
+    "useCases": [
+      "Watching session replays to find usability problems",
+      "Heatmaps showing where visitors click and scroll",
+      "Funnel analysis for signup and checkout drop-off"
+    ],
+    "alternatives": [
+      {
+        "slug": "hotjar",
+        "name": "Hotjar",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "fullstory",
+        "name": "FullStory",
+        "category": "Marketing & SEO"
+      },
+      {
+        "slug": "logrocket",
+        "name": "LogRocket",
+        "category": "Marketing & SEO"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://mouseflow.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "upstash",
+    "name": "Upstash",
+    "category": "Developer Tools",
+    "vendor": "Upstash",
+    "tagline": "Serverless Redis with per-request and fixed pricing",
+    "freeShort": "Free tier with 250 MB data and 500K commands/month",
+    "paidLabel": "Fixed plan from $10/month, or Pay as You Go $0.20 per 100K commands",
+    "paidNum": 10,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": true,
+    "catchText": "Pay as You Go also charges for storage, and entering a card upgrades the database to pay as you go",
+    "bestFor": "Developers adding a serverless Redis cache or database to an app",
+    "officialUrl": "https://upstash.com/pricing/redis",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Free tier includes 250 MB data size, 10 GB monthly bandwidth and 500K monthly commands, and a free database can be started with no signup, credit card or API key",
+    "freePros": [
+      "Free tier includes 500K commands a month and 250 MB data",
+      "No credit card is needed for the free tier"
+    ],
+    "freeCons": [
+      "Free account is limited to 1 database",
+      "Free bandwidth is capped at 10 GB a month"
+    ],
+    "paidPros": [
+      "Pay as You Go charges per command with unlimited commands and 100 GB data size",
+      "Fixed plans give a flat monthly price with unlimited commands"
+    ],
+    "paidCons": [
+      "Pay as You Go storage costs $0.25 per GB with no free storage allowance on paid plans",
+      "Prod Pack for SLA and multi-zone HA costs an extra $200/month per database"
+    ],
+    "useCases": [
+      "Caching for a web application",
+      "Rate limiting and session storage",
+      "Serverless apps that need Redis over REST"
+    ],
+    "alternatives": [
+      {
+        "slug": "redis-cloud",
+        "name": "Redis Cloud",
+        "category": "Developer Tools"
+      },
+      {
+        "slug": "supabase",
+        "name": "Supabase",
+        "category": "Developer Tools"
+      },
+      {
+        "slug": "firebase",
+        "name": "Firebase",
+        "category": "Developer Tools"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://upstash.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "frontegg",
+    "name": "Frontegg",
+    "category": "Developer APIs",
+    "vendor": "Frontegg",
+    "tagline": "Customer identity and user management for B2B SaaS products",
+    "freeShort": "Pay as you go $0/month up to 7,500 MAU, no card needed to start",
+    "paidLabel": "Pay as you go from $0/month up to 7,500 MAU, then usage based, Enterprise quoted separately",
+    "paidNum": 0,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": true,
+    "catchText": "Costs grow with monthly active users and enterprise connections beyond the included allowances",
+    "bestFor": "B2B SaaS teams adding authentication, SSO and user management",
+    "officialUrl": "https://frontegg.com/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Pay as you go plan is $0 a month for up to 7,500 monthly active users and 5 enterprise SSO/SCIM connections, with unlimited organizations, a customized hosted login and a custom domain, and no credit card is needed to start",
+    "freePros": [
+      "Free allowance covers 7,500 monthly active users",
+      "5 SSO/SCIM connections, unlimited organizations and a custom domain are included"
+    ],
+    "freeCons": [
+      "Usage above the free allowances is billed",
+      "Advanced features such as entitlements and audit log streaming sit on Enterprise"
+    ],
+    "paidPros": [
+      "Pay as you go scales by usage with unlimited team seats and organizations",
+      "Enterprise adds custom roles, entitlements, advanced identity protection and a 99.99% uptime SLA"
+    ],
+    "paidCons": [
+      "Enterprise pricing is custom and quoted separately",
+      "Per-unit overage rates were only partly visible on the pricing page checked"
+    ],
+    "useCases": [
+      "Adding hosted login to a SaaS product",
+      "Enterprise SSO and SCIM for B2B customers",
+      "Managing organizations and tenants for multi-tenant apps"
+    ],
+    "alternatives": [
+      {
+        "slug": "auth0",
+        "name": "Auth0",
+        "category": "Developer APIs"
+      },
+      {
+        "slug": "clerk",
+        "name": "Clerk",
+        "category": "Developer APIs"
+      },
+      {
+        "slug": "workos",
+        "name": "WorkOS",
+        "category": "Developer APIs"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://frontegg.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "descope",
+    "name": "Descope",
+    "category": "Developer APIs",
+    "vendor": "Descope",
+    "tagline": "Customer identity platform with visual auth workflows for apps",
+    "freeShort": "Free Forever $0 with 7,500 MAUs, 10 tenants and 3 SSO connections",
+    "paidLabel": "Pro starts at $249/month billed annually, plus usage overages",
+    "paidNum": 249,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": true,
+    "catchText": "Pro is billed annually and usage overages apply above included units",
+    "bestFor": "Teams building authentication, SSO and user management into apps",
+    "officialUrl": "https://www.descope.com/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Free Forever plan is $0 with 7,500 monthly active users, 10 monthly active tenants, 3 SSO connections, all auth methods, RBAC and MFA, with no overages and an upgrade required to exceed limits",
+    "freePros": [
+      "Free Forever includes 7,500 MAUs and 3 SSO connections",
+      "All auth methods, RBAC and MFA are included free"
+    ],
+    "freeCons": [
+      "Free plan has no overages, so exceeding limits requires an upgrade",
+      "Custom domain and Google One Tap are not included free"
+    ],
+    "paidPros": [
+      "Pro raises allowances to 10,000 MAUs, 35 tenants and 5 SSO connections",
+      "Pro adds custom domain, SSO setup suite, CI/CD integration and a 99.99% SLA"
+    ],
+    "paidCons": [
+      "Pro starts at $249 a month billed annually, a steep jump from free",
+      "Overages apply, for example $0.05 per additional MAU and $50 per additional SSO connection"
+    ],
+    "useCases": [
+      "Adding passwordless and social login to an app",
+      "B2B SSO for customer tenants",
+      "MFA and step-up authentication flows"
+    ],
+    "alternatives": [
+      {
+        "slug": "auth0",
+        "name": "Auth0",
+        "category": "Developer APIs"
+      },
+      {
+        "slug": "stytch",
+        "name": "Stytch",
+        "category": "Developer APIs"
+      },
+      {
+        "slug": "clerk",
+        "name": "Clerk",
+        "category": "Developer APIs"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.descope.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "youtrack",
+    "name": "YouTrack",
+    "category": "Developer Tools",
+    "vendor": "JetBrains",
+    "tagline": "Issue tracking and project management for software teams",
+    "freeShort": "Free plan for up to 10 users, 30 GB storage",
+    "paidLabel": "$4.50 per user/month billed annually for 11+ users, $5.40 billed monthly",
+    "paidNum": 4.5,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": true,
+    "catchText": "Free plan stops at 10 users and 3 support agents, custom logo is paid only",
+    "bestFor": "Small software teams that need issue tracking plus a helpdesk",
+    "officialUrl": "https://www.jetbrains.com/youtrack/buy/?section=server&with-helpdesk=true",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Free plan for teams of up to 10 users with 30 GB storage and all functionality except a custom logo, plus Helpdesk free for 3 support agents with unlimited reporters. A 14 day trial with up to 100 users is also offered after registering the free plan.",
+    "freePros": [
+      "Full functionality on the free plan except a custom logo",
+      "30 GB storage and 3 free helpdesk agents"
+    ],
+    "freeCons": [
+      "Capped at 10 users on the free plan",
+      "Custom logo requires a paid subscription"
+    ],
+    "paidPros": [
+      "Per user price falls as team size grows",
+      "Annual billing is cheaper than monthly billing"
+    ],
+    "paidCons": [
+      "Paid plans start only from 11 users, so cost jumps with headcount",
+      "Helpdesk agents beyond 3 cost extra per agent"
+    ],
+    "useCases": [
+      "Tracking software issues and sprints",
+      "Running a small team helpdesk",
+      "Planning projects with agile boards"
+    ],
+    "alternatives": [
+      {
+        "slug": "jira",
+        "name": "Jira",
+        "category": "Developer Tools"
+      },
+      {
+        "slug": "linear",
+        "name": "Linear",
+        "category": "Developer Tools"
+      },
+      {
+        "slug": "clickup",
+        "name": "ClickUp AI",
+        "category": "Developer Tools"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.jetbrains.com/youtrack/",
+    "logoUrl": null
+  },
+  {
+    "slug": "tebra",
+    "name": "Tebra",
+    "category": "Productivity",
+    "vendor": "Tebra",
+    "tagline": "EHR, billing and patient experience platform for independent practices",
+    "freeShort": "No free plan stated on the official pricing overview",
+    "paidLabel": "Starting at $49 per provider/month for a single solution, bundles $225 to $799 per provider/month",
+    "paidNum": 49,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Lowest figure is a single solution for non-physicians, full bundles cost far more per provider",
+    "bestFor": "Independent practices wanting EHR, billing and telehealth in one system",
+    "officialUrl": "https://www.tebra.com/pricing/overview",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No permanent free plan is stated on the official pricing overview checked. Pricing is subscription based per provider, with low volume rates for practices submitting 100 or fewer claims per month.",
+    "freePros": [
+      "Published price ranges by provider type",
+      "Low volume pricing for smaller practices"
+    ],
+    "freeCons": [
+      "No free plan stated on the page checked",
+      "Entry figure covers one solution only, not the full platform"
+    ],
+    "paidPros": [
+      "Bundles combine EHR, billing, telehealth and patient tools",
+      "Subscription pricing is not a percentage of collections"
+    ],
+    "paidCons": [
+      "Physician bundles reach $599 to $799 per provider/month",
+      "AI add-ons cost extra per provider"
+    ],
+    "useCases": [
+      "Running clinical charting and scheduling",
+      "Billing and claims for a small practice",
+      "Patient booking, intake and reminders"
+    ],
+    "alternatives": [
+      {
+        "slug": "simplepractice",
+        "name": "SimplePractice",
+        "category": "Productivity"
+      },
+      {
+        "slug": "jane-app",
+        "name": "Jane App",
+        "category": "Productivity"
+      },
+      {
+        "slug": "practice-better",
+        "name": "Practice Better",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.tebra.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "charmhealth",
+    "name": "CharmHealth",
+    "category": "Productivity",
+    "vendor": "CharmHealth",
+    "tagline": "Cloud EHR, practice management and billing for small practices",
+    "freeShort": "Free edition for practices under 50 encounters/month",
+    "paidLabel": "Encounter Plan $0.50 per encounter with $25/month minimum, Provider Plan $200 per provider/month",
+    "paidNum": 25,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": true,
+    "catchText": "Crossing 50 encounters/month auto-upgrades the free plan to Encounter Plan pricing",
+    "bestFor": "Small practices that want to start free and pay by encounter volume",
+    "officialUrl": "https://www.charmhealth.com/resources/faq/ehr-pricing.html",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Free edition with a limited feature set for small practices with less than 50 encounters per month. Add-ons can be purchased while on the free edition, and crossing 50 encounters per month auto-upgrades to Encounter Plan Flexi Pricing.",
+    "freePros": [
+      "Free edition for low encounter volume",
+      "Add-ons can be bought without leaving the free edition"
+    ],
+    "freeCons": [
+      "Limited feature set on the free edition",
+      "Auto-upgrade once encounters pass 50 per month"
+    ],
+    "paidPros": [
+      "Encounter pricing does not depend on provider count",
+      "Provider Plan includes text and fax allowances"
+    ],
+    "paidCons": [
+      "Monthly minimum applies even at low encounter counts",
+      "Add-ons such as telehealth and e-prescribing cost extra on some plans"
+    ],
+    "useCases": [
+      "Charting patient encounters in a small practice",
+      "Practice management and billing",
+      "Telehealth and patient portal workflows"
+    ],
+    "alternatives": [
+      {
+        "slug": "simplepractice",
+        "name": "SimplePractice",
+        "category": "Productivity"
+      },
+      {
+        "slug": "jane-app",
+        "name": "Jane App",
+        "category": "Productivity"
+      },
+      {
+        "slug": "practice-better",
+        "name": "Practice Better",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.charmhealth.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "momence",
+    "name": "Momence",
+    "category": "Productivity",
+    "vendor": "Momence",
+    "tagline": "Booking, memberships, payments and CRM for studios and wellness businesses",
+    "freeShort": "Free Basic plan with transaction and service fees",
+    "paidLabel": "Individual $60 USD/month, Business $199 USD/month",
+    "paidNum": 60,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": true,
+    "catchText": "Free Basic carries a 5% transaction fee plus a 4% service fee, and card processing fees apply",
+    "bestFor": "Solo operators and class based studios managing bookings and memberships",
+    "officialUrl": "https://lp.momence.com/pricing-unlocked",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Basic is free for solo entrepreneurs doing appointments and includes payments, scheduling, membership, CRM and limited reporting, with a 5% transaction fee and a 4% service fee.",
+    "freePros": [
+      "Free Basic plan with scheduling and payments included",
+      "Membership and CRM included on Basic"
+    ],
+    "freeCons": [
+      "Reporting is limited on Basic",
+      "Percentage fees apply to sales on Basic"
+    ],
+    "paidPros": [
+      "Individual adds sales and bookings reports plus support",
+      "Business adds full reporting, segmentation and unlimited teacher accounts"
+    ],
+    "paidCons": [
+      "Card processing fees apply on top of subscription",
+      "Custom plan requires an annual contract"
+    ],
+    "useCases": [
+      "Class and appointment booking for a studio",
+      "Selling memberships and taking payments",
+      "Managing customers in a built in CRM"
+    ],
+    "alternatives": [
+      {
+        "slug": "mindbody",
+        "name": "Mindbody",
+        "category": "Productivity"
+      },
+      {
+        "slug": "vagaro",
+        "name": "Vagaro",
+        "category": "Productivity"
+      },
+      {
+        "slug": "fresha",
+        "name": "Fresha",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://momence.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "rentec-direct",
+    "name": "Rentec Direct",
+    "category": "Productivity",
+    "vendor": "Rentec Direct",
+    "tagline": "Property management and accounting software for landlords and managers",
+    "freeShort": "Two week free trial for all editions",
+    "paidLabel": "Starter $25/month flat for up to 10 properties, Pro and PM from $50/month",
+    "paidNum": 25,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Starter is capped at 10 properties, tenant payment and screening fees apply",
+    "bestFor": "Landlords and small property managers who want accounting plus online rent",
+    "officialUrl": "https://www.rentecdirect.com/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Rentec Direct is not free, but offers a two week free trial for all editions. No setup fees, no term commitments and no training costs are stated on the pricing page.",
+    "freePros": [
+      "Two week trial on every edition",
+      "No setup fees or term commitments stated"
+    ],
+    "freeCons": [
+      "No permanent free plan",
+      "Starter ACH payments cost $2 per transaction"
+    ],
+    "paidPros": [
+      "Pro adds API, Zapier and bank sync",
+      "PM adds trust accounting and an owner portal"
+    ],
+    "paidCons": [
+      "Pro and PM start at $50/month and grow with unit count",
+      "Tenant screening is charged per package"
+    ],
+    "useCases": [
+      "Collecting rent online from tenants",
+      "Property accounting and reporting",
+      "Tenant screening and portals"
+    ],
+    "alternatives": [
+      {
+        "slug": "appfolio",
+        "name": "AppFolio",
+        "category": "Productivity"
+      },
+      {
+        "slug": "buildium",
+        "name": "Buildium",
+        "category": "Productivity"
+      },
+      {
+        "slug": "turbotenant",
+        "name": "TurboTenant",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.rentecdirect.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "doorloop",
+    "name": "DoorLoop",
+    "category": "Productivity",
+    "vendor": "DoorLoop",
+    "tagline": "Rental property management platform with accounting, leasing and AI agents",
+    "freeShort": "No free plan or trial stated on the official pricing page checked",
+    "paidLabel": "DoorLoop One $2.50 per unit/month with $199/month minimum, Connect $4.00 and Multiply $5.00 per unit/month",
+    "paidNum": 199,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Monthly minimums apply, so small portfolios pay the floor price, prices exclude sales tax",
+    "bestFor": "Property managers who want accounting, leasing, maintenance and portals in one platform",
+    "officialUrl": "https://join.doorloop.com/lp/go/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No free plan or free trial is stated on the official pricing page checked, which offers a demo instead. Every plan includes accounting, leasing, maintenance, payments, portals and the AI Assistant.",
+    "freePros": [
+      "Demo offered before buying",
+      "Every plan includes the complete core platform"
+    ],
+    "freeCons": [
+      "No free plan or trial stated on the page checked",
+      "Entry plan still carries a $199/month minimum"
+    ],
+    "paidPros": [
+      "Unlimited users, document storage and API access on One",
+      "Higher plans add AI agents for tenant requests and maintenance"
+    ],
+    "paidCons": [
+      "Per unit pricing with high monthly minimums",
+      "Incoming ACH costs $1.50 on One and screening is $35"
+    ],
+    "useCases": [
+      "Managing leases, rent and maintenance requests",
+      "Owner and tenant portals with online payments",
+      "Property accounting and reporting"
+    ],
+    "alternatives": [
+      {
+        "slug": "appfolio",
+        "name": "AppFolio",
+        "category": "Productivity"
+      },
+      {
+        "slug": "buildium",
+        "name": "Buildium",
+        "category": "Productivity"
+      },
+      {
+        "slug": "rentredi",
+        "name": "RentRedi",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.doorloop.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "avail",
+    "name": "Avail",
+    "category": "Productivity",
+    "vendor": "Avail",
+    "tagline": "Free landlord software for listings, leases, screening and rent collection",
+    "freeShort": "Free Unlimited plan, $0/unit for unlimited units",
+    "paidLabel": "Unlimited Plus $9/unit/month",
+    "paidNum": 9,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": true,
+    "catchText": "On the free plan tenants pay $2.50 per bank transfer, card payments add 3.5%",
+    "bestFor": "DIY landlords who want core rental tools free at any unit count",
+    "officialUrl": "https://www.avail.com/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Unlimited is $0/unit with unlimited units and basic rental property management tools. Tenants pay $2.50 per bank transfer on the free plan, and a 3.5% processing fee is added to card payments.",
+    "freePros": [
+      "Free for unlimited units",
+      "Core landlord tools included at $0/unit"
+    ],
+    "freeCons": [
+      "Tenants pay bank transfer fees on the free plan",
+      "Advanced features sit in the paid Plus upgrade"
+    ],
+    "paidPros": [
+      "Plus removes tenant bank transfer fees",
+      "Plus adds FastPay and customization tools"
+    ],
+    "paidCons": [
+      "Plus scales per unit with no cap stated",
+      "Card processing fee still applies on Plus"
+    ],
+    "useCases": [
+      "Listing rentals and screening applicants",
+      "Signing leases and collecting rent online",
+      "Tracking maintenance and landlord income"
+    ],
+    "alternatives": [
+      {
+        "slug": "turbotenant",
+        "name": "TurboTenant",
+        "category": "Productivity"
+      },
+      {
+        "slug": "rentredi",
+        "name": "RentRedi",
+        "category": "Productivity"
+      },
+      {
+        "slug": "stessa",
+        "name": "Stessa",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.avail.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "crexi",
+    "name": "Crexi",
+    "category": "Research",
+    "vendor": "Crexi",
+    "tagline": "Commercial real estate marketplace and property data platform",
+    "freeShort": "Free marketplace, list unlimited properties for $0",
+    "paidLabel": "Intelligence Select $269/month billed yearly, $299/month month to month",
+    "paidNum": 269,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": true,
+    "catchText": "Paid data is expensive, Standard and Enterprise are quote based",
+    "bestFor": "Brokers and investors listing commercial property and researching ownership data",
+    "officialUrl": "https://www.crexi.com/intelligence/product-overview",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Free marketplace access includes all active listings, listing unlimited properties for free, messaging brokers and basic historical listing data.",
+    "freePros": [
+      "Unlimited free property listings",
+      "Broker messaging and basic historical data included free"
+    ],
+    "freeCons": [
+      "Nationwide property data requires a paid plan",
+      "Higher tiers are sold by conversation, not a printed price"
+    ],
+    "paidPros": [
+      "Select adds nationwide property, sales, leasing, debt and ownership data",
+      "Yearly billing saves 10% versus month to month on Select"
+    ],
+    "paidCons": [
+      "Select is $269/month even on yearly billing with a 12 month commitment",
+      "Standard and Enterprise pricing is not published"
+    ],
+    "useCases": [
+      "Listing commercial properties for sale or lease",
+      "Researching property ownership and sales history",
+      "Messaging brokers on the marketplace"
+    ],
+    "alternatives": [
+      {
+        "slug": "hubspot",
+        "name": "HubSpot",
+        "category": "Research"
+      },
+      {
+        "slug": "salesforce",
+        "name": "Salesforce",
+        "category": "Research"
+      },
+      {
+        "slug": "zoho-crm",
+        "name": "Zoho CRM",
+        "category": "Research"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.crexi.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "propstream",
+    "name": "PropStream",
+    "category": "Research",
+    "vendor": "PropStream",
+    "tagline": "Real estate property data and lead generation for investors and agents",
+    "freeShort": "7 day free trial with 50 free leads",
+    "paidLabel": "Essentials $99/month, or $972/year which equals $81/month billed annually",
+    "paidNum": 81,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Trial is short, add-ons and extra team members cost extra",
+    "bestFor": "Real estate investors building lead lists and analyzing properties",
+    "officialUrl": "https://www.propstream.com/news/how-much-does-propstream-cost",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No permanent free plan stated. A 7 day free trial includes access to key platform features and 50 free leads, according to the official PropStream cost guide.",
+    "freePros": [
+      "7 day trial with 50 free leads",
+      "Annual billing lowers the effective monthly cost"
+    ],
+    "freeCons": [
+      "No permanent free plan stated",
+      "Trial lasts only 7 days"
+    ],
+    "paidPros": [
+      "Essentials includes 25,000 monthly saves and exports",
+      "Pro and Elite add team members and higher limits"
+    ],
+    "paidCons": [
+      "Essentials is $99/month on monthly billing",
+      "Connect is a $30/month add-on on Essentials"
+    ],
+    "useCases": [
+      "Finding motivated seller leads",
+      "Analyzing properties and comparable sales",
+      "Exporting owner and property lists"
+    ],
+    "alternatives": [
+      {
+        "slug": "hubspot",
+        "name": "HubSpot",
+        "category": "Research"
+      },
+      {
+        "slug": "salesforce",
+        "name": "Salesforce",
+        "category": "Research"
+      },
+      {
+        "slug": "pipedrive",
+        "name": "Pipedrive",
+        "category": "Research"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.propstream.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "timesolv",
+    "name": "TimeSolv",
+    "category": "Productivity",
+    "vendor": "TimeSolv",
+    "tagline": "Time tracking, billing and trust accounting for law firms",
+    "freeShort": "10-day free trial, no credit card",
+    "paidLabel": "From $49 per user per month (USD)",
+    "paidNum": 49,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": false,
+    "catchText": "No permanent free plan: the trial account becomes inactive unless you subscribe, and add-ons cost extra.",
+    "bestFor": "Law firms that want time, billing and trust accounting in one system",
+    "officialUrl": "https://www.timesolv.com/pricing/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "10-day free trial with instant access to core features and no payment info required upfront.",
+    "freePros": [
+      "No credit card needed to start the trial",
+      "Trial gives access to core features"
+    ],
+    "freeCons": [
+      "Trial lasts only 10 days",
+      "Account becomes inactive after the trial without a subscription"
+    ],
+    "paidPros": [
+      "Per-user pricing with volume discounts for larger firms",
+      "Plans can be changed as the firm grows"
+    ],
+    "paidCons": [
+      "Add-ons such as CRM and websites are priced separately",
+      "Introductory discounts are time limited"
+    ],
+    "useCases": [
+      "Tracking billable time for matters",
+      "Invoicing clients and collecting payment",
+      "Managing trust accounting and reporting"
+    ],
+    "alternatives": [
+      {
+        "slug": "clio",
+        "name": "Clio",
+        "category": "Productivity"
+      },
+      {
+        "slug": "mycase",
+        "name": "MyCase",
+        "category": "Productivity"
+      },
+      {
+        "slug": "practicepanther",
+        "name": "PracticePanther",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.timesolv.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "jobtread",
+    "name": "JobTread",
+    "category": "Productivity",
+    "vendor": "JobTread",
+    "tagline": "Construction estimating and project management for builders and contractors",
+    "freeShort": "No free trial, 30-day money-back guarantee on monthly plans",
+    "paidLabel": "From $159 per month billed annually for the base subscription including one user (USD, $199 billed monthly)",
+    "paidNum": 159,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "No free trial: you pay first, with a 30-day money-back guarantee on the monthly subscription, and extra internal users cost more.",
+    "bestFor": "Small to midsize builders, remodelers and contractors who want every feature in one plan",
+    "officialUrl": "https://www.jobtread.com/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No free trial is offered. The monthly subscription carries a 30-day money-back guarantee.",
+    "freePros": [
+      "Money-back guarantee lowers the risk of starting",
+      "Customer and vendor portal users are free and unlimited"
+    ],
+    "freeCons": [
+      "No free trial before paying",
+      "Guarantee window is only 30 days"
+    ],
+    "paidPros": [
+      "All features included with no upgraded plan to unlock them",
+      "No contract and no setup fees, with free implementation and training"
+    ],
+    "paidCons": [
+      "Base price includes only one internal user",
+      "Additional internal users are charged per user per month"
+    ],
+    "useCases": [
+      "Estimating and budgeting construction jobs",
+      "Scheduling crews and tracking job progress",
+      "Sharing documents with customers and vendors"
+    ],
+    "alternatives": [
+      {
+        "slug": "jobber",
+        "name": "Jobber",
+        "category": "Productivity"
+      },
+      {
+        "slug": "servicem8",
+        "name": "ServiceM8",
+        "category": "Productivity"
+      },
+      {
+        "slug": "tradify",
+        "name": "Tradify",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.jobtread.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "stack",
+    "name": "STACK",
+    "category": "Productivity",
+    "vendor": "STACK Construction Technologies",
+    "tagline": "Takeoff, estimating and field management for construction teams",
+    "freeShort": "Free version of Takeoff and Estimate, plus a two-week Build and Operate trial",
+    "paidLabel": "Build and Operate from $49 per user per month (USD, as low as)",
+    "paidNum": 49,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "The free version is limited, and Takeoff and Estimate paid plans start far higher, from $299 per user per month as low as.",
+    "bestFor": "Estimators and contractors who need takeoff, estimating and field tools in one platform",
+    "officialUrl": "https://www.stackct.com/pricing/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "A free version of Takeoff and Estimate is offered, and Build and Operate has a two-week free trial.",
+    "freePros": [
+      "Free version lets estimators start without paying",
+      "Unlimited viewers are included in subscriptions"
+    ],
+    "freeCons": [
+      "Free version limits advanced features and capacity",
+      "Full takeoff and estimating power needs a paid plan"
+    ],
+    "paidPros": [
+      "Unlimited plans, projects and measurements on Takeoff and Estimate",
+      "Field tools cover plan viewing, markup, issues and daily reports"
+    ],
+    "paidCons": [
+      "Takeoff and Estimate starts at a high per-user price",
+      "Extra seats and add-ons raise the total"
+    ],
+    "useCases": [
+      "Measuring quantities from construction plans",
+      "Building estimates and proposals for bids",
+      "Tracking field issues and punch lists"
+    ],
+    "alternatives": [
+      {
+        "slug": "jobber",
+        "name": "Jobber",
+        "category": "Productivity"
+      },
+      {
+        "slug": "servicem8",
+        "name": "ServiceM8",
+        "category": "Productivity"
+      },
+      {
+        "slug": "tradify",
+        "name": "Tradify",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.stackct.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "housecall-pro",
+    "name": "Housecall Pro",
+    "category": "Productivity",
+    "vendor": "Housecall Pro",
+    "tagline": "Scheduling, dispatch and payments for home service businesses",
+    "freeShort": "14-day free trial, no credit card",
+    "paidLabel": "From $59 per month billed annually for one user (USD, $79 billed monthly)",
+    "paidNum": 59,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": false,
+    "catchText": "No permanent free plan, the lowest price covers one user, and card and bank payment fees apply on top.",
+    "bestFor": "Home service businesses such as HVAC, plumbing, electrical and cleaning teams",
+    "officialUrl": "https://www.housecallpro.com/pricing-revamp/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "14-day free trial with full access to MAX plan features and no credit card needed to start.",
+    "freePros": [
+      "No credit card needed to start",
+      "Trial gives full MAX plan access"
+    ],
+    "freeCons": [
+      "Trial lasts only 14 days",
+      "Billing details are needed to continue after the trial"
+    ],
+    "paidPros": [
+      "Basic plan includes scheduling, dispatch, quotes, invoices and online booking",
+      "No long-term contract is required"
+    ],
+    "paidCons": [
+      "Extra users and add-ons cost more",
+      "Payment processing fees are charged on top"
+    ],
+    "useCases": [
+      "Scheduling and dispatching field technicians",
+      "Sending quotes and invoices to customers",
+      "Collecting card and bank payments on jobs"
+    ],
+    "alternatives": [
+      {
+        "slug": "jobber",
+        "name": "Jobber",
+        "category": "Productivity"
+      },
+      {
+        "slug": "servicem8",
+        "name": "ServiceM8",
+        "category": "Productivity"
+      },
+      {
+        "slug": "tradify",
+        "name": "Tradify",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.housecallpro.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "chownow",
+    "name": "ChowNow",
+    "category": "Productivity",
+    "vendor": "ChowNow",
+    "tagline": "Commission-free direct online ordering and marketing for independent restaurants.",
+    "freeShort": "No free plan listed; free Commission Leak Report offered",
+    "paidLabel": "From $229/month billed annually, or $249/month billed monthly, plus fees",
+    "paidNum": 229,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Launch starts at $229/month billed annually or $249/month monthly, plus a $119 to $499 setup fee, 2.95% + $0.29 per transaction, and other possible fees such as Flex Delivery at $7.98 per order.",
+    "bestFor": "Independent restaurants that want direct ordering without marketplace commission.",
+    "officialUrl": "https://get.chownow.com/pricing/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No permanent free plan was listed on the official pricing page. ChowNow offers a free Commission Leak Report with a best-fit plan recommendation.",
+    "freePros": [
+      "Free Commission Leak Report is offered on the pricing page",
+      "Direct orders are commission-free on paid plans"
+    ],
+    "freeCons": [
+      "No permanent free ordering plan listed",
+      "Setup and transaction fees apply on top of subscription"
+    ],
+    "paidPros": [
+      "Unlimited commission-free direct orders on paid plans",
+      "Website, branded app, loyalty and email marketing included in Launch"
+    ],
+    "paidCons": [
+      "Entry price is high for very small restaurants",
+      "SMS marketing and QR ordering require higher tiers"
+    ],
+    "useCases": [
+      "Direct online ordering from a restaurant website and app",
+      "Email marketing to diners you own data for",
+      "Catering orders without marketplace commission"
+    ],
+    "alternatives": [
+      {
+        "slug": "toast",
+        "name": "Toast",
+        "category": "Productivity"
+      },
+      {
+        "slug": "square",
+        "name": "Square",
+        "category": "Productivity"
+      },
+      {
+        "slug": "lightspeed",
+        "name": "Lightspeed",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://get.chownow.com/",
+    "logoUrl": null
+  },
+  {
+    "slug": "opentable",
+    "name": "OpenTable",
+    "category": "Productivity",
+    "vendor": "OpenTable",
+    "tagline": "Restaurant reservations, table management and guest relationship tools with a diner network.",
+    "freeShort": "No free plan listed for restaurants",
+    "paidLabel": "From $299/month for Core, plus $1 per network cover",
+    "paidNum": 299,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Core is $299/month and Pro is $499/month, plus $1 per network cover and 2% service fees on prepaid experiences and ticketing. The standard contract is one year and auto-renews annually.",
+    "bestFor": "Restaurants that want reservations plus discovery through the OpenTable diner network.",
+    "officialUrl": "https://www.opentable.com/restaurant-solutions/plans/?utm_source=b2saas&utm_medium=head&utm_campaign=b2saas&utm_id=b2saas",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No permanent free restaurant plan was listed on the official plans page checked. Reservations from your own website are included in Core and Pro, and phone or walk-in bookings carry no cover fee.",
+    "freePros": [
+      "Website reservations are included with no cover fee on Core and Pro",
+      "Phone and walk-in bookings carry no cover fee"
+    ],
+    "freeCons": [
+      "No permanent free restaurant plan listed",
+      "Network covers cost $1 each on top of subscription"
+    ],
+    "paidPros": [
+      "Table management, floor plans and waitlist in Core",
+      "Guest profiles, email campaigns and surveys in Pro"
+    ],
+    "paidCons": [
+      "One year standard contract with annual auto-renewal",
+      "Prepaid experiences and ticketing carry a 2% service fee"
+    ],
+    "useCases": [
+      "Managing reservations and table assignments",
+      "Filling seats through a diner discovery network",
+      "Guest relationship marketing and repeat visits"
+    ],
+    "alternatives": [
+      {
+        "slug": "toast",
+        "name": "Toast",
+        "category": "Productivity"
+      },
+      {
+        "slug": "square",
+        "name": "Square",
+        "category": "Productivity"
+      },
+      {
+        "slug": "lightspeed",
+        "name": "Lightspeed",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.opentable.com/",
+    "logoUrl": null
+  },
+  {
+    "slug": "donorperfect",
+    "name": "DonorPerfect",
+    "category": "Productivity",
+    "vendor": "DonorPerfect",
+    "tagline": "Nonprofit donor management and fundraising CRM with built-in email marketing.",
+    "freeShort": "No free plan listed; free demo and free data transfers from most CRMs",
+    "paidLabel": "From $119/month for US nonprofits, $149/month for Canadian nonprofits",
+    "paidNum": 119,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Starting price depends on plan, number of donor records and add-ons, and a rep confirms the exact price. Payment processing has no monthly fee but per-transaction fees apply.",
+    "bestFor": "Nonprofits that want donor CRM, donation forms and email marketing in one system.",
+    "officialUrl": "https://www.donorperfect.com/pricing-guide/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "No permanent free plan was listed on the official pricing page. DonorPerfect offers a free demo and free data transfers from most CRMs.",
+    "freePros": [
+      "Free data transfers from most CRMs when switching",
+      "Free demo with exact price confirmation"
+    ],
+    "freeCons": [
+      "No permanent free plan listed",
+      "Price rises with donor record count and add-ons"
+    ],
+    "paidPros": [
+      "Donor management, donation forms and reporting in every plan",
+      "Built-in Constant Contact account included"
+    ],
+    "paidCons": [
+      "Exact price requires a sales conversation",
+      "Crowdfunding, events and API access need higher tiers"
+    ],
+    "useCases": [
+      "Managing donor records and gift history",
+      "Online donation forms with automated receipts",
+      "Email fundraising campaigns to supporters"
+    ],
+    "alternatives": [
+      {
+        "slug": "bloomerang",
+        "name": "Bloomerang",
+        "category": "Productivity"
+      },
+      {
+        "slug": "donorbox",
+        "name": "Donorbox",
+        "category": "Productivity"
+      },
+      {
+        "slug": "givebutter",
+        "name": "Givebutter",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.donorperfect.com/",
+    "logoUrl": null
+  },
+  {
+    "slug": "causevox",
+    "name": "CauseVox",
+    "category": "Productivity",
+    "vendor": "CauseVox",
+    "tagline": "Connected fundraising and donor CRM platform for nonprofits, with a free plan.",
+    "freeShort": "Free plan: $0, 0% platform fee with CauseVox Tip on, 100 contacts, 1 admin",
+    "paidLabel": "Pro from $600/month billed $7,200/year; Premium $1,250/month billed annually",
+    "paidNum": 600,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": true,
+    "catchText": "Free requires the optional donor CauseVox Tip prompt to stay on and is capped at 100 contacts and 1 admin, with email as an add-on. Stripe or PayPal processing fees apply on every plan, and the 14-day Pro trial requires a card.",
+    "bestFor": "Small nonprofits starting fundraising free, then scaling to auctions and automations.",
+    "officialUrl": "https://www.causevox.com/pricing/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Free is $0 with 0% platform fee when the CauseVox Tip is on, no credit card required. It includes donation forms, campaign sites, peer-to-peer, ticketing, donor records and dashboards, up to 100 contacts and 1 admin.",
+    "freePros": [
+      "No license fee, no credit card and 0% platform fee with tip on",
+      "Donation forms, peer-to-peer, ticketing and CRM included free"
+    ],
+    "freeCons": [
+      "Tip prompt is always shown on Free and cannot be turned off",
+      "Only 100 contacts and 1 admin, email is an add-on"
+    ],
+    "paidPros": [
+      "Pro adds auctions, pledges, automations and 25,000 contacts",
+      "Platform fee stays 0% if the donor tip stays on"
+    ],
+    "paidCons": [
+      "Pro jumps to $600/month billed annually",
+      "Turning the tip off on Pro adds a 3% platform fee"
+    ],
+    "useCases": [
+      "Donation forms and campaign sites for appeals",
+      "Peer-to-peer and event ticketing fundraisers",
+      "Donor CRM records, filters and dashboards"
+    ],
+    "alternatives": [
+      {
+        "slug": "bloomerang",
+        "name": "Bloomerang",
+        "category": "Productivity"
+      },
+      {
+        "slug": "donorbox",
+        "name": "Donorbox",
+        "category": "Productivity"
+      },
+      {
+        "slug": "givebutter",
+        "name": "Givebutter",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.causevox.com/",
+    "logoUrl": null
+  },
+  {
+    "slug": "aplos",
+    "name": "Aplos",
+    "category": "Productivity",
+    "vendor": "Aplos Software, LLC",
+    "tagline": "Fund accounting and donor management for nonprofits and churches",
+    "freeShort": "15-day free trial, no credit card required",
+    "paidLabel": "Lite $79/month, Core $129/month, Advanced $229/month",
+    "paidNum": 79,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": false,
+    "catchText": "No permanent free plan, a limited time promotion was shown on the official page",
+    "bestFor": "Nonprofits needing true fund accounting with donations",
+    "officialUrl": "https://www.aplos.com/free-trial",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Official page shows a 15-day trial and says no credit card required, with Lite at $79/month before a temporary promotion.",
+    "freePros": [
+      "Trial needs no credit card",
+      "Fund accounting and donations in one system"
+    ],
+    "freeCons": [
+      "Trial lasts 15 days only",
+      "No permanent free plan stated"
+    ],
+    "paidPros": [
+      "Lite covers small organizations with basic accounting needs",
+      "Higher tiers add budgeting, integrations and reporting"
+    ],
+    "paidCons": [
+      "Entry price is $79/month before promotions",
+      "Advanced and Custom tiers cost more for larger organizations"
+    ],
+    "useCases": [
+      "Track restricted funds",
+      "Record donations alongside accounting",
+      "Produce nonprofit financial reports"
+    ],
+    "alternatives": [
+      {
+        "slug": "bloomerang",
+        "name": "Bloomerang",
+        "category": "Productivity"
+      },
+      {
+        "slug": "donorbox",
+        "name": "Donorbox",
+        "category": "Productivity"
+      },
+      {
+        "slug": "givebutter",
+        "name": "Givebutter",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.aplos.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "breeze-chms",
+    "name": "Breeze ChMS",
+    "category": "Productivity",
+    "vendor": "Tithely",
+    "tagline": "Church management software with people, giving and communication tools",
+    "freeShort": "Free trial offered, 14 days on official comparison pages and 30 days in official support content",
+    "paidLabel": "Flat $72/month in US dollars, bundle $119/month",
+    "paidNum": 72,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "Giving transaction fees apply on top of the subscription and texting beyond 250 messages costs extra",
+    "bestFor": "Small and mid-sized churches wanting one flat rate",
+    "officialUrl": "https://support.breezechms.com/hc/en-us/articles/41089545597207-Learn-More-About-Breeze-ChMS",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Official support content states $72/month with unlimited people and profiles, no setup or cancellation fees, and a free trial.",
+    "freePros": [
+      "Flat rate does not rise with congregation size",
+      "Unlimited people, users and features included"
+    ],
+    "freeCons": [
+      "No permanent free plan",
+      "Giving and extra texting carry transaction or per message fees"
+    ],
+    "paidPros": [
+      "All features included in the base subscription",
+      "Month to month with no termination fees"
+    ],
+    "paidCons": [
+      "$72/month before transaction fees",
+      "Sites, apps and worship bundle costs $119/month"
+    ],
+    "useCases": [
+      "Manage member and visitor records",
+      "Track giving and attendance",
+      "Send church text messages"
+    ],
+    "alternatives": [
+      {
+        "slug": "donorbox",
+        "name": "Donorbox",
+        "category": "Productivity"
+      },
+      {
+        "slug": "givebutter",
+        "name": "Givebutter",
+        "category": "Productivity"
+      },
+      {
+        "slug": "bloomerang",
+        "name": "Bloomerang",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.breezechms.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "elvanto",
+    "name": "Elvanto",
+    "category": "Productivity",
+    "vendor": "Elvanto",
+    "tagline": "Church management software priced by active adults",
+    "freeShort": "No free plan or trial stated on the official pricing page checked",
+    "paidLabel": "US$15.20/month billed annually or US$19 billed monthly, plus US$149 setup",
+    "paidNum": 15.2,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": null,
+    "hasFree": false,
+    "catchText": "A US$149 setup cost applies and pricing depends on active adult count",
+    "bestFor": "Churches wanting all features without add-on modules",
+    "officialUrl": "https://www.elvanto.com/pricing/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Official pricing page lists US$15.20 per month billed annually, US$19 billed monthly and a US$149 setup cost, charging only for active adults.",
+    "freePros": [
+      "No charge for children, community or outreach contacts",
+      "All features included with no add-on modules"
+    ],
+    "freeCons": [
+      "No free plan or trial stated on the page checked",
+      "Setup cost of US$149 applies"
+    ],
+    "paidPros": [
+      "20% discount when paying 12 months at a time",
+      "No contract lock-in, cancel any time"
+    ],
+    "paidCons": [
+      "Price rises with active adult count",
+      "Monthly billing costs more than annual billing"
+    ],
+    "useCases": [
+      "Manage people and groups",
+      "Plan services and volunteers",
+      "Track giving and attendance"
+    ],
+    "alternatives": [
+      {
+        "slug": "donorbox",
+        "name": "Donorbox",
+        "category": "Productivity"
+      },
+      {
+        "slug": "givebutter",
+        "name": "Givebutter",
+        "category": "Productivity"
+      },
+      {
+        "slug": "bloomerang",
+        "name": "Bloomerang",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.elvanto.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "churchtrac",
+    "name": "ChurchTrac",
+    "category": "Productivity",
+    "vendor": "ChurchTrac",
+    "tagline": "All-in-one church management with fund accounting included",
+    "freeShort": "30-day free trial, no credit card required",
+    "paidLabel": "From $29/month for 75 names to $119/month for unlimited names",
+    "paidNum": 29,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": false,
+    "catchText": "Price scales by number of names and Enhanced Messaging is a $7/month add-on",
+    "bestFor": "Small and mid-size churches wanting accounting, giving, website and app together",
+    "officialUrl": "https://www.churchtrac.com/pricing",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Official pricing page lists $29/month for 75 names rising to $119/month for unlimited names, with everything included and a 30-day trial.",
+    "freePros": [
+      "Trial needs no credit card",
+      "Fund accounting included at every size"
+    ],
+    "freeCons": [
+      "Trial lasts 30 days only",
+      "Larger churches pay more by name count"
+    ],
+    "paidPros": [
+      "Website, app, giving and accounting in one platform",
+      "Unlimited users at every plan size"
+    ],
+    "paidCons": [
+      "Enhanced Messaging costs $7/month extra",
+      "Optional setup services cost extra"
+    ],
+    "useCases": [
+      "Manage people and check-in",
+      "Run fund accounting and budgets",
+      "Publish a church website and app"
+    ],
+    "alternatives": [
+      {
+        "slug": "donorbox",
+        "name": "Donorbox",
+        "category": "Productivity"
+      },
+      {
+        "slug": "givebutter",
+        "name": "Givebutter",
+        "category": "Productivity"
+      },
+      {
+        "slug": "bloomerang",
+        "name": "Bloomerang",
+        "category": "Productivity"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.churchtrac.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "castos",
+    "name": "Castos",
+    "category": "Video & Audio",
+    "vendor": "Castos",
+    "tagline": "Podcast hosting with private feeds and WordPress publishing",
+    "freeShort": "14-day free trial, card required, no free plan",
+    "paidLabel": "Essentials $19/month or $190/year, Growth $49/month, Pro $99/month",
+    "paidNum": 19,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": true,
+    "hasFree": false,
+    "catchText": "Trial requires a card and private subscriber batches and add-ons cost extra",
+    "bestFor": "Podcasters publishing from WordPress or running private shows",
+    "officialUrl": "https://castos.com/pricing/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Official pricing page lists Essentials at $19/month or $190/year, Growth at $49/month and Pro at $99/month, with a 14-day trial.",
+    "freePros": [
+      "Unlimited podcasts, episodes and downloads on plans",
+      "Private and hybrid podcasting on every plan"
+    ],
+    "freeCons": [
+      "No free plan",
+      "Trial requires a card, charged after it ends"
+    ],
+    "paidPros": [
+      "Annual billing equals ten monthly payments",
+      "Transcripts included on every plan"
+    ],
+    "paidCons": [
+      "Video file hosting needs the Pro plan",
+      "Extra private subscribers cost $50/month per batch of 500"
+    ],
+    "useCases": [
+      "Host public and private podcasts",
+      "Publish episodes from WordPress",
+      "Sell paid subscriber feeds"
+    ],
+    "alternatives": [
+      {
+        "slug": "buzzsprout",
+        "name": "Buzzsprout",
+        "category": "Video & Audio"
+      },
+      {
+        "slug": "transistor",
+        "name": "Transistor",
+        "category": "Video & Audio"
+      },
+      {
+        "slug": "captivate",
+        "name": "Captivate",
+        "category": "Video & Audio"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://castos.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "podpage",
+    "name": "Podpage",
+    "category": "Video & Audio",
+    "vendor": "Podpage",
+    "tagline": "Automated podcast website builder synced from an RSS feed",
+    "freeShort": "14-day free trial, no credit card required, no free plan",
+    "paidLabel": "Basic $12/month billed annually or $19 monthly, Pro $19 billed annually, Elite $39 billed annually",
+    "paidNum": 12,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": false,
+    "catchText": "Podpage does not host audio, so a podcast host is still needed and trial sites stay private until subscribing",
+    "bestFor": "Podcasters wanting a hands-off website that updates from their feed",
+    "officialUrl": "https://www.podpage.com/",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Official pages list Basic at $12/month billed annually or $19 monthly, Pro at $19 billed annually and Elite at $39 billed annually, with a 14-day trial.",
+    "freePros": [
+      "Trial needs no credit card",
+      "Episode pages build automatically from the RSS feed"
+    ],
+    "freeCons": [
+      "No free plan",
+      "Audio hosting is not included"
+    ],
+    "paidPros": [
+      "Pro adds email capture, voicemail, reviews and blog",
+      "Elite adds advanced SEO and coaching tools"
+    ],
+    "paidCons": [
+      "Monthly billing costs more than annual billing",
+      "It is a second bill on top of a podcast host"
+    ],
+    "useCases": [
+      "Build a podcast website automatically",
+      "Collect listener email and voicemail",
+      "Improve episode page SEO"
+    ],
+    "alternatives": [
+      {
+        "slug": "podbean",
+        "name": "Podbean",
+        "category": "Video & Audio"
+      },
+      {
+        "slug": "libsyn",
+        "name": "Libsyn",
+        "category": "Video & Audio"
+      },
+      {
+        "slug": "acast",
+        "name": "Acast",
+        "category": "Video & Audio"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.podpage.com",
+    "logoUrl": null
+  },
+  {
+    "slug": "headliner",
+    "name": "Headliner",
+    "category": "Video & Audio",
+    "vendor": "SpareMin",
+    "tagline": "Audiogram, clip and caption maker for podcast promotion",
+    "freeShort": "Forever Free plan, no credit card needed to sign up",
+    "paidLabel": "Basic $7.99/month billed annually or $14.99 monthly, Pro $19.99/month billed annually or $29.99 monthly",
+    "paidNum": 7.99,
+    "commStatus": "na",
+    "commLabel": "Not stated on the official pricing page checked",
+    "cardRequired": false,
+    "hasFree": true,
+    "catchText": "Free plan allows 1 unwatermarked video per month, further exports carry a watermark",
+    "bestFor": "Podcasters promoting episodes with audiograms and social clips",
+    "officialUrl": "https://learn.headliner.app/hc/en-us/articles/360003772294-How-much-does-it-cost-to-use-Headliner",
+    "lastChecked": "2027-01-02",
+    "freeDetail": "Official help lists Forever Free, Basic at $7.99/month billed annually or $14.99 monthly, and Pro at $19.99/month billed annually or $29.99 monthly.",
+    "freePros": [
+      "Forever Free needs no credit card",
+      "Unlimited watermarked videos on free"
+    ],
+    "freeCons": [
+      "Only 1 unwatermarked video per month free",
+      "Watermark appears after the free export limit"
+    ],
+    "paidPros": [
+      "Basic allows 10 unwatermarked videos per month",
+      "Pro allows unlimited unwatermarked exports"
+    ],
+    "paidCons": [
+      "Annual billing is needed for the lowest monthly figure",
+      "Enterprise and API pricing is separate"
+    ],
+    "useCases": [
+      "Make audiograms from episodes",
+      "Clip and caption podcast video",
+      "Schedule social promotion posts"
+    ],
+    "alternatives": [
+      {
+        "slug": "kapwing",
+        "name": "Kapwing",
+        "category": "Video & Audio"
+      },
+      {
+        "slug": "veed",
+        "name": "VEED",
+        "category": "Video & Audio"
+      },
+      {
+        "slug": "descript",
+        "name": "Descript",
+        "category": "Video & Audio"
+      }
+    ],
+    "updates": [],
+    "addedAt": "2027-01-02",
+    "website": "https://www.headliner.app",
+    "logoUrl": null
   }
 ]
